@@ -11,6 +11,7 @@ import { useEffect, useState } from 'react';
 
 import { SYSTEM_FLOW } from '@/content/quantiviq';
 import { useInView, usePrefersReducedMotion } from '@/lib/motion';
+import { useLivingHome } from '@/components/living/LivingHome';
 
 type FlowStep = { key: string; label: string; note: string };
 
@@ -19,7 +20,15 @@ export function SystemFlow({ steps = SYSTEM_FLOW as readonly FlowStep[], locale 
   const { ref, inView } = useInView<HTMLDivElement>('60px');
   const reduced = usePrefersReducedMotion();
   const [step, setStep] = useState(0);
-  const animate = inView && !reduced;
+  const home = useLivingHome();
+  const [pageVisible, setPageVisible] = useState(true);
+  useEffect(() => {
+    const sync = () => setPageVisible(!document.hidden);
+    document.addEventListener('visibilitychange', sync);
+    sync();
+    return () => document.removeEventListener('visibilitychange', sync);
+  }, []);
+  const animate = inView && !reduced && pageVisible && (home?.motionAllowed ?? true);
 
   useEffect(() => {
     if (!animate) return;

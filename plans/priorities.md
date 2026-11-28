@@ -14,6 +14,10 @@ Updated 28 November 2026. Root is the only repository writer; delegated reviews 
 
 The user explicitly approved deployment. Read-only release review found no package/config/API changes or CI deployment blockers. The approved single commit was isolated from unrelated local documentation and deployed as `e2eb66e3aab37117dacfdfb025b2a6921bc95e8e` using the established prepare/activate workflow. The live service, protected configuration,13public routes,25assets and mobile simulator/menu smoke checks passed. Temporary build swap was safely removed. Evidence and the retained recovery point are recorded in `docs/living-organization/DEPLOYMENT_RECEIPT.md`. No required work remains for this approved release.
 
+## Follow-up tree UI correction
+
+The user requested consistent EN/FA typography and motion, with controls directly on the tree. Two read-only source reviews identified mismatched image/path registration, separate SVG disclosures, an off-grid footer, independent pause state, brittle mobile spacers and mobile-menu contrast. Root implemented a shared spatial scene and page motion policy. Both reviews confirmed the crop projection, native controls and shared pause design; the preload mismatch and variable inspector height were corrected. See `docs/living-organization/TREE_UI_REFINEMENT.md` for the implementation and verification evidence.
+
 ## Validation boundaries
 
-167 existing tests passed, typecheck/build passed,292public pages returned200, and browser regression controls passed. Performance measurements are unthrottled single-navigation lab samples; limited Event Timing is not field INP. Analytics ingestion and backend submissions were intentionally not executed in this isolated preview; their code was preserved.
+167 existing tests passed, typecheck/build passed, 292 public pages returned200, and browser regression controls passed. Performance measurements are unthrottled single-navigation lab samples; limited Event Timing is not field INP. Analytics ingestion and backend submissions were intentionally not executed in this isolated preview; their code was preserved.

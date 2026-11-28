@@ -1,47 +1,87 @@
 'use client';
 
-import { useState } from 'react';
+import { useEffect, useId, useRef, useState, type CSSProperties } from 'react';
 import Link from 'next/link';
 import { LIVING_LAYERS, livingContent, type LivingLayerKey } from '@/content/living-organization';
 import type { Locale } from '@/content/i18n';
+import { useLivingHome } from './LivingHome';
 
-const anatomyPaths: Record<LivingLayerKey, string> = {
-  design: 'M301 386C291 301 263 245 182 197C127 164 99 122 83 72M183 197C183 135 194 97 218 58M125 158L53 122M185 139L142 93',
-  workflows: 'M305 370C328 280 367 239 434 197C472 172 499 132 521 75M431 197C416 139 421 102 444 63M475 154L554 130M422 136L386 88',
-  runtime: 'M280 492C302 429 291 367 297 304C300 258 306 233 308 202M318 494C308 437 329 380 313 313C300 268 308 246 308 202',
-  router: 'M299 360C252 302 201 291 143 267C98 247 81 221 70 196M142 267L62 274M199 291L166 231',
-  brain: 'M300 476C259 505 235 526 203 543C147 567 109 561 59 587M277 495C246 552 240 586 206 617M246 519C188 527 152 517 111 534M302 480C302 543 293 591 314 632',
-  tools: 'M314 476C352 497 384 516 420 531C471 549 509 544 550 565M341 494C354 550 383 571 401 611M394 522C455 514 484 497 529 507',
-  learning: 'M308 304C304 240 299 190 312 146C323 108 330 75 325 35M312 146C280 129 259 102 250 67M321 108C361 94 372 64 381 36M308 213C344 185 375 169 389 128',
+// Points are registered to the original 1536×1024 artwork. The portrait crop
+// is exactly original x=780…1463; photograph, paths and buttons share a plane.
+export const TREE_POINTS: Record<LivingLayerKey, { x: number; y: number; side: 'start' | 'end'; en: string; fa: string }> = {
+  design: { x: 830, y: 220, side: 'start', en: 'Design', fa: 'طراحی' },
+  workflows: { x: 1300, y: 240, side: 'end', en: 'Workflows', fa: 'فرایندها' },
+  runtime: { x: 1130, y: 600, side: 'end', en: 'Agents', fa: 'عامل‌ها' },
+  router: { x: 1000, y: 420, side: 'start', en: 'Models', fa: 'مدل‌ها' },
+  brain: { x: 880, y: 850, side: 'start', en: 'Memory', fa: 'حافظه' },
+  tools: { x: 1330, y: 470, side: 'end', en: 'Tools', fa: 'ابزارها' },
+  learning: { x: 1090, y: 120, side: 'start', en: 'Learning', fa: 'یادگیری' },
+};
+const summaries: Record<LivingLayerKey, { en: string; fa: string }> = {
+  design: { en: 'Roles, responsibilities and decision rights.', fa: 'نقش‌ها، مسئولیت‌ها و حدود اختیار تصمیم‌گیری.' },
+  workflows: { en: 'A clear path from intent to an accountable outcome.', fa: 'مسیر روشن از هدف تا نتیجه‌ای با مسئول مشخص.' },
+  runtime: { en: 'Bounded agents with explicit permissions and recovery.', fa: 'عامل‌های محدود به وظیفه، با مجوز و مسیر بازیابی.' },
+  router: { en: 'Choose a model against the task, constraints and cost.', fa: 'انتخاب مدل متناسب با کار، محدودیت‌ها و هزینه.' },
+  brain: { en: 'Shared knowledge that keeps its sources and context.', fa: 'دانش مشترک، همراه منبع و زمینه.' },
+  tools: { en: 'Approved actions connected to the systems of record.', fa: 'اتصال اقدام تأییدشده به سیستم‌های مرجع.' },
+  learning: { en: 'Evaluate outcomes before adding them to shared knowledge.', fa: 'ارزیابی نتیجه پیش از ورود به دانش مشترک.' },
 };
 
-export function LivingAnatomy({ locale }: { locale: Locale }) {
-  const [active, setActive] = useState<LivingLayerKey>('brain');
+export function LivingAnatomy({ locale, hero = false }: { locale: Locale; hero?: boolean }) {
+  const home = useLivingHome();
+  const [fallbackActive, setFallbackActive] = useState<LivingLayerKey>('brain');
+  const [visible, setVisible] = useState(false);
+  const active = home?.active ?? fallbackActive;
+  const select = home?.select ?? setFallbackActive;
+  const stage = useRef<HTMLDivElement>(null);
+  const buttons = useRef<Array<HTMLButtonElement | null>>([]);
+  const uid = useId();
+  const panelId = `${uid}-detail`;
   const t = livingContent(locale);
+  const layer = LIVING_LAYERS.find(item => item.key === active)!;
+
+  useEffect(() => {
+    const element = stage.current;
+    if (!element || typeof IntersectionObserver === 'undefined') return;
+    const observer = new IntersectionObserver(([entry]) => setVisible(entry.isIntersecting));
+    observer.observe(element);
+    return () => observer.disconnect();
+  }, []);
+
   return (
-    <div className="lo-anatomy-grid">
-      <div className="lo-anatomy-visual">
-        <svg viewBox="0 0 600 660" role="img" aria-label={t.anatomyMap}>
-          <defs><radialGradient id="lo-tree-haze"><stop stopColor="#627756" stopOpacity=".16" /><stop offset="1" stopColor="#080b09" stopOpacity="0" /></radialGradient></defs>
-          <ellipse cx="300" cy="337" rx="293" ry="315" fill="url(#lo-tree-haze)" />
-          <g className="lo-tree-filaments" fill="none" strokeLinecap="round">
-            <path d="M280 493C266 449 278 411 258 363C231 303 222 247 199 217M319 492C336 433 335 390 356 347C384 288 378 260 397 224M296 485C283 407 318 380 296 312" />
-            <path d="M182 197L118 209L77 192M138 170L130 109L106 87M210 218L219 169L251 142M432 197L472 205L519 184M472 171L478 115L496 93M359 270L393 258L435 270M315 182L282 166L272 136M289 536L259 573L276 611M359 528L343 577L361 627M218 552L175 591L126 605M430 536L460 583L503 602" />
-            <path d="M82 72L54 43M83 72L90 32M218 58L205 26M218 58L240 23M521 75L544 40M521 75L513 30M444 63L437 25M444 63L465 40M70 196L49 169M70 196L35 194M62 274L34 252M62 274L28 282" />
-          </g>
-          {(Object.keys(anatomyPaths) as LivingLayerKey[]).map((key) => <path key={key} d={anatomyPaths[key]} className={`lo-tree-limb${active === key ? ' is-active' : ''}`} fill="none" />)}
-          <path d="M32 486C132 480 181 485 248 481C348 476 425 489 566 480" className="lo-ground-line" fill="none" />
-        </svg>
-        <p className="lo-anatomy-caption">{locale === 'fa' ? 'ریشه‌ها، حافظه‌اند. تنه، هماهنگی است. شاخه‌ها، عمل می‌کنند.' : 'Roots remember. The trunk orchestrates. The branches act.'}</p>
+    <div className={`lo-tree-explorer ${hero ? 'lo-tree-hero' : 'lo-tree-full'}`}>
+      <div ref={stage} className={`lo-tree-stage${visible && home?.motionAllowed ? ' is-moving' : ''}`}>
+        <div className="lo-tree-plane">
+          <picture className="lo-tree-photo">
+            <source media="(max-width: 1000px)" srcSet="/images/living-organization/tree-mobile-480.webp 480w, /images/living-organization/tree-mobile-768.webp 768w" sizes="(max-width: 500px) 100vw, 500px" />
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/images/living-organization/tree-1280.webp" srcSet="/images/living-organization/tree-768.webp 768w, /images/living-organization/tree-1280.webp 1280w, /images/living-organization/tree-1536.webp 1536w" sizes={hero ? '(max-width: 1000px) 100vw, 75vw' : '(max-width: 1000px) 100vw, 55vw'} width="1536" height="1024" alt={t.treeAlt} loading={hero ? 'eager' : 'lazy'} fetchPriority={hero ? 'high' : 'auto'} />
+          </picture>
+          <svg className="lo-tree-paths" viewBox="0 0 1536 1024" aria-hidden="true">
+            <path className="lo-tree-vein" d="M880 850C980 822 1110 750 1130 600S1095 301 1090 120M1130 600C1100 489 1034 451 1000 420C938 349 865 291 830 220M1130 600C1189 499 1252 330 1300 240M1130 600C1198 563 1262 517 1330 470" />
+            <path className="lo-tree-pulse" d={`M880 850Q1110 780 1130 600Q1130 400 ${TREE_POINTS[active].x} ${TREE_POINTS[active].y}`} />
+          </svg>
+          <div className="lo-tree-hotspots" role="group" aria-label={t.anatomyMap}>
+            {LIVING_LAYERS.map((item, i) => {
+              const point = TREE_POINTS[item.key];
+              return <button key={item.key} ref={element => { buttons.current[i] = element; }} type="button" className={`lo-tree-node${active === item.key ? ' is-selected' : ''}`} data-layer={item.key} data-side={point.side} style={{ '--tree-x': `${point.x / 1536 * 100}%`, '--tree-mobile-x': `${(point.x - 780) / 683 * 100}%`, '--tree-y': `${point.y / 1024 * 100}%` } as CSSProperties} aria-pressed={active === item.key} aria-controls={panelId} aria-label={item.title[locale]} onClick={() => select(item.key)} onKeyDown={event => {
+                const keys: Record<string, number> = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 };
+                const next = event.key === 'Home' ? 0 : event.key === 'End' ? LIVING_LAYERS.length - 1 : event.key in keys ? (i + keys[event.key] + LIVING_LAYERS.length) % LIVING_LAYERS.length : null;
+                if (next !== null) { event.preventDefault(); buttons.current[next]?.focus({ preventScroll: true }); }
+              }}><span className="lo-tree-point" aria-hidden="true" /><span dir={locale === 'fa' ? 'rtl' : 'ltr'}>{point[locale]}</span></button>;
+            })}
+          </div>
+        </div>
       </div>
-      <div className="lo-layer-list">
-        {LIVING_LAYERS.map((layer, i) => (
-          <details className={`lo-layer${active === layer.key ? ' is-active' : ''}`} key={layer.key} open={layer.key === 'brain'} onToggle={(event) => { if (event.currentTarget.open) setActive(layer.key); }}>
-            <summary><span className="lo-layer-num" aria-hidden="true">{new Intl.NumberFormat(locale, { minimumIntegerDigits: 2 }).format(i + 1)}</span><h3>{layer.title[locale]}</h3><span className="lo-layer-expand" aria-hidden="true">+</span></summary>
-            <div className="lo-layer-detail"><p>{layer.body[locale]}</p><span className="lo-layer-status">{layer.status[locale]}</span><Link href={layer.shared ? layer.href : `/${locale}${layer.href}`}>{t.evidence}{layer.shared && locale === 'fa' ? ` · ${t.english}` : ''}</Link></div>
-          </details>
-        ))}
+      <div id={panelId} className="lo-tree-inspector" data-layer={active} role="region" aria-label={layer.title[locale]}>
+        <span className="lo-tree-index" aria-hidden="true">{new Intl.NumberFormat(locale, { minimumIntegerDigits: 2 }).format(LIVING_LAYERS.indexOf(layer) + 1)} / {new Intl.NumberFormat(locale).format(7)}</span>
+        <div>
+          <h3>{layer.title[locale]}</h3>
+          {hero ? <p className="lo-tree-hint">{summaries[active][locale]}</p> : <><p>{layer.body[locale]}</p><span className="lo-layer-status">{layer.status[locale]}</span></>}
+          <Link prefetch={false} href={hero ? '#anatomy' : layer.shared ? layer.href : `/${locale}${layer.href}`} className="lo-text-link">{hero ? t.treeDetail : t.evidence}{!hero && layer.shared && locale === 'fa' ? ` · ${t.english}` : ''}<span aria-hidden="true">↗</span></Link>
+        </div>
       </div>
+      {!hero && <noscript><ol className="lo-tree-fallback">{LIVING_LAYERS.map(item => <li key={item.key}><h3>{item.title[locale]}</h3><p>{item.body[locale]}</p><a href={item.shared ? item.href : `/${locale}${item.href}`}>{t.evidence}</a></li>)}</ol></noscript>}
     </div>
   );
 }

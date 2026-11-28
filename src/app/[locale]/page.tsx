@@ -7,6 +7,7 @@ import { livingContent } from '@/content/living-organization';
 import { LivingAtmosphere } from '@/components/living/LivingAtmosphere';
 import { LivingAnatomy } from '@/components/living/LivingAnatomy';
 import { LivingSimulator } from '@/components/living/LivingSimulator';
+import { LivingHome, LivingMotionControl } from '@/components/living/LivingHome';
 import { SystemFlow } from '@/components/LearningLoop';
 import '../living-organization.css';
 
@@ -38,22 +39,22 @@ export default async function LocaleHome({ params }: { params: { locale: string 
   const t = livingContent(locale);
   const flow = dict(locale).home.flow;
   return (
-    <div className="lo-home">
+    <LivingHome>
       {locale === 'en' && <link rel="preload" href="/fonts/Inter-Variable-latin.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />}
-      <link rel="preload" as="image" media="(min-width: 761px)" href="/images/living-organization/tree-1536.webp" imageSrcSet="/images/living-organization/tree-768.webp 768w, /images/living-organization/tree-1280.webp 1280w, /images/living-organization/tree-1536.webp 1536w" imageSizes="100vw" fetchPriority="high" />
-      <link rel="preload" as="image" media="(max-width: 760px)" href="/images/living-organization/tree-mobile-480.webp" imageSrcSet="/images/living-organization/tree-mobile-480.webp 480w, /images/living-organization/tree-mobile-768.webp 768w" imageSizes="100vw" fetchPriority="high" />
+      <link rel="preload" as="image" media="(min-width: 1001px)" href="/images/living-organization/tree-1536.webp" imageSrcSet="/images/living-organization/tree-768.webp 768w, /images/living-organization/tree-1280.webp 1280w, /images/living-organization/tree-1536.webp 1536w" imageSizes="75vw" fetchPriority="high" />
+      <link rel="preload" as="image" media="(max-width: 1000px)" href="/images/living-organization/tree-mobile-480.webp" imageSrcSet="/images/living-organization/tree-mobile-480.webp 480w, /images/living-organization/tree-mobile-768.webp 768w" imageSizes="(max-width: 500px) 100vw, 500px" fetchPriority="high" />
 
       <section className="lo-hero" aria-labelledby="lo-title">
-        <LivingAtmosphere locale={locale} priority />
         <div className="lo-container lo-hero-content">
-          <div className="lo-hero-copy">
+          <div className="lo-hero-copy" dir={locale === 'fa' ? 'rtl' : 'ltr'}>
             <p className="lo-eyebrow">{t.eyebrow}</p>
             <h1 id="lo-title" className="lo-display"><span>{t.headline}</span><em>{t.headlineSecond}</em></h1>
             <p className="lo-hero-intro">{t.intro}</p>
             <LivingSimulator locale={locale} hero />
           </div>
+          <LivingAnatomy locale={locale} hero />
         </div>
-        <div className="lo-hero-bottom lo-container"><p>{t.caption}</p><a href="#structure" className="lo-scroll-cue">{locale === 'fa' ? 'درون سازمان' : 'Inside the organization'}<span aria-hidden="true" /></a></div>
+        <div className="lo-hero-bottom lo-container"><p>{t.caption}</p><a href="#structure" className="lo-scroll-cue">{locale === 'fa' ? 'درون سازمان' : 'Inside the organization'}<span aria-hidden="true" /></a><LivingMotionControl locale={locale} /></div>
       </section>
 
       <section className="lo-section lo-structure" id="structure" aria-labelledby="lo-structure-title">
@@ -99,6 +100,6 @@ export default async function LocaleHome({ params }: { params: { locale: string 
         <LivingAtmosphere locale={locale} />
         <div className="lo-container lo-closing-content"><p className="lo-eyebrow">{t.finalEyebrow}</p><h2 id="lo-closing-title" className="lo-display">{t.finalTitle}</h2><p>{t.finalBody}</p><div className="lo-experience-actions"><Link prefetch={false} href={`/${locale}/explore#simulator`} className="lo-button lo-button-primary">{t.finalPrimary}</Link><Link prefetch={false} href={`/${locale}/contact`} className="lo-button lo-button-secondary">{t.finalSecondary}</Link></div></div>
       </section>
-    </div>
+    </LivingHome>
   );
 }
