@@ -1,13 +1,19 @@
-import type { Metadata } from 'next';
+import type { Metadata, Viewport } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { dict, isLocale } from '@/content/i18n';
 import { socialMeta } from '@/lib/social';
-import { proofStatusLabel } from '@/lib/proof-display';
-import { DecisionAtlas } from '@/components/DecisionAtlas';
-import { HomeStartGuide } from '@/components/HomeStartGuide';
-import { FeaturedSolutions } from '@/components/solutions/FeaturedSolutions';
-import '../home-guide.css';
+import { livingContent } from '@/content/living-organization';
+import { LivingAtmosphere } from '@/components/living/LivingAtmosphere';
+import { LivingAnatomy } from '@/components/living/LivingAnatomy';
+import { LivingSimulator } from '@/components/living/LivingSimulator';
+import { SystemFlow } from '@/components/LearningLoop';
+import '../living-organization.css';
+
+export const viewport: Viewport = {
+  themeColor: '#080b09', colorScheme: 'dark',
+  width: 'device-width', initialScale: 1, maximumScale: 5,
+};
 
 export async function generateMetadata({ params }: { params: { locale: string } }): Promise<Metadata> {
   if (!isLocale(params.locale)) return {};
@@ -28,217 +34,70 @@ export async function generateMetadata({ params }: { params: { locale: string } 
 
 export default async function LocaleHome({ params }: { params: { locale: string } }) {
   if (!isLocale(params.locale)) notFound();
-  const l = params.locale;
-  const fa = l === 'fa';
-  const t = dict(l);
-  const h = t.home;
-  const arrow = fa ? '←' : '→';
-  const number = (i: number) => new Intl.NumberFormat(l, { minimumIntegerDigits: 2 }).format(i);
-  const groups = [t.home2.groups.knowledge, t.home2.groups.execution, t.home2.groups.authority];
-
+  const locale = params.locale;
+  const t = livingContent(locale);
+  const flow = dict(locale).home.flow;
   return (
-    <div className="signature-home">
-      <section className="signature-hero" aria-labelledby="home-title">
-        <div className="container-wide signature-hero-grid">
-          <div className="signature-hero-copy">
-            <span className="eyebrow sig">{t.hero.tag}</span>
-            <h1 id="home-title">{t.hero.h1}</h1>
-            <p className="signature-intro">{t.hero.sub}</p>
-            <p className="signature-body">{t.hero.bodyP1}</p>
-            <div className="hero-actions">
-              <Link href={`/${l}/solutions/find`} className="btn btn-primary">
-                {fa ? 'راهکار مناسب من' : 'Find my starting point'}
-                <span aria-hidden="true">{arrow}</span>
-              </Link>
-              <Link href={`/${l}/proof`} className="signature-text-link">
-                {fa ? 'شواهد را بررسی کنید' : 'Inspect the evidence'}
-                <span aria-hidden="true">{arrow}</span>
-              </Link>
-            </div>
-            <div className="signature-byline">
-              <span className="signature-monogram" aria-hidden="true">
-                M / A
-              </span>
-              <div>
-                <Link href={`/${l}/about`}>
-                  {fa ? 'مجید اصغری تبریزی' : 'Majid Asghari Tabrizi'}
-                </Link>
-                <p>
-                  {fa
-                    ? 'از طراحی محصول تا ساخت سیستم و تغییر شیوه کار سازمان'
-                    : 'Product judgment. Systems engineering. Organizational change.'}
-                </p>
-              </div>
-            </div>
+    <div className="lo-home">
+      {locale === 'en' && <link rel="preload" href="/fonts/Inter-Variable-latin.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />}
+      <link rel="preload" as="image" media="(min-width: 761px)" href="/images/living-organization/tree-1536.webp" imageSrcSet="/images/living-organization/tree-768.webp 768w, /images/living-organization/tree-1280.webp 1280w, /images/living-organization/tree-1536.webp 1536w" imageSizes="100vw" fetchPriority="high" />
+      <link rel="preload" as="image" media="(max-width: 760px)" href="/images/living-organization/tree-mobile-480.webp" imageSrcSet="/images/living-organization/tree-mobile-480.webp 480w, /images/living-organization/tree-mobile-768.webp 768w" imageSizes="100vw" fetchPriority="high" />
+
+      <section className="lo-hero" aria-labelledby="lo-title">
+        <LivingAtmosphere locale={locale} priority />
+        <div className="lo-container lo-hero-content">
+          <div className="lo-hero-copy">
+            <p className="lo-eyebrow">{t.eyebrow}</p>
+            <h1 id="lo-title" className="lo-display"><span>{t.headline}</span><em>{t.headlineSecond}</em></h1>
+            <p className="lo-hero-intro">{t.intro}</p>
+            <LivingSimulator locale={locale} hero />
           </div>
-          <DecisionAtlas locale={l} />
         </div>
-        <div className="container-wide signature-index">
-          <span>
-            {fa ? 'یک منطق، از پرسش تا نتیجه' : 'ONE LOGIC, FROM QUESTION TO OUTCOME'}
-          </span>
-          <a href="#start-here">{fa ? 'مسیرتان را انتخاب کنید' : 'Choose your path'} ↓</a>
-          <a href="#proof">{fa ? 'پشتوانه این رویکرد' : 'The work behind it'} ↓</a>
+        <div className="lo-hero-bottom lo-container"><p>{t.caption}</p><a href="#structure" className="lo-scroll-cue">{locale === 'fa' ? 'درون سازمان' : 'Inside the organization'}<span aria-hidden="true" /></a></div>
+      </section>
+
+      <section className="lo-section lo-structure" id="structure" aria-labelledby="lo-structure-title">
+        <div className="lo-structure-shadow" aria-hidden="true" />
+        <div className="lo-container lo-editorial-grid">
+          <div><p className="lo-eyebrow">{t.structureEyebrow}</p><h2 id="lo-structure-title" className="lo-heading">{t.structureTitle}</h2></div>
+          <div className="lo-editorial-body"><p className="lo-lead">{t.structureLead}</p><p>{t.structureBody}</p><p className="lo-model-note">{t.modelNote}</p></div>
         </div>
       </section>
 
-      <HomeStartGuide locale={l} />
-      <FeaturedSolutions locale={l} />
-
-      <section id="proof" className="signature-proof q-section" aria-labelledby="proof-title">
-        <div className="container-wide">
-          <div className="signature-section-head">
-            <span className="eyebrow">
-              {fa ? 'ایده را با کار بسنجید' : 'JUDGE THE IDEA BY THE WORK'}
-            </span>
-            <h2 id="proof-title">
-              {fa ? 'آنچه ساخته‌ام؛ آنچه آموخته‌ام.' : 'Built, questioned, learned from.'}
-            </h2>
-            <p>
-              {fa
-                ? 'از حافظه سازمانی و زیرساخت عامل‌ها تا تجربه‌هایی که به توقف رسیدند. وضعیت هر سیستم و پشتوانه ادعا را جداگانه ببینید.'
-                : 'Organizational memory, agent infrastructure, and experiments that reached a deliberate stop. Inspect each system’s status and the evidence behind it.'}
-            </p>
-          </div>
-          <div className="signature-evidence-list">
-            {t.proof.items.map((p, i) => (
-              <Link href={`/${l}/proof`} className="signature-evidence-row" key={p.name}>
-                <span className="signature-row-num" aria-hidden="true">
-                  {number(i + 1)}
-                </span>
-                <div>
-                  <h3>{p.name}</h3>
-                  <p>{p.blurb}</p>
-                </div>
-                <span className="signature-status" data-status={p.status}>
-                  {proofStatusLabel(p.status, l)}
-                </span>
-                <span className="signature-row-arrow" aria-hidden="true">
-                  {arrow}
-                </span>
-              </Link>
-            ))}
-          </div>
-          <p className="signature-evidence-note">
-            {fa
-              ? 'در صفحه شواهد، کار عمومی قابل بررسی، روایت صاحب پروژه و مدل نمایشی از هم مشخص شده‌اند.'
-              : 'The evidence page distinguishes publicly inspectable work, owner-attested accounts, and illustrative models.'}
-          </p>
-          <Link href={`/${l}/proof`} className="signature-text-link">
-            {fa ? 'وضعیت و منابع هر سیستم' : 'Review status and sources'} {arrow}
-          </Link>
+      <section className="lo-section lo-anatomy" id="anatomy" aria-labelledby="lo-anatomy-title">
+        <div className="lo-container">
+          <div className="lo-section-heading"><p className="lo-eyebrow">{t.anatomyEyebrow}</p><h2 className="lo-heading" id="lo-anatomy-title">{t.anatomyTitle}</h2><p className="lo-section-intro">{t.anatomyBody}</p></div>
+          <LivingAnatomy locale={locale} />
+          <aside className="lo-authority"><span className="lo-authority-seal" aria-hidden="true"><svg viewBox="0 0 36 36"><path d="M18 3 30 8v10c0 7-5 12-12 15C11 30 6 25 6 18V8Z"/><path d="m12 18 4 4 8-9"/></svg></span><div><h3>{t.authority}</h3><p>{t.authorityBody}</p></div></aside>
         </div>
       </section>
 
-      <section
-        id="operating-model"
-        className="signature-model q-section"
-        aria-labelledby="model-title"
-      >
-        <div className="container-wide signature-model-grid">
-          <div className="signature-section-head">
-            <span className="eyebrow">
-              {fa ? 'شیوه فکر کردن من' : 'HOW I THINK ABOUT THE SYSTEM'}
-            </span>
-            <h2 id="model-title">
-              {fa
-                ? 'هوشمندی باید به شیوه کار وصل شود.'
-                : 'Intelligence belongs in the way work runs.'}
-            </h2>
-            <p>
-              {fa
-                ? 'یک پاسخ خوب کافی نیست. دانش، اجرای کار و اختیار تصمیم باید در یک طراحی مشترک به هم برسند.'
-                : 'A good answer is a beginning. Shared knowledge, execution, and decision rights need to work as one design.'}
-            </p>
-            <Link href={`/${l}/system`} className="signature-text-link">
-              {fa ? 'مدل کامل سازمان را بررسی کنید' : 'Inspect the full operating model'} {arrow}
-            </Link>
-          </div>
-          <ol className="signature-principles">
-            {groups.map((g, i) => (
-              <li key={g.name}>
-                <span aria-hidden="true">{number(i + 1)}</span>
-                <div>
-                  <h3>{g.name}</h3>
-                  <p>{g.role}</p>
-                </div>
-              </li>
-            ))}
-          </ol>
+      <section className="lo-section lo-execution" aria-labelledby="lo-execution-title">
+        <div className="lo-container">
+          <div className="lo-editorial-grid"><div><p className="lo-eyebrow">{t.executionEyebrow}</p><h2 id="lo-execution-title" className="lo-heading">{t.executionTitle}</h2></div><div className="lo-editorial-body"><p>{t.executionBody}</p><Link prefetch={false} className="lo-text-link" href={`/${locale}/mind/flows`}>{t.executionLink}</Link></div></div>
+          <SystemFlow steps={flow} locale={locale} />
         </div>
       </section>
 
-      <section id="method" className="q-section signature-method" aria-labelledby="method-title">
-        <div className="container-wide">
-          <div className="signature-section-head">
-            <span className="eyebrow">{fa ? 'مسیر همکاری' : 'A PRACTICAL WAY TO BEGIN'}</span>
-            <h2 id="method-title">{h.methodH2}</h2>
-            <p>{h.methodLede}</p>
+      <section className="lo-section lo-experience" id="experience" aria-labelledby="lo-experience-title">
+        <div className="lo-container lo-experience-grid">
+          <div className="lo-experience-plate" aria-hidden="true">
+            <svg viewBox="0 0 600 440"><defs><linearGradient id="lo-plate-gradient" x1="0" y1="0" x2="1" y2="1"><stop stopColor="#243222"/><stop offset="1" stopColor="#0b100c"/></linearGradient></defs><rect x="24" y="24" width="552" height="392" rx="2" fill="url(#lo-plate-gradient)"/><g fill="none" stroke="#7d9270"><path d="M300 334V280C300 243 225 238 225 190V140M300 280C300 243 375 238 375 190V140M225 190C225 172 125 172 125 140M375 190C375 172 475 172 475 140M300 334C244 339 190 364 134 369M300 334C356 339 410 364 466 369M300 334V374"/><path d="M300 280V101" strokeDasharray="3 7"/></g><g fill="#101810" stroke="#b5c9a0"><circle cx="300" cy="280" r="31"/><circle cx="225" cy="140" r="10"/><circle cx="375" cy="140" r="10"/><circle cx="125" cy="140" r="7"/><circle cx="475" cy="140" r="7"/><circle cx="300" cy="100" r="14"/><circle cx="134" cy="369" r="5"/><circle cx="466" cy="369" r="5"/></g><path d="m290 280 7 7 14-16" fill="none" stroke="#b5c9a0" strokeWidth="2"/></svg>
           </div>
-          <ol className="signature-method-steps">
-            {t.method.stages.slice(0, 3).map((s, i) => (
-              <li key={s.title}>
-                <span className="signature-row-num">{number(i + 1)}</span>
-                <h3>{s.title}</h3>
-                <p>{s.note}</p>
-              </li>
-            ))}
-          </ol>
-          <div className="signature-method-links">
-            <Link href={`/${l}/method`} className="signature-text-link">
-              {fa ? 'مراحل کامل همکاری' : 'The complete method'} {arrow}
-            </Link>
-            <Link href={`/${l}/services`} className="signature-text-link">
-              {fa ? 'شیوه‌های همکاری' : 'Ways to work together'} {arrow}
-            </Link>
-          </div>
+          <div><p className="lo-eyebrow">{t.experienceEyebrow}</p><h2 id="lo-experience-title" className="lo-heading">{t.experienceTitle}</h2><p className="lo-section-intro">{t.experienceBody}</p><LivingSimulator locale={locale} /><p className="lo-experience-label">{t.experienceLabel}</p><p className="lo-experience-note">{t.experienceNote}</p></div>
         </div>
       </section>
 
-      <section className="signature-founder" aria-labelledby="founder-title">
-        <div className="container-wide signature-founder-grid">
-          <div>
-            <span className="eyebrow">
-              {fa ? 'پشت این رویکرد' : 'THE PERSON BEHIND THE APPROACH'}
-            </span>
-            <h2 id="founder-title">
-              {fa ? 'مسئولیت فکر؛ مسئولیت اجرا.' : 'Own the thinking. Own the implementation.'}
-            </h2>
-          </div>
-          <div>
-            <p>{h.bridgeLine}</p>
-            <div className="signature-method-links">
-              <Link href={`/${l}/leadership`} className="signature-text-link">
-                {fa ? 'نگاه و تجربه مدیریتی' : 'Leadership & experience'} {arrow}
-              </Link>
-              <Link href="/profile" className="signature-text-link">
-                {fa ? 'پروژه‌های مهندسی · انگلیسی' : 'Engineering work'} {arrow}
-              </Link>
-            </div>
-          </div>
+      <section className="lo-section lo-intelligence" aria-labelledby="lo-intelligence-title">
+        <div className="lo-container lo-editorial-grid">
+          <div><p className="lo-eyebrow">{t.intelligenceEyebrow}</p><h2 id="lo-intelligence-title" className="lo-heading">{t.intelligenceTitle}</h2><p className="lo-section-intro">{t.intelligenceBody}</p><Link prefetch={false} href={`/${locale}/proof`} className="lo-text-link">{t.intelligenceLink}</Link></div>
+          <div className="lo-intelligence-list">{t.intelligenceDetails.map((item) => <div key={item.title}><h3>{item.title}</h3><p>{item.body}</p></div>)}</div>
         </div>
       </section>
 
-      <section className="signature-final" aria-labelledby="final-title">
-        <div className="container-wide">
-          <span className="eyebrow">{fa ? 'گام بعد' : 'YOUR NEXT MOVE'}</span>
-          <h2 id="final-title">
-            {fa ? 'کجای کارتان باید بهتر پیش برود؟' : 'Where should work move better?'}
-          </h2>
-          <p>
-            {fa
-              ? 'یک فرایند، یک گره واقعی، یک نتیجه قابل سنجش. گفت‌وگو را از همین‌جا شروع کنیم.'
-              : 'One workflow. One real bottleneck. One outcome we can measure. Let’s start there.'}
-          </p>
-          <div className="hero-actions">
-            <Link href={`/${l}/contact?intent=diagnostic`} className="btn btn-primary">
-              {fa ? 'درباره مسئله‌تان گفت‌وگو کنیم' : 'Discuss your challenge'} {arrow}
-            </Link>
-            <Link href={`/${l}/mind`} className="signature-text-link">
-              {fa ? 'ابتدا از دستیار کوانتی‌ویک بپرسید' : 'Ask Quantiviq Mind first'} {arrow}
-            </Link>
-          </div>
-        </div>
+      <section className="lo-closing" aria-labelledby="lo-closing-title">
+        <LivingAtmosphere locale={locale} />
+        <div className="lo-container lo-closing-content"><p className="lo-eyebrow">{t.finalEyebrow}</p><h2 id="lo-closing-title" className="lo-display">{t.finalTitle}</h2><p>{t.finalBody}</p><div className="lo-experience-actions"><Link prefetch={false} href={`/${locale}/explore#simulator`} className="lo-button lo-button-primary">{t.finalPrimary}</Link><Link prefetch={false} href={`/${locale}/contact`} className="lo-button lo-button-secondary">{t.finalSecondary}</Link></div></div>
       </section>
     </div>
   );

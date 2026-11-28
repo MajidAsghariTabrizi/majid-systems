@@ -1,0 +1,1758 @@
+{
+  "total": 292,
+  "failed": [],
+  "routes": [
+    {
+      "path": "/en",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/about",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/contact",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/explore",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/insights",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/insights/agentic-ai-for-fmcg-commercial-operations",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/insights/agentic-ai-governance-by-design",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/insights/ai-adoption-is-not-ai-transformation",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/insights/ai-agent-evaluation-for-business-outcomes",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/insights/ai-native-supply-chain-decision-intelligence",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/insights/author",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/insights/books",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/insights/books/ai-engineering",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/insights/books/ai-snake-oil",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/insights/books/co-intelligence",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/insights/books/competing-in-the-age-of-ai",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/insights/books/designing-machine-learning-systems",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/insights/books/human-plus-machine",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/insights/books/power-and-prediction",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/insights/books/rewired",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/insights/books/the-ai-savvy-leader",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/insights/books/the-alignment-problem",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/insights/designing-human-and-ai-product-teams",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/insights/enterprise-ai-stack",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/insights/from-ai-prototype-to-production",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/insights/from-org-charts-to-orchestration-charts",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/insights/human-in-the-loop-vs-human-on-the-loop",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/insights/inside-an-ai-native-transformation-mission",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/insights/measuring-ai-value-beyond-productivity",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/insights/methodology",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/insights/prioritizing-high-value-ai-missions",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/insights/recovering-revenue-inventory-pricing-promotions",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/insights/the-90-day-ai-transformation-roadmap",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/insights/the-agentic-mission-factory",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/insights/the-ai-native-product-operating-model",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/insights/the-ai-transformation-value-ledger",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/insights/the-real-cost-of-enterprise-ai-agents",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/insights/topics/ai-native-operations",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/insights/topics/applied-industry",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/insights/topics/economics-value",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/insights/topics/transformation-strategy",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/insights/topics/trust-governance",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/insights/who-owns-ai-transformation",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/insights/why-ai-transformation-fails-without-change-management",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/lab",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/leadership",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/method",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/mind",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/mind/flows",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/privacy",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/proof",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/services",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/agent-ready-commerce",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/agent-ready-commerce/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/business-continuity",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/business-continuity/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/cash-recovery",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/cash-recovery/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/cashflow-intelligence",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/cashflow-intelligence/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/catalog-enrichment",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/catalog-enrichment/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/catalog-syndication",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/catalog-syndication/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/commission-audit",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/commission-audit/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/competitor-monitoring",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/competitor-monitoring/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/complaint-resolution",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/complaint-resolution/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/contract-intelligence",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/contract-intelligence/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/credit-risk-monitor",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/credit-risk-monitor/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/customer-selfservice",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/customer-selfservice/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/customer-support-copilot",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/customer-support-copilot/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/document-approval",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/document-approval/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/executive-intelligence",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/executive-intelligence/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/financial-reconciliation",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/financial-reconciliation/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/find",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/intelligent-crm",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/intelligent-crm/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/inventory-sync-monitor",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/inventory-sync-monitor/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/invoice-extraction",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/invoice-extraction/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/lead-qualification",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/lead-qualification/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/legacy-automation",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/legacy-automation/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/multichannel-order-management",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/multichannel-order-management/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/omnichannel-sales",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/omnichannel-sales/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/order-exception-desk",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/order-exception-desk/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/payment-matching",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/payment-matching/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/persian-voice-operator",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/persian-voice-operator/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/policy-assistant",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/policy-assistant/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/pricing-intelligence",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/pricing-intelligence/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/private-knowledge-ai",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/private-knowledge-ai/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/proposal-followup",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/proposal-followup/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/purchase-order-automation",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/purchase-order-automation/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/quote-desk",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/quote-desk/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/reorder-assistant",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/reorder-assistant/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/returns-automation",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/returns-automation/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/sales-appointment-desk",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/sales-appointment-desk/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/sales-forecasting",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/sales-forecasting/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/seller-onboarding",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/seller-onboarding/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/supplier-intelligence",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/supplier-intelligence/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/wholesale-order-portal",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/wholesale-order-portal/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/workflow-orchestration",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/solutions/workflow-orchestration/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/en/system",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/engineering",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/about",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/contact",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/explore",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/insights",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/insights/agentic-ai-for-fmcg-commercial-operations",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/insights/agentic-ai-governance-by-design",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/insights/ai-adoption-is-not-ai-transformation",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/insights/ai-agent-evaluation-for-business-outcomes",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/insights/ai-native-supply-chain-decision-intelligence",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/insights/author",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/insights/books",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/insights/books/ai-engineering",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/insights/books/ai-snake-oil",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/insights/books/co-intelligence",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/insights/books/competing-in-the-age-of-ai",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/insights/books/designing-machine-learning-systems",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/insights/books/human-plus-machine",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/insights/books/power-and-prediction",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/insights/books/rewired",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/insights/books/the-ai-savvy-leader",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/insights/books/the-alignment-problem",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/insights/designing-human-and-ai-product-teams",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/insights/enterprise-ai-stack",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/insights/from-ai-prototype-to-production",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/insights/from-org-charts-to-orchestration-charts",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/insights/human-in-the-loop-vs-human-on-the-loop",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/insights/inside-an-ai-native-transformation-mission",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/insights/measuring-ai-value-beyond-productivity",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/insights/methodology",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/insights/prioritizing-high-value-ai-missions",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/insights/recovering-revenue-inventory-pricing-promotions",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/insights/the-90-day-ai-transformation-roadmap",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/insights/the-agentic-mission-factory",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/insights/the-ai-native-product-operating-model",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/insights/the-ai-transformation-value-ledger",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/insights/the-real-cost-of-enterprise-ai-agents",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/insights/topics/ai-native-operations",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/insights/topics/applied-industry",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/insights/topics/economics-value",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/insights/topics/transformation-strategy",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/insights/topics/trust-governance",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/insights/who-owns-ai-transformation",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/insights/why-ai-transformation-fails-without-change-management",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/lab",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/leadership",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/method",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/mind",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/mind/flows",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/privacy",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/proof",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/services",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/agent-ready-commerce",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/agent-ready-commerce/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/business-continuity",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/business-continuity/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/cash-recovery",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/cash-recovery/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/cashflow-intelligence",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/cashflow-intelligence/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/catalog-enrichment",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/catalog-enrichment/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/catalog-syndication",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/catalog-syndication/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/commission-audit",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/commission-audit/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/competitor-monitoring",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/competitor-monitoring/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/complaint-resolution",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/complaint-resolution/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/contract-intelligence",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/contract-intelligence/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/credit-risk-monitor",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/credit-risk-monitor/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/customer-selfservice",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/customer-selfservice/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/customer-support-copilot",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/customer-support-copilot/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/document-approval",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/document-approval/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/executive-intelligence",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/executive-intelligence/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/financial-reconciliation",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/financial-reconciliation/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/find",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/intelligent-crm",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/intelligent-crm/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/inventory-sync-monitor",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/inventory-sync-monitor/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/invoice-extraction",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/invoice-extraction/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/lead-qualification",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/lead-qualification/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/legacy-automation",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/legacy-automation/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/multichannel-order-management",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/multichannel-order-management/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/omnichannel-sales",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/omnichannel-sales/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/order-exception-desk",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/order-exception-desk/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/payment-matching",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/payment-matching/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/persian-voice-operator",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/persian-voice-operator/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/policy-assistant",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/policy-assistant/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/pricing-intelligence",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/pricing-intelligence/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/private-knowledge-ai",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/private-knowledge-ai/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/proposal-followup",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/proposal-followup/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/purchase-order-automation",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/purchase-order-automation/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/quote-desk",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/quote-desk/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/reorder-assistant",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/reorder-assistant/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/returns-automation",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/returns-automation/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/sales-appointment-desk",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/sales-appointment-desk/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/sales-forecasting",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/sales-forecasting/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/seller-onboarding",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/seller-onboarding/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/supplier-intelligence",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/supplier-intelligence/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/wholesale-order-portal",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/wholesale-order-portal/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/workflow-orchestration",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/solutions/workflow-orchestration/request",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/fa/system",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/journey",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/meet-majid",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/notes",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/notes/agents-need-a-kernel",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/notes/ai-needs-infrastructure",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/notes/economic-correctness-matters",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/notes/fail-closed-is-not-fast",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/notes/one-stable-interface",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/notes/product-thinking-changes-engineering",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/notes/production-is-part-of-the-product",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/notes/reliability-beats-cleverness",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/notes/small-kernel-large-surface",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/notes/trust-is-a-product",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/open-source",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/profile",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/resume",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/work",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/work/free-best-router",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/work/phoenix",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/work/smart-trader",
+      "status": 200,
+      "html": true,
+      "title": true
+    },
+    {
+      "path": "/work/universal-engineering-agent",
+      "status": 200,
+      "html": true,
+      "title": true
+    }
+  ]
+}

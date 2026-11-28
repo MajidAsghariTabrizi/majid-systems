@@ -1,0 +1,107 @@
+[
+  {
+    "scenario": "CUSTOMER ISSUE",
+    "gate": "Selected signal: CUSTOMER ISSUE",
+    "selected": "CUSTOMER ISSUE\nA customer reports a repeating failure in checkout."
+  },
+  {
+    "scenario": "PRODUCT SIGNAL",
+    "gate": "Selected signal: PRODUCT SIGNAL",
+    "selected": "PRODUCT SIGNAL\nUsage telemetry shows a drop in activation."
+  },
+  {
+    "scenario": "PRODUCTION INCIDENT",
+    "gate": "Selected signal: PRODUCTION INCIDENT",
+    "selected": "PRODUCTION INCIDENT\nLatency alarms fire on the payments path."
+  },
+  {
+    "scenario": "REVENUE DROP",
+    "gate": "Selected signal: REVENUE DROP",
+    "selected": "REVENUE DROP\nWeekly revenue misses forecast in one region."
+  },
+  {
+    "reject": "The question returns to its owner; the drop stays unexplained in this cycle. Honesty: an unanswered question is an acceptable system state."
+  },
+  {
+    "evidence": "Metric ownership and freshness are verified first (OpenMetadata-style) — is \"revenue\" here even the certified definition?"
+  },
+  {
+    "approve": "A certified-metric query (WrenAI-style, read-only) is approved; the aggregate result is attached to the decision record — still no autonomous action."
+  },
+  {
+    "source": "On the AI-native side of the simulator this layer maps to the CONTEXT ASSEMBLY node. No live integration exists — this is a conceptual mapping.\n\nOnyx is the document-facing enterprise knowledge layer: search, retrieve and cite distributed organizational information. It helps answer what was documented and where. It is not the business metric source of truth, the temporal fact graph or an authorization engine.\n\nMIT (Community Edition) — Onyx Community Edition is MIT with core chat/RAG/agents/actions; larger-enterprise controls may require Enterprise Edition — confirm feature-by-feature instead of calling every permission feature open-source.\n\nGitHub ↗ · Full entry in the stack atlas → · AI Engineering · Co-Intelligence"
+  },
+  {
+    "transcriptOpen": "",
+    "transcriptRows": 24
+  },
+  {
+    "replay": true
+  },
+  {
+    "reset": true
+  },
+  {
+    "bodyUnlocked": true,
+    "dialogClosed": true,
+    "focus": "Explore the Simulator"
+  },
+  {
+    "playbackProgress": "FROM COMPANY-AS-CHART / TO COMPANY-AS-SYSTEM\nTRADITIONAL\nILLUSTRATIVE ORGANIZATION Conceptual simulation. Not client metrics.\nSTEP 1 · CHOOSE A SIGNAL\nCUSTOMER ISSUE\nPRODUCT SIGNAL\nPRODUCTION INCIDENT\nREVENUE DROP\nSTEP 2 · RUN THE SIMULATION\nRUNNING…\nSTEP 3 · READ THE RESULT\nRECEIVED\nROUTED\nWAITING\nDECISION\nACTION\nLEARNING\n00:00\nHuman / management\nAI agent\nCompany Brain · knowledge\nDecision · authority gate\nSignal · event\nSoftware system\nSignal path\nHierarchy · waiting\nActive path\n+3h\n+6h\n+4h\n+24h\n+18h\n+20h\n+26h\nSIGNAL\nSIGNAL\nentry\nentry\nCEO\nHUMAN AUTHORITY\ncommand\npolicy · risk · judgment\nVP\n"
+  },
+  {
+    "layer": "Organizational design",
+    "open": true
+  },
+  {
+    "layer": "Workflow orchestration",
+    "open": true
+  },
+  {
+    "layer": "Agent runtime",
+    "open": true
+  },
+  {
+    "layer": "Model router",
+    "open": true
+  },
+  {
+    "layer": "Organizational brain",
+    "open": true
+  },
+  {
+    "layer": "Tools and execution",
+    "open": true
+  },
+  {
+    "layer": "Evaluation and learning",
+    "open": true
+  },
+  {
+    "activeBranches": [
+      null
+    ]
+  },
+  {
+    "landscapeTransform": "none",
+    "reducedMotion": [
+      "none",
+      "none",
+      "none",
+      "none",
+      "none",
+      "none",
+      "none",
+      "none"
+    ]
+  },
+  {
+    "languageUrl": "http://127.0.0.1:4317/fa",
+    "direction": "rtl"
+  },
+  {
+    "deepPageColor": "rgb(245, 241, 233)",
+    "heading": "از مسئله‌ی امروز،تا راهکارِ قابل اجرا.",
+    "newThemePresent": false
+  }
+]

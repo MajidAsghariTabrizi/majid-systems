@@ -138,7 +138,7 @@ const STEP_KINDS_FA: Record<string, string> = {
   gate: 'بررسی اختیار', 'gate-open': 'مجوز اقدام',
 };
 
-export default function ExploreExperience({ locale }: { locale: Locale }) {
+export default function ExploreExperience({ locale, embedded = false }: { locale: Locale; embedded?: boolean }) {
   const t = dict(locale).explore;
   const L = simLabels[locale];
   const localizedSim = useMemo(() => makeSimData(locale), [locale]);
@@ -173,7 +173,7 @@ export default function ExploreExperience({ locale }: { locale: Locale }) {
     <div className="explore">
       <header className="explore-hero">
         <p className="eyebrow">{t.heroTag}</p>
-        <h1>{t.h1}</h1>
+        {embedded ? <h2>{t.h1}</h2> : <h1>{t.h1}</h1>}
         <p className="lede">{t.sub}</p>
         <p className="explore-disclaimer">{t.disclaimer}</p>
       </header>
@@ -220,7 +220,7 @@ export default function ExploreExperience({ locale }: { locale: Locale }) {
         </p>
       </section>
 
-      <div className="explore-sim" id="simulator">
+      <div className="explore-sim">
         <OrgSimulatorSection locale={locale} signal={signal} onSignalChange={setSignal} />
       </div>
 

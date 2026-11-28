@@ -150,6 +150,14 @@ export function Header({ locale }: { locale?: Locale }) {
     };
   }, [mobileOpen]);
 
+  const livingHome = locale && pathname === `/${locale}`;
+  const desktopGroups: NavGroup[] = livingHome ? [
+    { key: 'architecture', label: locale === 'fa' ? 'معماری' : 'Architecture', href: '#anatomy' },
+    { key: 'simulator', label: locale === 'fa' ? 'شبیه‌ساز' : 'Simulator', href: '#experience' },
+    { key: 'insights', label: t.nav.insights, href: lp('/insights') },
+    { key: 'about', label: t.nav.about, href: lp('/about') },
+  ] : groups;
+
   const openMenu = (key: string) => {
     setOpenKey(key);
     requestAnimationFrame(() => {
@@ -206,7 +214,7 @@ export function Header({ locale }: { locale?: Locale }) {
         </Link>
 
         <nav className="nv-bar" aria-label={locale === 'fa' ? 'راهبری اصلی کوانتی‌ویک' : locale ? 'Primary - Quantiviq' : 'Primary - builder'}>
-          {groups.map((g) =>
+          {desktopGroups.map((g) =>
             g.items ? (
               <div key={g.key} className="nv-group" data-group={g.key}>
                 <button

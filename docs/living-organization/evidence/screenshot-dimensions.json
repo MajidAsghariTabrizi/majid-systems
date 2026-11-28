@@ -1,0 +1,146 @@
+[
+  {
+    "file": "preview-en-1280x800.jpg",
+    "requested_viewport": [
+      1280,
+      800
+    ],
+    "native_capture_pixels": [
+      1280,
+      800
+    ],
+    "exact_pixels": true
+  },
+  {
+    "file": "preview-en-1440x900.jpg",
+    "requested_viewport": [
+      1440,
+      900
+    ],
+    "native_capture_pixels": [
+      1440,
+      900
+    ],
+    "exact_pixels": true
+  },
+  {
+    "file": "preview-en-1920x1080.jpg",
+    "requested_viewport": [
+      1920,
+      1080
+    ],
+    "native_capture_pixels": [
+      1920,
+      1061
+    ],
+    "exact_pixels": false
+  },
+  {
+    "file": "preview-en-360x800.jpg",
+    "requested_viewport": [
+      360,
+      800
+    ],
+    "native_capture_pixels": [
+      360,
+      800
+    ],
+    "exact_pixels": true
+  },
+  {
+    "file": "preview-en-390x844.jpg",
+    "requested_viewport": [
+      390,
+      844
+    ],
+    "native_capture_pixels": [
+      390,
+      843
+    ],
+    "exact_pixels": false
+  },
+  {
+    "file": "preview-en-768x1024.jpg",
+    "requested_viewport": [
+      768,
+      1024
+    ],
+    "native_capture_pixels": [
+      768,
+      1024
+    ],
+    "exact_pixels": true
+  },
+  {
+    "file": "preview-fa-1280x800.jpg",
+    "requested_viewport": [
+      1280,
+      800
+    ],
+    "native_capture_pixels": [
+      1280,
+      800
+    ],
+    "exact_pixels": true
+  },
+  {
+    "file": "preview-fa-1440x900.jpg",
+    "requested_viewport": [
+      1440,
+      900
+    ],
+    "native_capture_pixels": [
+      1440,
+      900
+    ],
+    "exact_pixels": true
+  },
+  {
+    "file": "preview-fa-1920x1080.jpg",
+    "requested_viewport": [
+      1920,
+      1080
+    ],
+    "native_capture_pixels": [
+      1920,
+      1061
+    ],
+    "exact_pixels": false
+  },
+  {
+    "file": "preview-fa-360x800.jpg",
+    "requested_viewport": [
+      360,
+      800
+    ],
+    "native_capture_pixels": [
+      360,
+      800
+    ],
+    "exact_pixels": true
+  },
+  {
+    "file": "preview-fa-390x844.jpg",
+    "requested_viewport": [
+      390,
+      844
+    ],
+    "native_capture_pixels": [
+      390,
+      843
+    ],
+    "exact_pixels": false
+  },
+  {
+    "file": "preview-fa-768x1024.jpg",
+    "requested_viewport": [
+      768,
+      1024
+    ],
+    "native_capture_pixels": [
+      768,
+      1024
+    ],
+    "exact_pixels": true
+  }
+]

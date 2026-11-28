@@ -1,0 +1,74 @@
+{
+  "locale": "fa",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "actions": [
+    "mobile menu open",
+    "Escape close",
+    "simulator open",
+    "production incident scenario",
+    "simulator Escape close"
+  ],
+  "measurement": {
+    "lcp": 208,
+    "cls": 0,
+    "blocking": 106,
+    "interactions": [
+      {
+        "type": "pointerdown",
+        "duration": 56
+      },
+      {
+        "type": "pointerup",
+        "duration": 56
+      },
+      {
+        "type": "click",
+        "duration": 56
+      },
+      {
+        "type": "keydown",
+        "duration": 40
+      },
+      {
+        "type": "keyup",
+        "duration": 32
+      },
+      {
+        "type": "pointerdown",
+        "duration": 40
+      },
+      {
+        "type": "pointerup",
+        "duration": 32
+      },
+      {
+        "type": "click",
+        "duration": 32
+      },
+      {
+        "type": "pointerdown",
+        "duration": 56
+      },
+      {
+        "type": "pointerup",
+        "duration": 56
+      },
+      {
+        "type": "click",
+        "duration": 56
+      },
+      {
+        "type": "keydown",
+        "duration": 40
+      },
+      {
+        "type": "keyup",
+        "duration": 32
+      }
+    ]
+  },
+  "note": "Limited local Event Timing samples; this is not field INP."
+}

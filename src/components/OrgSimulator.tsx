@@ -1109,11 +1109,12 @@ export function OrgSimulatorSection({
         dispatch({ type: 'SEEK', progress: p });
       });
     };
-    window.addEventListener('scroll', onScroll, { passive: true });
+    // Capture also observes an isolated, scrollable simulator dialog.
+    window.addEventListener('scroll', onScroll, { passive: true, capture: true });
     onScroll();
     return () => {
       document.removeEventListener('visibilitychange', onVis);
-      window.removeEventListener('scroll', onScroll);
+      window.removeEventListener('scroll', onScroll, true);
       if (scrollRaf) cancelAnimationFrame(scrollRaf);
     };
   }, []);

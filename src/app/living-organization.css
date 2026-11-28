@@ -1,0 +1,299 @@
+/* THE LIVING ORGANIZATION
+   Homepage-only art direction. Other routes retain the existing design system. */
+html:has(.lo-home), .lo-dialog {
+  --canvas: #080b09;
+  --bg: #080b09;
+  --surface: #141b15;
+  --surface-2: #101810;
+  --ink: #e8e9e2;
+  --text: #e8e9e2;
+  --fg: #e8e9e2;
+  --muted: #a3aca0;
+  --text-muted: #a3aca0;
+  --fg-muted: #a3aca0;
+  --fg-subtle: #a3aca0;
+  --brand: #b5c9a0;
+  --accent: #b5c9a0;
+  --accent-strong: #d2dfc3;
+  --accent-warm: #becaa9;
+  --focus: #d2dfc3;
+  --border: rgb(220 235 210 / .13);
+  --border-quiet: rgb(220 235 210 / .09);
+  --border-strong: rgb(220 235 210 / .27);
+  --selected: #243020;
+  --lo-serif: Georgia, 'Times New Roman', serif;
+  color-scheme: dark;
+}
+html:has(.lo-home) { scroll-padding-top: 28px; }
+html:has(.lo-home) body { background: #080b09; }
+html:has(.lo-home) .site-header { position: absolute; width: 100%; background: transparent; border: 0; backdrop-filter: none; }
+html:has(.lo-home) .site-header-inner { max-width: 1480px; padding: 23px clamp(22px, 5vw, 88px); }
+html:has(.lo-home) .site-header .brand-mark { border-color: #d5dec9; box-shadow: inset 0 0 0 2px rgb(181 201 160 / .12); }
+html:has(.lo-home) .brand-word { color: #e8e9e2; font-weight: 550; letter-spacing: .1em; }
+html:has(.lo-home) .nv-link { color: #d3d8ce; font-size: 14px; padding-inline: 16px; }
+html:has(.lo-home) .nv-link:hover { color: #fff; background: transparent; }
+html:has(.lo-home) .nav-cta { display: none; }
+html:has(.lo-home) .lang-tabs { background: rgb(8 11 9 / .12); border-color: rgb(232 233 226 / .22); border-radius: 2px; }
+html:has(.lo-home) .lang-tab { color: #c9d1c2; }
+html:has(.lo-home) .lang-tab.is-on { background: rgb(181 201 160 / .16); color: #f3f4ed; }
+html:has(.lo-home) .nv-burger { background: transparent; border-color: rgb(232 233 226 / .3); border-radius: 2px; color: #e8e9e2; }
+html:has(.lo-home) .mind-dock { display: none; }
+html:has(.lo-home) .site-footer { background: #0b100c; border-top-color: var(--border); }
+html:has(.lo-home) .site-footer :is(a, p) { color: #b3bcad; }
+html:has(.lo-home) .site-footer a:hover { color: #e8e9e2; }
+
+.lo-home { overflow: clip; color: var(--ink); background: #080b09; font-size: 1rem; line-height: 1.8; }
+.lo-home *, .lo-dialog * { box-sizing: border-box; }
+.lo-container { width: 100%; max-width: 1480px; padding-inline: clamp(22px, 5vw, 88px); margin-inline: auto; }
+.lo-home h1, .lo-home h2, .lo-home h3 { color: #e8e9e2; text-transform: none; }
+.lo-home p { color: #a3aca0; }
+.lo-home :is(a, button, summary):focus-visible, .lo-dialog :is(a, button, summary):focus-visible { outline: 2px solid #d2dfc3; outline-offset: 6px; border-radius: 2px; }
+.lo-home .lo-eyebrow { margin: 0 0 27px; color: #b5c9a0; font: 500 .78rem/1.7 var(--font-sans); letter-spacing: .13em; text-transform: uppercase; }
+.lo-display { font-family: var(--lo-serif); font-size: clamp(64px, 6.1vw, 112px); font-weight: 400; line-height: 1.055; letter-spacing: -.055em; text-wrap: pretty; }
+.lo-display span, .lo-display em { display: block; }
+.lo-display em { color: #c3ceb9; font-weight: 400; font-style: italic; }
+.lo-home .lo-heading { font-family: var(--lo-serif); font-size: clamp(38px, 4.1vw, 64px); font-weight: 400; letter-spacing: -.035em; line-height: 1.13; text-wrap: balance; margin: 0; max-width: 19ch; }
+.lo-home .lo-lead { color: #d8dfd1; font-size: clamp(20px, 2vw, 28px); line-height: 1.6; }
+.lo-home .lo-section-intro { font-size: 1.0625rem; line-height: 1.9; max-width: 57ch; margin: 24px 0 0; }
+.lo-text-link { display: inline-flex; align-items: center; min-height: 44px; padding-block: 8px; font-size: .875rem; color: #d0dec0; border-bottom: 1px solid #637858; text-decoration: none; }
+.lo-text-link:hover { color: #fff; border-color: #d0dec0; }
+.lo-button { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: 12px 22px; font: 500 .875rem/1.6 var(--font-sans); border: 1px solid transparent; border-radius: 2px; text-align: center; transition: background .2s, border-color .2s, color .2s; }
+.lo-button-primary { background: #c9d6b9; color: #10180e; border-color: #c9d6b9; }
+.lo-button-primary:hover { background: #e0e8d5; border-color: #e0e8d5; color: #10180e; }
+.lo-button-secondary { border-color: rgb(220 235 210 / .34); color: #e8e9e2; background: rgb(8 11 9 / .15); }
+.lo-button-secondary:hover { color: #fff; border-color: #a7b59b; background: rgb(181 201 160 / .09); }
+.lo-experience-actions { display: flex; gap: 16px; flex-wrap: wrap; align-items: center; margin-top: 32px; }
+
+/* Opening scene. The reserved viewport and explicit image dimensions prevent
+   imagery from changing document geometry as assets arrive. */
+.lo-home .lo-hero { position: relative; min-height: 100vh; min-height: 100svh; padding: 0; isolation: isolate; display: flex; align-items: center; }
+.lo-hero-content { position: relative; z-index: 2; padding-block: 150px 170px; }
+.lo-hero-copy { max-width: 660px; width: 51%; }
+.lo-hero .lo-display { margin: 0 0 28px; }
+.lo-home .lo-hero-intro { max-width: 44ch; color: #bfc8b9; font-size: 1rem; line-height: 1.9; margin: 0; }
+.lo-hero-bottom { position: absolute; z-index: 3; bottom: 33px; display: flex; align-items: center; gap: 24px; padding-inline-end: 260px; }
+.lo-hero-bottom p { font-size: .78rem; letter-spacing: .025em; color: #a3b198; margin: 0; }
+.lo-scroll-cue { display: inline-flex; align-items: center; gap: 18px; margin-inline-start: auto; color: #b9c3b1; font-size: .78rem; min-height: 44px; }
+.lo-scroll-cue span { display: block; height: 40px; width: 1px; background: linear-gradient(#a6b99a, transparent); }
+.lo-motion-toggle { position: absolute; z-index: 4; bottom: 33px; inset-inline-end: clamp(22px, 5vw, 88px); display: inline-flex; align-items: center; gap: 10px; min-height: 44px; color: #aab7a0; border: 0; background: transparent; font: 400 .78rem/1.7 var(--font-sans); padding: 0; }
+.lo-motion-toggle span { font-size: .9rem; }
+.lo-motion-toggle:hover { color: #fff; }
+.lo-atmosphere { position: absolute; inset: 0; overflow: hidden; z-index: 0; pointer-events: none; background: #080b09; }
+.lo-landscape { display: block; position: absolute; inset: -8px; transform: translate3d(var(--lo-drift-x, 0px), var(--lo-drift-y, 0px), 0); }
+.lo-landscape img { display: block; width: 100%; height: 100%; max-width: none; object-fit: cover; object-position: 65% 52%; filter: brightness(.82) saturate(.7); }
+.lo-image-shade { position: absolute; inset: 0; background: linear-gradient(90deg, #080b09ed 0%, #080b09b0 26%, #080b0933 51%, #080b090d 80%, #080b094d), linear-gradient(0deg, #080b09 0%, #080b091a 22%, transparent 77%, #080b092e); }
+.lo-mist { position: absolute; inset: -10%; opacity: .14; background: radial-gradient(ellipse at 70% 71%, #adc09a30 0%, transparent 47%), radial-gradient(ellipse at 40% 86%, #c3cfb524 0%, transparent 40%); filter: blur(24px); animation: lo-fog 32s ease-in-out infinite alternate; will-change: transform; }
+.lo-mist-front { opacity: .1; transform: scale(1.14); animation-duration: 39s; animation-delay: -17s; }
+.lo-sap { position: absolute; inset: -8px; width: calc(100% + 16px); height: calc(100% + 16px); pointer-events: none; }
+.lo-sap path { fill: none; stroke: #d0dfad; stroke-width: 1.1; stroke-dasharray: 10 1900; stroke-dashoffset: 0; opacity: .34; animation: lo-sap 17s linear infinite; }
+.lo-sap path + path { animation-delay: -8s; opacity: .2; }
+.lo-atmosphere.is-resting :is(.lo-mist, .lo-sap path) { animation-play-state: paused; }
+@keyframes lo-fog { from { transform: translate3d(-2%, 1%, 0) scale(1.02); } to { transform: translate3d(3%, -2%, 0) scale(1.08); } }
+@keyframes lo-sap { to { stroke-dashoffset: -1910; } }
+
+/* A continuous editorial journey rather than repeated feature cards. */
+.lo-home .lo-section { padding-block: clamp(80px, 9vw, 150px); position: relative; border: 0; scroll-margin-top: 36px; }
+.lo-editorial-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .9fr); gap: clamp(40px, 8vw, 130px); align-items: start; }
+.lo-editorial-body { padding-top: 48px; }
+.lo-editorial-body > p { font-size: 1rem; line-height: 1.95; }
+.lo-editorial-body > .lo-model-note { margin-top: 32px; padding-inline-start: 18px; border-inline-start: 1px solid #687c60; color: #9caa92; font-size: .8125rem; line-height: 1.9; }
+.lo-structure { background: radial-gradient(ellipse at 4% 0, #1c291340, transparent 65%); }
+.lo-structure-shadow { position: absolute; width: 60%; height: 100%; top: 0; inset-inline-start: -20%; border-radius: 50%; background: radial-gradient(ellipse, #667d4520, transparent 64%); filter: blur(50px); pointer-events: none; }
+.lo-section-heading { max-width: 850px; }
+.lo-anatomy { background: linear-gradient(#080b09, #0b100b 55%, #080b09); }
+.lo-anatomy-grid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: clamp(40px, 7vw, 100px); align-items: center; margin-top: 62px; }
+.lo-anatomy-visual { min-width: 0; position: relative; }
+.lo-anatomy-visual svg { display: block; width: 100%; height: auto; overflow: visible; }
+.lo-tree-filaments { stroke: #80946b; stroke-width: 1.1; opacity: .24; }
+.lo-tree-filaments path:first-child { stroke-width: 2.6; }
+.lo-tree-limb { stroke: #6f835d; stroke-width: 2; stroke-linecap: round; opacity: .38; transition: stroke .4s, opacity .4s; }
+.lo-tree-limb.is-active { stroke: #ccdbb1; opacity: 1; stroke-width: 2.5; }
+.lo-ground-line { stroke: #72865e; stroke-width: .7; opacity: .3; }
+.lo-home .lo-anatomy-caption { font-family: var(--lo-serif); font-style: italic; text-align: center; font-size: 1rem; color: #8d9e80; max-width: 38ch; margin: -8px auto 0; }
+.lo-layer-list { border-top: 1px solid var(--border-strong); min-width: 0; }
+.lo-layer { border-bottom: 1px solid var(--border); padding: 0; }
+.lo-layer summary { display: flex; gap: 20px; align-items: center; min-height: 72px; cursor: pointer; list-style: none; padding: 18px 0; }
+.lo-layer summary::-webkit-details-marker { display: none; }
+.lo-layer-num { color: #7f9470; font: 400 .8125rem var(--font-mono); }
+.lo-layer summary h3 { font-family: var(--font-sans); font-weight: 450; line-height: 1.5; font-size: 1.125rem; margin: 0; letter-spacing: -.015em; color: #c4cebb; }
+.lo-layer-expand { margin-inline-start: auto; flex-shrink: 0; font-size: 1.375rem; color: #8da17b; font-weight: 300; }
+.lo-layer[open] .lo-layer-expand { transform: rotate(45deg); }
+.lo-layer[open] h3 { color: #e8e9e2; }
+.lo-layer-detail { padding: 0 0 22px 40px; }
+.lo-layer-detail p { font-size: .9375rem; line-height: 1.9; margin-bottom: 14px; }
+.lo-layer-status { color: #c2d1b3; font-size: .75rem; display: block; margin-bottom: 8px; }
+.lo-layer-detail a { display: inline-flex; align-items: center; min-height: 44px; color: #acbf9b; font-size: .875rem; text-decoration: underline; text-underline-offset: 5px; text-decoration-color: #536947; }
+.lo-authority { display: flex; align-items: flex-start; gap: 24px; border-top: 1px solid var(--border); padding-top: 32px; margin-top: 60px; }
+.lo-authority-seal { display: block; width: 38px; flex: 0 0 38px; }
+.lo-authority-seal svg { width: 100%; height: auto; fill: none; stroke: #8a9f76; stroke-width: 1; }
+.lo-authority h3 { font-family: var(--font-sans); font-size: 1rem; font-weight: 500; letter-spacing: 0; margin-bottom: 8px; }
+.lo-authority p { font-size: .9375rem; margin: 0; max-width: 75ch; }
+.lo-execution { background: #0c120d; }
+.lo-home .loop-flow { margin-top: 64px; border: 0; padding: 0; gap: 0; background: transparent; box-shadow: none; }
+.lo-home .loop-step { flex: 1 1 125px; min-width: 0; background: transparent; box-shadow: none; border: 0; border-inline-start: 1px solid var(--border); border-radius: 0; padding: 16px 18px; transition: border-color .6s; }
+.lo-home .loop-step.is-active { border-inline-start-color: #c9d8b5; background: rgb(181 201 160 / .025); }
+.lo-home .loop-step-label { color: #c8d6bc; font-family: var(--font-sans); font-size: .875rem; letter-spacing: .015em; line-height: 1.6; }
+.lo-home .loop-step-note { color: #96a28d; font-size: .875rem; line-height: 1.8; }
+.lo-home .loop-step-gate { border-inline-start-color: #a7bc90; }
+.lo-home .loop-return { display: none; }
+.lo-experience-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(40px, 7vw, 100px); align-items: center; }
+.lo-experience-plate { position: relative; background: radial-gradient(ellipse, #35452a20, transparent 65%); }
+.lo-experience-plate svg { width: 100%; height: auto; display: block; opacity: .8; }
+.lo-home .lo-experience-label { color: #b3c39f; font-size: .8125rem; margin: 32px 0 8px; }
+.lo-home .lo-experience-note { font-size: .8125rem; max-width: 56ch; margin-bottom: 0; }
+.lo-intelligence { border-top: 1px solid var(--border-quiet) !important; }
+.lo-intelligence .lo-text-link { margin-top: 24px; }
+.lo-intelligence-list { padding-top: 46px; }
+.lo-intelligence-list > div { border-top: 1px solid var(--border); padding: 26px 0; }
+.lo-intelligence-list h3 { font-family: var(--font-sans); font-weight: 450; font-size: 1.125rem; letter-spacing: -.015em; margin-bottom: 12px; }
+.lo-intelligence-list p { font-size: .9375rem; line-height: 1.9; margin: 0; }
+.lo-home .lo-closing { position: relative; min-height: 720px; isolation: isolate; padding: 150px 0; display: flex; align-items: center; }
+.lo-closing .lo-landscape img { object-position: 68% 57%; filter: brightness(.47) saturate(.65); }
+.lo-closing .lo-image-shade { background: linear-gradient(0deg, #080b09, transparent 45%, #080b0970), linear-gradient(90deg, #080b09c9, #080b094d); }
+.lo-closing-content { z-index: 2; position: relative; }
+.lo-closing .lo-display { max-width: 14ch; font-size: clamp(48px, 5.7vw, 86px); margin: 0 0 30px; }
+.lo-closing-content > p:not(.lo-eyebrow) { max-width: 48ch; font-size: 1rem; color: #b4c0a9; }
+
+/* Native modal keeps the existing full simulator intact, with no movement of
+   the homepage beneath it and no initial engine download or animation loop. */
+html.lo-demo-open, html.lo-demo-open body { overflow: hidden; }
+.lo-dialog { position: fixed; inset: 0; width: 100%; height: 100%; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: #080b09; color: #e8e9e2; font-family: var(--font-sans); overflow: hidden; }
+.lo-dialog[open] { display: flex; flex-direction: column; }
+.lo-dialog::backdrop { background: #080b09; }
+.lo-demo-header { display: flex; gap: 24px; align-items: center; justify-content: space-between; flex: 0 0 auto; min-height: 88px; border-bottom: 1px solid var(--border); background: #101810; padding: 16px clamp(20px, 4vw, 64px); }
+.lo-demo-header h2 { font: 500 1rem/1.6 var(--font-sans); margin: 0 0 2px; color: #e8e9e2; letter-spacing: 0; }
+.lo-demo-header p { font: 400 .75rem/1.7 var(--font-sans); color: #a3aca0; margin: 0; }
+.lo-demo-close { display: inline-flex; gap: 18px; align-items: center; min-height: 44px; padding: 8px 14px; color: #dce5d3; background: transparent; border: 1px solid var(--border-strong); border-radius: 2px; font: 400 .875rem var(--font-sans); flex: 0 0 auto; }
+.lo-demo-close span { font-size: 22px; font-weight: 300; }
+.lo-demo-scroll { min-height: 0; overflow-y: auto; overscroll-behavior: contain; flex: 1; padding-inline: clamp(18px, 4vw, 64px); }
+.lo-dialog .explore { max-width: 1480px; margin-inline: auto; }
+.lo-dialog .explore-hero { margin-block: 28px; }
+.lo-dialog .explore-hero h2 { font: 400 clamp(28px, 2.5vw, 36px)/1.3 var(--lo-serif); color: #e8e9e2; max-width: 38ch; }
+.lo-dialog .explore-hero .lede { max-width: 74ch; font-size: 1rem; }
+.lo-dialog .explore-step { margin-block: 20px; padding-block: 12px; }
+.lo-dialog :is(.explore-sources, .explore-gate, .explore-ctas) { padding-block: 24px; }
+.lo-dialog .role-chip { background: #101810; border-color: var(--border); border-radius: 4px; }
+.lo-dialog .role-chip.on, .lo-dialog .gate-choices .on { background: #243020; border-color: #8ba477; }
+.lo-dialog .chip.on { color: #e8e9e2; }
+.lo-dialog .role-note { font-size: .8125rem; }
+.lo-dialog .sim-sticky { height: calc(100svh - 88px); }
+.lo-dialog .sim-scroll.no-sticky .sim-sticky { height: auto; }
+.lo-dialog .sim-frame { --sq-bg: #0b100c; --sq-surface: #141b15; --sq-elev: #1c281a; --sq-border: #43513d; --sq-text: #e8e9e2; --sq-text2: #acb9a2; --sq-agent: #c4d9a9; --sq-human: #d2caa6; --sq-decision: #c3ad7e; --sq-event: #afbb9f; --sq-edge: #829572; max-width: 100%; width: 100%; }
+.lo-dialog .src-drawer, .lo-dialog .gate-lab { background: #101810; border-color: var(--border); border-radius: 4px; }
+.lo-dialog .gate-outcome { color: #b8c9a6; }
+.lo-dialog .explore-transcript { border-top: 1px solid var(--border); padding-block: 28px; }
+.lo-dialog .explore-ctas { display: flex; flex-wrap: wrap; gap: 16px; }
+.lo-dialog .btn-primary { background: #b5c9a0; color: #080b09; }
+.lo-demo-loading { min-height: 65vh; display: grid; align-content: center; justify-items: center; gap: 20px; color: #a3aca0; }
+.lo-loading-ring { display: block; width: 36px; height: 36px; border: 1px solid #43513d; border-top-color: #b5c9a0; border-radius: 50%; animation: lo-load 1.5s linear infinite; }
+@keyframes lo-load { to { transform: rotate(1turn); } }
+
+/* Independent Persian composition, with joined script and native line rhythm. */
+html[lang='fa'] .lo-home { --lo-serif: 'Estedad', Tahoma, sans-serif; }
+html[lang='fa'] .lo-dialog { --lo-serif: 'Estedad', Tahoma, sans-serif; }
+html[lang='fa'] .lo-home :is(.lo-display, .lo-heading, .lo-eyebrow, h3) { letter-spacing: 0; }
+html[lang='fa'] .lo-display { font-family: var(--font-display); font-size: clamp(46px, 4.3vw, 72px); font-weight: 450; line-height: 1.65; }
+html[lang='fa'] .lo-display em { font-style: normal; font-weight: 400; }
+html[lang='fa'] .lo-home .lo-heading { font-size: clamp(30px, 3vw, 47px); line-height: 1.7; font-weight: 450; }
+html[lang='fa'] .lo-home .lo-eyebrow { font-size: .875rem; text-transform: none; }
+html[lang='fa'] .lo-hero-copy { max-width: 650px; }
+html[lang='fa'] .lo-hero-intro, html[lang='fa'] .lo-section-intro { line-height: 2.1; }
+html[lang='fa'] .lo-landscape, html[lang='fa'] .lo-sap { scale: -1 1; }
+html[lang='fa'] .lo-image-shade { background: linear-gradient(270deg, #080b09ed, #080b09b0 26%, #080b0933 51%, #080b090d 80%, #080b094d), linear-gradient(0deg, #080b09 0%, #080b091a 22%, transparent 77%, #080b092e); }
+html[lang='fa'] .lo-layer-detail { padding: 0 40px 22px 0; }
+html[lang='fa'] .lo-layer-detail p, html[lang='fa'] .lo-intelligence-list p { line-height: 2; }
+html[lang='fa'] .lo-anatomy-caption { font-style: normal; line-height: 1.9; }
+html[lang='fa'] .lo-home .loop-step-label { letter-spacing: 0; font-size: .875rem; }
+html[lang='fa'] .lo-closing .lo-display { font-size: clamp(36px, 4vw, 60px); max-width: 18ch; }
+
+@media (min-width: 1600px) {
+  .lo-hero-copy { width: 52%; }
+  .lo-hero-content { padding-block: 180px 200px; }
+}
+@media (max-width: 1100px) {
+  .lo-hero-copy { width: 58%; }
+  .lo-display { font-size: 68px; }
+  .lo-hero-intro { max-width: 38ch; }
+  .lo-anatomy-grid { gap: 38px; grid-template-columns: minmax(0, .85fr) minmax(0, 1fr); }
+  .lo-layer summary { gap: 14px; }
+  .lo-layer summary h3 { font-size: 1rem; }
+  .lo-home .loop-flow { gap: 20px 0; }
+  .lo-home .loop-step { flex-basis: 25%; }
+}
+@media (max-width: 760px) {
+  html:has(.lo-home) .site-header-inner { padding: 16px 20px; gap: 10px; min-height: 76px; }
+  html:has(.lo-home) .brand-word { font-size: 13px; letter-spacing: .065em; }
+  html:has(.lo-home) .brand-mark { width: 19px; height: 19px; }
+  html:has(.lo-home) .site-header-actions { gap: 9px; }
+  html:has(.lo-home) .lang-tab { padding-inline: 10px; min-height: 40px; }
+  html:has(.lo-home) .nv-burger { min-height: 40px; padding: 8px 10px; font-size: 13px; }
+  .lo-hero { align-items: end !important; }
+  /* Reserve the complete scene before the sans font arrives. Bottom-aligning
+     a shorter fallback-font box otherwise moves every line at font swap. */
+  .lo-hero-content { min-height: 100svh; padding-block: 340px 142px; }
+  .lo-hero-copy { max-width: 530px; width: 100%; }
+  .lo-home .lo-eyebrow { margin-bottom: 20px; font-size: .75rem; }
+  .lo-hero .lo-display { font-size: clamp(43px, 10.4vw, 64px); line-height: 1.08; margin-bottom: 24px; max-width: 14ch; }
+  .lo-hero .lo-display em { max-width: 14ch; }
+  .lo-home .lo-hero-intro { font-size: 1rem; line-height: 1.85; max-width: 34ch; }
+  .lo-hero .lo-experience-actions { gap: 12px; margin-top: 27px; }
+  .lo-button { padding-inline: 17px; min-height: 48px; font-size: .8125rem; }
+  .lo-hero-bottom { bottom: 65px; gap: 18px; padding-inline-end: 22px; }
+  .lo-hero-bottom p { font-size: .75rem; max-width: 30ch; }
+  .lo-scroll-cue { display: none; }
+  .lo-motion-toggle { bottom: 20px; inset-inline-end: auto; inset-inline-start: 22px; font-size: .75rem; }
+  .lo-landscape img { object-position: center top; filter: brightness(.75) saturate(.65); }
+  .lo-image-shade, html[lang='fa'] .lo-image-shade { background: linear-gradient(0deg, #080b09 0%, #080b09eb 22%, #080b0961 62%, #080b0933 85%, #080b0955); }
+  .lo-mist-front, .lo-sap { display: none; }
+  .lo-home .lo-section { padding-block: 72px; }
+  .lo-home .lo-heading { font-size: clamp(35px, 8vw, 45px); line-height: 1.15; max-width: 20ch; }
+  .lo-editorial-grid, .lo-experience-grid { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  .lo-editorial-body, .lo-intelligence-list { padding-top: 0; }
+  .lo-home .lo-lead { font-size: 22px; line-height: 1.65; }
+  .lo-home .lo-section-intro { font-size: 1rem; }
+  .lo-anatomy-grid { grid-template-columns: minmax(0, 1fr); gap: 40px; margin-top: 36px; }
+  .lo-anatomy-visual { max-width: 480px; width: 100%; margin-inline: auto; }
+  .lo-anatomy-visual svg { max-height: 420px; }
+  .lo-home .lo-anatomy-caption { margin: 8px 0 0; font-size: .875rem; }
+  .lo-layer summary { min-height: 68px; gap: 18px; }
+  .lo-layer-detail { padding-inline-start: 36px; }
+  .lo-authority { gap: 18px; margin-top: 40px; padding-top: 28px; }
+  .lo-authority h3 { line-height: 1.8; }
+  .lo-home .loop-flow { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 36px; gap: 14px 0; }
+  .lo-home .loop-step { padding: 12px 16px; }
+  .lo-experience-grid { gap: 28px; }
+  .lo-experience-plate { max-width: 490px; margin-inline: -12px; }
+  .lo-experience .lo-experience-actions { align-items: flex-start; }
+  .lo-intelligence-list > div { padding-block: 24px; }
+  .lo-home .lo-closing { min-height: 720px; padding-block: 240px 90px; }
+  .lo-closing .lo-display { font-size: 43px; max-width: 15ch; }
+  .lo-closing-content > p:not(.lo-eyebrow) { font-size: 1rem; }
+  .lo-closing .lo-experience-actions { align-items: flex-start; gap: 12px; }
+  .lo-demo-header { gap: 14px; padding: 12px 18px; }
+  .lo-demo-header p { font-size: .6875rem; max-width: 30ch; }
+  .lo-demo-header h2 { font-size: .875rem; }
+  .lo-demo-close { padding: 8px 10px; gap: 12px; font-size: .75rem; }
+  .lo-demo-scroll { padding-inline: 16px; }
+  .lo-dialog .explore-hero h2 { font-size: 30px; }
+  html[lang='fa'] .lo-hero .lo-display { font-size: clamp(33px, 8.1vw, 45px); line-height: 1.7; max-width: 16ch; font-weight: 500; }
+  html[lang='fa'] .lo-hero .lo-display em { max-width: none; }
+  html[lang='fa'] .lo-home .lo-eyebrow { font-size: .8125rem; }
+  html[lang='fa'] .lo-home .lo-heading { font-size: 30px; line-height: 1.75; }
+  html[lang='fa'] .lo-hero-intro { font-size: 1rem; line-height: 2; }
+  html[lang='fa'] .lo-closing .lo-display { font-size: 33px; }
+  html[lang='fa'] .lo-dialog .explore-hero h2 { font-family: var(--font-sans); font-size: 27px; line-height: 1.8; }
+}
+@media (max-width: 400px) {
+  html:has(.lo-home) .site-header-inner { padding-inline: 16px; }
+  .lo-container { padding-inline: 22px; }
+  .lo-hero-content { padding-top: 290px; }
+  .lo-hero .lo-display { font-size: 42px; }
+  .lo-hero .lo-experience-actions { gap: 10px; }
+  .lo-hero .lo-button { padding-inline: 13px; font-size: .75rem; }
+  html[lang='fa'] .lo-hero .lo-display { font-size: 32px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lo-home *, .lo-dialog * { scroll-behavior: auto !important; transition: none !important; }
+  .lo-mist, .lo-sap path, .lo-loading-ring { animation: none !important; }
+  .lo-landscape { transform: none !important; }
+}

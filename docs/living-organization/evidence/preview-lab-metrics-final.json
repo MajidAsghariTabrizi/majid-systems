@@ -1,0 +1,78 @@
+[
+  {
+    "lang": "en",
+    "width": 1440,
+    "height": 900,
+    "vitals": {
+      "lcp": 1528,
+      "cls": 0,
+      "blocking": 36,
+      "interactions": []
+    },
+    "navigation": [
+      {
+        "ttfb": 10.5,
+        "dom": 140.90000000596046,
+        "load": 242.7000000178814
+      }
+    ],
+    "resourceBytes": 534456
+  },
+  {
+    "lang": "fa",
+    "width": 1440,
+    "height": 900,
+    "vitals": {
+      "lcp": 1560,
+      "cls": 0,
+      "blocking": 38,
+      "interactions": []
+    },
+    "navigation": [
+      {
+        "ttfb": 9.200000017881393,
+        "dom": 131.90000000596046,
+        "load": 248
+      }
+    ],
+    "resourceBytes": 608714
+  },
+  {
+    "lang": "en",
+    "width": 390,
+    "height": 844,
+    "vitals": {
+      "lcp": 1448,
+      "cls": 0,
+      "blocking": 0,
+      "interactions": []
+    },
+    "navigation": [
+      {
+        "ttfb": 7.199999988079071,
+        "dom": 79.40000000596046,
+        "load": 176.30000001192093
+      }
+    ],
+    "resourceBytes": 377998
+  },
+  {
+    "lang": "fa",
+    "width": 390,
+    "height": 844,
+    "vitals": {
+      "lcp": 1460,
+      "cls": 0,
+      "blocking": 0,
+      "interactions": []
+    },
+    "navigation": [
+      {
+        "ttfb": 7.4000000059604645,
+        "dom": 79.90000000596046,
+        "load": 178.59999999403954
+      }
+    ],
+    "resourceBytes": 450666
+  }
+]

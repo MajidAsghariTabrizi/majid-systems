@@ -1,0 +1,45 @@
+{
+  "source": "Original artwork generated with the built-in image generation tool",
+  "source_sha256": "803fcf95ea9f7634dd93e58efe685f9b1cca5c8f1378c3e2c4fb10b5c62b5d2f",
+  "original_dimensions": [
+    1536,
+    1024
+  ],
+  "assets": [
+    {
+      "file": "tree-1536.webp",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 204804,
+      "sha256": "e5032c2c58d8f9eb31012ce389098ac5359b1346cf7592438b856410cdf2a8ff"
+    },
+    {
+      "file": "tree-1280.webp",
+      "width": 1280,
+      "height": 853,
+      "bytes": 131444,
+      "sha256": "fe4d505d6963474d1cc65069ab1d97248fa2e46b1e63750a89ef49e441afb6f0"
+    },
+    {
+      "file": "tree-768.webp",
+      "width": 768,
+      "height": 512,
+      "bytes": 43932,
+      "sha256": "bc7d8a1eb1ed89b4f2b033c1dbd4fd42220ac95673dc319bc35e73fb1a21e5c4"
+    },
+    {
+      "file": "tree-mobile-768.webp",
+      "width": 768,
+      "height": 1151,
+      "bytes": 145256,
+      "sha256": "3fffed4cd2cdf0ac8b641bf448332ba4b91923c72e6151975b0d61ea45d42451"
+    },
+    {
+      "file": "tree-mobile-480.webp",
+      "width": 480,
+      "height": 720,
+      "bytes": 63018,
+      "sha256": "b750bf096b4bd30eee5d183ab7a6a5e86b96addf018da010ff899c44900ebbb3"
+    }
+  ]
+}
