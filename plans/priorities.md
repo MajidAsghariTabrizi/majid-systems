@@ -10,9 +10,9 @@ Updated 28 November 2026. Root is the only repository writer; delegated reviews 
 4. **Independent visual review.** Both languages reviewed at six requested layout sizes. An apparent Persian paragraph edge was checked against per-word DOM Range bounds; no overflow was present. Four native screenshot heights differ slightly from layout viewport heights; the report discloses this without altering screenshots.
 5. **Protect production.** Read-only deployment inspection confirmed the existing live commit/build and unchanged protected configuration. No deployment was performed. Local checkpoint and feature branch exist.
 
-## Pending user decision
+## Production completion
 
-Approve the completed preview for production under mission §13. Only after approval: re-inspect the production baseline and use the established exact-commit prepare/activate workflow.
+The user explicitly approved deployment. Read-only release review found no package/config/API changes or CI deployment blockers. The approved single commit was isolated from unrelated local documentation and deployed as `e2eb66e3aab37117dacfdfb025b2a6921bc95e8e` using the established prepare/activate workflow. The live service, protected configuration,13public routes,25assets and mobile simulator/menu smoke checks passed. Temporary build swap was safely removed. Evidence and the retained recovery point are recorded in `docs/living-organization/DEPLOYMENT_RECEIPT.md`. No required work remains for this approved release.
 
 ## Validation boundaries
 

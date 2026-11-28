@@ -2,6 +2,8 @@
 
 Implementation and preview review, 28 November 2026.
 
+This is the historical preview report. Subsequent explicit approval and the completed production release are recorded in [DEPLOYMENT_RECEIPT.md](DEPLOYMENT_RECEIPT.md).
+
 **Status: implemented on a feature branch; awaiting design approval. Production has not been deployed.**
 
 ## Review the preview
