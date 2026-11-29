@@ -1,28 +1,22 @@
 # Redesign progress checkpoint
 
-Durable resume record for the QUANTIVIQ — FULL WEBSITE INTEGRATED REDESIGN mission.
-(uh_checkpoint / uh_mission fail in this session with EPERM on C:\Windows\System32\.uharness —
-classified ENVIRONMENT_ERROR; this file is the fallback record. Repo: D:\PycharmProjects\github-work\majid-systems.)
-
 | Field | Value |
 | --- | --- |
-| Objective | Full EN+FA visual redesign of quantiviq.xyz as an isolated preview for owner approval; zero copy changes; no production deploy; no merge; no push |
-| Phase | P1–P6 done — committed `935b840` on the branch (local, not pushed) · **awaiting owner visual acceptance on the isolated preview** |
-| Base commit | `af1eefe` (checkpoint/pre-redesign-20261129); production unchanged |
-| Redesign branch | `redesign/quantiviq-living-system-20261129` @ `935b840` (local, not pushed, not merged) |
-| Preview | `http://127.0.0.1:4312` — production build, `QV_PREVIEW_ORIGIN=1`, analytics ID unset (background job pwsh-60). Restart from the repo: `$env:QV_PREVIEW_ORIGIN='1'; npm run start -- -p 4312` |
-| Constraint | Session model cannot read images (verified). Visual evidence = computed styles + pixel probes (`scripts/redesign/image_probe.py`, `scene_metrics.py`). |
-| Verify | `cd D:\PycharmProjects\github-work\majid-systems; node --import tsx --test test/*.test.ts` → 167 pass · `python scripts\redesign\home_probe.py --base http://127.0.0.1:4312` → sceneLive true, scrollW == vw |
-| Last run | 2026-11-29 — final build: 246 page-loads 0 errors/overflow; axe 0 contrast; content gate 205/213 identical (8 = GitHub build-time data + useId); LCP ≤ 0.93 s @4× CPU; tests 167/167 |
+| Objective | Full EN+FA visual redesign of quantiviq.xyz; zero copy changes; production release only after owner approval |
+| Phase | **RELEASED** — owner approved 2026-11-29 ("push that to the productions"); live build `bphgP7Kwuk4GKLII6y_2a` from e03f500 |
+| Base commit | af1eefe (previous production) |
+| Release | `main` e03f500 → tag `release/living-system-20261129` → lock fix `5f73bec`; pushed to origin; VPS at 5f73bec (source) / build of e03f500 |
+| Backup | `/root/backups/pre-silver-bullet-20261129-111536` |
+| Side branch | `kernel-security-docs-20261129` @ 841d21a (local main's two kernel-security docs commits that were never on origin/main — preserved, not merged) |
+| Verify | `cd D:\PycharmProjects\github-work\majid-systems; node --import tsx --test test/*.test.ts` → 167 pass · live: `python scripts\redesign\live_verify.py` → 14/14 pages 200, 0 errors |
+| Last run | 2026-11-29 — ~15 min outage during deploy (OOM + lock drift); fixed with 2 GB swap + lock sync; see DEPLOYMENT_AND_ROLLBACK.md ` Release record |
 
 ## Decisions so far
-- Tree medium = real-time generative line-tree (WebGL2, no deps) + poster rendered from the same engine; concept A "strata" shipped, B "lattice" alternative, C "stroke" rejected (`HERO_CONCEPT_COMPARISON.md`).
+- Tree medium = real-time generative line-tree (WebGL2, no deps) + poster from the same engine (concept "strata").
 - Design system = 5 files in `src/app/design-system/` loaded last; legacy names re-bound; 192 in-place colour replacements.
-- Content freeze: no CSS `text-transform: uppercase` on legacy copy (only the homepage eyebrows, which were uppercase before); homepage keeps hiding the header CTA, the Mind dock and the loop-return line; `.lo-layer-status` is block-level (own line, as before).
-- Middleware: `QV_PREVIEW_ORIGIN=1` keeps redirect targets on the request origin (preview only; default unchanged).
-- Contact CLS (0.18–0.56) is pre-existing: the lead form renders from a `<template>` after hydration (same shift in the baseline at 8× CPU).
-- Do NOT lose the WebGL context in `destroy()` (React StrictMode remounts on the same canvas).
-- Commit stages only redesign paths (the repo has unrelated untracked files).
+- Content freeze: no CSS `text-transform: uppercase` on legacy copy (only the homepage eyebrows, uppercase before); homepage keeps hiding header CTA, Mind dock, loop-return line; `.lo-layer-status` is block-level.
+- Middleware: `QV_PREVIEW_ORIGIN=1` keeps redirect targets on the request origin (preview only; production default unchanged).
+- VPS builds need swap: `/qv-build-swap` (2 GB, fstab). Lock must be synced with npm 10 (`5f73bec`).
 
 ## Next action
-Owner reviews `http://127.0.0.1:4312`. On approval: merge locally, tag, `release-backup.py`, `public_deploy.py` per `DEPLOYMENT_AND_ROLLBACK.md`. Follow-ups: contact form CLS (SSR the form), 3 pre-existing axe structural rules (nested-interactive, scrollable-region-focusable, target-size), delete `public/images/living-organization/*` (575 KB, unreferenced).
+Follow-ups (not blocking): make `public_deploy.py` fail before `systemctl restart` and ensure swap; contact form CLS (SSR the form); 3 pre-existing axe structural rules; delete `public/images/living-organization/*` (575 KB, unreferenced); decide on `kernel-security-docs-20261129`.

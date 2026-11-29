@@ -58,3 +58,21 @@ If the restart fails: `systemctl status majid-systems` and `journalctl -u majid-
 ## Preview isolation
 
 The preview runs from the branch on `127.0.0.1:4310` (dev) and a production-build preview on a separate local port, with `NEXT_PUBLIC_UMAMI_WEBSITE_ID` unset (no analytics) and `X-Robots-Tag: noindex`. `/` redirects `307 → /en` with a **relative** Location, so the preview stays on its own origin (verified: `status 307 location=/en`).
+
+## Release record — 2026-11-29 (owner-approved)
+
+| Step | Result |
+| --- | --- |
+| Pre-release backup (VPS) | `/root/backups/pre-silver-bullet-20261129-111536` (git SHA, .next build, source, nginx, systemd units, public-mind) |
+| Push | `main` af1eefe → e03f500, tag `release/living-system-20261129`; lock fix 5f73bec afterwards |
+| Deploy | `scripts/public_deploy.py` — **failed mid-way**, see incident below; completed manually |
+| Live build | `BUILD_ID bphgP7Kwuk4GKLII6y_2a` from e03f500, built on the VPS with 2 GB swap, `NODE_OPTIONS=--max-old-space-size=700` |
+| Live verification (from outside) | 7 routes × 2 viewports: all 200, 0 overflow, 0 console errors, 0 failed requests; `theme-color` #060507 (home) / #0c0b0d; `X-Robots-Tag: noindex` on `/meet-majid`; Umami script 200; `/` → 307 `https://quantiviq.xyz/en` |
+
+### Incident: ~15 min outage during the deploy (11:18–11:34 UTC)
+
+1. 🔴 `npm ci --omit=dev` on the VPS (npm 10.8.2) refused: lock out of sync — `Missing @emnapi/core@1.11.3` (optional peer of `@napi-rs/wasm-runtime`). Local npm 11.6.2 does not flag it. The fallback `npm install` was OOM-killed (961 MB RAM, no swap, 1 vCPU) → the script still restarted the service → `next start` exit 1 → **502 on every portfolio route** (SmartTrader unaffected).
+2. 🟢 Mitigation: 2 GB swapfile `/qv-build-swap` (now in `/etc/fstab`) → `npm install --omit=dev` → `npm run build` with `--max-old-space-size=700` (223/223 pages, ~6 min) → service restarted, verified locally and from outside.
+3. 🟢 Prevention: lock synced in `5f73bec` (`npm ci --dry-run` passes on the VPS); the deploy script should abort **before** restarting the service when the install/build fails, and should create swap if missing — both are follow-ups to `scripts/public_deploy.py` (not changed in this release).
+
+Rollback (if ever needed): `cd /opt/majid-systems && git checkout af1eefe && rm -rf .next && tar -xzf /root/backups/pre-silver-bullet-20261129-111536/site-next-build.tar.gz && systemctl restart majid-systems` — ~1 min, no rebuild.
