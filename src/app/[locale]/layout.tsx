@@ -18,6 +18,10 @@ import '../mind-evidence.css';
 import '../solutions.css';
 import '../site-polish.css';
 import '../signature.css';
+import '../design-system/tokens.css';
+import '../design-system/base.css';
+import '../design-system/components.css';
+import '../design-system/migration.css';
 
 export function generateStaticParams() {
   return LOCALES.map((locale) => ({ locale }));
@@ -79,8 +83,8 @@ export async function generateMetadata({ params }: { params: { locale: string } 
 }
 
 export const viewport: Viewport = {
-  themeColor: '#f5f1e9',
-  colorScheme: 'light',
+  themeColor: '#0c0b0d',
+  colorScheme: 'dark',
   width: 'device-width',
   initialScale: 1,
   maximumScale: 5,

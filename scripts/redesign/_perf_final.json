@@ -1,0 +1,284 @@
+{
+"desktop": {
+"/en": {
+"lcp": 272,
+"cls": 0,
+"ttfb": 21,
+"kb": 448,
+"reqs": 25,
+"lcpEl": "IMG.lo-scene-poster",
+"inpProxy": null,
+"runs": [
+[
+624,
+0
+],
+[
+272,
+0
+],
+[
+256,
+0
+]
+]
+},
+"/fa": {
+"lcp": 284,
+"cls": 0,
+"ttfb": 20,
+"kb": 520,
+"reqs": 25,
+"lcpEl": "IMG.lo-scene-poster",
+"inpProxy": 184,
+"runs": [
+[
+308,
+0
+],
+[
+284,
+0
+],
+[
+284,
+0
+]
+]
+},
+"/en/explore": {
+"lcp": 308,
+"cls": 0.0027,
+"ttfb": 25,
+"kb": 395,
+"reqs": 26,
+"lcpEl": "H1.",
+"inpProxy": null,
+"runs": [
+[
+356,
+0.0027
+],
+[
+280,
+0.0027
+],
+[
+308,
+0.0027
+]
+]
+},
+"/en/contact": {
+"lcp": 232,
+"cls": 0.1796,
+"ttfb": 19,
+"kb": 317,
+"reqs": 23,
+"lcpEl": "P.q-hero-body",
+"inpProxy": null,
+"runs": [
+[
+232,
+0.1796
+],
+[
+232,
+0.1796
+],
+[
+212,
+0.1796
+]
+]
+}
+},
+"desktop-4xcpu": {
+"/en": {
+"lcp": 828,
+"cls": 0.0002,
+"ttfb": 24,
+"kb": 448,
+"reqs": 25,
+"lcpEl": "IMG.lo-scene-poster",
+"inpProxy": null,
+"runs": [
+[
+896,
+0.0002
+],
+[
+672,
+0.0002
+],
+[
+828,
+0
+]
+]
+},
+"/fa": {
+"lcp": 808,
+"cls": 0,
+"ttfb": 22,
+"kb": 520,
+"reqs": 25,
+"lcpEl": "IMG.lo-scene-poster",
+"inpProxy": null,
+"runs": [
+[
+528,
+0
+],
+[
+940,
+0
+],
+[
+808,
+0
+]
+]
+},
+"/en/explore": {
+"lcp": 920,
+"cls": 0.0027,
+"ttfb": 27,
+"kb": 395,
+"reqs": 26,
+"lcpEl": "H1.",
+"inpProxy": null,
+"runs": [
+[
+1008,
+0.0027
+],
+[
+920,
+0.0027
+],
+[
+736,
+0.0027
+]
+]
+},
+"/en/contact": {
+"lcp": 552,
+"cls": 0.1796,
+"ttfb": 19,
+"kb": 317,
+"reqs": 23,
+"lcpEl": "P.q-hero-body",
+"inpProxy": null,
+"runs": [
+[
+552,
+0.1796
+],
+[
+576,
+0.1796
+],
+[
+552,
+0.1796
+]
+]
+}
+},
+"mobile-4xcpu": {
+"/en": {
+"lcp": 772,
+"cls": 0,
+"ttfb": 23,
+"kb": 448,
+"reqs": 25,
+"lcpEl": "IMG.lo-scene-poster",
+"inpProxy": 104,
+"runs": [
+[
+828,
+0
+],
+[
+772,
+0
+],
+[
+764,
+0
+]
+]
+},
+"/fa": {
+"lcp": 824,
+"cls": 0,
+"ttfb": 24,
+"kb": 520,
+"reqs": 25,
+"lcpEl": "IMG.lo-scene-poster",
+"inpProxy": 104,
+"runs": [
+[
+824,
+0
+],
+[
+784,
+0
+],
+[
+1000,
+0
+]
+]
+},
+"/en/explore": {
+"lcp": 840,
+"cls": 0,
+"ttfb": 26,
+"kb": 395,
+"reqs": 26,
+"lcpEl": "P.lede",
+"inpProxy": null,
+"runs": [
+[
+956,
+0
+],
+[
+840,
+0
+],
+[
+816,
+0
+]
+]
+},
+"/en/contact": {
+"lcp": 444,
+"cls": 0.5628,
+"ttfb": 18,
+"kb": 317,
+"reqs": 23,
+"lcpEl": "P.q-hero-body",
+"inpProxy": null,
+"runs": [
+[
+360,
+0
+],
+[
+488,
+0.5628
+],
+[
+444,
+0
+]
+]
+}
+}
+}

@@ -10,6 +10,10 @@ import '../globals.css';
 import '../header-v2.css';
 import '../site-polish.css';
 import '../signature.css';
+import '../design-system/tokens.css';
+import '../design-system/base.css';
+import '../design-system/components.css';
+import '../design-system/migration.css';
 
 /**
  * Root layout for the shared deep-content tree (journey, profile, work,
@@ -30,8 +34,8 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: '#f5f1e9',
-  colorScheme: 'light',
+  themeColor: '#0c0b0d',
+  colorScheme: 'dark',
   width: 'device-width',
   initialScale: 1,
   maximumScale: 5,

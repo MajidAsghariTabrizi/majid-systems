@@ -48,3 +48,9 @@ captures-journey/
 .data/
 
 .data-local-test/
+
+# redesign QA captures and probe screenshots (scripts/redesign/*.png)
+captures-redesign/
+scripts/redesign/*.png
+scripts/redesign/**/__pycache__/
+scripts/redesign/scene/engine.bundle.js

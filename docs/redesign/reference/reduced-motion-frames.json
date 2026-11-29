@@ -1,0 +1,24 @@
+{
+ "url": "https://darkwoods.ai/",
+ "viewport": [
+  1440,
+  900
+ ],
+ "result": {
+  "anims": 0,
+  "media": true,
+  "chips": [
+   "0.945",
+   "0.806",
+   "0.882",
+   "0.688",
+   "0.997",
+   "0.841",
+   "1"
+  ]
+ },
+ "shots": [
+  "docs/redesign/reference/reduced-a.jpg",
+  "docs/redesign/reference/reduced-b.jpg"
+ ]
+}

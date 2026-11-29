@@ -141,10 +141,10 @@
 }
 .sol-submit:disabled { opacity: .55; cursor: wait; }
 .sol-confirm {
-  background: #eef2ea; border: 1px solid #c9d8c2; border-radius: 14px; padding: 26px; text-align: center;
+  background: var(--stage-2); border: 1px solid #c9d8c2; border-radius: 14px; padding: 26px; text-align: center;
 }
 .sol-confirm .ref { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; color: var(--text-muted); margin-top: 12px; }
-.sol-confirm h2 { color: #22421f; margin: 0 0 8px; font-size: 19px; }
+.sol-confirm h2 { color: var(--ink-1); margin: 0 0 8px; font-size: 19px; }
 
 /* ── Featured carousel (homepage) ── */
 .sol-carousel { position: relative; }
@@ -444,7 +444,7 @@
 .sol-filter-reset > span { font-size: 20px; text-decoration: none; }
 .sol-empty .sol-empty-hint { font-size: 13px; line-height: 1.8; }
 .sol-card:focus-within { border-color: var(--brand); background: var(--surface); }
-.sol-card-actions .sol-link { min-height: 44px; padding: 10px 14px; border-radius: 8px; background: var(--brand); color: #fff; font-weight: 600; }
+.sol-card-actions .sol-link { min-height: 44px; padding: 10px 14px; border-radius: 8px; background: var(--brand); color: var(--ink-1); font-weight: 600; }
 .sol-card-actions .sol-cta-mini { min-height: 44px; display: inline-flex; align-items: center; justify-content: center; background: transparent; color: var(--brand); }
 .sol-form-back { display: inline-flex; align-items: center; gap: 9px; min-height: 44px; margin-bottom: 24px; font-size: 12px; font-weight: 600; color: var(--text-muted); text-underline-offset: 5px; }
 .sol-form-back:hover { color: var(--brand); text-decoration: underline; }

@@ -1,0 +1,958 @@
+{
+ "url": "https://darkwoods.ai/",
+ "viewport": [
+  768,
+  1024
+ ],
+ "result": {
+  "heroRect": [
+   0,
+   88,
+   768,
+   936
+  ],
+  "big": [
+   {
+    "tag": "SPAN",
+    "cls": "whitespace-nowrap font-brand text-[17vw] font-extrabold uppercase leading-[0.8] tracking-[",
+    "text": "DIRECTOR",
+    "rect": [
+     72,
+     2910,
+     623,
+     104
+    ],
+    "font": "\"Albert Sans Variable\", \"Segoe UI\", system-u",
+    "size": "130.56px",
+    "weight": "800",
+    "lh": "104.448px",
+    "ls": "-5.2224px",
+    "color": "rgb(245, 245, 245)",
+    "opacity": "1",
+    "transform": "none",
+    "style": "",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgi": null
+   },
+   {
+    "tag": "SPAN",
+    "cls": "",
+    "text": "I",
+    "rect": [
+     163,
+     2883,
+     31,
+     157
+    ],
+    "font": "\"Albert Sans Variable\", \"Segoe UI\", system-u",
+    "size": "130.56px",
+    "weight": "800",
+    "lh": "104.448px",
+    "ls": "-5.2224px",
+    "color": "rgb(245, 245, 245)",
+    "opacity": "1",
+    "transform": "none",
+    "style": "",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgi": null
+   }
+  ],
+  "tree": [
+   {
+    "d": 0,
+    "path": "h",
+    "tag": "SECTION",
+    "cls": "mx-auto flex min-h-0 w-full max-w-[1360px] flex-1 flex-col px-5 pb-8 text-center md:px-10 md:pb-10",
+    "rect": [
+     0,
+     88,
+     768,
+     936
+    ],
+    "pos": "static",
+    "op": "1",
+    "tf": null,
+    "own": "",
+    "nKids": 4,
+    "attrs": {}
+   },
+   {
+    "d": 1,
+    "path": "h>0",
+    "tag": "H1",
+    "cls": "sr-only",
+    "rect": [
+     39,
+     87,
+     1,
+     1
+    ],
+    "pos": "absolute",
+    "op": "1",
+    "tf": null,
+    "own": "Ask anything. The woods remember nothing.",
+    "nKids": 0,
+    "attrs": {}
+   },
+   {
+    "d": 1,
+    "path": "h>1",
+    "tag": "DIV",
+    "cls": "mt-4 flex h-[78vw] max-h-[440px] justify-center md:mt-6 md:h-auto md:max-h-none md:min-h-[200px] md:flex-1",
+    "rect": [
+     40,
+     112,
+     688,
+     741
+    ],
+    "pos": "static",
+    "op": "1",
+    "tf": null,
+    "own": "",
+    "nKids": 1,
+    "attrs": {}
+   },
+   {
+    "d": 2,
+    "path": "h>1>0",
+    "tag": "DIV",
+    "cls": "absolute inset-0 overflow-hidden",
+    "rect": [
+     0,
+     0,
+     768,
+     1024
+    ],
+    "pos": "absolute",
+    "op": "1",
+    "tf": null,
+    "own": "",
+    "nKids": 8,
+    "attrs": {}
+   },
+   {
+    "d": 3,
+    "path": "h>1>0>0",
+    "tag": "CANVAS",
+    "cls": "",
+    "rect": [
+     0,
+     0,
+     768,
+     1024
+    ],
+    "pos": "absolute",
+    "op": "1",
+    "tf": null,
+    "own": "",
+    "nKids": 0,
+    "attrs": {
+     "data-engine": "three.js r186"
+    }
+   },
+   {
+    "d": 3,
+    "path": "h>1>0>1",
+    "tag": "A",
+    "cls": "absolute -mt-3 hidden h-8 items-center gap-2 whitespace-nowrap rounded-lg px-3 font-mono text-[11.5px] upperca",
+    "rect": [
+     61,
+     611,
+     75,
+     32
+    ],
+    "pos": "absolute",
+    "op": "0.975",
+    "tf": "matrix(1, 0, 0, 1, 60.9078, 622.5)",
+    "own": "Chat",
+    "nKids": 1,
+    "attrs": {
+     "data-active": "false"
+    }
+   },
+   {
+    "d": 4,
+    "path": "h>1>0>1>0",
+    "tag": "svg",
+    "cls": "[object SVGAnimatedString]",
+    "rect": [
+     73,
+     620,
+     14,
+     14
+    ],
+    "pos": "static",
+    "op": "1",
+    "tf": null,
+    "own": "",
+    "nKids": 1,
+    "attrs": {}
+   },
+   {
+    "d": 5,
+    "path": "h>1>0>1>0>0",
+    "tag": "path",
+    "cls": "[object SVGAnimatedString]",
+    "rect": [
+     74,
+     621,
+     12,
+     11
+    ],
+    "pos": "static",
+    "op": "1",
+    "tf": null,
+    "own": "",
+    "nKids": 0,
+    "attrs": {}
+   },
+   {
+    "d": 3,
+    "path": "h>1>0>2",
+    "tag": "A",
+    "cls": "absolute -mt-3 hidden h-8 items-center gap-2 whitespace-nowrap rounded-lg px-3 font-mono text-[11.5px] upperca",
+    "rect": [
+     209,
+     394,
+     89,
+     32
+    ],
+    "pos": "absolute",
+    "op": "0.83",
+    "tf": "matrix(1, 0, 0, 1, 209.158, 405.6)",
+    "own": "Studio",
+    "nKids": 1,
+    "attrs": {
+     "data-active": "false"
+    }
+   },
+   {
+    "d": 4,
+    "path": "h>1>0>2>0",
+    "tag": "svg",
+    "cls": "[object SVGAnimatedString]",
+    "rect": [
+     221,
+     403,
+     14,
+     14
+    ],
+    "pos": "static",
+    "op": "1",
+    "tf": null,
+    "own": "",
+    "nKids": 1,
+    "attrs": {}
+   },
+   {
+    "d": 5,
+    "path": "h>1>0>2>0>0",
+    "tag": "path",
+    "cls": "[object SVGAnimatedString]",
+    "rect": [
+     222,
+     404,
+     11,
+     11
+    ],
+    "pos": "static",
+    "op": "1",
+    "tf": null,
+    "own": "",
+    "nKids": 0,
+    "attrs": {}
+   },
+   {
+    "d": 3,
+    "path": "h>1>0>3",
+    "tag": "A",
+    "cls": "absolute -mt-3 hidden h-8 items-center gap-2 whitespace-nowrap rounded-lg px-3 font-mono text-[11.5px] upperca",
+    "rect": [
+     306,
+     381,
+     82,
+     32
+    ],
+    "pos": "absolute",
+    "op": "0.888",
+    "tf": "matrix(1, 0, 0, 1, 306.283, 393.1)",
+    "own": "Audio",
+    "nKids": 1,
+    "attrs": {
+     "data-active": "false"
+    }
+   },
+   {
+    "d": 4,
+    "path": "h>1>0>3>0",
+    "tag": "svg",
+    "cls": "[object SVGAnimatedString]",
+    "rect": [
+     318,
+     390,
+     14,
+     14
+    ],
+    "pos": "static",
+    "op": "1",
+    "tf": null,
+    "own": "",
+    "nKids": 1,
+    "attrs": {}
+   },
+   {
+    "d": 5,
+    "path": "h>1>0>3>0>0",
+    "tag": "path",
+    "cls": "[object SVGAnimatedString]",
+    "rect": [
+     320,
+     391,
+     10,
+     11
+    ],
+    "pos": "static",
+    "op": "1",
+    "tf": null,
+    "own": "",
+    "nKids": 0,
+    "attrs": {}
+   },
+   {
+    "d": 3,
+    "path": "h>1>0>4",
+    "tag": "A",
+    "cls": "absolute -mt-3 hidden h-8 items-center gap-2 whitespace-nowrap rounded-lg px-3 font-mono text-[11.5px] upperca",
+    "rect": [
+     439,
+     428,
+     118,
+     32
+    ],
+    "pos": "absolute",
+    "op": "0.666",
+    "tf": "matrix(1, 0, 0, 1, 438.673, 439.7)",
+    "own": "Agent mode",
+    "nKids": 1,
+    "attrs": {
+     "data-active": "false"
+    }
+   },
+   {
+    "d": 4,
+    "path": "h>1>0>4>0",
+    "tag": "svg",
+    "cls": "[object SVGAnimatedString]",
+    "rect": [
+     451,
+     437,
+     14,
+     14
+    ],
+    "pos": "static",
+    "op": "1",
+    "tf": null,
+    "own": "",
+    "nKids": 1,
+    "attrs": {}
+   },
+   {
+    "d": 5,
+    "path": "h>1>0>4>0>0",
+    "tag": "path",
+    "cls": "[object SVGAnimatedString]",
+    "rect": [
+     452,
+     439,
+     11,
+     10
+    ],
+    "pos": "static",
+    "op": "1",
+    "tf": null,
+    "own": "",
+    "nKids": 0,
+    "attrs": {}
+   },
+   {
+    "d": 3,
+    "path": "h>1>0>5",
+    "tag": "A",
+    "cls": "absolute -mt-3 hidden h-8 items-center gap-2 whitespace-nowrap rounded-lg px-3 font-mono text-[11.5px] upperca",
+    "rect": [
+     616,
+     488,
+     75,
+     32
+    ],
+    "pos": "absolute",
+    "op": "0.984",
+    "tf": "matrix(1, 0, 0, 1, 616.208, 500)",
+    "own": "Code",
+    "nKids": 1,
+    "attrs": {
+     "data-active": "false"
+    }
+   },
+   {
+    "d": 4,
+    "path": "h>1>0>5>0",
+    "tag": "svg",
+    "cls": "[object SVGAnimatedString]",
+    "rect": [
+     628,
+     497,
+     14,
+     14
+    ],
+    "pos": "static",
+    "op": "1",
+    "tf": null,
+    "own": "",
+    "nKids": 1,
+    "attrs": {}
+   },
+   {
+    "d": 5,
+    "path": "h>1>0>5>0>0",
+    "tag": "path",
+    "cls": "[object SVGAnimatedString]",
+    "rect": [
+     630,
+     499,
+     11,
+     10
+    ],
+    "pos": "static",
+    "op": "1",
+    "tf": null,
+    "own": "",
+    "nKids": 0,
+    "attrs": {}
+   },
+   {
+    "d": 3,
+    "path": "h>1>0>6",
+    "tag": "A",
+    "cls": "absolute -mt-3 hidden h-8 items-center gap-2 whitespace-nowrap rounded-lg px-3 font-mono text-[11.5px] upperca",
+    "rect": [
+     608,
+     556,
+     82,
+     32
+    ],
+    "pos": "absolute",
+    "op": "0.791",
+    "tf": "matrix(1, 0, 0, 1, 607.883, 568.1)",
+    "own": "Stake",
+    "nKids": 1,
+    "attrs": {
+     "data-active": "false"
+    }
+   },
+   {
+    "d": 4,
+    "path": "h>1>0>6>0",
+    "tag": "svg",
+    "cls": "[object SVGAnimatedString]",
+    "rect": [
+     620,
+     565,
+     14,
+     14
+    ],
+    "pos": "static",
+    "op": "1",
+    "tf": null,
+    "own": "",
+    "nKids": 1,
+    "attrs": {}
+   },
+   {
+    "d": 5,
+    "path": "h>1>0>6>0>0",
+    "tag": "path",
+    "cls": "[object SVGAnimatedString]",
+    "rect": [
+     620,
+     567,
+     13,
+     10
+    ],
+    "pos": "static",
+    "op": "1",
+    "tf": null,
+    "own": "",
+    "nKids": 0,
+    "attrs": {}
+   },
+   {
+    "d": 3,
+    "path": "h>1>0>7",
+    "tag": "A",
+    "cls": "absolute -mt-3 hidden h-8 items-center gap-2 whitespace-nowrap rounded-lg px-3 font-mono text-[11.5px] upperca",
+    "rect": [
+     127,
+     548,
+     140,
+     32
+    ],
+    "pos": "absolute",
+    "op": "1",
+    "tf": "matrix(1, 0, 0, 1, 126.806, 560)",
+    "own": "Director mode",
+    "nKids": 1,
+    "attrs": {
+     "data-featured": "true",
+     "data-active": "false"
+    }
+   },
+   {
+    "d": 4,
+    "path": "h>1>0>7>0",
+    "tag": "svg",
+    "cls": "[object SVGAnimatedString]",
+    "rect": [
+     139,
+     557,
+     14,
+     14
+    ],
+    "pos": "static",
+    "op": "1",
+    "tf": null,
+    "own": "",
+    "nKids": 1,
+    "attrs": {}
+   },
+   {
+    "d": 5,
+    "path": "h>1>0>7>0>0",
+    "tag": "path",
+    "cls": "[object SVGAnimatedString]",
+    "rect": [
+     140,
+     558,
+     11,
+     10
+    ],
+    "pos": "static",
+    "op": "1",
+    "tf": null,
+    "own": "",
+    "nKids": 0,
+    "attrs": {}
+   },
+   {
+    "d": 1,
+    "path": "h>3",
+    "tag": "DIV",
+    "cls": "relative z-10 mx-auto mt-6 w-full max-w-[700px]",
+    "rect": [
+     40,
+     877,
+     688,
+     107
+    ],
+    "pos": "relative",
+    "op": "1",
+    "tf": null,
+    "own": "",
+    "nKids": 1,
+    "attrs": {
+     "data-tree-floor": ""
+    }
+   },
+   {
+    "d": 2,
+    "path": "h>3>0",
+    "tag": "DIV",
+    "cls": "flex flex-col gap-3 rounded-3xl bg-wash-sunken px-5 pt-4 pb-[13px] text-left",
+    "rect": [
+     40,
+     877,
+     688,
+     107
+    ],
+    "pos": "static",
+    "op": "1",
+    "tf": null,
+    "own": "",
+    "nKids": 2,
+    "attrs": {}
+   },
+   {
+    "d": 3,
+    "path": "h>3>0>0",
+    "tag": "DIV",
+    "cls": "grid",
+    "rect": [
+     60,
+     893,
+     648,
+     26
+    ],
+    "pos": "static",
+    "op": "1",
+    "tf": null,
+    "own": "",
+    "nKids": 2,
+    "attrs": {}
+   },
+   {
+    "d": 4,
+    "path": "h>3>0>0>0",
+    "tag": "SPAN",
+    "cls": "pointer-events-none [grid-area:1/1] text-[18px] leading-[26px] text-ink-faint",
+    "rect": [
+     60,
+     893,
+     648,
+     26
+    ],
+    "pos": "static",
+    "op": "1",
+    "tf": null,
+    "own": "",
+    "nKids": 1,
+    "attrs": {}
+   },
+   {
+    "d": 5,
+    "path": "h>3>0>0>0>0",
+    "tag": "SPAN",
+    "cls": "prompt-shimmer",
+    "rect": [
+     60,
+     895,
+     371,
+     22
+    ],
+    "pos": "static",
+    "op": "1",
+    "tf": null,
+    "own": "Ask anything. The woods remember nothing.",
+    "nKids": 0,
+    "attrs": {}
+   },
+   {
+    "d": 4,
+    "path": "h>3>0>0>1",
+    "tag": "TEXTAREA",
+    "cls": "composer-input block min-h-[26px] w-full resize-none bg-transparent text-[18px] leading-[26px] text-ink caret-",
+    "rect": [
+     60,
+     893,
+     648,
+     26
+    ],
+    "pos": "static",
+    "op": "1",
+    "tf": null,
+    "own": "",
+    "nKids": 0,
+    "attrs": {
+     "aria-label": "Ask anything. The woods remember nothing."
+    }
+   },
+   {
+    "d": 3,
+    "path": "h>3>0>1",
+    "tag": "DIV",
+    "cls": "flex items-center gap-1",
+    "rect": [
+     60,
+     931,
+     648,
+     40
+    ],
+    "pos": "static",
+    "op": "1",
+    "tf": null,
+    "own": "",
+    "nKids": 5,
+    "attrs": {}
+   },
+   {
+    "d": 4,
+    "path": "h>3>0>1>0",
+    "tag": "A",
+    "cls": "inline-flex h-8 items-center gap-1.5 whitespace-nowrap rounded-lg px-[9px] text-[14px] leading-none transition",
+    "rect": [
+     60,
+     935,
+     80,
+     32
+    ],
+    "pos": "static",
+    "op": "1",
+    "tf": null,
+    "own": "",
+    "nKids": 2,
+    "attrs": {}
+   },
+   {
+    "d": 5,
+    "path": "h>3>0>1>0>0",
+    "tag": "svg",
+    "cls": "[object SVGAnimatedString]",
+    "rect": [
+     69,
+     943,
+     16,
+     16
+    ],
+    "pos": "static",
+    "op": "1",
+    "tf": null,
+    "own": "",
+    "nKids": 1,
+    "attrs": {}
+   },
+   {
+    "d": 6,
+    "path": "h>3>0>1>0>0>0",
+    "tag": "path",
+    "cls": "[object SVGAnimatedString]",
+    "rect": [
+     72,
+     946,
+     11,
+     11
+    ],
+    "pos": "static",
+    "op": "1",
+    "tf": null,
+    "own": "",
+    "nKids": 0,
+    "attrs": {}
+   },
+   {
+    "d": 5,
+    "path": "h>3>0>1>0>1",
+    "tag": "SPAN",
+    "cls": "max-[359px]:sr-only",
+    "rect": [
+     91,
+     944,
+     40,
+     14
+    ],
+    "pos": "static",
+    "op": "1",
+    "tf": null,
+    "own": "Agent",
+    "nKids": 0,
+    "attrs": {}
+   },
+   {
+    "d": 4,
+    "path": "h>3>0>1>2",
+    "tag": "A",
+    "cls": "inline-flex h-8 items-center gap-1.5 whitespace-nowrap rounded-lg text-[14px] leading-none transition-colors b",
+    "rect": [
+     529,
+     935,
+     92,
+     32
+    ],
+    "pos": "static",
+    "op": "1",
+    "tf": null,
+    "own": "Kimi K3",
+    "nKids": 1,
+    "attrs": {}
+   },
+   {
+    "d": 5,
+    "path": "h>3>0>1>2>0",
+    "tag": "svg",
+    "cls": "[object SVGAnimatedString]",
+    "rect": [
+     595,
+     944,
+     15,
+     15
+    ],
+    "pos": "static",
+    "op": "1",
+    "tf": null,
+    "own": "",
+    "nKids": 1,
+    "attrs": {}
+   },
+   {
+    "d": 6,
+    "path": "h>3>0>1>2>0>0",
+    "tag": "path",
+    "cls": "[object SVGAnimatedString]",
+    "rect": [
+     597,
+     949,
+     10,
+     6
+    ],
+    "pos": "static",
+    "op": "1",
+    "tf": null,
+    "own": "",
+    "nKids": 0,
+    "attrs": {}
+   },
+   {
+    "d": 4,
+    "path": "h>3>0>1>3",
+    "tag": "A",
+    "cls": "inline-flex h-8 items-center gap-1.5 whitespace-nowrap rounded-lg px-[9px] text-[14px] leading-none transition",
+    "rect": [
+     625,
+     935,
+     33,
+     32
+    ],
+    "pos": "static",
+    "op": "1",
+    "tf": null,
+    "own": "",
+    "nKids": 1,
+    "attrs": {
+     "aria-label": "Settings"
+    }
+   },
+   {
+    "d": 5,
+    "path": "h>3>0>1>3>0",
+    "tag": "svg",
+    "cls": "[object SVGAnimatedString]",
+    "rect": [
+     634,
+     944,
+     15,
+     15
+    ],
+    "pos": "static",
+    "op": "1",
+    "tf": null,
+    "own": "",
+    "nKids": 1,
+    "attrs": {}
+   },
+   {
+    "d": 6,
+    "path": "h>3>0>1>3>0>0",
+    "tag": "path",
+    "cls": "[object SVGAnimatedString]",
+    "rect": [
+     636,
+     946,
+     11,
+     9
+    ],
+    "pos": "static",
+    "op": "1",
+    "tf": null,
+    "own": "",
+    "nKids": 0,
+    "attrs": {}
+   },
+   {
+    "d": 4,
+    "path": "h>3>0>1>4",
+    "tag": "BUTTON",
+    "cls": "ml-1.5 grid size-10 shrink-0 place-items-center rounded-xl transition-colors bg-wash-float-deep text-ink-faint",
+    "rect": [
+     668,
+     931,
+     40,
+     40
+    ],
+    "pos": "static",
+    "op": "1",
+    "tf": null,
+    "own": "",
+    "nKids": 1,
+    "attrs": {
+     "type": "button",
+     "aria-label": "Send"
+    }
+   },
+   {
+    "d": 5,
+    "path": "h>3>0>1>4>0",
+    "tag": "svg",
+    "cls": "[object SVGAnimatedString]",
+    "rect": [
+     679,
+     942,
+     18,
+     18
+    ],
+    "pos": "static",
+    "op": "1",
+    "tf": null,
+    "own": "",
+    "nKids": 1,
+    "attrs": {}
+   },
+   {
+    "d": 6,
+    "path": "h>3>0>1>4>0>0",
+    "tag": "path",
+    "cls": "[object SVGAnimatedString]",
+    "rect": [
+     682,
+     944,
+     12,
+     14
+    ],
+    "pos": "static",
+    "op": "1",
+    "tf": null,
+    "own": "",
+    "nKids": 0,
+    "attrs": {}
+   }
+  ],
+  "canvases": [
+   {
+    "rect": [
+     0,
+     0,
+     768,
+     1024
+    ],
+    "w": 768,
+    "h": 1024,
+    "attrs": {
+     "data-engine": "three.js r186",
+     "width": "768",
+     "height": "1024",
+     "style": "display: block; position: absolute; inset: 0px; width: 100%; height: 100%;"
+    },
+    "vis": "visible",
+    "disp": "block"
+   },
+   {
+    "rect": [
+     424,
+     9775,
+     304,
+     595
+    ],
+    "w": 304,
+    "h": 595,
+    "attrs": {
+     "class": "absolute inset-0 size-full",
+     "width": "304",
+     "height": "595"
+    },
+    "vis": "visible",
+    "disp": "block"
+   }
+  ]
+ },
+ "shots": [
+  "docs/redesign/reference/hero-768x1024-first-viewport.jpg",
+  "docs/redesign/reference/hero-canvas-only-768x1024.jpg"
+ ]
+}

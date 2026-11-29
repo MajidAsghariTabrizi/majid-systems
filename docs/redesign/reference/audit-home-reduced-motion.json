@@ -1,0 +1,5658 @@
+{
+ "settle": "ok",
+ "dom": {
+  "title": "Darkwoods AI | Private AI chat, image and video with no logs",
+  "lang": "en",
+  "dir": "",
+  "url": "https://darkwoods.ai/",
+  "meta": {
+   "viewport": "width=device-width, initial-scale=1.0, viewport-fit=cover",
+   "theme-color": "#0a0a0a",
+   "description": "Private AI chat on frontier and open models, plus image and video. Models run in hardware enclaves or on an anonymous route, nothing is logged, pay by card or crypto.",
+   "twitter:card": "summary_large_image",
+   "twitter:site": "@darkwoodslabs",
+   "twitter:title": "Darkwoods AI | Private AI chat, image and video with no logs",
+   "twitter:description": "Private AI chat on frontier and open models, plus image and video. Models run in hardware enclaves or on an anonymous route, nothing is logged, pay by card or crypto.",
+   "twitter:image": "https://darkwoods.ai/og.jpg",
+   "twitter:image:alt": "darkwoods"
+  },
+  "viewportMeta": "width=device-width, initial-scale=1.0, viewport-fit=cover",
+  "generator": null,
+  "docSize": [
+   1440,
+   10942
+  ],
+  "inner": [
+   1440,
+   900
+  ],
+  "frameworkHints": {
+   "next": false,
+   "nuxt": false,
+   "astro": false,
+   "framer": false,
+   "webflow": false,
+   "svelte": false,
+   "gatsby": false,
+   "wp": false
+  },
+  "root": {
+   "htmlBg": "rgba(0, 0, 0, 0)",
+   "bodyBg": "rgb(10, 10, 10)",
+   "bodyBgImage": null,
+   "color": "rgb(255, 255, 255)",
+   "font": "\"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif",
+   "fontSize": "14px",
+   "lineHeight": "21px",
+   "letterSpacing": "normal",
+   "fontSmoothing": "antialiased",
+   "overflowX": "visible"
+  },
+  "bodyTextProbe": {
+   "font": "\"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif",
+   "size": "14px",
+   "weight": "400",
+   "lh": "21px",
+   "ls": "normal",
+   "color": "rgb(255, 255, 255)",
+   "bg": "rgb(10, 10, 10)",
+   "dir": "ltr"
+  },
+  "selection": {
+   "selBg": "rgba(0, 0, 0, 0) | rgba(0, 0, 0, 0)",
+   "selColor": "rgb(140, 140, 140)"
+  },
+  "css": {
+   "sheets": 1,
+   "rules": 1016,
+   "blocked": 1,
+   "inlineStyleAttrs": 925,
+   "varCount": 105,
+   "vars": {
+    "--stage": {
+     "v": "#0a0a0a",
+     "ctx": ":root, :host rkwoods.ai/assets/start-analytics-D5fAXoSf.css@(((-webkit-hyphens:n"
+    },
+    "--glass": {
+     "v": "transparent",
+     "ctx": ":root, :host rkwoods.ai/assets/start-analytics-D5fAXoSf.css@(((-webkit-hyphens:n"
+    },
+    "--code-bg": {
+     "v": "#000",
+     "ctx": ":root, :host rkwoods.ai/assets/start-analytics-D5fAXoSf.css@(((-webkit-hyphens:n"
+    },
+    "--tw-translate-x": {
+     "v": "0",
+     "ctx": "*, ::before, ::after, ::backdrop rkwoods.ai/assets/start-analytics-D5fAXoSf.css@"
+    },
+    "--tw-translate-y": {
+     "v": "0",
+     "ctx": "*, ::before, ::after, ::backdrop rkwoods.ai/assets/start-analytics-D5fAXoSf.css@"
+    },
+    "--tw-translate-z": {
+     "v": "0",
+     "ctx": "*, ::before, ::after, ::backdrop rkwoods.ai/assets/start-analytics-D5fAXoSf.css@"
+    },
+    "--tw-scale-x": {
+     "v": "1",
+     "ctx": "*, ::before, ::after, ::backdrop rkwoods.ai/assets/start-analytics-D5fAXoSf.css@"
+    },
+    "--tw-scale-y": {
+     "v": "1",
+     "ctx": "*, ::before, ::after, ::backdrop rkwoods.ai/assets/start-analytics-D5fAXoSf.css@"
+    },
+    "--tw-scale-z": {
+     "v": "1",
+     "ctx": "*, ::before, ::after, ::backdrop rkwoods.ai/assets/start-analytics-D5fAXoSf.css@"
+    },
+    "--tw-rotate-x": {
+     "v": "initial",
+     "ctx": "*, ::before, ::after, ::backdrop rkwoods.ai/assets/start-analytics-D5fAXoSf.css@"
+    },
+    "--tw-rotate-y": {
+     "v": "initial",
+     "ctx": "*, ::before, ::after, ::backdrop rkwoods.ai/assets/start-analytics-D5fAXoSf.css@"
+    },
+    "--tw-rotate-z": {
+     "v": "initial",
+     "ctx": "*, ::before, ::after, ::backdrop rkwoods.ai/assets/start-analytics-D5fAXoSf.css@"
+    },
+    "--tw-skew-x": {
+     "v": "initial",
+     "ctx": "*, ::before, ::after, ::backdrop rkwoods.ai/assets/start-analytics-D5fAXoSf.css@"
+    },
+    "--tw-skew-y": {
+     "v": "initial",
+     "ctx": "*, ::before, ::after, ::backdrop rkwoods.ai/assets/start-analytics-D5fAXoSf.css@"
+    },
+    "--tw-border-style": {
+     "v": "solid",
+     "ctx": "*, ::before, ::after, ::backdrop rkwoods.ai/assets/start-analytics-D5fAXoSf.css@"
+    },
+    "--tw-leading": {
+     "v": "initial",
+     "ctx": "*, ::before, ::after, ::backdrop rkwoods.ai/assets/start-analytics-D5fAXoSf.css@"
+    },
+    "--tw-font-weight": {
+     "v": "initial",
+     "ctx": "*, ::before, ::after, ::backdrop rkwoods.ai/assets/start-analytics-D5fAXoSf.css@"
+    },
+    "--tw-tracking": {
+     "v": "initial",
+     "ctx": "*, ::before, ::after, ::backdrop rkwoods.ai/assets/start-analytics-D5fAXoSf.css@"
+    },
+    "--tw-ordinal": {
+     "v": "initial",
+     "ctx": "*, ::before, ::after, ::backdrop rkwoods.ai/assets/start-analytics-D5fAXoSf.css@"
+    },
+    "--tw-slashed-zero": {
+     "v": "initial",
+     "ctx": "*, ::before, ::after, ::backdrop rkwoods.ai/assets/start-analytics-D5fAXoSf.css@"
+    },
+    "--tw-numeric-figure": {
+     "v": "initial",
+     "ctx": "*, ::before, ::after, ::backdrop rkwoods.ai/assets/start-analytics-D5fAXoSf.css@"
+    },
+    "--tw-numeric-spacing": {
+     "v": "initial",
+     "ctx": "*, ::before, ::after, ::backdrop rkwoods.ai/assets/start-analytics-D5fAXoSf.css@"
+    },
+    "--tw-numeric-fraction": {
+     "v": "initial",
+     "ctx": "*, ::before, ::after, ::backdrop rkwoods.ai/assets/start-analytics-D5fAXoSf.css@"
+    },
+    "--tw-shadow": {
+     "v": "0 0 #0000",
+     "ctx": "*, ::before, ::after, ::backdrop rkwoods.ai/assets/start-analytics-D5fAXoSf.css@"
+    },
+    "--tw-shadow-color": {
+     "v": "initial",
+     "ctx": "*, ::before, ::after, ::backdrop rkwoods.ai/assets/start-analytics-D5fAXoSf.css@"
+    },
+    "--tw-shadow-alpha": {
+     "v": "100%",
+     "ctx": "*, ::before, ::after, ::backdrop rkwoods.ai/assets/start-analytics-D5fAXoSf.css@"
+    },
+    "--tw-inset-shadow": {
+     "v": "0 0 #0000",
+     "ctx": "*, ::before, ::after, ::backdrop rkwoods.ai/assets/start-analytics-D5fAXoSf.css@"
+    },
+    "--tw-inset-shadow-color": {
+     "v": "initial",
+     "ctx": "*, ::before, ::after, ::backdrop rkwoods.ai/assets/start-analytics-D5fAXoSf.css@"
+    },
+    "--tw-inset-shadow-alpha": {
+     "v": "100%",
+     "ctx": "*, ::before, ::after, ::backdrop rkwoods.ai/assets/start-analytics-D5fAXoSf.css@"
+    },
+    "--tw-ring-color": {
+     "v": "initial",
+     "ctx": "*, ::before, ::after, ::backdrop rkwoods.ai/assets/start-analytics-D5fAXoSf.css@"
+    },
+    "--tw-ring-shadow": {
+     "v": "0 0 #0000",
+     "ctx": "*, ::before, ::after, ::backdrop rkwoods.ai/assets/start-analytics-D5fAXoSf.css@"
+    },
+    "--tw-inset-ring-color": {
+     "v": "initial",
+     "ctx": "*, ::before, ::after, ::backdrop rkwoods.ai/assets/start-analytics-D5fAXoSf.css@"
+    },
+    "--tw-inset-ring-shadow": {
+     "v": "0 0 #0000",
+     "ctx": "*, ::before, ::after, ::backdrop rkwoods.ai/assets/start-analytics-D5fAXoSf.css@"
+    },
+    "--tw-ring-inset": {
+     "v": "initial",
+     "ctx": "*, ::before, ::after, ::backdrop rkwoods.ai/assets/start-analytics-D5fAXoSf.css@"
+    },
+    "--tw-ring-offset-width": {
+     "v": "0px",
+     "ctx": "*, ::before, ::after, ::backdrop rkwoods.ai/assets/start-analytics-D5fAXoSf.css@"
+    },
+    "--tw-ring-offset-color": {
+     "v": "#fff",
+     "ctx": "*, ::before, ::after, ::backdrop rkwoods.ai/assets/start-analytics-D5fAXoSf.css@"
+    },
+    "--tw-ring-offset-shadow": {
+     "v": "0 0 #0000",
+     "ctx": "*, ::before, ::after, ::backdrop rkwoods.ai/assets/start-analytics-D5fAXoSf.css@"
+    },
+    "--tw-outline-style": {
+     "v": "solid",
+     "ctx": "*, ::before, ::after, ::backdrop rkwoods.ai/assets/start-analytics-D5fAXoSf.css@"
+    },
+    "--tw-blur": {
+     "v": "initial",
+     "ctx": "*, ::before, ::after, ::backdrop rkwoods.ai/assets/start-analytics-D5fAXoSf.css@"
+    },
+    "--tw-brightness": {
+     "v": "initial",
+     "ctx": "*, ::before, ::after, ::backdrop rkwoods.ai/assets/start-analytics-D5fAXoSf.css@"
+    },
+    "--tw-contrast": {
+     "v": "initial",
+     "ctx": "*, ::before, ::after, ::backdrop rkwoods.ai/assets/start-analytics-D5fAXoSf.css@"
+    },
+    "--tw-grayscale": {
+     "v": "initial",
+     "ctx": "*, ::before, ::after, ::backdrop rkwoods.ai/assets/start-analytics-D5fAXoSf.css@"
+    },
+    "--tw-hue-rotate": {
+     "v": "initial",
+     "ctx": "*, ::before, ::after, ::backdrop rkwoods.ai/assets/start-analytics-D5fAXoSf.css@"
+    },
+    "--tw-invert": {
+     "v": "initial",
+     "ctx": "*, ::before, ::after, ::backdrop rkwoods.ai/assets/start-analytics-D5fAXoSf.css@"
+    },
+    "--tw-opacity": {
+     "v": "initial",
+     "ctx": "*, ::before, ::after, ::backdrop rkwoods.ai/assets/start-analytics-D5fAXoSf.css@"
+    },
+    "--tw-saturate": {
+     "v": "initial",
+     "ctx": "*, ::before, ::after, ::backdrop rkwoods.ai/assets/start-analytics-D5fAXoSf.css@"
+    },
+    "--tw-sepia": {
+     "v": "initial",
+     "ctx": "*, ::before, ::after, ::backdrop rkwoods.ai/assets/start-analytics-D5fAXoSf.css@"
+    },
+    "--tw-drop-shadow": {
+     "v": "initial",
+     "ctx": "*, ::before, ::after, ::backdrop rkwoods.ai/assets/start-analytics-D5fAXoSf.css@"
+    },
+    "--tw-drop-shadow-color": {
+     "v": "initial",
+     "ctx": "*, ::before, ::after, ::backdrop rkwoods.ai/assets/start-analytics-D5fAXoSf.css@"
+    },
+    "--tw-drop-shadow-alpha": {
+     "v": "100%",
+     "ctx": "*, ::before, ::after, ::backdrop rkwoods.ai/assets/start-analytics-D5fAXoSf.css@"
+    },
+    "--tw-drop-shadow-size": {
+     "v": "initial",
+     "ctx": "*, ::before, ::after, ::backdrop rkwoods.ai/assets/start-analytics-D5fAXoSf.css@"
+    },
+    "--tw-backdrop-blur": {
+     "v": "initial",
+     "ctx": "*, ::before, ::after, ::backdrop rkwoods.ai/assets/start-analytics-D5fAXoSf.css@"
+    },
+    "--tw-backdrop-brightness": {
+     "v": "initial",
+     "ctx": "*, ::before, ::after, ::backdrop rkwoods.ai/assets/start-analytics-D5fAXoSf.css@"
+    },
+    "--tw-backdrop-contrast": {
+     "v": "initial",
+     "ctx": "*, ::before, ::after, ::backdrop rkwoods.ai/assets/start-analytics-D5fAXoSf.css@"
+    },
+    "--tw-backdrop-grayscale": {
+     "v": "initial",
+     "ctx": "*, ::before, ::after, ::backdrop rkwoods.ai/assets/start-analytics-D5fAXoSf.css@"
+    },
+    "--tw-backdrop-hue-rotate": {
+     "v": "initial",
+     "ctx": "*, ::before, ::after, ::backdrop rkwoods.ai/assets/start-analytics-D5fAXoSf.css@"
+    },
+    "--tw-backdrop-invert": {
+     "v": "initial",
+     "ctx": "*, ::before, ::after, ::backdrop rkwoods.ai/assets/start-analytics-D5fAXoSf.css@"
+    },
+    "--tw-backdrop-opacity": {
+     "v": "initial",
+     "ctx": "*, ::before, ::after, ::backdrop rkwoods.ai/assets/start-analytics-D5fAXoSf.css@"
+    },
+    "--tw-backdrop-saturate": {
+     "v": "initial",
+     "ctx": "*, ::before, ::after, ::backdrop rkwoods.ai/assets/start-analytics-D5fAXoSf.css@"
+    },
+    "--tw-backdrop-sepia": {
+     "v": "initial",
+     "ctx": "*, ::before, ::after, ::backdrop rkwoods.ai/assets/start-analytics-D5fAXoSf.css@"
+    },
+    "--tw-duration": {
+     "v": "initial",
+     "ctx": "*, ::before, ::after, ::backdrop rkwoods.ai/assets/start-analytics-D5fAXoSf.css@"
+    },
+    "--tw-ease": {
+     "v": "initial",
+     "ctx": "*, ::before, ::after, ::backdrop rkwoods.ai/assets/start-analytics-D5fAXoSf.css@"
+    },
+    "--tw-content": {
+     "v": "\"\"",
+     "ctx": "*, ::before, ::after, ::backdrop rkwoods.ai/assets/start-analytics-D5fAXoSf.css@"
+    },
+    "--font-sans": {
+     "v": "\"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif",
+     "ctx": ":root, :host rkwoods.ai/assets/start-analytics-D5fAXoSf.css"
+    },
+    "--font-mono": {
+     "v": "\"Geist Mono Variable\", ui-monospace, monospace",
+     "ctx": ":root, :host rkwoods.ai/assets/start-analytics-D5fAXoSf.css"
+    },
+    "--spacing": {
+     "v": ".25rem",
+     "ctx": ":root, :host rkwoods.ai/assets/start-analytics-D5fAXoSf.css"
+    },
+    "--container-sm": {
+     "v": "24rem",
+     "ctx": ":root, :host rkwoods.ai/assets/start-analytics-D5fAXoSf.css"
+    },
+    "--container-md": {
+     "v": "28rem",
+     "ctx": ":root, :host rkwoods.ai/assets/start-analytics-D5fAXoSf.css"
+    },
+    "--container-2xl": {
+     "v": "42rem",
+     "ctx": ":root, :host rkwoods.ai/assets/start-analytics-D5fAXoSf.css"
+    },
+    "--container-3xl": {
+     "v": "48rem",
+     "ctx": ":root, :host rkwoods.ai/assets/start-analytics-D5fAXoSf.css"
+    },
+    "--text-xs": {
+     "v": ".75rem",
+     "ctx": ":root, :host rkwoods.ai/assets/start-analytics-D5fAXoSf.css"
+    },
+    "--text-xs--line-height": {
+     "v": "calc(1 / .75)",
+     "ctx": ":root, :host rkwoods.ai/assets/start-analytics-D5fAXoSf.css"
+    },
+    "--text-sm": {
+     "v": ".875rem",
+     "ctx": ":root, :host rkwoods.ai/assets/start-analytics-D5fAXoSf.css"
+    },
+    "--text-sm--line-height": {
+     "v": "calc(1.25 / .875)",
+     "ctx": ":root, :host rkwoods.ai/assets/start-analytics-D5fAXoSf.css"
+    },
+    "--text-base": {
+     "v": "1rem",
+     "ctx": ":root, :host rkwoods.ai/assets/start-analytics-D5fAXoSf.css"
+    },
+    "--text-base--line-height": {
+     "v": "calc(1.5 / 1)",
+     "ctx": ":root, :host rkwoods.ai/assets/start-analytics-D5fAXoSf.css"
+    },
+    "--text-lg": {
+     "v": "1.125rem",
+     "ctx": ":root, :host rkwoods.ai/assets/start-analytics-D5fAXoSf.css"
+    },
+    "--text-lg--line-height": {
+     "v": "calc(1.75 / 1.125)",
+     "ctx": ":root, :host rkwoods.ai/assets/start-analytics-D5fAXoSf.css"
+    },
+    "--font-weight-normal": {
+     "v": "400",
+     "ctx": ":root, :host rkwoods.ai/assets/start-analytics-D5fAXoSf.css"
+    },
+    "--font-weight-medium": {
+     "v": "500",
+     "ctx": ":root, :host rkwoods.ai/assets/start-analytics-D5fAXoSf.css"
+    },
+    "--font-weight-semibold": {
+     "v": "600",
+     "ctx": ":root, :host rkwoods.ai/assets/start-analytics-D5fAXoSf.css"
+    },
+    "--font-weight-extrabold": {
+     "v": "800",
+     "ctx": ":root, :host rkwoods.ai/assets/start-analytics-D5fAXoSf.css"
+    },
+    "--tracking-tight": {
+     "v": "-.025em",
+     "ctx": ":root, :host rkwoods.ai/assets/start-analytics-D5fAXoSf.css"
+    },
+    "--leading-snug": {
+     "v": "1.375",
+     "ctx": ":root, :host rkwoods.ai/assets/start-analytics-D5fAXoSf.css"
+    },
+    "--leading-relaxed": {
+     "v": "1.625",
+     "ctx": ":root, :host rkwoods.ai/assets/start-analytics-D5fAXoSf.css"
+    },
+    "--radius-xs": {
+     "v": "4px",
+     "ctx": ":root, :host rkwoods.ai/assets/start-analytics-D5fAXoSf.css"
+    },
+    "--radius-3xl": {
+     "v": "1.5rem",
+     "ctx": ":root, :host rkwoods.ai/assets/start-analytics-D5fAXoSf.css"
+    },
+    "--ease-out": {
+     "v": "cubic-bezier(0, 0, .2, 1)",
+     "ctx": ":root, :host rkwoods.ai/assets/start-analytics-D5fAXoSf.css"
+    },
+    "--animate-pulse": {
+     "v": "pulse 2s cubic-bezier(.4, 0, .6, 1) infinite",
+     "ctx": ":root, :host rkwoods.ai/assets/start-analytics-D5fAXoSf.css"
+    },
+    "--blur-sm": {
+     "v": "8px",
+     "ctx": ":root, :host rkwoods.ai/assets/start-analytics-D5fAXoSf.css"
+    },
+    "--blur-md": {
+     "v": "12px",
+     "ctx": ":root, :host rkwoods.ai/assets/start-analytics-D5fAXoSf.css"
+    },
+    "--aspect-video": {
+     "v": "16 / 9",
+     "ctx": ":root, :host rkwoods.ai/assets/start-analytics-D5fAXoSf.css"
+    },
+    "--default-transition-duration": {
+     "v": ".15s",
+     "ctx": ":root, :host rkwoods.ai/assets/start-analytics-D5fAXoSf.css"
+    },
+    "--default-transition-timing-function": {
+     "v": "cubic-bezier(.4, 0, .2, 1)",
+     "ctx": ":root, :host rkwoods.ai/assets/start-analytics-D5fAXoSf.css"
+    },
+    "--default-font-family": {
+     "v": "\"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif",
+     "ctx": ":root, :host rkwoods.ai/assets/start-analytics-D5fAXoSf.css"
+    },
+    "--default-mono-font-family": {
+     "v": "\"Geist Mono Variable\", ui-monospace, monospace",
+     "ctx": ":root, :host rkwoods.ai/assets/start-analytics-D5fAXoSf.css"
+    },
+    "--text-3xs": {
+     "v": "10px",
+     "ctx": ":root, :host rkwoods.ai/assets/start-analytics-D5fAXoSf.css"
+    },
+    "--t0": {
+     "v": "var(--tile-moss-0)",
+     "ctx": ".tile-moss rkwoods.ai/assets/start-analytics-D5fAXoSf.css"
+    },
+    "--t1": {
+     "v": "var(--tile-moss-1)",
+     "ctx": ".tile-moss rkwoods.ai/assets/start-analytics-D5fAXoSf.css"
+    },
+    "--t2": {
+     "v": "var(--tile-moss-2)",
+     "ctx": ".tile-moss rkwoods.ai/assets/start-analytics-D5fAXoSf.css"
+    },
+    "--t3": {
+     "v": "var(--tile-moss-3)",
+     "ctx": ".tile-moss rkwoods.ai/assets/start-analytics-D5fAXoSf.css"
+    },
+    "--t4": {
+     "v": "var(--tile-moss-4)",
+     "ctx": ".tile-moss rkwoods.ai/assets/start-analytics-D5fAXoSf.css"
+    },
+    "--t5": {
+     "v": "var(--tile-moss-5)",
+     "ctx": ".tile-moss rkwoods.ai/assets/start-analytics-D5fAXoSf.css"
+    },
+    "--glyph-bg": {
+     "v": "oklch(26% .05 var(--glyph-hue,150))",
+     "ctx": ".tile-glyph rkwoods.ai/assets/start-analytics-D5fAXoSf.css"
+    },
+    "--glyph-ink": {
+     "v": "oklch(83% .17 var(--glyph-hue,150))",
+     "ctx": ".tile-glyph rkwoods.ai/assets/start-analytics-D5fAXoSf.css"
+    }
+   },
+   "fontFaces": [],
+   "valueCensus": {
+    "fontSizes": [
+     [
+      "fs|14px",
+      333
+     ],
+     [
+      "fs|12px",
+      136
+     ],
+     [
+      "fs|15px",
+      50
+     ],
+     [
+      "fs|11.5px",
+      48
+     ],
+     [
+      "fs|13px",
+      33
+     ],
+     [
+      "fs|18px",
+      17
+     ],
+     [
+      "fs|44px",
+      16
+     ],
+     [
+      "fs|11px",
+      14
+     ],
+     [
+      "fs|16px",
+      13
+     ],
+     [
+      "fs|12.5px",
+      13
+     ],
+     [
+      "fs|14.5px",
+      7
+     ],
+     [
+      "fs|10px",
+      4
+     ],
+     [
+      "fs|19px",
+      4
+     ],
+     [
+      "fs|21px",
+      4
+     ],
+     [
+      "fs|16.5px",
+      2
+     ],
+     [
+      "fs|30px",
+      2
+     ],
+     [
+      "fs|28px",
+      2
+     ],
+     [
+      "fs|13.5px",
+      2
+     ],
+     [
+      "fs|34px",
+      1
+     ],
+     [
+      "fs|22px",
+      1
+     ],
+     [
+      "fs|60px",
+      1
+     ]
+    ],
+    "lineHeights": [
+     [
+      "lh|21px",
+      299
+     ],
+     [
+      "lh|20px",
+      160
+     ],
+     [
+      "lh|22.5px",
+      31
+     ],
+     [
+      "lh|19.5px",
+      30
+     ],
+     [
+      "lh|17.25px",
+      29
+     ],
+     [
+      "lh|11.5px",
+      19
+     ],
+     [
+      "lh|46.2px",
+      16
+     ],
+     [
+      "lh|14px",
+      14
+     ],
+     [
+      "lh|24px",
+      14
+     ],
+     [
+      "lh|27px",
+      11
+     ],
+     [
+      "lh|18.75px",
+      11
+     ],
+     [
+      "lh|16px",
+      7
+     ],
+     [
+      "lh|26px",
+      6
+     ],
+     [
+      "lh|24.75px",
+      5
+     ]
+    ],
+    "letterSpacing": [
+     [
+      "ls|0.345px",
+      19
+     ],
+     [
+      "ls|-1.32px",
+      16
+     ],
+     [
+      "ls|0.33px",
+      4
+     ],
+     [
+      "ls|-0.38px",
+      4
+     ],
+     [
+      "ls|0.44px",
+      4
+     ],
+     [
+      "ls|-0.42px",
+      4
+     ],
+     [
+      "ls|-0.165px",
+      2
+     ],
+     [
+      "ls|-0.9px",
+      2
+     ],
+     [
+      "ls|-0.98px",
+      2
+     ],
+     [
+      "ls|-1.26px",
+      1
+     ],
+     [
+      "ls|-1.02px",
+      1
+     ],
+     [
+      "ls|-0.4px",
+      1
+     ],
+     [
+      "ls|0.8px",
+      1
+     ],
+     [
+      "ls|-0.22px",
+      1
+     ]
+    ],
+    "fontFamilies": [
+     [
+      "ff|\"Instrument Sans Variable\", \"Segoe UI\", system-ui,",
+      531
+     ],
+     [
+      "ff|\"Geist Mono Variable\", ui-monospace, monospace",
+      171
+     ],
+     [
+      "ff|\"Albert Sans Variable\", \"Segoe UI\", system-ui, san",
+      1
+     ]
+    ],
+    "fontWeights": [
+     [
+      "fw|400",
+      639
+     ],
+     [
+      "fw|500",
+      62
+     ],
+     [
+      "fw|600",
+      2
+     ]
+    ],
+    "colors": [
+     [
+      "col|rgb(245, 245, 245)",
+      403
+     ],
+     [
+      "col|rgb(140, 140, 140)",
+      104
+     ],
+     [
+      "col|rgb(92, 92, 92)",
+      91
+     ],
+     [
+      "col|rgb(34, 197, 94)",
+      22
+     ],
+     [
+      "col|oklab(0.970145 0.0000441968 0.0000194311 / 0.9)",
+      15
+     ],
+     [
+      "col|oklab(0.970145 0.0000441968 0.0000194311 / 0.8)",
+      15
+     ],
+     [
+      "col|rgb(255, 255, 255)",
+      14
+     ],
+     [
+      "col|oklab(0.999994 0.0000455677 0.0000200868 / 0.8)",
+      10
+     ],
+     [
+      "col|oklab(0.970145 0.0000441968 0.0000194311 / 0.65)",
+      9
+     ],
+     [
+      "col|oklab(0.999994 0.0000455678 0.0000200868 / 0.85)",
+      7
+     ],
+     [
+      "col|rgb(5, 5, 5)",
+      5
+     ],
+     [
+      "col|rgb(240, 82, 82)",
+      5
+     ],
+     [
+      "col|rgb(0, 0, 0)",
+      2
+     ]
+    ],
+    "backgrounds": [
+     [
+      "bg|oklch(0.83 0.17 160)",
+      22
+     ],
+     [
+      "bg|color(srgb 1 1 1 / 0.0392)",
+      19
+     ],
+     [
+      "bg|color(srgb 1 1 1 / 0.0327)",
+      18
+     ],
+     [
+      "bg|rgba(34, 197, 94, 0.14)",
+      14
+     ],
+     [
+      "bg|color(srgb 1 1 1 / 0.0816)",
+      11
+     ],
+     [
+      "bg|oklab(0.970145 0.0000441968 0.0000194311 / 0.25)",
+      10
+     ],
+     [
+      "bg|rgb(18, 18, 18)",
+      9
+     ],
+     [
+      "bg|color(srgb 1 1 1 / 0.0706)",
+      8
+     ],
+     [
+      "bg|rgb(34, 197, 94)",
+      8
+     ],
+     [
+      "bg|color(srgb 1 1 1 / 0.0506)",
+      7
+     ],
+     [
+      "bg|oklab(0 0 0 / 0.7)",
+      5
+     ],
+     [
+      "bg|rgb(0, 0, 0)",
+      4
+     ],
+     [
+      "bg|rgba(255, 255, 255, 0.08)",
+      4
+     ],
+     [
+      "bg|rgb(22, 163, 74)",
+      4
+     ],
+     [
+      "bg|rgba(0, 0, 0, 0.72)",
+      4
+     ],
+     [
+      "bg|rgba(240, 82, 82, 0.14)",
+      4
+     ],
+     [
+      "bg|rgba(255, 255, 255, 0.14)",
+      3
+     ],
+     [
+      "bg|color(srgb 1 1 1 / 0.1013)",
+      2
+     ],
+     [
+      "bg|rgb(245, 245, 245)",
+      2
+     ],
+     [
+      "bg|color(srgb 1 1 1 / 0.1176)",
+      2
+     ],
+     [
+      "bg|oklab(0.999994 0.0000455678 0.0000200868 / 0.25)",
+      1
+     ],
+     [
+      "bg|rgb(42, 42, 42)",
+      1
+     ]
+    ],
+    "radii": [
+     [
+      "br|10px",
+      48
+     ],
+     [
+      "br|14px",
+      27
+     ],
+     [
+      "br|8px",
+      23
+     ],
+     [
+      "br|3.35544e+07px",
+      17
+     ],
+     [
+      "br|24px",
+      15
+     ],
+     [
+      "br|18px",
+      15
+     ],
+     [
+      "br|0px 100%",
+      8
+     ],
+     [
+      "br|100% 0px",
+      8
+     ],
+     [
+      "br|6px",
+      8
+     ],
+     [
+      "br|5px",
+      2
+     ],
+     [
+      "br|9px",
+      2
+     ],
+     [
+      "br|18px 18px 8px",
+      1
+     ],
+     [
+      "br|28px",
+      1
+     ],
+     [
+      "br|20px",
+      1
+     ]
+    ],
+    "paddings": [
+     [
+      "pad|0px 8px 0px 0px",
+      32
+     ],
+     [
+      "pad|0px 12px 0px 0px",
+      32
+     ],
+     [
+      "pad|0px 6px",
+      22
+     ],
+     [
+      "pad|0px 12px",
+      17
+     ],
+     [
+      "pad|0px 10px",
+      16
+     ],
+     [
+      "pad|11px 0px",
+      9
+     ],
+     [
+      "pad|0px 16px",
+      8
+     ],
+     [
+      "pad|8px",
+      8
+     ],
+     [
+      "pad|14px 16px",
+      6
+     ],
+     [
+      "pad|16px 20px 13px",
+      5
+     ],
+     [
+      "pad|2px 4px 0px",
+      5
+     ],
+     [
+      "pad|0px 2px",
+      5
+     ],
+     [
+      "pad|0px 4px 2px",
+      5
+     ],
+     [
+      "pad|14px 0px 0px",
+      4
+     ],
+     [
+      "pad|0px 8px",
+      4
+     ],
+     [
+      "pad|12px 0px 14px",
+      4
+     ]
+    ],
+    "gaps": [
+     [
+      "gap|8px",
+      68
+     ],
+     [
+      "gap|4px",
+      35
+     ],
+     [
+      "gap|6px",
+      29
+     ],
+     [
+      "gap|12px",
+      16
+     ],
+     [
+      "gap|16px",
+      13
+     ],
+     [
+      "gap|10px",
+      11
+     ],
+     [
+      "gap|7px",
+      9
+     ],
+     [
+      "gap|2px",
+      8
+     ],
+     [
+      "gap|40px 80px",
+      5
+     ],
+     [
+      "gap|4px 8px",
+      5
+     ]
+    ]
+   }
+  },
+  "fonts": [
+   {
+    "family": "Albert Sans Variable",
+    "weight": "100 900",
+    "style": "normal",
+    "status": "unloaded"
+   },
+   {
+    "family": "Albert Sans Variable",
+    "weight": "100 900",
+    "style": "normal",
+    "status": "loaded"
+   },
+   {
+    "family": "Instrument Sans Variable",
+    "weight": "400 700",
+    "style": "normal",
+    "status": "unloaded"
+   },
+   {
+    "family": "Instrument Sans Variable",
+    "weight": "400 700",
+    "style": "normal",
+    "status": "loaded"
+   },
+   {
+    "family": "Geist Mono Variable",
+    "weight": "100 900",
+    "style": "normal",
+    "status": "unloaded"
+   },
+   {
+    "family": "Geist Mono Variable",
+    "weight": "100 900",
+    "style": "normal",
+    "status": "unloaded"
+   },
+   {
+    "family": "Geist Mono Variable",
+    "weight": "100 900",
+    "style": "normal",
+    "status": "unloaded"
+   },
+   {
+    "family": "Geist Mono Variable",
+    "weight": "100 900",
+    "style": "normal",
+    "status": "unloaded"
+   },
+   {
+    "family": "Geist Mono Variable",
+    "weight": "100 900",
+    "style": "normal",
+    "status": "unloaded"
+   },
+   {
+    "family": "Geist Mono Variable",
+    "weight": "100 900",
+    "style": "normal",
+    "status": "loaded"
+   }
+  ],
+  "headings": [
+   {
+    "tag": "H1",
+    "text": "Ask anything. The woods remember nothing.",
+    "x": 79,
+    "y": 87,
+    "w": 1,
+    "h": 1,
+    "font": "\"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "normal",
+    "color": "rgb(245, 245, 245)",
+    "bg": "rgb(0, 0, 0)",
+    "transform": "none",
+    "align": "center",
+    "measure": 288
+   },
+   {
+    "tag": "H2",
+    "text": "Chat. Every model, no filter",
+    "x": 80,
+    "y": 1235,
+    "w": 513,
+    "h": 46,
+    "font": "\"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif",
+    "size": "44px",
+    "weight": "500",
+    "lh": "46.2px",
+    "ls": "-1.32px",
+    "color": "rgb(245, 245, 245)",
+    "bg": "rgb(0, 0, 0)",
+    "transform": "none",
+    "align": "left",
+    "measure": 402
+   },
+   {
+    "tag": "H2",
+    "text": "Studio. Describe it or start from your own picture",
+    "x": 760,
+    "y": 1813,
+    "w": 600,
+    "h": 92,
+    "font": "\"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif",
+    "size": "44px",
+    "weight": "500",
+    "lh": "46.2px",
+    "ls": "-1.32px",
+    "color": "rgb(245, 245, 245)",
+    "bg": "rgb(0, 0, 0)",
+    "transform": "none",
+    "align": "left",
+    "measure": 493
+   },
+   {
+    "tag": "H2",
+    "text": "Director A whole film from one sentence",
+    "x": 20,
+    "y": 2851,
+    "w": 1400,
+    "h": 35,
+    "font": "\"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif",
+    "size": "30px",
+    "weight": "500",
+    "lh": "34.5px",
+    "ls": "-0.9px",
+    "color": "rgb(245, 245, 245)",
+    "bg": "rgb(0, 0, 0)",
+    "transform": "none",
+    "align": "center",
+    "measure": 412
+   },
+   {
+    "tag": "H2",
+    "text": "Everything else in the woods",
+    "x": 448,
+    "y": 6095,
+    "w": 545,
+    "h": 46,
+    "font": "\"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif",
+    "size": "44px",
+    "weight": "500",
+    "lh": "46.2px",
+    "ls": "-1.32px",
+    "color": "rgb(245, 245, 245)",
+    "bg": "img",
+    "transform": "none",
+    "align": "center",
+    "measure": 295
+   },
+   {
+    "tag": "H3",
+    "text": "Web search and tools, inside the same private chat",
+    "x": 106,
+    "y": 6320,
+    "w": 475,
+    "h": 62,
+    "font": "\"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif",
+    "size": "28px",
+    "weight": "500",
+    "lh": "30.8px",
+    "ls": "-0.98px",
+    "color": "rgb(245, 245, 245)",
+    "bg": "rgb(0, 0, 0)",
+    "transform": "none",
+    "align": "left",
+    "measure": 459
+   },
+   {
+    "tag": "H3",
+    "text": "Say it, or score it",
+    "x": 649,
+    "y": 6324,
+    "w": 685,
+    "h": 31,
+    "font": "\"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif",
+    "size": "28px",
+    "weight": "500",
+    "lh": "30.8px",
+    "ls": "-0.98px",
+    "color": "rgb(245, 245, 245)",
+    "bg": "rgb(0, 0, 0)",
+    "transform": "none",
+    "align": "left",
+    "measure": 192
+   },
+   {
+    "tag": "H2",
+    "text": "darkwoods on your desktop",
+    "x": 455,
+    "y": 6816,
+    "w": 530,
+    "h": 46,
+    "font": "\"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif",
+    "size": "44px",
+    "weight": "500",
+    "lh": "46.2px",
+    "ls": "-1.32px",
+    "color": "rgb(245, 245, 245)",
+    "bg": "img",
+    "transform": "none",
+    "align": "center",
+    "measure": 309
+   },
+   {
+    "tag": "H2",
+    "text": "Privacy. Where your question goes",
+    "x": 80,
+    "y": 7849,
+    "w": 600,
+    "h": 92,
+    "font": "\"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif",
+    "size": "44px",
+    "weight": "500",
+    "lh": "46.2px",
+    "ls": "-1.32px",
+    "color": "rgb(245, 245, 245)",
+    "bg": "rgb(0, 0, 0)",
+    "transform": "none",
+    "align": "left",
+    "measure": 365
+   },
+   {
+    "tag": "H3",
+    "text": "Your browser",
+    "x": 118,
+    "y": 8052,
+    "w": 482,
+    "h": 23,
+    "font": "\"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif",
+    "size": "19px",
+    "weight": "500",
+    "lh": "22.8px",
+    "ls": "-0.38px",
+    "color": "rgb(245, 245, 245)",
+    "bg": "rgb(0, 0, 0)",
+    "transform": "none",
+    "align": "left",
+    "measure": 112
+   },
+   {
+    "tag": "H3",
+    "text": "darkwoods proxy",
+    "x": 118,
+    "y": 8127,
+    "w": 482,
+    "h": 23,
+    "font": "\"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif",
+    "size": "19px",
+    "weight": "500",
+    "lh": "22.8px",
+    "ls": "-0.38px",
+    "color": "rgb(245, 245, 245)",
+    "bg": "rgb(0, 0, 0)",
+    "transform": "none",
+    "align": "left",
+    "measure": 146
+   },
+   {
+    "tag": "H3",
+    "text": "Hardware enclave 5 MODELS",
+    "x": 118,
+    "y": 8202,
+    "w": 482,
+    "h": 23,
+    "font": "\"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif",
+    "size": "19px",
+    "weight": "500",
+    "lh": "22.8px",
+    "ls": "-0.38px",
+    "color": "rgb(245, 245, 245)",
+    "bg": "rgb(0, 0, 0)",
+    "transform": "none",
+    "align": "left",
+    "measure": 151
+   },
+   {
+    "tag": "H3",
+    "text": "Anonymous route 24 MODELS",
+    "x": 118,
+    "y": 8277,
+    "w": 482,
+    "h": 23,
+    "font": "\"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif",
+    "size": "19px",
+    "weight": "500",
+    "lh": "22.8px",
+    "ls": "-0.38px",
+    "color": "rgb(245, 245, 245)",
+    "bg": "rgb(0, 0, 0)",
+    "transform": "none",
+    "align": "left",
+    "measure": 153
+   },
+   {
+    "tag": "H2",
+    "text": "Don’t trust. Verify.",
+    "x": 80,
+    "y": 8743,
+    "w": 338,
+    "h": 46,
+    "font": "\"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif",
+    "size": "44px",
+    "weight": "500",
+    "lh": "46.2px",
+    "ls": "-1.32px",
+    "color": "rgb(245, 245, 245)",
+    "bg": "rgb(0, 0, 0)",
+    "transform": "none",
+    "align": "left",
+    "measure": 212
+   },
+   {
+    "tag": "H3",
+    "text": "Attestation report",
+    "x": 786,
+    "y": 8650,
+    "w": 181,
+    "h": 28,
+    "font": "\"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif",
+    "size": "22px",
+    "weight": "500",
+    "lh": "28px",
+    "ls": "-0.22px",
+    "color": "rgb(245, 245, 245)",
+    "bg": "rgb(0, 0, 0)",
+    "transform": "none",
+    "align": "left",
+    "measure": 181
+   },
+   {
+    "tag": "H2",
+    "text": "Token. Own Your Privacy",
+    "x": 760,
+    "y": 9173,
+    "w": 470,
+    "h": 46,
+    "font": "\"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif",
+    "size": "44px",
+    "weight": "500",
+    "lh": "46.2px",
+    "ls": "-1.32px",
+    "color": "rgb(245, 245, 245)",
+    "bg": "rgb(0, 0, 0)",
+    "transform": "none",
+    "align": "left",
+    "measure": 336
+   },
+   {
+    "tag": "H3",
+    "text": "Buybacks",
+    "x": 778,
+    "y": 9366,
+    "w": 259,
+    "h": 24,
+    "font": "\"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif",
+    "size": "21px",
+    "weight": "500",
+    "lh": "24.15px",
+    "ls": "-0.42px",
+    "color": "rgb(245, 245, 245)",
+    "bg": "rgb(0, 0, 0)",
+    "transform": "none",
+    "align": "left",
+    "measure": 90
+   },
+   {
+    "tag": "H3",
+    "text": "Staking",
+    "x": 1083,
+    "y": 9366,
+    "w": 259,
+    "h": 24,
+    "font": "\"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif",
+    "size": "21px",
+    "weight": "500",
+    "lh": "24.15px",
+    "ls": "-0.42px",
+    "color": "rgb(245, 245, 245)",
+    "bg": "rgb(0, 0, 0)",
+    "transform": "none",
+    "align": "left",
+    "measure": 72
+   },
+   {
+    "tag": "H3",
+    "text": "Early Access",
+    "x": 778,
+    "y": 9519,
+    "w": 259,
+    "h": 24,
+    "font": "\"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif",
+    "size": "21px",
+    "weight": "500",
+    "lh": "24.15px",
+    "ls": "-0.42px",
+    "color": "rgb(245, 245, 245)",
+    "bg": "rgb(0, 0, 0)",
+    "transform": "none",
+    "align": "left",
+    "measure": 118
+   },
+   {
+    "tag": "H3",
+    "text": "AI Usage",
+    "x": 1083,
+    "y": 9526,
+    "w": 259,
+    "h": 24,
+    "font": "\"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif",
+    "size": "21px",
+    "weight": "500",
+    "lh": "24.15px",
+    "ls": "-0.42px",
+    "color": "rgb(245, 245, 245)",
+    "bg": "rgb(0, 0, 0)",
+    "transform": "none",
+    "align": "left",
+    "measure": 83
+   },
+   {
+    "tag": "H2",
+    "text": "Models. Custom models finetuned for creatives",
+    "x": 80,
+    "y": 10012,
+    "w": 600,
+    "h": 92,
+    "font": "\"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif",
+    "size": "44px",
+    "weight": "500",
+    "lh": "46.2px",
+    "ls": "-1.32px",
+    "color": "rgb(245, 245, 245)",
+    "bg": "rgb(0, 0, 0)",
+    "transform": "none",
+    "align": "left",
+    "measure": 465
+   },
+   {
+    "tag": "H2",
+    "text": "Nothing you say is logged.",
+    "x": 373,
+    "y": 10588,
+    "w": 693,
+    "h": 62,
+    "font": "\"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif",
+    "size": "60px",
+    "weight": "500",
+    "lh": "62.4px",
+    "ls": "-2.4px",
+    "color": "rgb(245, 245, 245)",
+    "bg": "rgb(0, 0, 0)",
+    "transform": "none",
+    "align": "center",
+    "measure": 661
+   }
+  ],
+  "textCensus": [
+   {
+    "key": "SPAN | \"Geist Mono Variable\", ui-monospace, monospace | 12px | 400 | 20px | normal | none | rgb(92, 92, 92) | rgb(0, 0, 0)",
+    "n": 32,
+    "sample": "1",
+    "wMin": 40,
+    "wMed": 40,
+    "wMax": 40
+   },
+   {
+    "key": "SPAN | \"Geist Mono Variable\", ui-monospace, monospace | 12px | 400 | 20px | normal | none | rgb(140, 140, 140) | rgb(0, 0, 0)",
+    "n": 14,
+    "sample": "import { listOrders, type Order } from './admin';",
+    "wMin": 340,
+    "wMed": 340,
+    "wMax": 340
+   },
+   {
+    "key": "SPAN | \"Geist Mono Variable\", ui-monospace, monospace | 11.5px | 400 | 17.25px | normal | none | rgb(92, 92, 92) | rgb(0, 0, 0)",
+    "n": 13,
+    "sample": "01",
+    "wMin": 24,
+    "wMed": 24,
+    "wMax": 38
+   },
+   {
+    "key": "SPAN | \"Geist Mono Variable\", ui-monospace, monospace | 12px | 400 | 20px | normal | none | rgb(245, 245, 245) | rgb(0, 0, 0)",
+    "n": 13,
+    "sample": "import { writeCsv } from './csv';",
+    "wMin": 340,
+    "wMed": 340,
+    "wMax": 340
+   },
+   {
+    "key": "SPAN | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 11.5px | 400 | 17.25px | normal | none | rgb(140, 140, 140) | rgb(18, 18, 18)",
+    "n": 10,
+    "sample": "Extreme wide",
+    "wMin": 56,
+    "wMed": 65,
+    "wMax": 102
+   },
+   {
+    "key": "LI | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 16px | 400 | 24px | normal | none | oklab(0.970145 0.0000441968 0.0000194311 / 0.9) | rgb(0, 0, 0)",
+    "n": 9,
+    "sample": "01 Change the model mid chat",
+    "wMin": 520,
+    "wMed": 520,
+    "wMax": 520
+   },
+   {
+    "key": "SPAN | \"Geist Mono Variable\", ui-monospace, monospace | 12px | 400 | 20px | normal | none | rgb(34, 197, 94) | rgb(0, 0, 0)",
+    "n": 9,
+    "sample": "+",
+    "wMin": 16,
+    "wMed": 16,
+    "wMax": 16
+   },
+   {
+    "key": "A | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 15px | 400 | 22.5px | normal | none | oklab(0.999994 0.0000455677 0.0000200868 / 0.8) | rgb(0, 0, 0)",
+    "n": 9,
+    "sample": "Models",
+    "wMin": 35,
+    "wMed": 50,
+    "wMax": 70
+   },
+   {
+    "key": "SPAN | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 14px | 400 | 20px | normal | none | rgb(245, 245, 245) | rgb(0, 0, 0)",
+    "n": 7,
+    "sample": "kimi-k3",
+    "wMin": 25,
+    "wMed": 55,
+    "wMax": 356
+   },
+   {
+    "key": "SPAN | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 13px | 400 | 19.5px | normal | none | rgb(140, 140, 140) | rgb(18, 18, 18)",
+    "n": 7,
+    "sample": "5 sec",
+    "wMin": 31,
+    "wMed": 31,
+    "wMax": 624
+   },
+   {
+    "key": "A | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 15px | 400 | 22.5px | normal | none | oklab(0.999994 0.0000455678 0.0000200868 / 0.85) | rgb(0, 0, 0)",
+    "n": 6,
+    "sample": "Home",
+    "wMin": 35,
+    "wMed": 65,
+    "wMax": 83
+   },
+   {
+    "key": "A | \"Geist Mono Variable\", ui-monospace, monospace | 11.5px | 400 | 11.5px | 0.345px | uppercase | oklab(0.970145 0.0000441968 0.0000194311 / 0.9) | rgb(0, 0, 0)",
+    "n": 6,
+    "sample": "CHAT",
+    "wMin": 75,
+    "wMed": 82,
+    "wMax": 118
+   },
+   {
+    "key": "H2 | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 44px | 500 | 46.2px | -1.32px | none | rgb(245, 245, 245) | rgb(0, 0, 0)",
+    "n": 6,
+    "sample": "Chat. Every model, no filter",
+    "wMin": 338,
+    "wMed": 600,
+    "wMax": 600
+   },
+   {
+    "key": "SPAN | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 44px | 500 | 46.2px | -1.32px | none | rgb(140, 140, 140) | rgb(0, 0, 0)",
+    "n": 6,
+    "sample": "Chat.",
+    "wMin": 104,
+    "wMed": 146,
+    "wMax": 212
+   },
+   {
+    "key": "P | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 18px | 400 | 27px | normal | none | rgb(140, 140, 140) | rgb(0, 0, 0)",
+    "n": 6,
+    "sample": "Open weight and frontier models in one chat. Nothing you type is logged.",
+    "wMin": 278,
+    "wMed": 520,
+    "wMax": 520
+   },
+   {
+    "key": "LI | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 14px | 400 | 21px | normal | none | rgb(245, 245, 245) | rgb(0, 0, 0)",
+    "n": 6,
+    "sample": "1:15 For a late study nightLyria 3 Pro Lofi, Rainy, Piano, Strings, Instrumental",
+    "wMin": 520,
+    "wMed": 520,
+    "wMax": 685
+   },
+   {
+    "key": "DT | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 12.5px | 400 | 18.75px | normal | none | rgb(140, 140, 140) | rgb(0, 0, 0)",
+    "n": 6,
+    "sample": "TVL",
+    "wMin": 175,
+    "wMed": 175,
+    "wMax": 175
+   },
+   {
+    "key": "DD | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 20px | 500 | 26px | -0.2px | none | rgb(245, 245, 245) | rgb(0, 0, 0)",
+    "n": 6,
+    "sample": "37,992,711 DARK",
+    "wMin": 175,
+    "wMed": 175,
+    "wMax": 175
+   },
+   {
+    "key": "SPAN | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 14px | 400 | 21px | normal | none | rgb(245, 245, 245) | rgb(0, 0, 0)",
+    "n": 5,
+    "sample": "Image",
+    "wMin": 80,
+    "wMed": 86,
+    "wMax": 123
+   },
+   {
+    "key": "SPAN | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 14px | 400 | 14px | normal | none | rgb(245, 245, 245) | rgb(0, 0, 0)",
+    "n": 5,
+    "sample": "Flux 2 Klein",
+    "wMin": 46,
+    "wMed": 90,
+    "wMax": 114
+   },
+   {
+    "key": "SPAN | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 13px | 500 | 19.5px | normal | none | rgb(245, 245, 245) | rgb(18, 18, 18)",
+    "n": 5,
+    "sample": "Shot 1",
+    "wMin": 36,
+    "wMed": 39,
+    "wMax": 39
+   },
+   {
+    "key": "SPAN | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 11.5px | 400 | 17.25px | normal | none | rgb(245, 245, 245) | oklab(0 0 0 / 0.7)",
+    "n": 5,
+    "sample": "v1",
+    "wMin": 22,
+    "wMed": 22,
+    "wMax": 24
+   },
+   {
+    "key": "SPAN | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 12.5px | 400 | 18.75px | normal | none | rgb(34, 197, 94) | rgb(18, 18, 18)",
+    "n": 5,
+    "sample": "Passed",
+    "wMin": 59,
+    "wMed": 59,
+    "wMax": 59
+   },
+   {
+    "key": "SPAN | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 15px | 400 | 20px | normal | none | rgb(140, 140, 140) | rgb(0, 0, 0)",
+    "n": 5,
+    "sample": "Prompt",
+    "wMin": 33,
+    "wMed": 53,
+    "wMax": 71
+   },
+   {
+    "key": "SPAN | \"Geist Mono Variable\", ui-monospace, monospace | 11.5px | 400 | 11.5px | 0.345px | uppercase | rgb(92, 92, 92) | rgb(0, 0, 0)",
+    "n": 5,
+    "sample": "Never stored",
+    "wMin": 15,
+    "wMed": 15,
+    "wMax": 869
+   },
+   {
+    "key": "DT | \"Geist Mono Variable\", ui-monospace, monospace | 11.5px | 400 | 11.5px | 0.345px | uppercase | rgb(92, 92, 92) | rgb(0, 0, 0)",
+    "n": 4,
+    "sample": "ACCOUNT",
+    "wMin": 266,
+    "wMed": 266,
+    "wMax": 266
+   },
+   {
+    "key": "DD | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 15.5px | 400 | 21.7px | normal | none | oklab(0.970145 0.0000441968 0.0000194311 / 0.85) | rgb(0, 0, 0)",
+    "n": 4,
+    "sample": "A wallet signature, no account",
+    "wMin": 266,
+    "wMed": 266,
+    "wMax": 266
+   },
+   {
+    "key": "SPAN | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 14px | 400 | 21px | normal | none | rgb(140, 140, 140) | rgb(0, 0, 0)",
+    "n": 4,
+    "sample": "Agent",
+    "wMin": 40,
+    "wMed": 95,
+    "wMax": 321
+   },
+   {
+    "key": "SPAN | \"Geist Mono Variable\", ui-monospace, monospace | 11px | 400 | 11px | 0.33px | uppercase | rgb(140, 140, 140) | rgb(18, 18, 18)",
+    "n": 4,
+    "sample": "Idea",
+    "wMin": 28,
+    "wMed": 28,
+    "wMax": 55
+   },
+   {
+    "key": "SPAN | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 14px | 500 | 20px | normal | none | rgb(245, 245, 245) | rgb(0, 0, 0)",
+    "n": 4,
+    "sample": "New session",
+    "wMin": 66,
+    "wMed": 252,
+    "wMax": 252
+   },
+   {
+    "key": "SPAN | \"Geist Mono Variable\", ui-monospace, monospace | 12px | 400 | 20px | normal | none | rgb(240, 82, 82) | rgb(0, 0, 0)",
+    "n": 4,
+    "sample": "-",
+    "wMin": 16,
+    "wMed": 16,
+    "wMax": 16
+   },
+   {
+    "key": "H3 | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 19px | 500 | 22.8px | -0.38px | none | rgb(245, 245, 245) | rgb(0, 0, 0)",
+    "n": 4,
+    "sample": "Your browser",
+    "wMin": 482,
+    "wMed": 482,
+    "wMax": 482
+   },
+   {
+    "key": "P | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 15px | 400 | 21px | normal | none | oklab(0.970145 0.0000441968 0.0000194311 / 0.65) | rgb(0, 0, 0)",
+    "n": 4,
+    "sample": "A wallet signature, no account. History encrypted with your key",
+    "wMin": 482,
+    "wMed": 482,
+    "wMax": 482
+   },
+   {
+    "key": "SPAN | \"Geist Mono Variable\", ui-monospace, monospace | 11px | 400 | 14.3px | 0.44px | uppercase | rgb(92, 92, 92) | rgb(0, 0, 0)",
+    "n": 4,
+    "sample": "Your browser",
+    "wMin": 84,
+    "wMed": 106,
+    "wMax": 141
+   },
+   {
+    "key": "H3 | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 21px | 500 | 24.15px | -0.42px | none | rgb(245, 245, 245) | rgb(0, 0, 0)",
+    "n": 4,
+    "sample": "Buybacks",
+    "wMin": 259,
+    "wMed": 259,
+    "wMax": 259
+   },
+   {
+    "key": "P | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 14.5px | 400 | 20.3px | normal | none | oklab(0.970145 0.0000441968 0.0000194311 / 0.65) | rgb(0, 0, 0)",
+    "n": 4,
+    "sample": "Inference usage buys and burns $DARK",
+    "wMin": 259,
+    "wMed": 259,
+    "wMax": 259
+   },
+   {
+    "key": "DIV | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 11px | 400 | 16.5px | normal | none | rgb(92, 92, 92) | rgb(42, 42, 42)",
+    "n": 3,
+    "sample": "1m context",
+    "wMin": 238,
+    "wMed": 260,
+    "wMax": 260
+   },
+   {
+    "key": "A | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 15px | 500 | 22.5px | normal | none | rgb(5, 5, 5) | rgb(34, 197, 94)",
+    "n": 3,
+    "sample": "Download",
+    "wMin": 127,
+    "wMed": 127,
+    "wMax": 127
+   },
+   {
+    "key": "SPAN | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 14px | 400 | 14px | normal | none | rgb(245, 245, 245) | rgb(18, 18, 18)",
+    "n": 3,
+    "sample": "Drama",
+    "wMin": 46,
+    "wMed": 63,
+    "wMax": 63
+   },
+   {
+    "key": "LI | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 14.5px | 400 | 21.75px | normal | none | rgb(245, 245, 245) | rgb(0, 0, 0)",
+    "n": 3,
+    "sample": "Search the web",
+    "wMin": 475,
+    "wMed": 475,
+    "wMax": 475
+   },
+   {
+    "key": "SPAN | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 14px | 400 | 20px | normal | none | rgb(140, 140, 140) | rgb(0, 0, 0)",
+    "n": 3,
+    "sample": "storefront",
+    "wMin": 65,
+    "wMed": 66,
+    "wMax": 109
+   },
+   {
+    "key": "P | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 15px | 400 | 24px | normal | none | rgb(245, 245, 245) | rgb(0, 0, 0)",
+    "n": 3,
+    "sample": "Pull every order from my shop admin and save them to a spreadsheet",
+    "wMin": 456,
+    "wMed": 520,
+    "wMax": 520
+   },
+   {
+    "key": "SPAN | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 13px | 400 | 17px | normal | none | rgb(140, 140, 140) | rgb(0, 0, 0)",
+    "n": 3,
+    "sample": "The CPU signed measurement of the enclave",
+    "wMin": 457,
+    "wMed": 457,
+    "wMax": 457
+   },
+   {
+    "key": "EM | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 14px | 400 | 21px | normal | none | rgb(34, 197, 94) | rgb(0, 0, 0)",
+    "n": 3,
+    "sample": "Present",
+    "wMin": 50,
+    "wMed": 50,
+    "wMax": 50
+   },
+   {
+    "key": "SPAN | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 14px | 400 | 14px | normal | none | rgb(140, 140, 140) | rgb(0, 0, 0)",
+    "n": 2,
+    "sample": "Agent",
+    "wMin": 40,
+    "wMed": 81,
+    "wMax": 81
+   },
+   {
+    "key": "A | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 15px | 500 | 22.5px | normal | none | rgb(0, 0, 0) | rgb(245, 245, 245)",
+    "n": 2,
+    "sample": "Open chat",
+    "wMin": 105,
+    "wMed": 119,
+    "wMax": 119
+   },
+   {
+    "key": "P | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 15px | 400 | 24.75px | normal | none | rgb(245, 245, 245) | rgb(0, 0, 0)",
+    "n": 2,
+    "sample": "Export the last twelve months of statements and look for transfers you did not a",
+    "wMin": 552,
+    "wMed": 552,
+    "wMax": 552
+   },
+   {
+    "key": "SPAN | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 10px | 500 | 15px | normal | none | rgb(34, 197, 94) | rgb(42, 42, 42)",
+    "n": 2,
+    "sample": "TEE",
+    "wMin": 45,
+    "wMed": 45,
+    "wMax": 45
+   },
+   {
+    "key": "SPAN | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 13px | 400 | 19.5px | normal | none | oklab(0.970145 0.0000441968 0.0000194311 / 0.8) | rgb(42, 42, 42)",
+    "n": 2,
+    "sample": "glm-5.3",
+    "wMin": 45,
+    "wMed": 95,
+    "wMax": 95
+   },
+   {
+    "key": "SPAN | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 18px | 400 | 26px | normal | none | rgb(245, 245, 245) | rgb(0, 0, 0)",
+    "n": 2,
+    "sample": "Pine forest at dawn with low fog",
+    "wMin": 435,
+    "wMed": 512,
+    "wMax": 512
+   },
+   {
+    "key": "SPAN | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 14px | 500 | 21px | normal | none | rgb(245, 245, 245) | rgb(18, 18, 18)",
+    "n": 2,
+    "sample": "The harbor",
+    "wMin": 34,
+    "wMed": 72,
+    "wMax": 72
+   },
+   {
+    "key": "H2 | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 44px | 500 | 46.2px | -1.32px | none | rgb(245, 245, 245) | img",
+    "n": 2,
+    "sample": "Everything else in the woods",
+    "wMin": 530,
+    "wMed": 545,
+    "wMax": 545
+   },
+   {
+    "key": "SPAN | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 44px | 500 | 46.2px | -1.32px | none | rgb(140, 140, 140) | img",
+    "n": 2,
+    "sample": "Everything else",
+    "wMin": 214,
+    "wMed": 295,
+    "wMax": 295
+   },
+   {
+    "key": "P | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 18px | 400 | 27px | normal | none | rgb(140, 140, 140) | img",
+    "n": 2,
+    "sample": "Same wallet, same balance, same private road.",
+    "wMin": 278,
+    "wMed": 380,
+    "wMax": 380
+   },
+   {
+    "key": "SPAN | \"Geist Mono Variable\", ui-monospace, monospace | 11.5px | 400 | 11.5px | 0.345px | uppercase | rgb(140, 140, 140) | rgb(0, 0, 0)",
+    "n": 2,
+    "sample": "Agent mode",
+    "wMin": 72,
+    "wMed": 116,
+    "wMax": 116
+   },
+   {
+    "key": "H3 | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 28px | 500 | 30.8px | -0.98px | none | rgb(245, 245, 245) | rgb(0, 0, 0)",
+    "n": 2,
+    "sample": "Web search and tools, inside the same private chat",
+    "wMin": 475,
+    "wMed": 685,
+    "wMax": 685
+   },
+   {
+    "key": "SPAN | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 11px | 400 | 16.5px | normal | none | rgb(255, 255, 255) | rgba(0, 0, 0, 0.72)",
+    "n": 2,
+    "sample": "1:15",
+    "wMin": 29,
+    "wMed": 35,
+    "wMax": 35
+   },
+   {
+    "key": "SPAN | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 16px | 400 | 22px | normal | none | rgb(245, 245, 245) | rgb(0, 0, 0)",
+    "n": 2,
+    "sample": "For a late study night",
+    "wMin": 321,
+    "wMed": 321,
+    "wMax": 321
+   },
+   {
+    "key": "SPAN | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 12.5px | 400 | 22px | normal | none | rgb(140, 140, 140) | rgb(0, 0, 0)",
+    "n": 2,
+    "sample": "Lyria 3 Pro",
+    "wMin": 59,
+    "wMed": 62,
+    "wMax": 62
+   },
+   {
+    "key": "SPAN | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 13.5px | 400 | 20.25px | normal | none | rgb(245, 245, 245) | rgb(0, 0, 0)",
+    "n": 2,
+    "sample": "Variation",
+    "wMin": 100,
+    "wMed": 100,
+    "wMax": 100
+   },
+   {
+    "key": "SPAN | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 15px | 400 | 22.5px | normal | none | rgb(92, 92, 92) | rgb(0, 0, 0)",
+    "n": 2,
+    "sample": "Any",
+    "wMin": 339,
+    "wMed": 339,
+    "wMax": 339
+   },
+   {
+    "key": "SMALL | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 12.5px | 400 | 18.75px | normal | none | rgb(140, 140, 140) | rgb(0, 0, 0)",
+    "n": 2,
+    "sample": "Genre",
+    "wMin": 311,
+    "wMed": 311,
+    "wMax": 311
+   },
+   {
+    "key": "SPAN | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 15px | 400 | 20px | normal | none | rgb(245, 245, 245) | rgb(0, 0, 0)",
+    "n": 2,
+    "sample": "Wallet address",
+    "wMin": 100,
+    "wMed": 102,
+    "wMax": 102
+   },
+   {
+    "key": "SPAN | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 14px | 400 | 21px | normal | none | rgb(34, 197, 94) | rgb(0, 0, 0)",
+    "n": 2,
+    "sample": "Intel TDX",
+    "wMin": 102,
+    "wMed": 131,
+    "wMax": 131
+   },
+   {
+    "key": "A | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 15px | 500 | 22.5px | normal | none | rgb(245, 245, 245) | rgb(0, 0, 0)",
+    "n": 2,
+    "sample": "Stake $DARK",
+    "wMin": 126,
+    "wMed": 159,
+    "wMax": 159
+   },
+   {
+    "key": "A | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 18px | 400 | 27px | normal | none | rgb(255, 255, 255) | rgb(0, 0, 0)",
+    "n": 1,
+    "sample": "darkwoods",
+    "wMin": 315,
+    "wMed": 315,
+    "wMax": 315
+   },
+   {
+    "key": "SPAN | \"Albert Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 18px | 600 | 27px | -1.26px | none | rgb(255, 255, 255) | rgb(0, 0, 0)",
+    "n": 1,
+    "sample": "darkwoods",
+    "wMin": 80,
+    "wMed": 80,
+    "wMax": 80
+   },
+   {
+    "key": "A | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 15px | 400 | 22.5px | normal | none | rgb(34, 197, 94) | rgb(0, 0, 0)",
+    "n": 1,
+    "sample": "Director",
+    "wMin": 103,
+    "wMed": 103,
+    "wMax": 103
+   },
+   {
+    "key": "A | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 15px | 500 | 22.5px | normal | none | rgb(255, 255, 255) | rgb(0, 0, 0)",
+    "n": 1,
+    "sample": "Open the app",
+    "wMin": 135,
+    "wMed": 135,
+    "wMax": 135
+   },
+   {
+    "key": "SPAN | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 15px | 500 | 22.5px | normal | none | rgb(255, 255, 255) | rgb(0, 0, 0)",
+    "n": 1,
+    "sample": "Open the app",
+    "wMin": 95,
+    "wMed": 95,
+    "wMax": 95
+   },
+   {
+    "key": "H1 | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 14px | 400 | 21px | normal | none | rgb(245, 245, 245) | rgb(0, 0, 0)",
+    "n": 1,
+    "sample": "Ask anything. The woods remember nothing.",
+    "wMin": 1,
+    "wMed": 1,
+    "wMax": 1
+   },
+   {
+    "key": "A | \"Geist Mono Variable\", ui-monospace, monospace | 11.5px | 500 | 11.5px | 0.345px | uppercase | rgb(5, 5, 5) | rgb(34, 197, 94)",
+    "n": 1,
+    "sample": "DIRECTOR MODE",
+    "wMin": 140,
+    "wMed": 140,
+    "wMax": 140
+   },
+   {
+    "key": "SPAN | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 18px | 400 | 26px | normal | none | rgba(0, 0, 0, 0) | img",
+    "n": 1,
+    "sample": "Ask anything. The woods remember nothing.",
+    "wMin": 371,
+    "wMed": 371,
+    "wMax": 371
+   },
+   {
+    "key": "A | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 14px | 400 | 14px | normal | none | rgb(140, 140, 140) | rgb(0, 0, 0)",
+    "n": 1,
+    "sample": "Agent",
+    "wMin": 80,
+    "wMed": 80,
+    "wMax": 80
+   },
+   {
+    "key": "A | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 14px | 400 | 14px | normal | none | rgb(245, 245, 245) | rgb(0, 0, 0)",
+    "n": 1,
+    "sample": "Kimi K3",
+    "wMin": 92,
+    "wMed": 92,
+    "wMax": 92
+   },
+   {
+    "key": "P | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 15px | 400 | 24.375px | normal | none | rgb(245, 245, 245) | rgb(0, 0, 0)",
+    "n": 1,
+    "sample": "I think my business partner is moving money out of our joint account. How do I c",
+    "wMin": 469,
+    "wMed": 469,
+    "wMax": 469
+   },
+   {
+    "key": "SPAN | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 12px | 500 | 16px | normal | none | rgb(140, 140, 140) | rgb(0, 0, 0)",
+    "n": 1,
+    "sample": "kimi-k3",
+    "wMin": 43,
+    "wMed": 43,
+    "wMax": 43
+   },
+   {
+    "key": "SPAN | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 18px | 400 | 26px | normal | none | rgb(92, 92, 92) | rgb(0, 0, 0)",
+    "n": 1,
+    "sample": "Ask the woods",
+    "wMin": 512,
+    "wMed": 512,
+    "wMax": 512
+   },
+   {
+    "key": "SPAN | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 13px | 400 | 19.5px | normal | none | rgb(92, 92, 92) | rgb(42, 42, 42)",
+    "n": 1,
+    "sample": "Search models",
+    "wMin": 88,
+    "wMed": 88,
+    "wMax": 88
+   },
+   {
+    "key": "SPAN | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 13px | 400 | 19.5px | normal | none | rgb(245, 245, 245) | rgb(42, 42, 42)",
+    "n": 1,
+    "sample": "kimi-k3",
+    "wMin": 46,
+    "wMed": 46,
+    "wMax": 46
+   },
+   {
+    "key": "SPAN | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 10px | 500 | 15px | normal | none | rgb(140, 140, 140) | rgb(42, 42, 42)",
+    "n": 1,
+    "sample": "Anonymized",
+    "wMin": 85,
+    "wMed": 85,
+    "wMax": 85
+   },
+   {
+    "key": "SPAN | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 16.5px | 500 | 24.75px | -0.165px | none | rgb(245, 245, 245) | rgb(0, 0, 0)",
+    "n": 1,
+    "sample": "Today",
+    "wMin": 552,
+    "wMed": 552,
+    "wMax": 552
+   },
+   {
+    "key": "H2 | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 30px | 500 | 34.5px | -0.9px | none | rgb(245, 245, 245) | rgb(0, 0, 0)",
+    "n": 1,
+    "sample": "Director A whole film from one sentence",
+    "wMin": 1400,
+    "wMed": 1400,
+    "wMax": 1400
+   },
+   {
+    "key": "SPAN | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 30px | 500 | 34.5px | -0.9px | none | rgb(245, 245, 245) | rgb(0, 0, 0)",
+    "n": 1,
+    "sample": "Director",
+    "wMin": 1,
+    "wMed": 1,
+    "wMax": 1
+   },
+   {
+    "key": "P | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 34px | 500 | 39.1px | -1.02px | none | rgb(245, 245, 245) | rgb(0, 0, 0)",
+    "n": 1,
+    "sample": "Write the idea and Director casts it, shoots every take and cuts the film. All o",
+    "wMin": 520,
+    "wMed": 520,
+    "wMax": 520
+   },
+   {
+    "key": "SPAN | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 18px | 400 | 26px | normal | none | rgb(245, 245, 245) | rgb(18, 18, 18)",
+    "n": 1,
+    "sample": "A woman leaves her island on the last ferry of the night",
+    "wMin": 560,
+    "wMed": 560,
+    "wMax": 560
+   },
+   {
+    "key": "SPAN | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 11.5px | 500 | 17.25px | normal | none | rgb(5, 5, 5) | rgb(34, 197, 94)",
+    "n": 1,
+    "sample": "In use",
+    "wMin": 43,
+    "wMed": 43,
+    "wMax": 43
+   },
+   {
+    "key": "SPAN | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 12.5px | 400 | 18.75px | normal | none | rgb(140, 140, 140) | rgb(18, 18, 18)",
+    "n": 1,
+    "sample": "Continues",
+    "wMin": 59,
+    "wMed": 59,
+    "wMax": 59
+   },
+   {
+    "key": "SPAN | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 15px | 500 | 22.5px | normal | none | rgb(245, 245, 245) | rgb(18, 18, 18)",
+    "n": 1,
+    "sample": "The Last Ferry",
+    "wMin": 100,
+    "wMed": 100,
+    "wMax": 100
+   },
+   {
+    "key": "SPAN | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 16px | 600 | 16px | -0.4px | none | rgb(245, 245, 245) | rgb(0, 0, 0)",
+    "n": 1,
+    "sample": "darkcode",
+    "wMin": 68,
+    "wMed": 68,
+    "wMax": 68
+   },
+   {
+    "key": "SPAN | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 14px | 400 | 20px | normal | none | rgb(92, 92, 92) | rgb(0, 0, 0)",
+    "n": 1,
+    "sample": "Search sessions",
+    "wMin": 216,
+    "wMed": 216,
+    "wMax": 216
+   },
+   {
+    "key": "SPAN | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 10px | 500 | 15px | 0.8px | uppercase | rgb(92, 92, 92) | rgb(0, 0, 0)",
+    "n": 1,
+    "sample": "Projects",
+    "wMin": 57,
+    "wMed": 57,
+    "wMax": 57
+   },
+   {
+    "key": "SPAN | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 11px | 400 | 15.7143px | normal | none | rgb(92, 92, 92) | rgb(0, 0, 0)",
+    "n": 1,
+    "sample": "1",
+    "wMin": 7,
+    "wMed": 7,
+    "wMax": 7
+   },
+   {
+    "key": "SPAN | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 12px | 400 | 15px | normal | none | rgb(245, 245, 245) | rgb(0, 0, 0)",
+    "n": 1,
+    "sample": "0x9dE6…a667",
+    "wMin": 79,
+    "wMed": 79,
+    "wMax": 79
+   },
+   {
+    "key": "SPAN | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 12px | 400 | 16px | normal | none | rgb(140, 140, 140) | rgb(0, 0, 0)",
+    "n": 1,
+    "sample": "0",
+    "wMin": 44,
+    "wMed": 44,
+    "wMax": 44
+   },
+   {
+    "key": "SPAN | \"Geist Mono Variable\", ui-monospace, monospace | 12px | 400 | 16px | normal | none | rgb(140, 140, 140) | rgb(0, 0, 0)",
+    "n": 1,
+    "sample": "orders.ts",
+    "wMin": 65,
+    "wMed": 65,
+    "wMax": 65
+   },
+   {
+    "key": "SPAN | \"Geist Mono Variable\", ui-monospace, monospace | 12px | 400 | 16px | normal | none | rgb(34, 197, 94) | rgb(0, 0, 0)",
+    "n": 1,
+    "sample": "+ 9",
+    "wMin": 14,
+    "wMed": 14,
+    "wMax": 14
+   },
+   {
+    "key": "SPAN | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 16px | 400 | 24px | normal | none | rgb(140, 140, 140) | rgb(0, 0, 0)",
+    "n": 1,
+    "sample": "Describe the change",
+    "wMin": 502,
+    "wMed": 502,
+    "wMax": 502
+   },
+   {
+    "key": "SPAN | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 14px | 400 | 20px | normal | none | rgb(34, 197, 94) | rgb(0, 0, 0)",
+    "n": 1,
+    "sample": "+ 9",
+    "wMin": 17,
+    "wMed": 17,
+    "wMax": 17
+   },
+   {
+    "key": "SPAN | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 14px | 400 | 20px | normal | none | rgb(240, 82, 82) | rgb(0, 0, 0)",
+    "n": 1,
+    "sample": "- 4",
+    "wMin": 16,
+    "wMed": 16,
+    "wMax": 16
+   },
+   {
+    "key": "SPAN | \"Geist Mono Variable\", ui-monospace, monospace | 11.5px | 400 | 11.5px | 0.345px | uppercase | rgb(34, 197, 94) | rgb(0, 0, 0)",
+    "n": 1,
+    "sample": "Kept",
+    "wMin": 347,
+    "wMed": 347,
+    "wMax": 347
+   },
+   {
+    "key": "H3 | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 22px | 500 | 28px | -0.22px | none | rgb(245, 245, 245) | rgb(0, 0, 0)",
+    "n": 1,
+    "sample": "Attestation report",
+    "wMin": 181,
+    "wMed": 181,
+    "wMax": 181
+   },
+   {
+    "key": "SPAN | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 14px | 400 | 21px | normal | none | oklab(0.970145 0.0000441968 0.0000194311 / 0.65) | rgb(0, 0, 0)",
+    "n": 1,
+    "sample": "Prompts and replies to this model stay in encrypted memory. The owner of the mac",
+    "wMin": 482,
+    "wMed": 482,
+    "wMax": 482
+   },
+   {
+    "key": "DIV | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 15px | 400 | 22.5px | normal | none | rgb(245, 245, 245) | rgb(0, 0, 0)",
+    "n": 1,
+    "sample": "Network",
+    "wMin": 1280,
+    "wMed": 1280,
+    "wMax": 1280
+   },
+   {
+    "key": "FIGCAPTION | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 14px | 500 | 19.25px | normal | none | rgb(245, 245, 245) | rgb(0, 0, 0)",
+    "n": 1,
+    "sample": "DarkRoom Cinema 1.0",
+    "wMin": 296,
+    "wMed": 296,
+    "wMax": 296
+   },
+   {
+    "key": "FIGCAPTION | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 14px | 400 | 19.25px | normal | none | rgb(140, 140, 140) | rgb(0, 0, 0)",
+    "n": 1,
+    "sample": "Other models",
+    "wMin": 296,
+    "wMed": 296,
+    "wMax": 296
+   },
+   {
+    "key": "H2 | \"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif | 60px | 500 | 62.4px | -2.4px | none | rgb(245, 245, 245) | rgb(0, 0, 0)",
+    "n": 1,
+    "sample": "Nothing you say is logged.",
+    "wMin": 693,
+    "wMed": 693,
+    "wMax": 693
+   }
+  ],
+  "links": [
+   {
+    "text": "darkwoods",
+    "href": "https://darkwoods.ai/",
+    "where": "nav",
+    "target": null
+   },
+   {
+    "text": "Home",
+    "href": "https://darkwoods.ai/",
+    "where": "nav",
+    "target": null
+   },
+   {
+    "text": "Inference",
+    "href": "https://darkwoods.ai/#privacy",
+    "where": "nav",
+    "target": null
+   },
+   {
+    "text": "Tokenomics",
+    "href": "https://darkwoods.ai/#token",
+    "where": "nav",
+    "target": null
+   },
+   {
+    "text": "Products",
+    "href": "https://darkwoods.ai/#chat",
+    "where": "nav",
+    "target": null
+   },
+   {
+    "text": "Director",
+    "href": "https://darkwoods.ai/#director",
+    "where": "nav",
+    "target": null
+   },
+   {
+    "text": "Download",
+    "href": "https://darkwoods.ai/download",
+    "where": "nav",
+    "target": null
+   },
+   {
+    "text": "Docs",
+    "href": "https://docs.darkwoods.ai/",
+    "where": "nav",
+    "target": null
+   },
+   {
+    "text": "",
+    "href": "https://x.com/darkwoodslabs",
+    "where": "nav",
+    "target": "_blank"
+   },
+   {
+    "text": "Open the app",
+    "href": "https://app.darkwoods.ai/",
+    "where": "nav",
+    "target": null
+   },
+   {
+    "text": "CHAT",
+    "href": "https://darkwoods.ai/#chat",
+    "where": "body",
+    "target": null
+   },
+   {
+    "text": "STUDIO",
+    "href": "https://darkwoods.ai/#studio",
+    "where": "body",
+    "target": null
+   },
+   {
+    "text": "AUDIO",
+    "href": "https://darkwoods.ai/#more",
+    "where": "body",
+    "target": null
+   },
+   {
+    "text": "AGENT MODE",
+    "href": "https://darkwoods.ai/#more",
+    "where": "body",
+    "target": null
+   },
+   {
+    "text": "CODE",
+    "href": "https://darkwoods.ai/#desktop",
+    "where": "body",
+    "target": null
+   },
+   {
+    "text": "STAKE",
+    "href": "https://darkwoods.ai/#token",
+    "where": "body",
+    "target": null
+   },
+   {
+    "text": "DIRECTOR MODE",
+    "href": "https://darkwoods.ai/#director",
+    "where": "body",
+    "target": null
+   },
+   {
+    "text": "Agent",
+    "href": "https://app.darkwoods.ai/",
+    "where": "body",
+    "target": null
+   },
+   {
+    "text": "Kimi K3",
+    "href": "https://app.darkwoods.ai/",
+    "where": "body",
+    "target": null
+   },
+   {
+    "text": "",
+    "href": "https://app.darkwoods.ai/",
+    "where": "body",
+    "target": null
+   },
+   {
+    "text": "Open chat",
+    "href": "https://app.darkwoods.ai/",
+    "where": "body",
+    "target": null
+   },
+   {
+    "text": "Open Studio",
+    "href": "https://app.darkwoods.ai/",
+    "where": "body",
+    "target": null
+   },
+   {
+    "text": "Download",
+    "href": "https://darkwoods.ai/download",
+    "where": "body",
+    "target": null
+   },
+   {
+    "text": "Download",
+    "href": "https://darkwoods.ai/download",
+    "where": "body",
+    "target": null
+   },
+   {
+    "text": "Stake $DARK",
+    "href": "https://app.darkwoods.ai/stake",
+    "where": "body",
+    "target": null
+   },
+   {
+    "text": "Open the app",
+    "href": "https://app.darkwoods.ai/",
+    "where": "body",
+    "target": null
+   },
+   {
+    "text": "Download the app",
+    "href": "https://darkwoods.ai/download",
+    "where": "body",
+    "target": null
+   },
+   {
+    "text": "Models",
+    "href": "https://darkwoods.ai/models",
+    "where": "nav",
+    "target": null
+   },
+   {
+    "text": "Compare",
+    "href": "https://darkwoods.ai/compare",
+    "where": "nav",
+    "target": null
+   },
+   {
+    "text": "Guides",
+    "href": "https://darkwoods.ai/guides",
+    "where": "nav",
+    "target": null
+   },
+   {
+    "text": "Pricing",
+    "href": "https://darkwoods.ai/pricing",
+    "where": "nav",
+    "target": null
+   },
+   {
+    "text": "Download",
+    "href": "https://darkwoods.ai/download",
+    "where": "nav",
+    "target": null
+   },
+   {
+    "text": "Docs",
+    "href": "https://docs.darkwoods.ai/",
+    "where": "nav",
+    "target": null
+   },
+   {
+    "text": "Manifesto",
+    "href": "https://darkwoods.ai/manifesto",
+    "where": "nav",
+    "target": null
+   },
+   {
+    "text": "Terms",
+    "href": "https://darkwoods.ai/terms",
+    "where": "nav",
+    "target": null
+   },
+   {
+    "text": "Privacy",
+    "href": "https://darkwoods.ai/privacy",
+    "where": "nav",
+    "target": null
+   },
+   {
+    "text": "",
+    "href": "https://x.com/darkwoodslabs",
+    "where": "nav",
+    "target": "_blank"
+   }
+  ],
+  "blocks": [
+   {
+    "tag": "DIV",
+    "cls": "",
+    "id": "root",
+    "rect": [
+     0,
+     0,
+     1440,
+     900
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgImage": null,
+    "radius": "0px",
+    "shadow": null,
+    "position": "static",
+    "contentBox": [
+     20,
+     24,
+     1420,
+     10878
+    ],
+    "text": "darkwoods Home Inference Tokenomics Products Director Download Docs Open the app Ask anything. The w"
+   },
+   {
+    "tag": "DIV",
+    "cls": "bg-canvas text-ink",
+    "id": null,
+    "rect": [
+     0,
+     0,
+     1440,
+     10942
+    ],
+    "bg": "rgb(0, 0, 0)",
+    "bgImage": null,
+    "radius": "0px",
+    "shadow": null,
+    "position": "static",
+    "contentBox": [
+     20,
+     24,
+     1420,
+     10878
+    ],
+    "text": "darkwoods Home Inference Tokenomics Products Director Download Docs Open the app Ask anything. The w"
+   },
+   {
+    "tag": "SECTION",
+    "cls": "mx-auto flex min-h-0 w-full max-w-[1360px] flex-1 flex-col px-5 pb-8 text-center md:px-10 md:pb-10",
+    "id": "top",
+    "rect": [
+     40,
+     88,
+     1360,
+     812
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgImage": null,
+    "radius": "0px",
+    "shadow": null,
+    "position": "static",
+    "contentBox": [
+     79,
+     87,
+     1114,
+     847
+    ],
+    "text": "Ask anything. The woods remember nothing. CHAT STUDIO AUDIO AGENT MODE CODE STAKE DIRECTOR MODE Ask "
+   },
+   {
+    "tag": "SECTION",
+    "cls": "relative mx-auto w-full max-w-[1360px] scroll-mt-8 pt-28 pr-5 pl-12 md:pt-36 md:pr-10 md:pl-10",
+    "id": "chat",
+    "rect": [
+     40,
+     974,
+     1360,
+     684
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgImage": null,
+    "radius": "0px",
+    "shadow": null,
+    "position": "relative",
+    "contentBox": [
+     80,
+     1142,
+     1336,
+     1542
+    ],
+    "text": "Chat. Every model, no filter Open weight and frontier models in one chat. Nothing you type is logged"
+   },
+   {
+    "tag": "SECTION",
+    "cls": "relative mx-auto w-full max-w-[1360px] scroll-mt-8 pt-28 pr-5 pl-12 md:pt-36 md:pr-10 md:pl-10",
+    "id": "studio",
+    "rect": [
+     40,
+     1658,
+     1360,
+     540
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgImage": null,
+    "radius": "0px",
+    "shadow": null,
+    "position": "relative",
+    "contentBox": [
+     760,
+     1813,
+     1360,
+     2187
+    ],
+    "text": "Studio. Describe it or start from your own picture Every render stays on your device. 01 Images and "
+   },
+   {
+    "tag": "SECTION",
+    "cls": "relative mx-auto w-full max-w-[1360px] scroll-mt-8 pt-28 pr-5 pl-12 md:pt-36 md:pr-10 md:pl-10",
+    "id": "director",
+    "rect": [
+     40,
+     2198,
+     1360,
+     3745
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgImage": null,
+    "radius": "0px",
+    "shadow": null,
+    "position": "relative",
+    "contentBox": [
+     20,
+     2851,
+     1420,
+     3106
+    ],
+    "text": "Director A whole film from one sentence Write the idea and Director casts it, shoots every take and "
+   },
+   {
+    "tag": "SECTION",
+    "cls": "relative mx-auto w-full max-w-[1360px] scroll-mt-8 pt-28 pr-5 pl-12 md:pt-36 md:pr-10 md:pl-10",
+    "id": "more",
+    "rect": [
+     40,
+     5943,
+     1360,
+     721
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgImage": null,
+    "radius": "0px",
+    "shadow": null,
+    "position": "relative",
+    "contentBox": [
+     106,
+     6095,
+     1334,
+     6555
+    ],
+    "text": "Everything else in the woods Same wallet, same balance, same private road. AGENT MODE Web search Too"
+   },
+   {
+    "tag": "SECTION",
+    "cls": "relative mx-auto w-full max-w-[1360px] scroll-mt-8 pt-28 pr-5 pl-12 md:pt-36 md:pr-10 md:pl-10",
+    "id": "desktop",
+    "rect": [
+     40,
+     6664,
+     1360,
+     1041
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgImage": null,
+    "radius": "0px",
+    "shadow": null,
+    "position": "relative",
+    "contentBox": [
+     388,
+     6816,
+     985,
+     7365
+    ],
+    "text": "darkwoods on your desktop Chat, Studio and Code in one app. Download darkcode New session Tasks Sear"
+   },
+   {
+    "tag": "SECTION",
+    "cls": "relative mx-auto w-full max-w-[1360px] scroll-mt-8 pt-28 pr-5 pl-12 md:pt-36 md:pr-10 md:pl-10",
+    "id": "privacy",
+    "rect": [
+     40,
+     7705,
+     1360,
+     1324
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgImage": null,
+    "radius": "0px",
+    "shadow": null,
+    "position": "relative",
+    "contentBox": [
+     80,
+     7849,
+     967,
+     8909
+    ],
+    "text": "Privacy. Where your question goes Nothing on the way keeps it. Open models answer inside a hardware "
+   },
+   {
+    "tag": "SECTION",
+    "cls": "relative mx-auto w-full max-w-[1360px] scroll-mt-8 pt-28 pr-5 pl-12 md:pt-36 md:pr-10 md:pl-10",
+    "id": "token",
+    "rect": [
+     40,
+     9029,
+     1360,
+     829
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgImage": null,
+    "radius": "0px",
+    "shadow": null,
+    "position": "relative",
+    "contentBox": [
+     760,
+     9173,
+     1342,
+     9699
+    ],
+    "text": "Token. Own Your Privacy DARK provides exposure to the entire Darkwoods ecosystem. Earn yield, early "
+   },
+   {
+    "tag": "SECTION",
+    "cls": "relative mx-auto w-full max-w-[1360px] scroll-mt-8 pt-28 pr-5 pl-12 md:pt-36 md:pr-10 md:pl-10",
+    "id": "models",
+    "rect": [
+     40,
+     9859,
+     1360,
+     570
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgImage": null,
+    "radius": "0px",
+    "shadow": null,
+    "position": "relative",
+    "contentBox": [
+     80,
+     10012,
+     680,
+     10419
+    ],
+    "text": "Models. Custom models finetuned for creatives Intelligence we own from the weights up. Models traine"
+   },
+   {
+    "tag": "SECTION",
+    "cls": "relative mx-auto w-full max-w-[1360px] px-5 pt-32 pb-16 text-center md:px-10 md:pt-40",
+    "id": "app",
+    "rect": [
+     40,
+     10428,
+     1360,
+     514
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgImage": null,
+    "radius": "0px",
+    "shadow": null,
+    "position": "relative",
+    "contentBox": [
+     363,
+     10588,
+     1077,
+     10878
+    ],
+    "text": "Nothing you say is logged. Open the app Download the app Models Compare Guides Pricing Download Docs"
+   }
+  ],
+  "header": {
+   "rect": [
+    0,
+    0,
+    1440,
+    88
+   ],
+   "bg": "rgba(0, 0, 0, 0)",
+   "bgImage": null,
+   "position": "relative",
+   "backdrop": "none",
+   "border": "0px solid rgb(245, 245, 245)",
+   "z": "10",
+   "links": [
+    {
+     "text": "darkwoods",
+     "href": "https://darkwoods.ai/",
+     "font": "\"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-seri",
+     "size": "18px",
+     "weight": "400",
+     "ls": "normal",
+     "color": "rgb(255, 255, 255)",
+     "rect": [
+      72,
+      29,
+      315,
+      31
+     ]
+    },
+    {
+     "text": "Home",
+     "href": "https://darkwoods.ai/",
+     "font": "\"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-seri",
+     "size": "15px",
+     "weight": "400",
+     "ls": "normal",
+     "color": "oklab(0.999994 0.0000455678 0.0000200868 / 0.85)",
+     "rect": [
+      403,
+      33,
+      42,
+      23
+     ]
+    },
+    {
+     "text": "Inference",
+     "href": "https://darkwoods.ai/#privacy",
+     "font": "\"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-seri",
+     "size": "15px",
+     "weight": "400",
+     "ls": "normal",
+     "color": "oklab(0.999994 0.0000455678 0.0000200868 / 0.85)",
+     "rect": [
+      474,
+      33,
+      65,
+      23
+     ]
+    },
+    {
+     "text": "Tokenomics",
+     "href": "https://darkwoods.ai/#token",
+     "font": "\"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-seri",
+     "size": "15px",
+     "weight": "400",
+     "ls": "normal",
+     "color": "oklab(0.999994 0.0000455678 0.0000200868 / 0.85)",
+     "rect": [
+      568,
+      33,
+      83,
+      23
+     ]
+    },
+    {
+     "text": "Products",
+     "href": "https://darkwoods.ai/#chat",
+     "font": "\"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-seri",
+     "size": "15px",
+     "weight": "400",
+     "ls": "normal",
+     "color": "oklab(0.999994 0.0000455678 0.0000200868 / 0.85)",
+     "rect": [
+      680,
+      33,
+      63,
+      23
+     ]
+    },
+    {
+     "text": "Director",
+     "href": "https://darkwoods.ai/#director",
+     "font": "\"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-seri",
+     "size": "15px",
+     "weight": "400",
+     "ls": "normal",
+     "color": "rgb(34, 197, 94)",
+     "rect": [
+      772,
+      28,
+      103,
+      32
+     ]
+    },
+    {
+     "text": "Download",
+     "href": "https://darkwoods.ai/download",
+     "font": "\"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-seri",
+     "size": "15px",
+     "weight": "400",
+     "ls": "normal",
+     "color": "oklab(0.999994 0.0000455678 0.0000200868 / 0.85)",
+     "rect": [
+      903,
+      33,
+      70,
+      23
+     ]
+    },
+    {
+     "text": "Docs",
+     "href": "https://docs.darkwoods.ai/",
+     "font": "\"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-seri",
+     "size": "15px",
+     "weight": "400",
+     "ls": "normal",
+     "color": "oklab(0.999994 0.0000455678 0.0000200868 / 0.85)",
+     "rect": [
+      1002,
+      33,
+      35,
+      23
+     ]
+    },
+    {
+     "text": "",
+     "href": "https://x.com/darkwoodslabs",
+     "font": "\"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-seri",
+     "size": "14px",
+     "weight": "400",
+     "ls": "normal",
+     "color": "oklab(0.999994 0.0000455678 0.0000200868 / 0.85)",
+     "rect": [
+      1185,
+      24,
+      40,
+      40
+     ]
+    },
+    {
+     "text": "Open the app",
+     "href": "https://app.darkwoods.ai/",
+     "font": "\"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-seri",
+     "size": "15px",
+     "weight": "500",
+     "ls": "normal",
+     "color": "rgb(255, 255, 255)",
+     "rect": [
+      1233,
+      24,
+      135,
+      40
+     ]
+    }
+   ],
+   "buttons": []
+  },
+  "footer": {
+   "rect": [
+    80,
+    10831,
+    1280,
+    48
+   ],
+   "bg": "rgba(0, 0, 0, 0)",
+   "bgImage": null,
+   "position": "relative",
+   "backdrop": "none",
+   "border": "0px solid rgb(245, 245, 245)",
+   "z": "auto",
+   "links": [
+    {
+     "text": "Models",
+     "href": "https://darkwoods.ai/models",
+     "font": "\"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-seri",
+     "size": "15px",
+     "weight": "400",
+     "ls": "normal",
+     "color": "oklab(0.999994 0.0000455677 0.0000200868 / 0.8)",
+     "rect": [
+      363,
+      10856,
+      51,
+      23
+     ]
+    },
+    {
+     "text": "Compare",
+     "href": "https://darkwoods.ai/compare",
+     "font": "\"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-seri",
+     "size": "15px",
+     "weight": "400",
+     "ls": "normal",
+     "color": "oklab(0.999994 0.0000455677 0.0000200868 / 0.8)",
+     "rect": [
+      438,
+      10856,
+      65,
+      23
+     ]
+    },
+    {
+     "text": "Guides",
+     "href": "https://darkwoods.ai/guides",
+     "font": "\"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-seri",
+     "size": "15px",
+     "weight": "400",
+     "ls": "normal",
+     "color": "oklab(0.999994 0.0000455677 0.0000200868 / 0.8)",
+     "rect": [
+      527,
+      10856,
+      48,
+      23
+     ]
+    },
+    {
+     "text": "Pricing",
+     "href": "https://darkwoods.ai/pricing",
+     "font": "\"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-seri",
+     "size": "15px",
+     "weight": "400",
+     "ls": "normal",
+     "color": "oklab(0.999994 0.0000455677 0.0000200868 / 0.8)",
+     "rect": [
+      599,
+      10856,
+      49,
+      23
+     ]
+    },
+    {
+     "text": "Download",
+     "href": "https://darkwoods.ai/download",
+     "font": "\"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-seri",
+     "size": "15px",
+     "weight": "400",
+     "ls": "normal",
+     "color": "oklab(0.999994 0.0000455677 0.0000200868 / 0.8)",
+     "rect": [
+      672,
+      10856,
+      70,
+      23
+     ]
+    },
+    {
+     "text": "Docs",
+     "href": "https://docs.darkwoods.ai/",
+     "font": "\"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-seri",
+     "size": "15px",
+     "weight": "400",
+     "ls": "normal",
+     "color": "oklab(0.999994 0.0000455677 0.0000200868 / 0.8)",
+     "rect": [
+      765,
+      10856,
+      35,
+      23
+     ]
+    },
+    {
+     "text": "Manifesto",
+     "href": "https://darkwoods.ai/manifesto",
+     "font": "\"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-seri",
+     "size": "15px",
+     "weight": "400",
+     "ls": "normal",
+     "color": "oklab(0.999994 0.0000455677 0.0000200868 / 0.8)",
+     "rect": [
+      824,
+      10856,
+      69,
+      23
+     ]
+    },
+    {
+     "text": "Terms",
+     "href": "https://darkwoods.ai/terms",
+     "font": "\"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-seri",
+     "size": "15px",
+     "weight": "400",
+     "ls": "normal",
+     "color": "oklab(0.999994 0.0000455677 0.0000200868 / 0.8)",
+     "rect": [
+      917,
+      10856,
+      43,
+      23
+     ]
+    },
+    {
+     "text": "Privacy",
+     "href": "https://darkwoods.ai/privacy",
+     "font": "\"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-seri",
+     "size": "15px",
+     "weight": "400",
+     "ls": "normal",
+     "color": "oklab(0.999994 0.0000455677 0.0000200868 / 0.8)",
+     "rect": [
+      985,
+      10856,
+      50,
+      23
+     ]
+    },
+    {
+     "text": "",
+     "href": "https://x.com/darkwoodslabs",
+     "font": "\"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-seri",
+     "size": "15px",
+     "weight": "400",
+     "ls": "normal",
+     "color": "oklab(0.999994 0.0000455677 0.0000200868 / 0.8)",
+     "rect": [
+      1059,
+      10858,
+      18,
+      18
+     ]
+    }
+   ],
+   "buttons": []
+  },
+  "buttons": [
+   {
+    "tag": "A",
+    "text": "darkwoods",
+    "w": 315,
+    "h": 31,
+    "x": 72,
+    "y": 29,
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgImage": null,
+    "color": "rgb(255, 255, 255)",
+    "border": "0px solid rgb(255, 255, 255)",
+    "radius": "0px",
+    "pad": "0px",
+    "gap": "normal",
+    "font": "\"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-seri",
+    "size": "18px",
+    "weight": "400",
+    "ls": "normal",
+    "shadow": null
+   },
+   {
+    "tag": "A",
+    "text": "Director",
+    "w": 103,
+    "h": 32,
+    "x": 772,
+    "y": 28,
+    "bg": "rgba(34, 197, 94, 0.14)",
+    "bgImage": null,
+    "color": "rgb(34, 197, 94)",
+    "border": "0px solid rgb(34, 197, 94)",
+    "radius": "3.35544e+07px",
+    "pad": "0px 12px",
+    "gap": "6px",
+    "font": "\"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-seri",
+    "size": "15px",
+    "weight": "400",
+    "ls": "normal",
+    "shadow": null
+   },
+   {
+    "tag": "A",
+    "text": "Open the app",
+    "w": 135,
+    "h": 40,
+    "x": 1233,
+    "y": 24,
+    "bg": "oklab(0.999994 0.0000455678 0.0000200868 / 0.25)",
+    "bgImage": null,
+    "color": "rgb(255, 255, 255)",
+    "border": "0px solid rgb(255, 255, 255)",
+    "radius": "3.35544e+07px",
+    "pad": "0px 20px",
+    "gap": "8px",
+    "font": "\"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-seri",
+    "size": "15px",
+    "weight": "500",
+    "ls": "normal",
+    "shadow": null
+   },
+   {
+    "tag": "A",
+    "text": "CHAT",
+    "w": 75,
+    "h": 32,
+    "x": 307,
+    "y": 419,
+    "bg": "color(srgb 1 1 1 / 0.0706)",
+    "bgImage": null,
+    "color": "oklab(0.970145 0.0000441968 0.0000194311 / 0.9)",
+    "border": "0px solid oklab(0.970145 0.0000441968 0.0000194311 / 0.9)",
+    "radius": "10px",
+    "pad": "0px 12px",
+    "gap": "8px",
+    "font": "\"Geist Mono Variable\", ui-monospace, monospace",
+    "size": "11.5px",
+    "weight": "400",
+    "ls": "0.345px",
+    "shadow": null
+   },
+   {
+    "tag": "A",
+    "text": "STUDIO",
+    "w": 89,
+    "h": 32,
+    "x": 514,
+    "y": 158,
+    "bg": "color(srgb 1 1 1 / 0.0706)",
+    "bgImage": null,
+    "color": "oklab(0.970145 0.0000441968 0.0000194311 / 0.9)",
+    "border": "0px solid oklab(0.970145 0.0000441968 0.0000194311 / 0.9)",
+    "radius": "10px",
+    "pad": "0px 12px",
+    "gap": "8px",
+    "font": "\"Geist Mono Variable\", ui-monospace, monospace",
+    "size": "11.5px",
+    "weight": "400",
+    "ls": "0.345px",
+    "shadow": null
+   },
+   {
+    "tag": "A",
+    "text": "AUDIO",
+    "w": 82,
+    "h": 32,
+    "x": 630,
+    "y": 132,
+    "bg": "color(srgb 1 1 1 / 0.0706)",
+    "bgImage": null,
+    "color": "oklab(0.970145 0.0000441968 0.0000194311 / 0.9)",
+    "border": "0px solid oklab(0.970145 0.0000441968 0.0000194311 / 0.9)",
+    "radius": "10px",
+    "pad": "0px 12px",
+    "gap": "8px",
+    "font": "\"Geist Mono Variable\", ui-monospace, monospace",
+    "size": "11.5px",
+    "weight": "400",
+    "ls": "0.345px",
+    "shadow": null
+   },
+   {
+    "tag": "A",
+    "text": "AGENT MODE",
+    "w": 118,
+    "h": 32,
+    "x": 815,
+    "y": 211,
+    "bg": "color(srgb 1 1 1 / 0.0706)",
+    "bgImage": null,
+    "color": "oklab(0.970145 0.0000441968 0.0000194311 / 0.9)",
+    "border": "0px solid oklab(0.970145 0.0000441968 0.0000194311 / 0.9)",
+    "radius": "10px",
+    "pad": "0px 12px",
+    "gap": "8px",
+    "font": "\"Geist Mono Variable\", ui-monospace, monospace",
+    "size": "11.5px",
+    "weight": "400",
+    "ls": "0.345px",
+    "shadow": null
+   },
+   {
+    "tag": "A",
+    "text": "CODE",
+    "w": 75,
+    "h": 32,
+    "x": 1039,
+    "y": 250,
+    "bg": "color(srgb 1 1 1 / 0.0706)",
+    "bgImage": null,
+    "color": "oklab(0.970145 0.0000441968 0.0000194311 / 0.9)",
+    "border": "0px solid oklab(0.970145 0.0000441968 0.0000194311 / 0.9)",
+    "radius": "10px",
+    "pad": "0px 12px",
+    "gap": "8px",
+    "font": "\"Geist Mono Variable\", ui-monospace, monospace",
+    "size": "11.5px",
+    "weight": "400",
+    "ls": "0.345px",
+    "shadow": null
+   },
+   {
+    "tag": "A",
+    "text": "STAKE",
+    "w": 82,
+    "h": 32,
+    "x": 1028,
+    "y": 364,
+    "bg": "color(srgb 1 1 1 / 0.0706)",
+    "bgImage": null,
+    "color": "oklab(0.970145 0.0000441968 0.0000194311 / 0.9)",
+    "border": "0px solid oklab(0.970145 0.0000441968 0.0000194311 / 0.9)",
+    "radius": "10px",
+    "pad": "0px 12px",
+    "gap": "8px",
+    "font": "\"Geist Mono Variable\", ui-monospace, monospace",
+    "size": "11.5px",
+    "weight": "400",
+    "ls": "0.345px",
+    "shadow": null
+   },
+   {
+    "tag": "A",
+    "text": "DIRECTOR MODE",
+    "w": 140,
+    "h": 32,
+    "x": 440,
+    "y": 368,
+    "bg": "rgb(34, 197, 94)",
+    "bgImage": null,
+    "color": "rgb(5, 5, 5)",
+    "border": "0px solid rgb(5, 5, 5)",
+    "radius": "10px",
+    "pad": "0px 12px",
+    "gap": "8px",
+    "font": "\"Geist Mono Variable\", ui-monospace, monospace",
+    "size": "11.5px",
+    "weight": "500",
+    "ls": "0.345px",
+    "shadow": null
+   },
+   {
+    "tag": "A",
+    "text": "Agent",
+    "w": 80,
+    "h": 32,
+    "x": 390,
+    "y": 811,
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgImage": null,
+    "color": "rgb(140, 140, 140)",
+    "border": "0px solid rgb(140, 140, 140)",
+    "radius": "10px",
+    "pad": "0px 9px",
+    "gap": "6px",
+    "font": "\"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-seri",
+    "size": "14px",
+    "weight": "400",
+    "ls": "normal",
+    "shadow": null
+   },
+   {
+    "tag": "A",
+    "text": "Kimi K3",
+    "w": 92,
+    "h": 32,
+    "x": 871,
+    "y": 811,
+    "bg": "color(srgb 1 1 1 / 0.0506)",
+    "bgImage": null,
+    "color": "rgb(245, 245, 245)",
+    "border": "0px solid rgb(245, 245, 245)",
+    "radius": "10px",
+    "pad": "0px 11px",
+    "gap": "6px",
+    "font": "\"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-seri",
+    "size": "14px",
+    "weight": "400",
+    "ls": "normal",
+    "shadow": null
+   },
+   {
+    "tag": "A",
+    "text": "Open chat",
+    "w": 105,
+    "h": 40,
+    "x": 80,
+    "y": 1502,
+    "bg": "rgb(245, 245, 245)",
+    "bgImage": null,
+    "color": "rgb(0, 0, 0)",
+    "border": "0px solid rgb(0, 0, 0)",
+    "radius": "14px",
+    "pad": "0px 16px",
+    "gap": "8px",
+    "font": "\"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-seri",
+    "size": "15px",
+    "weight": "500",
+    "ls": "normal",
+    "shadow": null
+   },
+   {
+    "tag": "A",
+    "text": "Open Studio",
+    "w": 119,
+    "h": 40,
+    "x": 760,
+    "y": 2147,
+    "bg": "rgb(245, 245, 245)",
+    "bgImage": null,
+    "color": "rgb(0, 0, 0)",
+    "border": "0px solid rgb(0, 0, 0)",
+    "radius": "14px",
+    "pad": "0px 16px",
+    "gap": "8px",
+    "font": "\"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-seri",
+    "size": "15px",
+    "weight": "500",
+    "ls": "normal",
+    "shadow": null
+   },
+   {
+    "tag": "A",
+    "text": "Download",
+    "w": 127,
+    "h": 40,
+    "x": 80,
+    "y": 3066,
+    "bg": "rgb(34, 197, 94)",
+    "bgImage": null,
+    "color": "rgb(5, 5, 5)",
+    "border": "0px solid rgb(5, 5, 5)",
+    "radius": "14px",
+    "pad": "0px 16px",
+    "gap": "8px",
+    "font": "\"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-seri",
+    "size": "15px",
+    "weight": "500",
+    "ls": "normal",
+    "shadow": null
+   },
+   {
+    "tag": "A",
+    "text": "Download",
+    "w": 127,
+    "h": 40,
+    "x": 657,
+    "y": 6921,
+    "bg": "rgb(34, 197, 94)",
+    "bgImage": null,
+    "color": "rgb(5, 5, 5)",
+    "border": "0px solid rgb(5, 5, 5)",
+    "radius": "14px",
+    "pad": "0px 16px",
+    "gap": "8px",
+    "font": "\"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-seri",
+    "size": "15px",
+    "weight": "500",
+    "ls": "normal",
+    "shadow": null
+   },
+   {
+    "tag": "A",
+    "text": "Stake $DARK",
+    "w": 126,
+    "h": 40,
+    "x": 760,
+    "y": 9659,
+    "bg": "color(srgb 1 1 1 / 0.1176)",
+    "bgImage": null,
+    "color": "rgb(245, 245, 245)",
+    "border": "0px solid rgb(245, 245, 245)",
+    "radius": "14px",
+    "pad": "0px 16px",
+    "gap": "8px",
+    "font": "\"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-seri",
+    "size": "15px",
+    "weight": "500",
+    "ls": "normal",
+    "shadow": null
+   },
+   {
+    "tag": "A",
+    "text": "Open the app",
+    "w": 127,
+    "h": 40,
+    "x": 573,
+    "y": 10695,
+    "bg": "rgb(34, 197, 94)",
+    "bgImage": null,
+    "color": "rgb(5, 5, 5)",
+    "border": "0px solid rgb(5, 5, 5)",
+    "radius": "14px",
+    "pad": "0px 16px",
+    "gap": "8px",
+    "font": "\"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-seri",
+    "size": "15px",
+    "weight": "500",
+    "ls": "normal",
+    "shadow": null
+   },
+   {
+    "tag": "A",
+    "text": "Download the app",
+    "w": 159,
+    "h": 40,
+    "x": 708,
+    "y": 10695,
+    "bg": "color(srgb 1 1 1 / 0.1176)",
+    "bgImage": null,
+    "color": "rgb(245, 245, 245)",
+    "border": "0px solid rgb(245, 245, 245)",
+    "radius": "14px",
+    "pad": "0px 16px",
+    "gap": "8px",
+    "font": "\"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-seri",
+    "size": "15px",
+    "weight": "500",
+    "ls": "normal",
+    "shadow": null
+   }
+  ],
+  "media": [
+   {
+    "tag": "CANVAS",
+    "attrs": {
+     "data-engine": "three.js r186",
+     "width": "1440",
+     "height": "900",
+     "style": "display: block; position: absolute; inset: 0px; width: 100%; height: 100%;"
+    },
+    "rect": [
+     0,
+     0,
+     1440,
+     900
+    ],
+    "laid": true,
+    "src": null,
+    "natural": null,
+    "buffer": [
+     1440,
+     900
+    ],
+    "opacity": "1",
+    "gl": {
+     "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+     "glsl": "WebGL GLSL ES 3.00 (OpenGL ES GLSL ES 3.0 Chromium)",
+     "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+     "vendor": "Google Inc. (Google)",
+     "attrs": {
+      "alpha": true,
+      "antialias": false,
+      "depth": true,
+      "desynchronized": false,
+      "failIfMajorPerformanceCaveat": false,
+      "powerPreference": "high-performance",
+      "premultipliedAlpha": true,
+      "preserveDrawingBuffer": false,
+      "stencil": false,
+      "xrCompatible": false
+     },
+     "maxTex": 8192,
+     "samples": 0
+    }
+   },
+   {
+    "tag": "IMG",
+    "attrs": {
+     "alt": "Pine forest at dawn with low fog",
+     "loading": "lazy",
+     "class": "aspect-square w-full rounded-xl bg-wash-sunken-in object-cover",
+     "src": "/assets/studio-dawn-1-CPguxV4l.webp"
+    },
+    "rect": [
+     104,
+     1917,
+     132,
+     132
+    ],
+    "laid": true,
+    "src": "https://darkwoods.ai/assets/studio-dawn-1-CPguxV4l.webp",
+    "natural": [
+     900,
+     679
+    ],
+    "buffer": null,
+    "opacity": "1"
+   },
+   {
+    "tag": "IMG",
+    "attrs": {
+     "alt": "Pine forest at dawn with low fog",
+     "loading": "lazy",
+     "class": "aspect-square w-full rounded-xl bg-wash-sunken-in object-cover",
+     "src": "/assets/studio-dawn-2-BzmNszQU.webp"
+    },
+    "rect": [
+     244,
+     1917,
+     132,
+     132
+    ],
+    "laid": true,
+    "src": "https://darkwoods.ai/assets/studio-dawn-2-BzmNszQU.webp",
+    "natural": [
+     900,
+     679
+    ],
+    "buffer": null,
+    "opacity": "1"
+   },
+   {
+    "tag": "IMG",
+    "attrs": {
+     "alt": "Pine forest at dawn with low fog",
+     "loading": "lazy",
+     "class": "aspect-square w-full rounded-xl bg-wash-sunken-in object-cover",
+     "src": "/assets/studio-dawn-3-YFOoJVbI.webp"
+    },
+    "rect": [
+     384,
+     1917,
+     132,
+     132
+    ],
+    "laid": true,
+    "src": "https://darkwoods.ai/assets/studio-dawn-3-YFOoJVbI.webp",
+    "natural": [
+     900,
+     679
+    ],
+    "buffer": null,
+    "opacity": "1"
+   },
+   {
+    "tag": "IMG",
+    "attrs": {
+     "alt": "Pine forest at dawn with low fog",
+     "loading": "lazy",
+     "class": "aspect-square w-full rounded-xl bg-wash-sunken-in object-cover",
+     "src": "/assets/studio-dawn-4-BABiiaki.webp"
+    },
+    "rect": [
+     524,
+     1917,
+     132,
+     132
+    ],
+    "laid": true,
+    "src": "https://darkwoods.ai/assets/studio-dawn-4-BABiiaki.webp",
+    "natural": [
+     900,
+     679
+    ],
+    "buffer": null,
+    "opacity": "1"
+   },
+   {
+    "tag": "VIDEO",
+    "attrs": {
+     "poster": "/assets/director-title-XL6nn6W1.webp",
+     "tabindex": "-1",
+     "loop": "",
+     "playsinline": "",
+     "preload": "none",
+     "class": "absolute inset-0 size-full object-cover object-[60%_50%] lg:object-[50%_40%]",
+     "style": "filter: brightness(1) saturate(1);"
+    },
+    "rect": [
+     0,
+     2262,
+     1440,
+     900
+    ],
+    "laid": true,
+    "src": "https://darkwoods.ai/assets/director-reel-BZgP2ojI.webm",
+    "natural": null,
+    "buffer": null,
+    "opacity": "1",
+    "video": {
+     "autoplay": false,
+     "loop": true,
+     "muted": true,
+     "poster": "https://darkwoods.ai/assets/director-title-XL6nn6W1.webp",
+     "sources": [
+      "https://darkwoods.ai/assets/director-reel-BZgP2ojI.webm",
+      "https://darkwoods.ai/assets/director-reel-dXtJY3K9.mp4"
+     ]
+    }
+   },
+   {
+    "tag": "IMG",
+    "attrs": {
+     "alt": "",
+     "loading": "lazy",
+     "class": "aspect-[3/2] w-full rounded-xl bg-wash-sunken-in object-cover",
+     "src": "/assets/director-harbor-ygY4l8mG.webp"
+    },
+    "rect": [
+     408,
+     4845,
+     256,
+     171
+    ],
+    "laid": true,
+    "src": "https://darkwoods.ai/assets/director-harbor-ygY4l8mG.webp",
+    "natural": null,
+    "buffer": null,
+    "opacity": "1"
+   },
+   {
+    "tag": "IMG",
+    "attrs": {
+     "alt": "",
+     "loading": "lazy",
+     "class": "aspect-[3/4] w-full rounded-xl bg-wash-sunken-in object-cover",
+     "src": "/assets/director-clara-CdBSsEyh.webp"
+    },
+    "rect": [
+     776,
+     4845,
+     125,
+     167
+    ],
+    "laid": true,
+    "src": "https://darkwoods.ai/assets/director-clara-CdBSsEyh.webp",
+    "natural": null,
+    "buffer": null,
+    "opacity": "1"
+   },
+   {
+    "tag": "IMG",
+    "attrs": {
+     "alt": "",
+     "loading": "lazy",
+     "class": "aspect-[3/4] w-full rounded-xl bg-wash-sunken-in object-cover",
+     "src": "/assets/director-turntable-DmCD_moq.webp"
+    },
+    "rect": [
+     907,
+     4845,
+     125,
+     167
+    ],
+    "laid": true,
+    "src": "https://darkwoods.ai/assets/director-turntable-DmCD_moq.webp",
+    "natural": null,
+    "buffer": null,
+    "opacity": "1"
+   },
+   {
+    "tag": "IMG",
+    "attrs": {
+     "alt": "",
+     "loading": "lazy",
+     "class": "aspect-video w-full rounded-xl bg-wash-sunken-in object-cover",
+     "src": "/assets/director-shot-1-BDgX-1EG.webp"
+    },
+    "rect": [
+     128,
+     5160,
+     211,
+     119
+    ],
+    "laid": true,
+    "src": "https://darkwoods.ai/assets/director-shot-1-BDgX-1EG.webp",
+    "natural": null,
+    "buffer": null,
+    "opacity": "1"
+   },
+   {
+    "tag": "IMG",
+    "attrs": {
+     "alt": "",
+     "loading": "lazy",
+     "class": "aspect-video w-full rounded-xl bg-wash-sunken-in object-cover",
+     "src": "/assets/director-shot-2-Bi28mnYB.webp"
+    },
+    "rect": [
+     371,
+     5160,
+     211,
+     119
+    ],
+    "laid": true,
+    "src": "https://darkwoods.ai/assets/director-shot-2-Bi28mnYB.webp",
+    "natural": null,
+    "buffer": null,
+    "opacity": "1"
+   },
+   {
+    "tag": "IMG",
+    "attrs": {
+     "alt": "",
+     "loading": "lazy",
+     "class": "aspect-video w-full rounded-xl bg-wash-sunken-in object-cover",
+     "src": "/assets/director-shot-3-BMt6jszT.webp"
+    },
+    "rect": [
+     614,
+     5160,
+     211,
+     119
+    ],
+    "laid": true,
+    "src": "https://darkwoods.ai/assets/director-shot-3-BMt6jszT.webp",
+    "natural": null,
+    "buffer": null,
+    "opacity": "1"
+   },
+   {
+    "tag": "IMG",
+    "attrs": {
+     "alt": "",
+     "loading": "lazy",
+     "class": "aspect-video w-full rounded-xl bg-wash-sunken-in object-cover",
+     "src": "/assets/director-shot-4-DxN-J3C-.webp"
+    },
+    "rect": [
+     858,
+     5160,
+     211,
+     119
+    ],
+    "laid": true,
+    "src": "https://darkwoods.ai/assets/director-shot-4-DxN-J3C-.webp",
+    "natural": null,
+    "buffer": null,
+    "opacity": "1"
+   },
+   {
+    "tag": "IMG",
+    "attrs": {
+     "alt": "",
+     "loading": "lazy",
+     "class": "aspect-video w-full rounded-xl bg-wash-sunken-in object-cover",
+     "src": "data:image/webp;base64,UklGRiIMAABXRUJQVlA4IBYMAABQbACdASqAAmgBPm02mEmkIyIooDqoQRANiWlu/DTQA4VnD7o9Q/ifmCShXF0sClB769M9IPe/dHp26Nr"
+    },
+    "rect": [
+     1101,
+     5160,
+     211,
+     119
+    ],
+    "laid": true,
+    "src": "data:image/webp;base64,UklGRiIMAABXRUJQVlA4IBYMAABQbACdASqAAmgBPm02mEmkIyIooDqoQRANiWlu/DTQA4VnD7o9Q/ifmCShXF0sClB769M9IPe/dHp26NrmV6g4FlVNWLeKvRU42I3jz043oA9Ypg5h34IHFsCuH0Tzxj1IE19jU5FuMSfYwTYoCtqYvtqNtOAEhrQ0VE/9aSA32TbPU9jarUNDetwCx7ICJD+ZPgu2y+62+f1FVEd7VaA0+mMUNMzLPg/M7H8yDY9iKCh07ocHfjhG/K+CzLMIuRdyUmoTEhEvI69wYTLi3mDekT4Vhd9R2C1EH6pTgGlGW0FiTOC18eEou4u4rof+zaW37mb+5uQl445RncKsbechOi88RRsS7Pspq+n+3tjPycBQrAnBSw5a2ICXZV5zjfUFrIoOj7OmMvOccqDN5e4GRG476GCwS9oJUI6+yMUjUMc5+spNAHHwE2pGYvfsiluwWPMXRPbAKSny4xadctH4iT4k58oHJ9g3V3rP4fv9blgXKZwlg7MduDIIoVvx41a/g8DOg10TpyBoyrzE/WtXvHEQD9UHNIcWzrG4aKVV9//XVIE2ukhak43oFrxayBPbNiFElk4bEA3JDAy7x4jPAqlWSBMSy8b1PShrFR2eX2LytGDG70tG9KaQIyJQIDTZhx73JwZwm6yPCZtOOBavN/4tJO6SFufErd1V8VuHMSFRbIxT1SYaUdkxi5YZXXv+AgwGYn9zQ6IcqFNot5pqAFrflQ7dKTgONOq13XWk+70oaCvAxHK5C7nVucSCmVZlZHpCS97aasUbgPtqlQG5t43KK9Y4TZNyHk2/cWJ2lJXocUc9MCSoNMz9x8DkAqKgIGVYZYt2OZH824oC2qTprjgy//E9iV5eGldOKtJyReLD4xN9QqZeocK3qzp06u7TiNU683uJTMc40pYbSmmk0+2xuZZ3hpHIuZBgkwZO4+y9oy9n6irGBP4VU/6/0p3fqYTcH7x3wVvxP33RX4UM/lfv18H3+FFn3r58EoNj/7otZ1Zuom+AzkDO38v9gsPXwUtOp0bgiwDlRJpn26+CWHiYrYVDdbnOt45p7iV9qkLJ7hphzLjbp0S6+aK7K4niINKzwQDQF6Co5GlcGVl5pj4vdUEPAqogsSBqGzkTzB/wDdwymQDTxoCFm/fnkfU6HoYusjZYaWW4AAD+9hpvVqQg38+TVhuvgDm/Cknatmw5RUfvXFRgq4wRA7iT/BC+MTudHgDfTlqwScF2jCh9pS6lckM+JWlzMZ7MTjHmgct/tLP3GhATWYRBvOEc/egxnVjcLAK++u75s8RPLf63of1kRB13kPFsN45vyXZRfi1Sh1zyhovxJ+PlcwFPTOSNiJOWV6pd16It1k93jMaVzbTGEWGzsKzLsPoFcojLD4CBQhHoV9R5hqrGRQqpNAP7Uptm6fsYtkBDM7l2+y/xMSW5GIvF7bjl5osCRobP5ZUrVh6H6I/Dz8vauYScPbjuQrYhM3xUViBMBAxzxTG54H05cBT7PSf5ssp427Cd2zsbrQqcm6A1UJiF88i4aQngFO2Eo7kVy/KZxHVRPvjZJxbG8IDMqFlEREQhAJxRGgbqjhq9Xi5TD/f9lQgiZ1fwSbsGvTEOulPU4T68nxSuaTuixd6wsBQTsBacdUtsxdWW/IpsBYlIyzkXld/+JZ2ryCx8u6my8tx47kHrCpPfQHIh503gV5N/JQNAn7qKcGiYT3JpUxz9mDCaiYsuvSC4MC3ODpKxczGJRCBxKk12dvv9SZcg7ozyecX38p8YD2FxOxAnNP/OsLAPMwBYTuwzN4S0dQqpKo7Kbwv2pFXv9WVzUkGQVkXll8I57pLlNfOUQonaWGgmMVnyEsBxK1Lq+XMbXK9qrwJJHDuIETPWeqv0LQWiUbWywcZgL1cUQ9o3v0p5LaX0sNsY8/4K4m1oha7JLrtun/egNurzjwqdRUlEpgs3z3CtbZqPKbRoFeIFS2lbR6QtndC0DfhdLHg/hV8/7ZwEWZJwqDLyCcEp9cEOiDTJoym055vZJpFiq3o78b+G06nFdY3HvWsMzjENh+HRHv45aJHm5pT2L4gAnJjyXEAbOCZh8RZUBLX6YAS3eFlSuLns4DU7CgrOvm200vM9K2NO7kHxQ1UuIDEC37MW/JP8vpLgNKHyKNDz8BLdFu/6aw3c796Qb8JKFiAWvWzXF8ZVUxPiVKtH5YVxD2ae9GuDx/6EXEAYXgBhYS2ROjJmmqpTsvOWrCN3kGZ87aqw9AmtMO0E1tebV/p0ybPrp0kwmhKMzOtablprQOJJ44WwhpCzFRnKjDeUj1VtdXSMoXM40XmqH9HWGdOjfmvHgCnx9VQAUatuW92Q1/1Q6nciLL2ub3VmXMSZm/B6voED6NTMz8N2aUk+7iI5C2icnShJ67WRyFeKO/rhE3D7mtjJH9dXgd6cJ7AVG1VExHhlDTI5+vS0Uo0uyDz/xX8/8jTbNfKBGsXF8GQBalGYgFd3QwmFs7/mnEiulzmy5ZvWwBXmXIM9g1Ql3v4IHOMqmO5jq6CxRBz5jDgDqfmfIhtJ9UcyGGdzJHpeNa5W6d/R9/vHCDbToosx3XeF69+iLyQAk/bUATEkePyK341Ict5ECMnBfBvwVIGJ8VN0EaJnBoalu3/XIo3sVxK/c49yXvwmnImH+8ouvOX549XXu/Z+Ynacp/dbQXcQGACNPchcE7W+dHEtcUio576DmaUX75OZ6wKjpxNu+lluXXS7EyiG09FrCExFf4Xm20IFaSO2JVVHHwDzeo5JKYmSDANj2c7vhRX780Z0e4Qh1wzKIBWTUfUm6lg/fiSMjFf9KKyUBJggG57y0ecNhkFsZckS17WOa9yGTQB8IvKlOa6pVIRQ8a7rhite+eq16O1nJAPXMtWacZ9yNLucAse3pSp/W6QumPrpm4DSk33Q/BsMNQAmP59LX2dQ39bvZ68+rUPVcO84CWPqh1OEdBK3IJeMrnpVvk7IPH6WjWgCB5V8EaZGCzOY3THeBCW+qQCv14DH+LH8uFCHJWD45KCIRUSqnQrO0lmgxnglnx9/h7ToUXD9veXpbyaAw5TcStQz1DwRIRJg75Akv0tQcCcRaQgleLO+uAW6Mgk/H1G3JW4IDpiNRKHiLUMD5uHJCttKwoqMTp9l4ov17rlwbLiRJzoCPLfwvHp2VArEyuuPNpXDfZYNVgRVreZBPtfEAz4JtEwKg31BRz1DbeV6DzEItF1Ot7aYnz07aOqvZ4ZAKmIk5GcA+LDbW7QEPYzeOlpktiOzDgqXQ9gVMUJOe4+qxbjFEb/qyXfyfVF4mZPxxsnNY+LIRVWWgPtZ2QxgSNVdkeMlz9hD1l9l21dx5GIm0pqBTxt2gn2olxWrBdDv9MmrHDd1RmW5wpyl411m2GPBHF8BVhIzAQoWpNWrptVsIw1+XrqwmHAkKvR29+XukgCr2SnzxCRELQTBnOfAPdeVcon7nei9QMH3+YfWc4BmlD8CDukWSeysqlqTwCKwSNi6a5dyHml4OrnHFHj3Cnx3o4jZoIzTkZUBkCGEOqMDQn/5+BWxAoRWOAaAh3Ttim3blHDGS7DQ8rrIOmJY/nVHQnx5vuxCUTaMv5UyOSoFOFrpoeJcmxTWJx7UxPLKgeyP8jnxideUxiVgFRxTciMlFDt3O1jXCpqcmHIZoAg57TPviiF2hMfFSSHKVTNqsinVMZ4gXNdN7/HGDcFwM+lGN6M14DIQO5ZzYjtV8tgTuCHMidm4L1MKSjlNnqJIczmsvMVf9iwIeNlbhm33bo1S/CK9282TXgS6Wy3/+UZunCKQ96TTxheR24AB1xh0J8ZddVLch1kfMehVCdZEn+yQbMZB294fwbu6NVtDe1IvFJcgliPG1ZWM5ySd0tMapF+IT34Y7dmDs0YyiKKTsA8JkQlxj7NoJ5CkJ86ZxoRRaScX1lDiuq/I/0szuoZHmO6wnquNMQiR9fDw/f64eRLwCe+ELTOhwAIaL10JDIieNXslSDaxMMKXxBg+R7EoX8C7nRBOnRUdPB2fmPnWLT4DWk6p/7rW+CX5bf9ltKsq7ELWYaIBGzT5S0RegcCKDlehFUQs4xYlOny4C2ZWuJH1soILwbABlfP4vR0eg4mf4PC4AAAA",
+    "natural": null,
+    "buffer": null,
+    "opacity": "1"
+   },
+   {
+    "tag": "IMG",
+    "attrs": {
+     "alt": "",
+     "loading": "lazy",
+     "class": "aspect-video w-full rounded-2xl bg-wash-sunken-in object-cover",
+     "src": "/assets/director-film-0o8PK2rb.webp"
+    },
+    "rect": [
+     408,
+     5454,
+     624,
+     351
+    ],
+    "laid": true,
+    "src": "https://darkwoods.ai/assets/director-film-0o8PK2rb.webp",
+    "natural": null,
+    "buffer": null,
+    "opacity": "1"
+   },
+   {
+    "tag": "IMG",
+    "attrs": {
+     "alt": "",
+     "loading": "lazy",
+     "class": "h-9 min-w-0 basis-0 rounded-md bg-wash-sunken-in object-cover",
+     "src": "/assets/director-shot-1-BDgX-1EG.webp",
+     "style": "flex-grow: 5;"
+    },
+    "rect": [
+     408,
+     5813,
+     117,
+     36
+    ],
+    "laid": true,
+    "src": "https://darkwoods.ai/assets/director-shot-1-BDgX-1EG.webp",
+    "natural": null,
+    "buffer": null,
+    "opacity": "1"
+   },
+   {
+    "tag": "IMG",
+    "attrs": {
+     "alt": "",
+     "loading": "lazy",
+     "class": "h-9 min-w-0 basis-0 rounded-md bg-wash-sunken-in object-cover",
+     "src": "/assets/director-shot-2-Bi28mnYB.webp",
+     "style": "flex-grow: 4;"
+    },
+    "rect": [
+     529,
+     5813,
+     94,
+     36
+    ],
+    "laid": true,
+    "src": "https://darkwoods.ai/assets/director-shot-2-Bi28mnYB.webp",
+    "natural": null,
+    "buffer": null,
+    "opacity": "1"
+   },
+   {
+    "tag": "IMG",
+    "attrs": {
+     "alt": "",
+     "loading": "lazy",
+     "class": "h-9 min-w-0 basis-0 rounded-md bg-wash-sunken-in object-cover",
+     "src": "/assets/director-shot-3-BMt6jszT.webp",
+     "style": "flex-grow: 6;"
+    },
+    "rect": [
+     626,
+     5813,
+     140,
+     36
+    ],
+    "laid": true,
+    "src": "https://darkwoods.ai/assets/director-shot-3-BMt6jszT.webp",
+    "natural": null,
+    "buffer": null,
+    "opacity": "1"
+   },
+   {
+    "tag": "IMG",
+    "attrs": {
+     "alt": "",
+     "loading": "lazy",
+     "class": "h-9 min-w-0 basis-0 rounded-md bg-wash-sunken-in object-cover",
+     "src": "/assets/director-shot-4-DxN-J3C-.webp",
+     "style": "flex-grow: 6;"
+    },
+    "rect": [
+     771,
+     5813,
+     140,
+     36
+    ],
+    "laid": true,
+    "src": "https://darkwoods.ai/assets/director-shot-4-DxN-J3C-.webp",
+    "natural": null,
+    "buffer": null,
+    "opacity": "1"
+   },
+   {
+    "tag": "IMG",
+    "attrs": {
+     "alt": "",
+     "loading": "lazy",
+     "class": "h-9 min-w-0 basis-0 rounded-md bg-wash-sunken-in object-cover",
+     "src": "data:image/webp;base64,UklGRiIMAABXRUJQVlA4IBYMAABQbACdASqAAmgBPm02mEmkIyIooDqoQRANiWlu/DTQA4VnD7o9Q/ifmCShXF0sClB769M9IPe/dHp26Nr",
+     "style": "flex-grow: 5;"
+    },
+    "rect": [
+     915,
+     5813,
+     117,
+     36
+    ],
+    "laid": true,
+    "src": "data:image/webp;base64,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",
+    "natural": null,
+    "buffer": null,
+    "opacity": "1"
+   },
+   {
+    "tag": "CANVAS",
+    "attrs": {
+     "class": "absolute inset-0 size-full",
+     "width": "600",
+     "height": "520"
+    },
+    "rect": [
+     760,
+     7849,
+     600,
+     520
+    ],
+    "laid": true,
+    "src": null,
+    "natural": null,
+    "buffer": [
+     600,
+     520
+    ],
+    "opacity": "1"
+   },
+   {
+    "tag": "IMG",
+    "attrs": {
+     "alt": "DarkRoom Cinema 1.0",
+     "loading": "lazy",
+     "class": "aspect-[3/4] w-full rounded-xl bg-wash-sunken-in object-cover",
+     "src": "/assets/models-darkroom-rP-okjNx.webp"
+    },
+    "rect": [
+     760,
+     10003,
+     296,
+     395
+    ],
+    "laid": true,
+    "src": "https://darkwoods.ai/assets/models-darkroom-rP-okjNx.webp",
+    "natural": null,
+    "buffer": null,
+    "opacity": "1"
+   },
+   {
+    "tag": "IMG",
+    "attrs": {
+     "alt": "Other models",
+     "loading": "lazy",
+     "class": "aspect-[3/4] w-full rounded-xl bg-wash-sunken-in object-cover",
+     "src": "/assets/models-other-BVcTe0UZ.webp"
+    },
+    "rect": [
+     1064,
+     10003,
+     296,
+     395
+    ],
+    "laid": true,
+    "src": "https://darkwoods.ai/assets/models-other-BVcTe0UZ.webp",
+    "natural": null,
+    "buffer": null,
+    "opacity": "1"
+   }
+  ],
+  "counts": {
+   "canvas": 2,
+   "svg": 118,
+   "img": 34,
+   "video": 1,
+   "iframe": 0,
+   "elements": 2174
+  },
+  "pinned": [
+   {
+    "tag": "DIV",
+    "cls": "fixed inset-x-0 top-0 z-50",
+    "position": "fixed",
+    "z": "50",
+    "rect": [
+     0,
+     0,
+     1440,
+     88
+    ],
+    "transform": "none",
+    "bg": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "tag": "DIV",
+    "cls": "sticky top-0 isolate h-svh overflow-hidden bg-canvas",
+    "position": "sticky",
+    "z": "auto",
+    "rect": [
+     0,
+     2262,
+     1440,
+     900
+    ],
+    "transform": "none",
+    "bg": "rgb(0, 0, 0)"
+   }
+  ],
+  "animations": [],
+  "animCount": 0,
+  "keyOf": null,
+  "reveal": [
+   {
+    "k": "DIV|absolute inset-x-0 top-[calc(50%+8vw)] p|2827",
+    "opacity": 0,
+    "transform": "none"
+   }
+  ],
+  "transformed": 14,
+  "audit": {
+   "shaders": [
+    {
+     "gl": "webgl2",
+     "lines": 558,
+     "chars": 17724,
+     "stage": "vertex",
+     "version": "300",
+     "keywords": {
+      "hash": 2,
+      "instanceMatrix": 4,
+      "gl_InstanceID": 2,
+      "shadow": 4,
+      "fog": 5,
+      "depth": 6,
+      "normal": 51,
+      "gl_VertexID": 4,
+      "gl_Position": 2,
+      "samplerCube": 4
+     },
+     "uniforms": [
+      "modelMatrix",
+      "modelViewMatrix",
+      "projectionMatrix",
+      "viewMatrix",
+      "normalMatrix",
+      "cameraPosition",
+      "isOrthographic",
+      "morphTexture",
+      "_gl_DrawID",
+      "sampler2D",
+      "usampler2D",
+      "batchingColorTexture",
+      "mapTransform",
+      "alphaMapTransform",
+      "lightMapTransform",
+      "aoMapTransform",
+      "bumpMapTransform",
+      "normalMapTransform",
+      "displacementMapTransform",
+      "emissiveMapTransform",
+      "metalnessMapTransform",
+      "roughnessMapTransform",
+      "anisotropyMapTransform",
+      "clearcoatMapTransform",
+      "clearcoatNormalMapTransform",
+      "clearcoatRoughnessMapTransform",
+      "sheenColorMapTransform",
+      "sheenRoughnessMapTransform",
+      "iridescenceMapTransform",
+      "iridescenceThicknessMapTransform",
+      "specularMapTransform",
+      "specularColorMapTransform",
+      "specularIntensityMapTransform",
+      "transmissionMapTransform",
+      "thicknessMapTransform",
+      "refractionRatio",
+      "morphTargetBaseInfluence",
+      "morphTargetInfluences",
+      "morphTargetsTexture",
+      "morphTargetsTextureSize",
+      "bindMatrix",
+      "bindMatrixInverse"
+     ],
+     "functions": [
+      "pow2",
+      "pow3",
+      "pow4",
+      "max3",
+      "average",
+      "rand",
+      "precisionSafeLength",
+      "transformDirection",
+      "transformNormalByInverseViewMatrix",
+      "transformDirectionByInverseViewMatrix",
+      "isPerspectiveMatrix",
+      "equirectUv",
+      "BRDF_Lambert",
+      "F_Schlick",
+      "getBatchingMatrix",
+      "getIndirectIndex",
+      "getBatchingColor",
+      "getMorph",
+      "getBoneMatrix",
+      "main"
+     ],
+     "head": "#version 300 es\n\n#define attribute in\n#define varying out\n#define texture2D texture\nprecision highp float;\n\tprecision highp int;\n\tprecision highp sampler2D;\n\tprecision highp samplerCube;\n\tprecision highp sampler3D;\n\tprecision highp sampler2"
+    },
+    {
+     "gl": "webgl2",
+     "lines": 447,
+     "chars": 13437,
+     "stage": "fragment",
+     "version": "300",
+     "keywords": {
+      "hash": 13,
+      "gl_FragCoord": 2,
+      "textureLod": 2,
+      "shadow": 3,
+      "fog": 21,
+      "depth": 13,
+      "normal": 20,
+      "dither": 9,
+      "samplerCube": 5
+     },
+     "uniforms": [
+      "viewMatrix",
+      "cameraPosition",
+      "isOrthographic",
+      "diffuse",
+      "opacity",
+      "transmissionMapTransform",
+      "thicknessMapTransform",
+      "map",
+      "alphaMap",
+      "alphaTest",
+      "aoMap",
+      "aoMapIntensity",
+      "lightMap",
+      "lightMapIntensity",
+      "envMapIntensity",
+      "envMapRotation",
+      "envMap",
+      "reflectivity",
+      "refractionRatio",
+      "fogColor",
+      "fogDensity",
+      "fogNear",
+      "fogFar",
+      "specularMap",
+      "logDepthBufFC",
+      "clippingPlanes"
+     ],
+     "functions": [
+      "LinearTransferOETF",
+      "sRGBTransferEOTF",
+      "sRGBTransferOETF",
+      "linearToOutputTexel",
+      "luminance",
+      "pow2",
+      "pow3",
+      "pow4",
+      "max3",
+      "average",
+      "rand",
+      "precisionSafeLength",
+      "transformDirection",
+      "transformNormalByInverseViewMatrix",
+      "transformDirectionByInverseViewMatrix",
+      "isPerspectiveMatrix",
+      "equirectUv",
+      "BRDF_Lambert",
+      "F_Schlick",
+      "dithering",
+      "hash2D",
+      "hash3D",
+      "getAlphaHashThreshold",
+      "main"
+     ],
+     "head": "#version 300 es\n#define varying in\nlayout(location = 0) out highp vec4 pc_fragColor;\n#define gl_FragColor pc_fragColor\n#define gl_FragDepthEXT gl_FragDepth\n#define texture2D texture\n#define textureCube texture\n#define texture2DProj textureP"
+    },
+    {
+     "gl": "webgl2",
+     "lines": 391,
+     "chars": 10000,
+     "stage": "vertex",
+     "version": "300",
+     "keywords": {
+      "hash": 1,
+      "instanceMatrix": 1,
+      "shadow": 3,
+      "fog": 5,
+      "depth": 9,
+      "normal": 12,
+      "gl_Position": 2,
+      "samplerCube": 4
+     },
+     "uniforms": [
+      "modelMatrix",
+      "modelViewMatrix",
+      "projectionMatrix",
+      "viewMatrix",
+      "normalMatrix",
+      "cameraPosition",
+      "isOrthographic",
+      "morphTexture",
+      "linewidth",
+      "resolution",
+      "dashScale"
+     ],
+     "functions": [
+      "pow2",
+      "pow3",
+      "pow4",
+      "max3",
+      "average",
+      "rand",
+      "precisionSafeLength",
+      "transformDirection",
+      "transformNormalByInverseViewMatrix",
+      "transformDirectionByInverseViewMatrix",
+      "isPerspectiveMatrix",
+      "equirectUv",
+      "BRDF_Lambert",
+      "F_Schlick",
+      "trimSegmentAlpha",
+      "main"
+     ],
+     "head": "#version 300 es\n\n#define attribute in\n#define varying out\n#define texture2D texture\nprecision highp float;\n\tprecision highp int;\n\tprecision highp sampler2D;\n\tprecision highp samplerCube;\n\tprecision highp sampler3D;\n\tprecision highp sampler2"
+    },
+    {
+     "gl": "webgl2",
+     "lines": 341,
+     "chars": 8848,
+     "stage": "fragment",
+     "version": "300",
+     "keywords": {
+      "hash": 1,
+      "gl_FragCoord": 1,
+      "textureLod": 2,
+      "shadow": 3,
+      "fog": 21,
+      "depth": 13,
+      "normal": 7,
+      "samplerCube": 4
+     },
+     "uniforms": [
+      "viewMatrix",
+      "cameraPosition",
+      "isOrthographic",
+      "diffuse",
+      "opacity",
+      "linewidth",
+      "dashOffset",
+      "dashSize",
+      "gapSize",
+      "fogColor",
+      "fogDensity",
+      "fogNear",
+      "fogFar",
+      "logDepthBufFC",
+      "clippingPlanes"
+     ],
+     "functions": [
+      "LinearTransferOETF",
+      "sRGBTransferEOTF",
+      "sRGBTransferOETF",
+      "linearToOutputTexel",
+      "luminance",
+      "pow2",
+      "pow3",
+      "pow4",
+      "max3",
+      "average",
+      "rand",
+      "precisionSafeLength",
+      "transformDirection",
+      "transformNormalByInverseViewMatrix",
+      "transformDirectionByInverseViewMatrix",
+      "isPerspectiveMatrix",
+      "equirectUv",
+      "BRDF_Lambert",
+      "F_Schlick",
+      "closestLineToLine",
+      "main"
+     ],
+     "head": "#version 300 es\n#define varying in\nlayout(location = 0) out highp vec4 pc_fragColor;\n#define gl_FragColor pc_fragColor\n#define gl_FragDepthEXT gl_FragDepth\n#define texture2D texture\n#define textureCube texture\n#define texture2DProj textureP"
+    },
+    {
+     "gl": "webgl2",
+     "lines": 390,
+     "chars": 9984,
+     "stage": "vertex",
+     "version": "300",
+     "keywords": {
+      "hash": 1,
+      "instanceMatrix": 1,
+      "shadow": 3,
+      "fog": 4,
+      "depth": 9,
+      "normal": 12,
+      "gl_Position": 2,
+      "samplerCube": 4
+     },
+     "uniforms": [
+      "modelMatrix",
+      "modelViewMatrix",
+      "projectionMatrix",
+      "viewMatrix",
+      "normalMatrix",
+      "cameraPosition",
+      "isOrthographic",
+      "morphTexture",
+      "linewidth",
+      "resolution",
+      "dashScale"
+     ],
+     "functions": [
+      "pow2",
+      "pow3",
+      "pow4",
+      "max3",
+      "average",
+      "rand",
+      "precisionSafeLength",
+      "transformDirection",
+      "transformNormalByInverseViewMatrix",
+      "transformDirectionByInverseViewMatrix",
+      "isPerspectiveMatrix",
+      "equirectUv",
+      "BRDF_Lambert",
+      "F_Schlick",
+      "trimSegmentAlpha",
+      "main"
+     ],
+     "head": "#version 300 es\n\n#define attribute in\n#define varying out\n#define texture2D texture\nprecision highp float;\n\tprecision highp int;\n\tprecision highp sampler2D;\n\tprecision highp samplerCube;\n\tprecision highp sampler3D;\n\tprecision highp sampler2"
+    },
+    {
+     "gl": "webgl2",
+     "lines": 340,
+     "chars": 8832,
+     "stage": "fragment",
+     "version": "300",
+     "keywords": {
+      "hash": 1,
+      "gl_FragCoord": 1,
+      "textureLod": 2,
+      "shadow": 3,
+      "fog": 20,
+      "depth": 13,
+      "normal": 7,
+      "samplerCube": 4
+     },
+     "uniforms": [
+      "viewMatrix",
+      "cameraPosition",
+      "isOrthographic",
+      "diffuse",
+      "opacity",
+      "linewidth",
+      "dashOffset",
+      "dashSize",
+      "gapSize",
+      "fogColor",
+      "fogDensity",
+      "fogNear",
+      "fogFar",
+      "logDepthBufFC",
+      "clippingPlanes"
+     ],
+     "functions": [
+      "LinearTransferOETF",
+      "sRGBTransferEOTF",
+      "sRGBTransferOETF",
+      "linearToOutputTexel",
+      "luminance",
+      "pow2",
+      "pow3",
+      "pow4",
+      "max3",
+      "average",
+      "rand",
+      "precisionSafeLength",
+      "transformDirection",
+      "transformNormalByInverseViewMatrix",
+      "transformDirectionByInverseViewMatrix",
+      "isPerspectiveMatrix",
+      "equirectUv",
+      "BRDF_Lambert",
+      "F_Schlick",
+      "closestLineToLine",
+      "main"
+     ],
+     "head": "#version 300 es\n#define varying in\nlayout(location = 0) out highp vec4 pc_fragColor;\n#define gl_FragColor pc_fragColor\n#define gl_FragDepthEXT gl_FragDepth\n#define texture2D texture\n#define textureCube texture\n#define texture2DProj textureP"
+    },
+    {
+     "gl": "webgl2",
+     "lines": 389,
+     "chars": 9963,
+     "stage": "vertex",
+     "version": "300",
+     "keywords": {
+      "hash": 1,
+      "instanceMatrix": 1,
+      "shadow": 3,
+      "fog": 4,
+      "depth": 9,
+      "normal": 12,
+      "gl_Position": 2,
+      "samplerCube": 4
+     },
+     "uniforms": [
+      "modelMatrix",
+      "modelViewMatrix",
+      "projectionMatrix",
+      "viewMatrix",
+      "normalMatrix",
+      "cameraPosition",
+      "isOrthographic",
+      "morphTexture",
+      "linewidth",
+      "resolution",
+      "dashScale"
+     ],
+     "functions": [
+      "pow2",
+      "pow3",
+      "pow4",
+      "max3",
+      "average",
+      "rand",
+      "precisionSafeLength",
+      "transformDirection",
+      "transformNormalByInverseViewMatrix",
+      "transformDirectionByInverseViewMatrix",
+      "isPerspectiveMatrix",
+      "equirectUv",
+      "BRDF_Lambert",
+      "F_Schlick",
+      "trimSegmentAlpha",
+      "main"
+     ],
+     "head": "#version 300 es\n\n#define attribute in\n#define varying out\n#define texture2D texture\nprecision highp float;\n\tprecision highp int;\n\tprecision highp sampler2D;\n\tprecision highp samplerCube;\n\tprecision highp sampler3D;\n\tprecision highp sampler2"
+    },
+    {
+     "gl": "webgl2",
+     "lines": 339,
+     "chars": 8811,
+     "stage": "fragment",
+     "version": "300",
+     "keywords": {
+      "hash": 1,
+      "gl_FragCoord": 1,
+      "textureLod": 2,
+      "shadow": 3,
+      "fog": 20,
+      "depth": 13,
+      "normal": 7,
+      "samplerCube": 4
+     },
+     "uniforms": [
+      "viewMatrix",
+      "cameraPosition",
+      "isOrthographic",
+      "diffuse",
+      "opacity",
+      "linewidth",
+      "dashOffset",
+      "dashSize",
+      "gapSize",
+      "fogColor",
+      "fogDensity",
+      "fogNear",
+      "fogFar",
+      "logDepthBufFC",
+      "clippingPlanes"
+     ],
+     "functions": [
+      "LinearTransferOETF",
+      "sRGBTransferEOTF",
+      "sRGBTransferOETF",
+      "linearToOutputTexel",
+      "luminance",
+      "pow2",
+      "pow3",
+      "pow4",
+      "max3",
+      "average",
+      "rand",
+      "precisionSafeLength",
+      "transformDirection",
+      "transformNormalByInverseViewMatrix",
+      "transformDirectionByInverseViewMatrix",
+      "isPerspectiveMatrix",
+      "equirectUv",
+      "BRDF_Lambert",
+      "F_Schlick",
+      "closestLineToLine",
+      "main"
+     ],
+     "head": "#version 300 es\n#define varying in\nlayout(location = 0) out highp vec4 pc_fragColor;\n#define gl_FragColor pc_fragColor\n#define gl_FragDepthEXT gl_FragDepth\n#define texture2D texture\n#define textureCube texture\n#define texture2DProj textureP"
+    },
+    {
+     "gl": "webgl2",
+     "lines": 257,
+     "chars": 7973,
+     "stage": "vertex",
+     "version": "300",
+     "keywords": {
+      "hash": 2,
+      "instanceMatrix": 3,
+      "gl_InstanceID": 2,
+      "shadow": 4,
+      "fog": 5,
+      "depth": 6,
+      "normal": 8,
+      "gl_VertexID": 3,
+      "gl_Position": 2,
+      "samplerCube": 4
+     },
+     "uniforms": [
+      "modelMatrix",
+      "modelViewMatrix",
+      "projectionMatrix",
+      "viewMatrix",
+      "normalMatrix",
+      "cameraPosition",
+      "isOrthographic",
+      "morphTexture",
+      "size",
+      "scale",
+      "morphTargetBaseInfluence",
+      "morphTargetInfluences",
+      "morphTargetsTexture",
+      "morphTargetsTextureSize",
+      "uvTransform"
+     ],
+     "functions": [
+      "pow2",
+      "pow3",
+      "pow4",
+      "max3",
+      "average",
+      "rand",
+      "precisionSafeLength",
+      "transformDirection",
+      "transformNormalByInverseViewMatrix",
+      "transformDirectionByInverseViewMatrix",
+      "isPerspectiveMatrix",
+      "equirectUv",
+      "BRDF_Lambert",
+      "F_Schlick",
+      "getMorph",
+      "main"
+     ],
+     "head": "#version 300 es\n\n#define attribute in\n#define varying out\n#define texture2D texture\nprecision highp float;\n\tprecision highp int;\n\tprecision highp sampler2D;\n\tprecision highp samplerCube;\n\tprecision highp sampler3D;\n\tprecision highp sampler2"
+    },
+    {
+     "gl": "webgl2",
+     "lines": 284,
+     "chars": 8699,
+     "stage": "fragment",
+     "version": "300",
+     "keywords": {
+      "hash": 13,
+      "gl_FragCoord": 1,
+      "textureLod": 2,
+      "shadow": 3,
+      "fog": 21,
+      "depth": 13,
+      "normal": 6,
+      "samplerCube": 4
+     },
+     "uniforms": [
+      "viewMatrix",
+      "cameraPosition",
+      "isOrthographic",
+      "diffuse",
+      "opacity",
+      "uvTransform",
+      "map",
+      "alphaMap",
+      "alphaTest",
+      "fogColor",
+      "fogDensity",
+      "fogNear",
+      "fogFar",
+      "logDepthBufFC",
+      "clippingPlanes"
+     ],
+     "functions": [
+      "LinearTransferOETF",
+      "sRGBTransferEOTF",
+      "sRGBTransferOETF",
+      "linearToOutputTexel",
+      "luminance",
+      "pow2",
+      "pow3",
+      "pow4",
+      "max3",
+      "average",
+      "rand",
+      "precisionSafeLength",
+      "transformDirection",
+      "transformNormalByInverseViewMatrix",
+      "transformDirectionByInverseViewMatrix",
+      "isPerspectiveMatrix",
+      "equirectUv",
+      "BRDF_Lambert",
+      "F_Schlick",
+      "hash2D",
+      "hash3D",
+      "getAlphaHashThreshold",
+      "main"
+     ],
+     "head": "#version 300 es\n#define varying in\nlayout(location = 0) out highp vec4 pc_fragColor;\n#define gl_FragColor pc_fragColor\n#define gl_FragDepthEXT gl_FragDepth\n#define texture2D texture\n#define textureCube texture\n#define texture2DProj textureP"
+    },
+    {
+     "gl": "webgl2",
+     "lines": 99,
+     "chars": 2370,
+     "stage": "vertex",
+     "version": "300",
+     "keywords": {
+      "instanceMatrix": 1,
+      "shadow": 3,
+      "fog": 5,
+      "depth": 2,
+      "normal": 2,
+      "grain": 2,
+      "gl_Position": 1,
+      "samplerCube": 4
+     },
+     "uniforms": [
+      "modelMatrix",
+      "modelViewMatrix",
+      "projectionMatrix",
+      "viewMatrix",
+      "normalMatrix",
+      "cameraPosition",
+      "isOrthographic",
+      "morphTexture",
+      "uTime",
+      "uForm",
+      "uSize",
+      "uScale",
+      "uSpread"
+     ],
+     "functions": [
+      "main"
+     ],
+     "head": "#version 300 es\n\n#define attribute in\n#define varying out\n#define texture2D texture\nprecision highp float;\n\tprecision highp int;\n\tprecision highp sampler2D;\n\tprecision highp samplerCube;\n\tprecision highp sampler3D;\n\tprecision highp sampler2"
+    },
+    {
+     "gl": "webgl2",
+     "lines": 85,
+     "chars": 2706,
+     "stage": "fragment",
+     "version": "300",
+     "keywords": {
+      "textureLod": 2,
+      "shadow": 3,
+      "fog": 21,
+      "depth": 6,
+      "samplerCube": 4
+     },
+     "uniforms": [
+      "viewMatrix",
+      "cameraPosition",
+      "isOrthographic",
+      "uColor",
+      "uOpacity",
+      "fogColor",
+      "fogDensity",
+      "fogNear",
+      "fogFar"
+     ],
+     "functions": [
+      "LinearTransferOETF",
+      "sRGBTransferEOTF",
+      "sRGBTransferOETF",
+      "linearToOutputTexel",
+      "luminance",
+      "main"
+     ],
+     "head": "#version 300 es\n#define varying in\nlayout(location = 0) out highp vec4 pc_fragColor;\n#define gl_FragColor pc_fragColor\n#define gl_FragDepthEXT gl_FragDepth\n#define texture2D texture\n#define textureCube texture\n#define texture2DProj textureP"
+    },
+    {
+     "gl": "webgl2",
+     "lines": 78,
+     "chars": 1652,
+     "stage": "vertex",
+     "version": "300",
+     "keywords": {
+      "instanceMatrix": 1,
+      "shadow": 3,
+      "normal": 2,
+      "gl_Position": 1,
+      "samplerCube": 4
+     },
+     "uniforms": [
+      "modelMatrix",
+      "modelViewMatrix",
+      "projectionMatrix",
+      "viewMatrix",
+      "normalMatrix",
+      "cameraPosition",
+      "isOrthographic",
+      "morphTexture"
+     ],
+     "functions": [
+      "main"
+     ],
+     "head": "#version 300 es\n\n#define attribute in\n#define varying out\n#define texture2D texture\nprecision highp float;\n\tprecision highp int;\n\tprecision highp sampler2D;\n\tprecision highp samplerCube;\n\tprecision highp sampler3D;\n\tprecision highp sampler2"
+    },
+    {
+     "gl": "webgl2",
+     "lines": 79,
+     "chars": 2464,
+     "stage": "fragment",
+     "version": "300",
+     "keywords": {
+      "textureLod": 2,
+      "shadow": 3,
+      "depth": 2,
+      "samplerCube": 4
+     },
+     "uniforms": [
+      "viewMatrix",
+      "cameraPosition",
+      "isOrthographic",
+      "tDiffuse",
+      "defaultColor",
+      "defaultOpacity",
+      "luminosityThreshold",
+      "smoothWidth"
+     ],
+     "functions": [
+      "LinearTransferOETF",
+      "sRGBTransferEOTF",
+      "sRGBTransferOETF",
+      "linearToOutputTexel",
+      "luminance",
+      "main"
+     ],
+     "head": "#version 300 es\n#define varying in\nlayout(location = 0) out highp vec4 pc_fragColor;\n#define gl_FragColor pc_fragColor\n#define gl_FragDepthEXT gl_FragDepth\n#define texture2D texture\n#define textureCube texture\n#define texture2DProj textureP"
+    },
+    {
+     "gl": "webgl2",
+     "lines": 78,
+     "chars": 1684,
+     "stage": "vertex",
+     "version": "300",
+     "keywords": {
+      "instanceMatrix": 1,
+      "shadow": 3,
+      "normal": 2,
+      "gl_Position": 1,
+      "samplerCube": 4
+     },
+     "uniforms": [
+      "modelMatrix",
+      "modelViewMatrix",
+      "projectionMatrix",
+      "viewMatrix",
+      "normalMatrix",
+      "cameraPosition",
+      "isOrthographic",
+      "morphTexture"
+     ],
+     "functions": [
+      "main"
+     ],
+     "head": "#version 300 es\n\n#define attribute in\n#define varying out\n#define texture2D texture\nprecision highp float;\n\tprecision highp int;\n\tprecision highp sampler2D;\n\tprecision highp samplerCube;\n\tprecision highp sampler3D;\n\tprecision highp sampler2"
+    },
+    {
+     "gl": "webgl2",
+     "lines": 157,
+     "chars": 5279,
+     "stage": "fragment",
+     "version": "300",
+     "keywords": {
+      "hash": 1,
+      "textureLod": 2,
+      "shadow": 3,
+      "depth": 2,
+      "normal": 6,
+      "samplerCube": 4
+     },
+     "uniforms": [
+      "viewMatrix",
+      "cameraPosition",
+      "isOrthographic",
+      "colorTexture",
+      "invSize",
+      "direction",
+      "centerWeight",
+      "gaussianOffsets",
+      "gaussianWeights"
+     ],
+     "functions": [
+      "LinearTransferOETF",
+      "sRGBTransferEOTF",
+      "sRGBTransferOETF",
+      "linearToOutputTexel",
+      "luminance",
+      "pow2",
+      "pow3",
+      "pow4",
+      "max3",
+      "average",
+      "rand",
+      "precisionSafeLength",
+      "transformDirection",
+      "transformNormalByInverseViewMatrix",
+      "transformDirectionByInverseViewMatrix",
+      "isPerspectiveMatrix",
+      "equirectUv",
+      "BRDF_Lambert",
+      "F_Schlick",
+      "main"
+     ],
+     "head": "#version 300 es\n#define varying in\nlayout(location = 0) out highp vec4 pc_fragColor;\n#define gl_FragColor pc_fragColor\n#define gl_FragDepthEXT gl_FragDepth\n#define texture2D texture\n#define textureCube texture\n#define texture2DProj textureP"
+    },
+    {
+     "gl": "webgl2",
+     "lines": 78,
+     "chars": 1684,
+     "stage": "vertex",
+     "version": "300",
+     "keywords": {
+      "instanceMatrix": 1,
+      "shadow": 3,
+      "normal": 2,
+      "gl_Position": 1,
+      "samplerCube": 4
+     },
+     "uniforms": [
+      "modelMatrix",
+      "modelViewMatrix",
+      "projectionMatrix",
+      "viewMatrix",
+      "normalMatrix",
+      "cameraPosition",
+      "isOrthographic",
+      "morphTexture"
+     ],
+     "functions": [
+      "main"
+     ],
+     "head": "#version 300 es\n\n#define attribute in\n#define varying out\n#define texture2D texture\nprecision highp float;\n\tprecision highp int;\n\tprecision highp sampler2D;\n\tprecision highp samplerCube;\n\tprecision highp sampler3D;\n\tprecision highp sampler2"
+    },
+    {
+     "gl": "webgl2",
+     "lines": 157,
+     "chars": 5279,
+     "stage": "fragment",
+     "version": "300",
+     "keywords": {
+      "hash": 1,
+      "textureLod": 2,
+      "shadow": 3,
+      "depth": 2,
+      "normal": 6,
+      "samplerCube": 4
+     },
+     "uniforms": [
+      "viewMatrix",
+      "cameraPosition",
+      "isOrthographic",
+      "colorTexture",
+      "invSize",
+      "direction",
+      "centerWeight",
+      "gaussianOffsets",
+      "gaussianWeights"
+     ],
+     "functions": [
+      "LinearTransferOETF",
+      "sRGBTransferEOTF",
+      "sRGBTransferOETF",
+      "linearToOutputTexel",
+      "luminance",
+      "pow2",
+      "pow3",
+      "pow4",
+      "max3",
+      "average",
+      "rand",
+      "precisionSafeLength",
+      "transformDirection",
+      "transformNormalByInverseViewMatrix",
+      "transformDirectionByInverseViewMatrix",
+      "isPerspectiveMatrix",
+      "equirectUv",
+      "BRDF_Lambert",
+      "F_Schlick",
+      "main"
+     ],
+     "head": "#version 300 es\n#define varying in\nlayout(location = 0) out highp vec4 pc_fragColor;\n#define gl_FragColor pc_fragColor\n#define gl_FragDepthEXT gl_FragDepth\n#define texture2D texture\n#define textureCube texture\n#define texture2DProj textureP"
+    },
+    {
+     "gl": "webgl2",
+     "lines": 78,
+     "chars": 1684,
+     "stage": "vertex",
+     "version": "300",
+     "keywords": {
+      "instanceMatrix": 1,
+      "shadow": 3,
+      "normal": 2,
+      "gl_Position": 1,
+      "samplerCube": 4
+     },
+     "uniforms": [
+      "modelMatrix",
+      "modelViewMatrix",
+      "projectionMatrix",
+      "viewMatrix",
+      "normalMatrix",
+      "cameraPosition",
+      "isOrthographic",
+      "morphTexture"
+     ],
+     "functions": [
+      "main"
+     ],
+     "head": "#version 300 es\n\n#define attribute in\n#define varying out\n#define texture2D texture\nprecision highp float;\n\tprecision highp int;\n\tprecision highp sampler2D;\n\tprecision highp samplerCube;\n\tprecision highp sampler3D;\n\tprecision highp sampler2"
+    },
+    {
+     "gl": "webgl2",
+     "lines": 157,
+     "chars": 5279,
+     "stage": "fragment",
+     "version": "300",
+     "keywords": {
+      "hash": 1,
+      "textureLod": 2,
+      "shadow": 3,
+      "depth": 2,
+      "normal": 6,
+      "samplerCube": 4
+     },
+     "uniforms": [
+      "viewMatrix",
+      "cameraPosition",
+      "isOrthographic",
+      "colorTexture",
+      "invSize",
+      "direction",
+      "centerWeight",
+      "gaussianOffsets",
+      "gaussianWeights"
+     ],
+     "functions": [
+      "LinearTransferOETF",
+      "sRGBTransferEOTF",
+      "sRGBTransferOETF",
+      "linearToOutputTexel",
+      "luminance",
+      "pow2",
+      "pow3",
+      "pow4",
+      "max3",
+      "average",
+      "rand",
+      "precisionSafeLength",
+      "transformDirection",
+      "transformNormalByInverseViewMatrix",
+      "transformDirectionByInverseViewMatrix",
+      "isPerspectiveMatrix",
+      "equirectUv",
+      "BRDF_Lambert",
+      "F_Schlick",
+      "main"
+     ],
+     "head": "#version 300 es\n#define varying in\nlayout(location = 0) out highp vec4 pc_fragColor;\n#define gl_FragColor pc_fragColor\n#define gl_FragDepthEXT gl_FragDepth\n#define texture2D texture\n#define textureCube texture\n#define texture2DProj textureP"
+    },
+    {
+     "gl": "webgl2",
+     "lines": 78,
+     "chars": 1684,
+     "stage": "vertex",
+     "version": "300",
+     "keywords": {
+      "instanceMatrix": 1,
+      "shadow": 3,
+      "normal": 2,
+      "gl_Position": 1,
+      "samplerCube": 4
+     },
+     "uniforms": [
+      "modelMatrix",
+      "modelViewMatrix",
+      "projectionMatrix",
+      "viewMatrix",
+      "normalMatrix",
+      "cameraPosition",
+      "isOrthographic",
+      "morphTexture"
+     ],
+     "functions": [
+      "main"
+     ],
+     "head": "#version 300 es\n\n#define attribute in\n#define varying out\n#define texture2D texture\nprecision highp float;\n\tprecision highp int;\n\tprecision highp sampler2D;\n\tprecision highp samplerCube;\n\tprecision highp sampler3D;\n\tprecision highp sampler2"
+    },
+    {
+     "gl": "webgl2",
+     "lines": 157,
+     "chars": 5279,
+     "stage": "fragment",
+     "version": "300",
+     "keywords": {
+      "hash": 1,
+      "textureLod": 2,
+      "shadow": 3,
+      "depth": 2,
+      "normal": 6,
+      "samplerCube": 4
+     },
+     "uniforms": [
+      "viewMatrix",
+      "cameraPosition",
+      "isOrthographic",
+      "colorTexture",
+      "invSize",
+      "direction",
+      "centerWeight",
+      "gaussianOffsets",
+      "gaussianWeights"
+     ],
+     "functions": [
+      "LinearTransferOETF",
+      "sRGBTransferEOTF",
+      "sRGBTransferOETF",
+      "linearToOutputTexel",
+      "luminance",
+      "pow2",
+      "pow3",
+      "pow4",
+      "max3",
+      "average",
+      "rand",
+      "precisionSafeLength",
+      "transformDirection",
+      "transformNormalByInverseViewMatrix",
+      "transformDirectionByInverseViewMatrix",
+      "isPerspectiveMatrix",
+      "equirectUv",
+      "BRDF_Lambert",
+      "F_Schlick",
+      "main"
+     ],
+     "head": "#version 300 es\n#define varying in\nlayout(location = 0) out highp vec4 pc_fragColor;\n#define gl_FragColor pc_fragColor\n#define gl_FragDepthEXT gl_FragDepth\n#define texture2D texture\n#define textureCube texture\n#define texture2DProj textureP"
+    },
+    {
+     "gl": "webgl2",
+     "lines": 78,
+     "chars": 1685,
+     "stage": "vertex",
+     "version": "300",
+     "keywords": {
+      "instanceMatrix": 1,
+      "shadow": 3,
+      "normal": 2,
+      "gl_Position": 1,
+      "samplerCube": 4
+     },
+     "uniforms": [
+      "modelMatrix",
+      "modelViewMatrix",
+      "projectionMatrix",
+      "viewMatrix",
+      "normalMatrix",
+      "cameraPosition",
+      "isOrthographic",
+      "morphTexture"
+     ],
+     "functions": [
+      "main"
+     ],
+     "head": "#version 300 es\n\n#define attribute in\n#define varying out\n#define texture2D texture\nprecision highp float;\n\tprecision highp int;\n\tprecision highp sampler2D;\n\tprecision highp samplerCube;\n\tprecision highp sampler3D;\n\tprecision highp sampler2"
+    },
+    {
+     "gl": "webgl2",
+     "lines": 157,
+     "chars": 5280,
+     "stage": "fragment",
+     "version": "300",
+     "keywords": {
+      "hash": 1,
+      "textureLod": 2,
+      "shadow": 3,
+      "depth": 2,
+      "normal": 6,
+      "samplerCube": 4
+     },
+     "uniforms": [
+      "viewMatrix",
+      "cameraPosition",
+      "isOrthographic",
+      "colorTexture",
+      "invSize",
+      "direction",
+      "centerWeight",
+      "gaussianOffsets",
+      "gaussianWeights"
+     ],
+     "functions": [
+      "LinearTransferOETF",
+      "sRGBTransferEOTF",
+      "sRGBTransferOETF",
+      "linearToOutputTexel",
+      "luminance",
+      "pow2",
+      "pow3",
+      "pow4",
+      "max3",
+      "average",
+      "rand",
+      "precisionSafeLength",
+      "transformDirection",
+      "transformNormalByInverseViewMatrix",
+      "transformDirectionByInverseViewMatrix",
+      "isPerspectiveMatrix",
+      "equirectUv",
+      "BRDF_Lambert",
+      "F_Schlick",
+      "main"
+     ],
+     "head": "#version 300 es\n#define varying in\nlayout(location = 0) out highp vec4 pc_fragColor;\n#define gl_FragColor pc_fragColor\n#define gl_FragDepthEXT gl_FragDepth\n#define texture2D texture\n#define textureCube texture\n#define texture2DProj textureP"
+    },
+    {
+     "gl": "webgl2",
+     "lines": 78,
+     "chars": 1680,
+     "stage": "vertex",
+     "version": "300",
+     "keywords": {
+      "instanceMatrix": 1,
+      "shadow": 3,
+      "normal": 2,
+      "gl_Position": 1,
+      "samplerCube": 4
+     },
+     "uniforms": [
+      "modelMatrix",
+      "modelViewMatrix",
+      "projectionMatrix",
+      "viewMatrix",
+      "normalMatrix",
+      "cameraPosition",
+      "isOrthographic",
+      "morphTexture"
+     ],
+     "functions": [
+      "main"
+     ],
+     "head": "#version 300 es\n\n#define attribute in\n#define varying out\n#define texture2D texture\nprecision highp float;\n\tprecision highp int;\n\tprecision highp sampler2D;\n\tprecision highp samplerCube;\n\tprecision highp sampler3D;\n\tprecision highp sampler2"
+    },
+    {
+     "gl": "webgl2",
+     "lines": 93,
+     "chars": 3289,
+     "stage": "fragment",
+     "version": "300",
+     "keywords": {
+      "textureLod": 2,
+      "shadow": 3,
+      "depth": 2,
+      "samplerCube": 4
+     },
+     "uniforms": [
+      "viewMatrix",
+      "cameraPosition",
+      "isOrthographic",
+      "blurTexture1",
+      "blurTexture2",
+      "blurTexture3",
+      "blurTexture4",
+      "blurTexture5",
+      "bloomStrength",
+      "bloomRadius",
+      "bloomFactors",
+      "bloomTintColors"
+     ],
+     "functions": [
+      "LinearTransferOETF",
+      "sRGBTransferEOTF",
+      "sRGBTransferOETF",
+      "linearToOutputTexel",
+      "luminance",
+      "lerpBloomFactor",
+      "main"
+     ],
+     "head": "#version 300 es\n#define varying in\nlayout(location = 0) out highp vec4 pc_fragColor;\n#define gl_FragColor pc_fragColor\n#define gl_FragDepthEXT gl_FragDepth\n#define texture2D texture\n#define textureCube texture\n#define texture2DProj textureP"
+    },
+    {
+     "gl": "webgl2",
+     "lines": 77,
+     "chars": 1651,
+     "stage": "vertex",
+     "version": "300",
+     "keywords": {
+      "instanceMatrix": 1,
+      "shadow": 3,
+      "normal": 2,
+      "gl_Position": 1,
+      "samplerCube": 4
+     },
+     "uniforms": [
+      "modelMatrix",
+      "modelViewMatrix",
+      "projectionMatrix",
+      "viewMatrix",
+      "normalMatrix",
+      "cameraPosition",
+      "isOrthographic",
+      "morphTexture"
+     ],
+     "functions": [
+      "main"
+     ],
+     "head": "#version 300 es\n\n#define attribute in\n#define varying out\n#define texture2D texture\nprecision highp float;\n\tprecision highp int;\n\tprecision highp sampler2D;\n\tprecision highp samplerCube;\n\tprecision highp sampler3D;\n\tprecision highp sampler2"
+    },
+    {
+     "gl": "webgl2",
+     "lines": 71,
+     "chars": 2165,
+     "stage": "fragment",
+     "version": "300",
+     "keywords": {
+      "textureLod": 2,
+      "shadow": 3,
+      "depth": 2,
+      "samplerCube": 4
+     },
+     "uniforms": [
+      "viewMatrix",
+      "cameraPosition",
+      "isOrthographic",
+      "opacity",
+      "tDiffuse"
+     ],
+     "functions": [
+      "LinearTransferOETF",
+      "sRGBTransferEOTF",
+      "sRGBTransferOETF",
+      "linearToOutputTexel",
+      "luminance",
+      "main"
+     ],
+     "head": "#version 300 es\n#define varying in\nlayout(location = 0) out highp vec4 pc_fragColor;\n#define gl_FragColor pc_fragColor\n#define gl_FragDepthEXT gl_FragDepth\n#define texture2D texture\n#define textureCube texture\n#define texture2DProj textureP"
+    },
+    {
+     "gl": "webgl2",
+     "lines": 20,
+     "chars": 368,
+     "stage": "vertex",
+     "version": null,
+     "keywords": {
+      "gl_Position": 1
+     },
+     "uniforms": [
+      "modelViewMatrix",
+      "projectionMatrix"
+     ],
+     "functions": [
+      "main"
+     ],
+     "head": "#define SHADER_TYPE RawShaderMaterial\n#define SHADER_NAME OutputShader\n#define SRGB_TRANSFER \n\n\t\tprecision highp float;\n\n\t\tuniform mat4 modelViewMatrix;\n\t\tuniform mat4 projectionMatrix;\n\n\t\tattribute vec3 position;\n\t\tattribute vec2 uv;\n\n\t\tva"
+    },
+    {
+     "gl": "webgl2",
+     "lines": 164,
+     "chars": 5075,
+     "stage": "fragment",
+     "version": null,
+     "keywords": {},
+     "uniforms": [
+      "tDiffuse",
+      "toneMappingExposure"
+     ],
+     "functions": [
+      "LinearToneMapping",
+      "ReinhardToneMapping",
+      "CineonToneMapping",
+      "RRTAndODTFit",
+      "ACESFilmicToneMapping",
+      "agxDefaultContrastApprox",
+      "AgXToneMapping",
+      "NeutralToneMapping",
+      "CustomToneMapping",
+      "LinearTransferOETF",
+      "sRGBTransferEOTF",
+      "sRGBTransferOETF",
+      "main"
+     ],
+     "head": "#define SHADER_TYPE RawShaderMaterial\n#define SHADER_NAME OutputShader\n#define SRGB_TRANSFER \n\n\n\t\tprecision highp float;\n\n\t\tuniform sampler2D tDiffuse;\n\n#ifndef saturate\n#define saturate( a ) clamp( a, 0.0, 1.0 )\n#endif\nuniform float toneMa"
+    }
+   ],
+   "draws": {
+    "webgl2.drawElements": {
+     "calls": 24,
+     "maxCount": 0,
+     "maxInstances": 0
+    },
+    "webgl2.drawElementsInstanced": {
+     "calls": 1128,
+     "maxCount": 0,
+     "maxInstances": 3240
+    },
+    "webgl2.drawArrays": {
+     "calls": 408,
+     "maxCount": 5030,
+     "maxInstances": 0
+    }
+   },
+   "textures": 20,
+   "programs": 15
+  },
+  "perf": {
+   "lcp": [
+    {
+     "t": 876,
+     "size": 8162,
+     "el": "SPAN.pointer-events-none [grid-area:1/1] text-[18px] le",
+     "url": null
+    }
+   ],
+   "cls": 0,
+   "longtasks": [
+    104,
+    93
+   ]
+  },
+  "resources": [
+   {
+    "name": "https://darkwoods.ai/assets/main-Bn2qUVdr.js",
+    "type": "script",
+    "xfer": 68752,
+    "enc": 68452,
+    "dec": 235760,
+    "ms": 255
+   },
+   {
+    "name": "https://darkwoods.ai/assets/ui-D8n7H9lh.js",
+    "type": "other",
+    "xfer": 15887,
+    "enc": 15587,
+    "dec": 43737,
+    "ms": 259
+   },
+   {
+    "name": "https://darkwoods.ai/assets/random-9e-5Jgj4.js",
+    "type": "other",
+    "xfer": 7385,
+    "enc": 7085,
+    "dec": 24311,
+    "ms": 115
+   },
+   {
+    "name": "https://darkwoods.ai/assets/start-analytics-BUGVFK--.js",
+    "type": "other",
+    "xfer": 122126,
+    "enc": 121826,
+    "dec": 377398,
+    "ms": 336
+   },
+   {
+    "name": "https://darkwoods.ai/assets/Check.es-BifqZr6o.js",
+    "type": "other",
+    "xfer": 904,
+    "enc": 604,
+    "dec": 1537,
+    "ms": 336
+   },
+   {
+    "name": "https://darkwoods.ai/assets/brand-mark-path-k7Ikizzs.js",
+    "type": "other",
+    "xfer": 622,
+    "enc": 322,
+    "dec": 627,
+    "ms": 337
+   },
+   {
+    "name": "https://darkwoods.ai/assets/start-analytics-D5fAXoSf.css",
+    "type": "link",
+    "xfer": 17163,
+    "enc": 16863,
+    "dec": 81482,
+    "ms": 258
+   },
+   {
+    "name": "https://www.googletagmanager.com/gtag/js?id=G-VW7ZRH5TVR",
+    "type": "script",
+    "xfer": 0,
+    "enc": 0,
+    "dec": 0,
+    "ms": 809
+   },
+   {
+    "name": "https://darkwoods.ai/assets/albert-sans-latin-wght-normal-BJ0ssN8N.woff2",
+    "type": "link",
+    "xfer": 32320,
+    "enc": 32020,
+    "dec": 32020,
+    "ms": 358
+   },
+   {
+    "name": "https://darkwoods.ai/assets/geist-mono-latin-wght-normal-XN7g48iV.woff2",
+    "type": "link",
+    "xfer": 23428,
+    "enc": 23128,
+    "dec": 23128,
+    "ms": 359
+   },
+   {
+    "name": "https://darkwoods.ai/assets/instrument-sans-latin-wght-normal-BbzFLZTg.woff2",
+    "type": "link",
+    "xfer": 30392,
+    "enc": 30092,
+    "dec": 30092,
+    "ms": 359
+   },
+   {
+    "name": "https://darkwoods.ai/assets/director-title-XL6nn6W1.webp",
+    "type": "video",
+    "xfer": 86702,
+    "enc": 86402,
+    "dec": 86402,
+    "ms": 378
+   },
+   {
+    "name": "https://darkwoods.ai/assets/studio-dawn-4-BABiiaki.webp",
+    "type": "img",
+    "xfer": 79450,
+    "enc": 79150,
+    "dec": 79150,
+    "ms": 272
+   },
+   {
+    "name": "https://darkwoods.ai/assets/studio-dawn-2-BzmNszQU.webp",
+    "type": "img",
+    "xfer": 40968,
+    "enc": 40668,
+    "dec": 40668,
+    "ms": 240
+   },
+   {
+    "name": "https://darkwoods.ai/assets/studio-dawn-1-CPguxV4l.webp",
+    "type": "img",
+    "xfer": 69834,
+    "enc": 69534,
+    "dec": 69534,
+    "ms": 274
+   },
+   {
+    "name": "https://darkwoods.ai/assets/studio-dawn-3-YFOoJVbI.webp",
+    "type": "img",
+    "xfer": 74910,
+    "enc": 74610,
+    "dec": 74610,
+    "ms": 276
+   },
+   {
+    "name": "https://darkwoods.ai/assets/growth-scene-B0tnImNa.js",
+    "type": "script",
+    "xfer": 7417,
+    "enc": 7117,
+    "dec": 16739,
+    "ms": 129
+   },
+   {
+    "name": "https://darkwoods.ai/assets/stage-BoDh-omc.js",
+    "type": "script",
+    "xfer": 144963,
+    "enc": 144663,
+    "dec": 555288,
+    "ms": 175
+   },
+   {
+    "name": "https://darkwoods.ai/assets/pulse-system-5OE5nTW4.js",
+    "type": "script",
+    "xfer": 6889,
+    "enc": 6589,
+    "dec": 22729,
+    "ms": 113
+   },
+   {
+    "name": "https://darkwoods.ai/assets/branch-lines-m8QZJwCR.js",
+    "type": "script",
+    "xfer": 6524,
+    "enc": 6224,
+    "dec": 18152,
+    "ms": 189
+   },
+   {
+    "name": "https://api.darkwoods.ai/v1/models",
+    "type": "fetch",
+    "xfer": 0,
+    "enc": 0,
+    "dec": 0,
+    "ms": 420
+   },
+   {
+    "name": "https://api.darkwoods.ai/staking/stats",
+    "type": "fetch",
+    "xfer": 0,
+    "enc": 0,
+    "dec": 0,
+    "ms": 408
+   },
+   {
+    "name": "https://api.darkwoods.ai/purchase/info",
+    "type": "fetch",
+    "xfer": 0,
+    "enc": 0,
+    "dec": 0,
+    "ms": 384
+   },
+   {
+    "name": "https://region1.google-analytics.com/g/collect?v=2&tid=G-VW7ZRH5TVR&gtm=45je6bh1v9264314699za208zd9264314699xf1&_p=1795938364571&gcd=13l3l3l2l1l1&npa=1&dma_cps=a&dma=1&cid=1750008631.1795938365&frm=0&ngs=1&pscdl=noapi&rc",
+    "type": "fetch",
+    "xfer": 0,
+    "enc": 0,
+    "dec": 0,
+    "ms": 278
+   }
+  ],
+  "timing": {
+   "dcl": 716,
+   "load": 1331,
+   "fcp": 876
+  }
+ },
+ "shots": {
+  "first_viewport": "docs/redesign/reference/home-1440x900-reduced-motion.jpg"
+ }
+}

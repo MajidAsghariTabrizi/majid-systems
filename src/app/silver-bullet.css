@@ -10,7 +10,7 @@
 .stack-intro { color: var(--fg-muted); max-width: 72ch; border-inline-start: 2px solid var(--accent); padding-inline-start: 1rem; margin-top: 1.2rem; }
 
 .chip-btn { cursor: pointer; min-height: 44px; display: inline-flex; align-items: center; gap: 0.45rem; background: transparent; font: inherit; color: var(--fg-muted); }
-.chip-btn.on { color: var(--accent); border-color: rgba(84, 43, 58, 0.55); background: rgba(84, 43, 58, 0.08); }
+.chip-btn.on { color: var(--accent); border-color: var(--line-strong); background: var(--stage-0); }
 .chip-quiet { color: var(--fg-muted); }
 .chip-mock { color: var(--accent-warm); border-color: rgba(171, 88, 54, 0.4); font-size: 0.6875rem; letter-spacing: 0.08em; }
 .dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
@@ -61,7 +61,7 @@
 .book-skill-note, .book-skill-policy { color: var(--fg-muted); font-size: 0.9rem; line-height: 1.6; max-width: 70ch; }
 .book-questions { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 0.5rem; }
 .book-question { display: block; padding: 0.7rem 1rem; border: 1px solid var(--border); border-radius: 8px; color: var(--fg); background: var(--bg-card); min-height: 44px; }
-.book-question:hover { border-color: rgba(84, 43, 58, 0.45); color: var(--accent); }
+.book-question:hover { border-color: var(--line-strong); color: var(--accent); }
 .related-list { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 0.4rem; }
 .related-list li { display: flex; flex-direction: column; gap: 0.1rem; }
 .rel-name { font-weight: 600; }
@@ -75,7 +75,7 @@
 .stack-diagram { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 0.8rem; margin-bottom: 1.4rem; }
 .stack-node { display: flex; flex-direction: column; gap: 0.3rem; align-items: flex-start; text-align: start; background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 0.9rem 1rem; cursor: pointer; min-height: 44px; font: inherit; color: var(--fg); }
 .stack-node:hover { border-color: var(--border-strong); }
-.stack-node.on { border-color: rgba(84, 43, 58, 0.6); background: rgba(84, 43, 58, 0.06); }
+.stack-node.on { border-color: var(--line-strong); background: var(--stage-0); }
 .stack-node-num { font-family: var(--font-mono); font-size: 0.75rem; color: var(--fg-muted); }
 .stack-node-name { font-weight: 600; font-size: 0.95rem; line-height: 1.35; }
 .stack-node-key { font-size: 0.72rem; color: var(--fg-muted); letter-spacing: 0.04em; }

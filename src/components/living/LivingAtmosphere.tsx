@@ -18,7 +18,7 @@ export function LivingAtmosphere({ locale }: { locale: Locale }) {
   return <div ref={ref} className={`lo-atmosphere${visible && home?.motionAllowed ? '' : ' is-resting'}`} aria-hidden="true" lang={locale}>
     <picture className="lo-landscape">
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src="/images/living-organization/tree-1280.webp" srcSet="/images/living-organization/tree-768.webp 768w, /images/living-organization/tree-1280.webp 1280w, /images/living-organization/tree-1536.webp 1536w" sizes="100vw" width="1536" height="1024" alt="" loading="lazy" />
+      <img src="/scene/strata-poster-600.webp" srcSet="/scene/strata-poster-600.webp 600w, /scene/strata-poster-1200.webp 1200w" sizes="100vw" width="1200" height="1600" alt="" loading="lazy" />
     </picture>
     <div className="lo-mist lo-mist-back" /><div className="lo-mist lo-mist-front" /><div className="lo-image-shade" />
   </div>;

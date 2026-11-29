@@ -1,0 +1,190 @@
+[
+ {
+  "viewport": [
+   1920,
+   1080
+  ],
+  "settle": "ok",
+  "shots": {
+   "first_viewport": "docs/redesign/reference/home-1920x1080-first-viewport.jpg"
+  },
+  "doc": [
+   1920,
+   11590,
+   1920,
+   "rgb(10, 10, 10)"
+  ],
+  "h1": {
+   "text": "Ask anything. The woods remember nothing.",
+   "font": "\"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif",
+   "size": "14px",
+   "lh": "21px",
+   "ls": "normal",
+   "weight": "400",
+   "rect": [
+    319,
+    87,
+    1,
+    1
+   ],
+   "color": "rgb(245, 245, 245)"
+  }
+ },
+ {
+  "viewport": [
+   1440,
+   900
+  ],
+  "settle": "ok",
+  "shots": {
+   "first_viewport": "docs/redesign/reference/home-1440x900-first-viewport.jpg"
+  },
+  "doc": [
+   1440,
+   10942,
+   1440,
+   "rgb(10, 10, 10)"
+  ],
+  "h1": {
+   "text": "Ask anything. The woods remember nothing.",
+   "font": "\"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif",
+   "size": "14px",
+   "lh": "21px",
+   "ls": "normal",
+   "weight": "400",
+   "rect": [
+    79,
+    87,
+    1,
+    1
+   ],
+   "color": "rgb(245, 245, 245)"
+  }
+ },
+ {
+  "viewport": [
+   1280,
+   800
+  ],
+  "settle": "ok",
+  "shots": {
+   "first_viewport": "docs/redesign/reference/home-1280x800-first-viewport.jpg"
+  },
+  "doc": [
+   1280,
+   10524,
+   1280,
+   "rgb(10, 10, 10)"
+  ],
+  "h1": {
+   "text": "Ask anything. The woods remember nothing.",
+   "font": "\"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif",
+   "size": "14px",
+   "lh": "21px",
+   "ls": "normal",
+   "weight": "400",
+   "rect": [
+    39,
+    87,
+    1,
+    1
+   ],
+   "color": "rgb(245, 245, 245)"
+  }
+ },
+ {
+  "viewport": [
+   768,
+   1024
+  ],
+  "settle": "ok",
+  "shots": {
+   "first_viewport": "docs/redesign/reference/home-768x1024-first-viewport.jpg"
+  },
+  "doc": [
+   768,
+   13565,
+   768,
+   "rgb(10, 10, 10)"
+  ],
+  "h1": {
+   "text": "Ask anything. The woods remember nothing.",
+   "font": "\"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif",
+   "size": "14px",
+   "lh": "21px",
+   "ls": "normal",
+   "weight": "400",
+   "rect": [
+    39,
+    87,
+    1,
+    1
+   ],
+   "color": "rgb(245, 245, 245)"
+  }
+ },
+ {
+  "viewport": [
+   390,
+   844
+  ],
+  "settle": "ok",
+  "shots": {
+   "first_viewport": "docs/redesign/reference/home-390x844-first-viewport.jpg"
+  },
+  "doc": [
+   390,
+   15589,
+   390,
+   "rgb(10, 10, 10)"
+  ],
+  "h1": {
+   "text": "Ask anything. The woods remember nothing.",
+   "font": "\"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif",
+   "size": "14px",
+   "lh": "21px",
+   "ls": "normal",
+   "weight": "400",
+   "rect": [
+    19,
+    79,
+    1,
+    1
+   ],
+   "color": "rgb(245, 245, 245)"
+  },
+  "menuButtons": []
+ },
+ {
+  "viewport": [
+   360,
+   800
+  ],
+  "settle": "ok",
+  "shots": {
+   "first_viewport": "docs/redesign/reference/home-360x800-first-viewport.jpg"
+  },
+  "doc": [
+   360,
+   15545,
+   360,
+   "rgb(10, 10, 10)"
+  ],
+  "h1": {
+   "text": "Ask anything. The woods remember nothing.",
+   "font": "\"Instrument Sans Variable\", \"Segoe UI\", system-ui, sans-serif",
+   "size": "14px",
+   "lh": "21px",
+   "ls": "normal",
+   "weight": "400",
+   "rect": [
+    19,
+    79,
+    1,
+    1
+   ],
+   "color": "rgb(245, 245, 245)"
+  },
+  "menuButtons": []
+ }
+]

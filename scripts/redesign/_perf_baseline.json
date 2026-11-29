@@ -1,0 +1,422 @@
+{
+"desktop": {
+"/en": {
+"lcp": 544,
+"cls": 0,
+"ttfb": 44,
+"kb": 440,
+"reqs": 23,
+"lcpEl": "IMG.",
+"inpProxy": null,
+"runs": [
+[
+788,
+0
+],
+[
+544,
+0
+],
+[
+304,
+0
+]
+]
+},
+"/fa": {
+"lcp": 312,
+"cls": 0,
+"ttfb": 35,
+"kb": 512,
+"reqs": 23,
+"lcpEl": "IMG.",
+"inpProxy": null,
+"runs": [
+[
+316,
+0
+],
+[
+308,
+0
+],
+[
+312,
+0
+]
+]
+},
+"/en/explore": {
+"lcp": 296,
+"cls": 0.0069,
+"ttfb": 34,
+"kb": 383,
+"reqs": 25,
+"lcpEl": "H1.",
+"inpProxy": null,
+"runs": [
+[
+492,
+0.0069
+],
+[
+296,
+0.0068
+],
+[
+260,
+0.0068
+]
+]
+},
+"/en/insights": {
+"lcp": 312,
+"cls": 0.0018,
+"ttfb": 29,
+"kb": 298,
+"reqs": 21,
+"lcpEl": "IMG.",
+"inpProxy": null,
+"runs": [
+[
+296,
+0.0018
+],
+[
+336,
+0.0018
+],
+[
+312,
+0.0018
+]
+]
+},
+"/journey": {
+"lcp": 312,
+"cls": 0.0027,
+"ttfb": 44,
+"kb": 306,
+"reqs": 17,
+"lcpEl": "SPAN.jv-map-sub",
+"inpProxy": null,
+"runs": [
+[
+448,
+0.0027
+],
+[
+296,
+0.0027
+],
+[
+312,
+0.0024
+]
+]
+},
+"/en/contact": {
+"lcp": 212,
+"cls": 0.2076,
+"ttfb": 27,
+"kb": 313,
+"reqs": 24,
+"lcpEl": "P.q-hero-body",
+"inpProxy": null,
+"runs": [
+[
+200,
+0.1831
+],
+[
+268,
+0.2076
+],
+[
+212,
+0.2076
+]
+]
+}
+},
+"desktop-4xcpu": {
+"/en": {
+"lcp": 820,
+"cls": 0,
+"ttfb": 34,
+"kb": 440,
+"reqs": 23,
+"lcpEl": "IMG.",
+"inpProxy": null,
+"runs": [
+[
+640,
+0
+],
+[
+820,
+0
+],
+[
+824,
+0
+]
+]
+},
+"/fa": {
+"lcp": 752,
+"cls": 0,
+"ttfb": 28,
+"kb": 512,
+"reqs": 23,
+"lcpEl": "IMG.",
+"inpProxy": null,
+"runs": [
+[
+772,
+0
+],
+[
+752,
+0
+],
+[
+700,
+0
+]
+]
+},
+"/en/explore": {
+"lcp": 992,
+"cls": 0.0069,
+"ttfb": 30,
+"kb": 383,
+"reqs": 25,
+"lcpEl": "H1.",
+"inpProxy": null,
+"runs": [
+[
+832,
+0.0069
+],
+[
+992,
+0.0068
+],
+[
+1100,
+0.0068
+]
+]
+},
+"/en/insights": {
+"lcp": 864,
+"cls": 0.0018,
+"ttfb": 27,
+"kb": 298,
+"reqs": 21,
+"lcpEl": "IMG.",
+"inpProxy": null,
+"runs": [
+[
+812,
+0.0018
+],
+[
+992,
+0.0018
+],
+[
+864,
+0.0018
+]
+]
+},
+"/journey": {
+"lcp": 1008,
+"cls": 0.0027,
+"ttfb": 39,
+"kb": 306,
+"reqs": 17,
+"lcpEl": "SPAN.jv-map-sub",
+"inpProxy": null,
+"runs": [
+[
+1028,
+0.0027
+],
+[
+984,
+0.0027
+],
+[
+1008,
+0.0027
+]
+]
+},
+"/en/contact": {
+"lcp": 572,
+"cls": 0.1772,
+"ttfb": 23,
+"kb": 304,
+"reqs": 22,
+"lcpEl": "P.q-hero-body",
+"inpProxy": null,
+"runs": [
+[
+540,
+0.1772
+],
+[
+572,
+0.1772
+],
+[
+580,
+0.1772
+]
+]
+}
+},
+"mobile-4xcpu": {
+"/en": {
+"lcp": 680,
+"cls": 0,
+"ttfb": 21,
+"kb": 453,
+"reqs": 23,
+"lcpEl": "IMG.",
+"inpProxy": null,
+"runs": [
+[
+680,
+0
+],
+[
+1008,
+0
+],
+[
+648,
+0
+]
+]
+},
+"/fa": {
+"lcp": 660,
+"cls": 0,
+"ttfb": 29,
+"kb": 526,
+"reqs": 23,
+"lcpEl": "IMG.",
+"inpProxy": null,
+"runs": [
+[
+660,
+0
+],
+[
+644,
+0
+],
+[
+692,
+0
+]
+]
+},
+"/en/explore": {
+"lcp": 1064,
+"cls": 0,
+"ttfb": 30,
+"kb": 383,
+"reqs": 25,
+"lcpEl": "P.lede",
+"inpProxy": null,
+"runs": [
+[
+1064,
+0
+],
+[
+1004,
+0
+],
+[
+1080,
+0
+]
+]
+},
+"/en/insights": {
+"lcp": 708,
+"cls": 0,
+"ttfb": 29,
+"kb": 298,
+"reqs": 21,
+"lcpEl": "IMG.",
+"inpProxy": null,
+"runs": [
+[
+908,
+0
+],
+[
+668,
+0
+],
+[
+708,
+0
+]
+]
+},
+"/journey": {
+"lcp": 896,
+"cls": 0,
+"ttfb": 38,
+"kb": 306,
+"reqs": 17,
+"lcpEl": "A.jv-logo",
+"inpProxy": null,
+"runs": [
+[
+1024,
+0
+],
+[
+896,
+0
+],
+[
+884,
+0
+]
+]
+},
+"/en/contact": {
+"lcp": 444,
+"cls": 0,
+"ttfb": 25,
+"kb": 304,
+"reqs": 22,
+"lcpEl": "P.q-hero-body",
+"inpProxy": null,
+"runs": [
+[
+444,
+0
+],
+[
+456,
+0
+],
+[
+408,
+0
+]
+]
+}
+}
+}

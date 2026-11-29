@@ -38,8 +38,19 @@ export function middleware(req: NextRequest) {
   // runtime rejects relative Location headers (Invalid URL), so the redirect
   // target is built explicitly from the canonical public origin instead.
   // (Development keeps req.url so local dev stays local.)
-  const base =
-    process.env.NODE_ENV === 'production' ? SITE.canonicalUrl : new URL(req.url).origin;
+  // Isolated preview opt-in (QV_PREVIEW_ORIGIN=1): keep redirect targets on the
+  // request's own origin (Host / X-Forwarded-* headers) so a production build
+  // served from another host never bounces to the public site. Unset = unchanged.
+  const forwardedHost = req.headers.get('x-forwarded-host');
+  const host = forwardedHost || req.headers.get('host');
+  const proto = req.headers.get('x-forwarded-proto') || (req.nextUrl.protocol || 'http:');
+  const requestOrigin =
+    process.env.QV_PREVIEW_ORIGIN === '1' && host
+      ? new URL(proto.replace(/:$/, '') + '://' + host).origin
+      : process.env.NODE_ENV === 'production'
+        ? SITE.canonicalUrl
+        : new URL(req.url).origin;
+  const base = requestOrigin;
 
   function redirectTo(path: string, status: 307 | 308): NextResponse {
     return NextResponse.redirect(new URL(path + search, base), status);

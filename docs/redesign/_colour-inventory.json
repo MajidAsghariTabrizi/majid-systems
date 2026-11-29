@@ -1,0 +1,3761 @@
+{
+ "rgba(247, 244, 236, 0.92)": {
+  "color": 0,
+  "bg": 2,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 2
+  },
+  "props": {
+   "background": 2
+  }
+ },
+ "rgba(171, 88, 54, 0.5)": {
+  "color": 0,
+  "bg": 4,
+  "border": 14,
+  "other": 3,
+  "files": {
+   "globals.css": 20,
+   "silver-bullet.css": 1
+  },
+  "props": {
+   "background-image": 2,
+   "border-color": 9,
+   "border-right": 1,
+   "stroke": 2,
+   "background": 2,
+   "border": 2,
+   "box-shadow": 3
+  }
+ },
+ "rgba(171, 88, 54, 0.06)": {
+  "color": 0,
+  "bg": 2,
+  "border": 0,
+  "other": 1,
+  "files": {
+   "globals.css": 3
+  },
+  "props": {
+   "background": 2,
+   "box-shadow": 1
+  }
+ },
+ "rgba(240, 168, 104, 0.04)": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "rgba(171, 88, 54, 0.25)": {
+  "color": 0,
+  "bg": 0,
+  "border": 3,
+  "other": 1,
+  "files": {
+   "globals.css": 4
+  },
+  "props": {
+   "border": 3,
+   "box-shadow": 1
+  }
+ },
+ "rgba(171, 88, 54, 0.05)": {
+  "color": 0,
+  "bg": 4,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 4
+  },
+  "props": {
+   "background": 4
+  }
+ },
+ "rgba(29, 26, 22, 0.121)": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "border-color": 1
+  }
+ },
+ "rgba(171, 88, 54, 0.4)": {
+  "color": 0,
+  "bg": 0,
+  "border": 7,
+  "other": 1,
+  "files": {
+   "globals.css": 7,
+   "silver-bullet.css": 1
+  },
+  "props": {
+   "box-shadow": 1,
+   "border": 2,
+   "border-color": 5
+  }
+ },
+ "rgba(171, 88, 54, 0)": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 2,
+  "files": {
+   "globals.css": 3
+  },
+  "props": {
+   "box-shadow": 2,
+   "border-left-color": 1
+  }
+ },
+ "rgba(29, 26, 22, 0.022)": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "rgba(240, 168, 104, 0.25)": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "border-color": 1
+  }
+ },
+ "rgba(240, 168, 104, 0.06)": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "rgba(171, 88, 54, 0.45)": {
+  "color": 0,
+  "bg": 0,
+  "border": 11,
+  "other": 1,
+  "files": {
+   "globals.css": 10,
+   "silver-bullet.css": 2
+  },
+  "props": {
+   "border-color": 5,
+   "box-shadow": 1,
+   "border": 6
+  }
+ },
+ "rgba(171, 88, 54, 0.07)": {
+  "color": 0,
+  "bg": 3,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 3
+  },
+  "props": {
+   "background": 3
+  }
+ },
+ "rgba(138, 180, 248, 0.45)": {
+  "color": 0,
+  "bg": 0,
+  "border": 2,
+  "other": 0,
+  "files": {
+   "globals.css": 2
+  },
+  "props": {
+   "border-color": 2
+  }
+ },
+ "rgba(138, 180, 248, 0.07)": {
+  "color": 0,
+  "bg": 2,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 2
+  },
+  "props": {
+   "background": 2
+  }
+ },
+ "rgba(240, 168, 104, 0.45)": {
+  "color": 0,
+  "bg": 0,
+  "border": 3,
+  "other": 0,
+  "files": {
+   "globals.css": 3
+  },
+  "props": {
+   "border-color": 2,
+   "border": 1
+  }
+ },
+ "rgba(240, 168, 104, 0.07)": {
+  "color": 0,
+  "bg": 4,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 4
+  },
+  "props": {
+   "background": 4
+  }
+ },
+ "rgba(140, 58, 43, 0.45)": {
+  "color": 0,
+  "bg": 0,
+  "border": 2,
+  "other": 0,
+  "files": {
+   "globals.css": 2
+  },
+  "props": {
+   "border-color": 2
+  }
+ },
+ "rgba(140, 58, 43, 0.06)": {
+  "color": 0,
+  "bg": 2,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 2
+  },
+  "props": {
+   "background": 2
+  }
+ },
+ "rgba(154, 160, 166, 0.45)": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "border-color": 1
+  }
+ },
+ "rgba(154, 160, 166, 0.06)": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "rgba(154, 160, 166, 0.4)": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "border-color": 1
+  }
+ },
+ "rgba(201, 185, 138, 0.45)": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "border-color": 1
+  }
+ },
+ "rgba(201, 185, 138, 0.06)": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "rgba(108, 114, 128, 0.4)": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "border-color": 1
+  }
+ },
+ "rgba(29, 26, 22, 0.165)": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "border-color": 1
+  }
+ },
+ "rgba(29, 26, 22, 0.033)": {
+  "color": 0,
+  "bg": 3,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 3
+  },
+  "props": {
+   "background": 3
+  }
+ },
+ "rgba(171, 88, 54, 0.045)": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "rgba(29, 26, 22, 0.055)": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 1,
+  "files": {
+   "globals.css": 2
+  },
+  "props": {
+   "stroke": 1,
+   "box-shadow": 1
+  }
+ },
+ "rgba(171, 88, 54, 0.55)": {
+  "color": 0,
+  "bg": 0,
+  "border": 4,
+  "other": 0,
+  "files": {
+   "globals.css": 4
+  },
+  "props": {
+   "stroke": 2,
+   "border-color": 2
+  }
+ },
+ "rgba(253, 251, 246, 0.96)": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "rgba(171, 88, 54, 0.08)": {
+  "color": 0,
+  "bg": 2,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 2
+  },
+  "props": {
+   "background": 2
+  }
+ },
+ "rgba(171, 88, 54, 0.14)": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "rgba(171, 88, 54, 0.35)": {
+  "color": 0,
+  "bg": 0,
+  "border": 5,
+  "other": 1,
+  "files": {
+   "globals.css": 6
+  },
+  "props": {
+   "border-left": 1,
+   "border-color": 2,
+   "border": 2,
+   "box-shadow": 1
+  }
+ },
+ "rgba(171, 88, 54, 0.025)": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "rgba(20, 23, 28, 0.55)": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "rgba(10, 11, 13, 0.92)": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "rgba(240, 168, 104, 0.4)": {
+  "color": 0,
+  "bg": 0,
+  "border": 5,
+  "other": 0,
+  "files": {
+   "globals.css": 5
+  },
+  "props": {
+   "border-color": 4,
+   "border": 1
+  }
+ },
+ "rgba(171, 88, 54, 0.035)": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "#16191f": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "fill": 1
+  }
+ },
+ "#151a18": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "fill": 1
+  }
+ },
+ "rgba(240, 168, 104, 0.55)": {
+  "color": 0,
+  "bg": 0,
+  "border": 2,
+  "other": 0,
+  "files": {
+   "globals.css": 2
+  },
+  "props": {
+   "stroke": 1,
+   "border-color": 1
+  }
+ },
+ "rgba(0, 0, 0, 0.45)": {
+  "color": 0,
+  "bg": 0,
+  "border": 0,
+  "other": 2,
+  "files": {
+   "globals.css": 2
+  },
+  "props": {
+   "box-shadow": 2
+  }
+ },
+ "#f5f1e9": {
+  "color": 8,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 8,
+   "signature.css": 1
+  },
+  "props": {
+   "color": 8,
+   "background": 1
+  }
+ },
+ "rgba(10, 11, 13, 0.72)": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "rgba(17, 19, 23, 0.75)": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "rgba(10, 11, 13, 0.95)": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "rgba(29, 26, 22, 0.039)": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "rgba(171, 88, 54, 0.22)": {
+  "color": 0,
+  "bg": 0,
+  "border": 0,
+  "other": 1,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "box-shadow": 1
+  }
+ },
+ "rgba(171, 88, 54, 0.42)": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "stroke": 1
+  }
+ },
+ "rgba(154, 160, 166, 0.34)": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "stroke": 1
+  }
+ },
+ "rgba(171, 88, 54, 0.85)": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "stroke": 1
+  }
+ },
+ "#14201b": {
+  "color": 0,
+  "bg": 0,
+  "border": 4,
+  "other": 0,
+  "files": {
+   "globals.css": 4
+  },
+  "props": {
+   "fill": 4
+  }
+ },
+ "rgba(226, 107, 107, 0.4)": {
+  "color": 0,
+  "bg": 0,
+  "border": 2,
+  "other": 0,
+  "files": {
+   "globals.css": 2
+  },
+  "props": {
+   "border-color": 1,
+   "border": 1
+  }
+ },
+ "rgba(240, 168, 104, 0.5)": {
+  "color": 0,
+  "bg": 0,
+  "border": 3,
+  "other": 0,
+  "files": {
+   "globals.css": 3
+  },
+  "props": {
+   "border": 2,
+   "border-color": 1
+  }
+ },
+ "rgba(154, 160, 166, 0.22)": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "stroke": 1
+  }
+ },
+ "rgba(171, 88, 54, 0.3)": {
+  "color": 0,
+  "bg": 0,
+  "border": 3,
+  "other": 0,
+  "files": {
+   "globals.css": 3
+  },
+  "props": {
+   "border-color": 2,
+   "border": 1
+  }
+ },
+ "rgba(226, 107, 107, 0.6)": {
+  "color": 0,
+  "bg": 0,
+  "border": 2,
+  "other": 0,
+  "files": {
+   "globals.css": 2
+  },
+  "props": {
+   "border-color": 2
+  }
+ },
+ "rgba(154, 160, 166, 0.2)": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "stroke": 1
+  }
+ },
+ "rgba(171, 88, 54, 0.7)": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "stroke": 1
+  }
+ },
+ "rgba(226, 107, 107, 0.7)": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "stroke": 1
+  }
+ },
+ "#1c1113": {
+  "color": 0,
+  "bg": 0,
+  "border": 2,
+  "other": 0,
+  "files": {
+   "globals.css": 2
+  },
+  "props": {
+   "fill": 2
+  }
+ },
+ "rgba(171, 88, 54, 0.6)": {
+  "color": 0,
+  "bg": 0,
+  "border": 3,
+  "other": 2,
+  "files": {
+   "globals.css": 5
+  },
+  "props": {
+   "stroke": 1,
+   "border-color": 2,
+   "box-shadow": 2
+  }
+ },
+ "rgba(29, 26, 22, 0.011)": {
+  "color": 0,
+  "bg": 3,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 3
+  },
+  "props": {
+   "background": 3
+  }
+ },
+ "rgba(29, 26, 22, 0.077)": {
+  "color": 0,
+  "bg": 0,
+  "border": 0,
+  "other": 1,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "box-shadow": 1
+  }
+ },
+ "#8ce4c3": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "rgba(29, 26, 22, 0.099)": {
+  "color": 0,
+  "bg": 0,
+  "border": 0,
+  "other": 1,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "box-shadow": 1
+  }
+ },
+ "rgba(240, 168, 104, 0.42)": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "border-color": 1
+  }
+ },
+ "#f4bc85": {
+  "color": 1,
+  "bg": 0,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "color": 1
+  }
+ },
+ "rgba(240, 168, 104, 0.7)": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "border-color": 1
+  }
+ },
+ "rgba(0, 0, 0, 0.4)": {
+  "color": 0,
+  "bg": 0,
+  "border": 0,
+  "other": 2,
+  "files": {
+   "globals.css": 2
+  },
+  "props": {
+   "box-shadow": 2
+  }
+ },
+ "rgba(10, 11, 13, 0.6)": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "rgba(171, 88, 54, 0.2)": {
+  "color": 0,
+  "bg": 1,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "globals.css": 2
+  },
+  "props": {
+   "border": 1,
+   "background": 1
+  }
+ },
+ "rgba(171, 88, 54, 0.38)": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "border-color": 1
+  }
+ },
+ "rgba(171, 88, 54, 0.1)": {
+  "color": 0,
+  "bg": 3,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 3
+  },
+  "props": {
+   "background": 3
+  }
+ },
+ "rgba(0, 0, 0, 0.5)": {
+  "color": 0,
+  "bg": 0,
+  "border": 0,
+  "other": 2,
+  "files": {
+   "globals.css": 2
+  },
+  "props": {
+   "box-shadow": 2
+  }
+ },
+ "rgba(0, 0, 0, 0.7)": {
+  "color": 0,
+  "bg": 0,
+  "border": 0,
+  "other": 1,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "box-shadow": 1
+  }
+ },
+ "#fff": {
+  "color": 8,
+  "bg": 2,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 2,
+   "header-v2.css": 2,
+   "living-organization.css": 5,
+   "solutions.css": 1
+  },
+  "props": {
+   "background": 2,
+   "color": 8
+  }
+ },
+ "#16181c": {
+  "color": 1,
+  "bg": 0,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "color": 1
+  }
+ },
+ "#444": {
+  "color": 2,
+  "bg": 0,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 2
+  },
+  "props": {
+   "color": 2
+  }
+ },
+ "#555": {
+  "color": 1,
+  "bg": 0,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "color": 1
+  }
+ },
+ "#ddd": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "border-bottom": 1
+  }
+ },
+ "#222": {
+  "color": 1,
+  "bg": 0,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "color": 1
+  }
+ },
+ "#e5e5e5": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "border-top": 1
+  }
+ },
+ "#0b7a55": {
+  "color": 2,
+  "bg": 0,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 2
+  },
+  "props": {
+   "color": 2
+  }
+ },
+ "#666": {
+  "color": 1,
+  "bg": 0,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "color": 1
+  }
+ },
+ "#777": {
+  "color": 1,
+  "bg": 0,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "color": 1
+  }
+ },
+ "rgba(229, 172, 127, 0.55)": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "border-color": 1
+  }
+ },
+ "rgba(231, 197, 166, 0.55)": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "border-color": 1
+  }
+ },
+ "rgba(231, 197, 166, 0.05)": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "#35242f": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "fill": 1
+  }
+ },
+ "#342a26": {
+  "color": 0,
+  "bg": 0,
+  "border": 2,
+  "other": 0,
+  "files": {
+   "globals.css": 2
+  },
+  "props": {
+   "fill": 2
+  }
+ },
+ "#35271f": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "fill": 1
+  }
+ },
+ "#302832": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "fill": 1
+  }
+ },
+ "#b7a5ae": {
+  "color": 1,
+  "bg": 0,
+  "border": 2,
+  "other": 0,
+  "files": {
+   "globals.css": 3
+  },
+  "props": {
+   "stroke": 1,
+   "color": 1,
+   "border": 1
+  }
+ },
+ "#907c88": {
+  "color": 0,
+  "bg": 0,
+  "border": 3,
+  "other": 0,
+  "files": {
+   "globals.css": 3
+  },
+  "props": {
+   "stroke": 2,
+   "border-color": 1
+  }
+ },
+ "#f4d9bf": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "fill": 1
+  }
+ },
+ "#241a23": {
+  "color": 3,
+  "bg": 4,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 6,
+   "exec.css": 1
+  },
+  "props": {
+   "color": 3,
+   "background": 4
+  }
+ },
+ "#f0d2b7": {
+  "color": 0,
+  "bg": 1,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "globals.css": 2
+  },
+  "props": {
+   "background": 1,
+   "border-color": 1
+  }
+ },
+ "rgba(250, 243, 232, 0.4)": {
+  "color": 0,
+  "bg": 0,
+  "border": 0,
+  "other": 1,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "box-shadow": 1
+  }
+ },
+ "#b9a8b1": {
+  "color": 2,
+  "bg": 0,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 2
+  },
+  "props": {
+   "color": 2
+  }
+ },
+ "rgba(231, 197, 166, 0.6)": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "border-color": 1
+  }
+ },
+ "rgba(231, 197, 166, 0.08)": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "rgba(36, 26, 35, 0.82)": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "#64505f": {
+  "color": 0,
+  "bg": 0,
+  "border": 5,
+  "other": 0,
+  "files": {
+   "globals.css": 5
+  },
+  "props": {
+   "border": 3,
+   "border-color": 1,
+   "border-top": 1
+  }
+ },
+ "#cfbfc8": {
+  "color": 4,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 5
+  },
+  "props": {
+   "color": 4,
+   "background": 1
+  }
+ },
+ "#faf3e8": {
+  "color": 3,
+  "bg": 0,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 1,
+   "signature.css": 2
+  },
+  "props": {
+   "color": 3
+  }
+ },
+ "#e7c5a6": {
+  "color": 2,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 1,
+   "signature.css": 2
+  },
+  "props": {
+   "background": 1,
+   "color": 2
+  }
+ },
+ "#e0aabc": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "outline": 1
+  }
+ },
+ "#30232e": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "#85707d": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "#e5ac7f": {
+  "color": 1,
+  "bg": 1,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "globals.css": 3
+  },
+  "props": {
+   "background": 1,
+   "border-color": 1,
+   "color": 1
+  }
+ },
+ "rgba(226, 107, 107, 0.05)": {
+  "color": 0,
+  "bg": 2,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 2
+  },
+  "props": {
+   "background": 2
+  }
+ },
+ "rgba(31, 92, 69, 0.18)": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "#c9c2b4": {
+  "color": 1,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "globals.css": 2
+  },
+  "props": {
+   "fill": 1,
+   "color": 1
+  }
+ },
+ "#a89f8d": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "fill": 1
+  }
+ },
+ "#7fbfa4": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "fill": 1
+  }
+ },
+ "#d9b87a": {
+  "color": 1,
+  "bg": 0,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "color": 1
+  }
+ },
+ "#b5ac9a": {
+  "color": 1,
+  "bg": 0,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "color": 1
+  }
+ },
+ "#3a352c": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "border-bottom-color": 1
+  }
+ },
+ "#e8e2d4": {
+  "color": 1,
+  "bg": 0,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "color": 1
+  }
+ },
+ "#4a443a": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "border-color": 1
+  }
+ },
+ "rgba(239, 233, 220, 0.06)": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "#e8a29a": {
+  "color": 1,
+  "bg": 0,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "color": 1
+  }
+ },
+ "rgba(226, 107, 107, 0.45)": {
+  "color": 0,
+  "bg": 0,
+  "border": 2,
+  "other": 0,
+  "files": {
+   "globals.css": 1,
+   "silver-bullet.css": 1
+  },
+  "props": {
+   "border-color": 2
+  }
+ },
+ "rgba(226, 107, 107, 0.1)": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "rgba(226, 107, 107, 0.5)": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "border-color": 1
+  }
+ },
+ "rgba(138, 180, 248, 0.5)": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "rgba(138, 180, 248, 0.1)": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "rgba(138, 180, 248, 0.4)": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "border-color": 1
+  }
+ },
+ "rgba(105, 222, 185, 0.05)": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "#f2f5ee": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "#e8eee3": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "#344657": {
+  "color": 0,
+  "bg": 0,
+  "border": 5,
+  "other": 1,
+  "files": {
+   "globals.css": 6
+  },
+  "props": {
+   "border-color": 5,
+   "text-decoration-color": 1
+  }
+ },
+ "rgba(31, 92, 69, 0.45)": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 1,
+  "files": {
+   "globals.css": 1,
+   "silver-bullet.css": 1
+  },
+  "props": {
+   "text-decoration-color": 1,
+   "border-color": 1
+  }
+ },
+ "#f5b968": {
+  "color": 2,
+  "bg": 1,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "globals.css": 3,
+   "site-polish.css": 1
+  },
+  "props": {
+   "border-left": 1,
+   "color": 2,
+   "background": 1
+  }
+ },
+ "#c8d4e0": {
+  "color": 1,
+  "bg": 0,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "color": 1
+  }
+ },
+ "rgba(105, 222, 185, 0.35)": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "border": 1
+  }
+ },
+ "rgba(105, 222, 185, 0.06)": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "rgba(245, 185, 104, 0.35)": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "border": 1
+  }
+ },
+ "rgba(245, 185, 104, 0.05)": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "rgba(105, 222, 185, 0.3)": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "border": 1
+  }
+ },
+ "rgba(105, 222, 185, 0.07)": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "rgba(10, 13, 18, 0.4)": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "#12141a": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "rgba(171, 88, 54, 0.16)": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "rgba(138, 180, 248, 0.10)": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "rgba(171, 88, 54, 0.8)": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "border-color": 1
+  }
+ },
+ "rgba(6, 7, 9, 0.72)": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "rgba(0, 0, 0, 0.6)": {
+  "color": 0,
+  "bg": 0,
+  "border": 0,
+  "other": 1,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "box-shadow": 1
+  }
+ },
+ "rgba(29, 26, 22, 0.008)": {
+  "color": 0,
+  "bg": 2,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 2
+  },
+  "props": {
+   "background": 2
+  }
+ },
+ "rgba(171, 88, 54, 0.10)": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "rgba(171, 88, 54, 0.28)": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "border": 1
+  }
+ },
+ "rgba(29, 26, 22, 0.015)": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "rgba(29, 26, 22, 0.028)": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "rgba(226, 107, 107, 0.09)": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "rgba(226, 107, 107, 0.35)": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "border": 1
+  }
+ },
+ "#e8a7a7": {
+  "color": 1,
+  "bg": 0,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "color": 1
+  }
+ },
+ "rgba(240, 168, 104, 0.08)": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "rgba(240, 168, 104, 0.3)": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "border": 1
+  }
+ },
+ "rgba(29, 26, 22, 0.007)": {
+  "color": 0,
+  "bg": 2,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 2
+  },
+  "props": {
+   "background": 2
+  }
+ },
+ "rgba(29, 26, 22, 0.017)": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "rgba(171, 88, 54, 0.12)": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "rgba(138, 180, 248, 0.05)": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "rgba(240, 168, 104, 0.35)": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "border": 1
+  }
+ },
+ "rgba(0, 0, 0, 0.35)": {
+  "color": 0,
+  "bg": 0,
+  "border": 0,
+  "other": 1,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "box-shadow": 1
+  }
+ },
+ "rgba(29, 26, 22, 0.014)": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "#9fc6b3": {
+  "color": 1,
+  "bg": 0,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "color": 1
+  }
+ },
+ "rgba(240, 168, 104, 0.75)": {
+  "color": 1,
+  "bg": 0,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "globals.css": 1
+  },
+  "props": {
+   "color": 1
+  }
+ },
+ "rgb(36 26 35 / 0.35)": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "header-v2.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "#542b3a08": {
+  "color": 0,
+  "bg": 0,
+  "border": 0,
+  "other": 1,
+  "files": {
+   "home-guide.css": 1
+  },
+  "props": {
+   "box-shadow": 1
+  }
+ },
+ "#080b09": {
+  "color": 1,
+  "bg": 16,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "living-organization.css": 17
+  },
+  "props": {
+   "background": 16,
+   "color": 1
+  }
+ },
+ "#d5dec9": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "border-color": 1
+  }
+ },
+ "rgb(181 201 160 / .12)": {
+  "color": 0,
+  "bg": 0,
+  "border": 0,
+  "other": 1,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "box-shadow": 1
+  }
+ },
+ "#e8e9e2": {
+  "color": 9,
+  "bg": 0,
+  "border": 0,
+  "other": 1,
+  "files": {
+   "living-organization.css": 10
+  },
+  "props": {
+   "color": 9,
+   "--sq-text": 1
+  }
+ },
+ "#d3d8ce": {
+  "color": 1,
+  "bg": 0,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "color": 1
+  }
+ },
+ "rgb(8 11 9 / .12)": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "rgb(232 233 226 / .22)": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "border-color": 1
+  }
+ },
+ "#c9d1c2": {
+  "color": 1,
+  "bg": 0,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "color": 1
+  }
+ },
+ "rgb(181 201 160 / .16)": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "#f3f4ed": {
+  "color": 1,
+  "bg": 0,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "color": 1
+  }
+ },
+ "rgb(232 233 226 / .3)": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "border-color": 1
+  }
+ },
+ "#10180e": {
+  "color": 4,
+  "bg": 0,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "living-organization.css": 4
+  },
+  "props": {
+   "color": 4
+  }
+ },
+ "#0b100c": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 1,
+  "files": {
+   "living-organization.css": 2
+  },
+  "props": {
+   "background": 1,
+   "--sq-bg": 1
+  }
+ },
+ "#b3bcad": {
+  "color": 1,
+  "bg": 0,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "color": 1
+  }
+ },
+ "#a3aca0": {
+  "color": 3,
+  "bg": 0,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "living-organization.css": 3
+  },
+  "props": {
+   "color": 3
+  }
+ },
+ "#d2dfc3": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "outline": 1
+  }
+ },
+ "#b5c9a0": {
+  "color": 2,
+  "bg": 1,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "living-organization.css": 4
+  },
+  "props": {
+   "color": 2,
+   "background": 1,
+   "border-top-color": 1
+  }
+ },
+ "#c3ceb9": {
+  "color": 1,
+  "bg": 0,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "color": 1
+  }
+ },
+ "#d8dfd1": {
+  "color": 1,
+  "bg": 0,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "color": 1
+  }
+ },
+ "#d0dec0": {
+  "color": 1,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "living-organization.css": 2
+  },
+  "props": {
+   "color": 1,
+   "border-color": 1
+  }
+ },
+ "#637858": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "border-bottom": 1
+  }
+ },
+ "#c9d6b9": {
+  "color": 0,
+  "bg": 1,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "living-organization.css": 2
+  },
+  "props": {
+   "background": 1,
+   "border-color": 1
+  }
+ },
+ "#e0e8d5": {
+  "color": 0,
+  "bg": 1,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "living-organization.css": 2
+  },
+  "props": {
+   "background": 1,
+   "border-color": 1
+  }
+ },
+ "rgb(220 235 210 / .34)": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "border-color": 1
+  }
+ },
+ "rgb(8 11 9 / .15)": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "#a7b59b": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "border-color": 1
+  }
+ },
+ "rgb(181 201 160 / .09)": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "#18221660": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "#bfc8b9": {
+  "color": 1,
+  "bg": 0,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "color": 1
+  }
+ },
+ "#a3b198": {
+  "color": 1,
+  "bg": 0,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "color": 1
+  }
+ },
+ "#b9c3b1": {
+  "color": 1,
+  "bg": 0,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "color": 1
+  }
+ },
+ "#a6b99a": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "#b9c6af": {
+  "color": 1,
+  "bg": 0,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "color": 1
+  }
+ },
+ "#080b09ed": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "#080b09b0": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "#080b0933": {
+  "color": 0,
+  "bg": 2,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "living-organization.css": 2
+  },
+  "props": {
+   "background": 2
+  }
+ },
+ "#080b090d": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "#080b094d": {
+  "color": 0,
+  "bg": 2,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "living-organization.css": 2
+  },
+  "props": {
+   "background": 2
+  }
+ },
+ "#080b091a": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "#080b092e": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "#adc09a30": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "#c3cfb524": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "#d0dfad": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "stroke": 1
+  }
+ },
+ "#687c60": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "border-inline-start": 1
+  }
+ },
+ "#9caa92": {
+  "color": 1,
+  "bg": 0,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "color": 1
+  }
+ },
+ "#1c291340": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "#667d4520": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "#0b100b": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "#080b0990": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "#c6d7ac": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "stroke": 1
+  }
+ },
+ "#d0dfb5": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "stroke": 1
+  }
+ },
+ "#93a48155": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "border": 1
+  }
+ },
+ "#dce5d2": {
+  "color": 1,
+  "bg": 0,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "color": 1
+  }
+ },
+ "#10170ee8": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "#c5d5b2": {
+  "color": 0,
+  "bg": 1,
+  "border": 2,
+  "other": 0,
+  "files": {
+   "living-organization.css": 3
+  },
+  "props": {
+   "border-color": 2,
+   "background": 1
+  }
+ },
+ "#24301f": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "#c2d1b3": {
+  "color": 1,
+  "bg": 0,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "color": 1
+  }
+ },
+ "#acbf9b": {
+  "color": 1,
+  "bg": 0,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "color": 1
+  }
+ },
+ "#536947": {
+  "color": 0,
+  "bg": 0,
+  "border": 0,
+  "other": 1,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "text-decoration-color": 1
+  }
+ },
+ "#8a9f76": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "stroke": 1
+  }
+ },
+ "#0c120d": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "#c9d8b5": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "border-inline-start-color": 1
+  }
+ },
+ "rgb(181 201 160 / .025)": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "#c8d6bc": {
+  "color": 1,
+  "bg": 0,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "color": 1
+  }
+ },
+ "#96a28d": {
+  "color": 1,
+  "bg": 0,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "color": 1
+  }
+ },
+ "#a7bc90": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "border-inline-start-color": 1
+  }
+ },
+ "#35452a20": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "#b3c39f": {
+  "color": 1,
+  "bg": 0,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "color": 1
+  }
+ },
+ "#080b0970": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "#080b09c9": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "#b4c0a9": {
+  "color": 1,
+  "bg": 0,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "color": 1
+  }
+ },
+ "#101810": {
+  "color": 0,
+  "bg": 3,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "living-organization.css": 3
+  },
+  "props": {
+   "background": 3
+  }
+ },
+ "#dce5d3": {
+  "color": 1,
+  "bg": 0,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "color": 1
+  }
+ },
+ "#243020": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "#8ba477": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "border-color": 1
+  }
+ },
+ "#141b15": {
+  "color": 0,
+  "bg": 0,
+  "border": 0,
+  "other": 1,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "--sq-surface": 1
+  }
+ },
+ "#1c281a": {
+  "color": 0,
+  "bg": 0,
+  "border": 0,
+  "other": 1,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "--sq-elev": 1
+  }
+ },
+ "#43513d": {
+  "color": 0,
+  "bg": 0,
+  "border": 2,
+  "other": 0,
+  "files": {
+   "living-organization.css": 2
+  },
+  "props": {
+   "--sq-border": 1,
+   "border": 1
+  }
+ },
+ "#acb9a2": {
+  "color": 0,
+  "bg": 0,
+  "border": 0,
+  "other": 1,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "--sq-text2": 1
+  }
+ },
+ "#c4d9a9": {
+  "color": 0,
+  "bg": 0,
+  "border": 0,
+  "other": 1,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "--sq-agent": 1
+  }
+ },
+ "#d2caa6": {
+  "color": 0,
+  "bg": 0,
+  "border": 0,
+  "other": 1,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "--sq-human": 1
+  }
+ },
+ "#c3ad7e": {
+  "color": 0,
+  "bg": 0,
+  "border": 0,
+  "other": 1,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "--sq-decision": 1
+  }
+ },
+ "#afbb9f": {
+  "color": 0,
+  "bg": 0,
+  "border": 0,
+  "other": 1,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "--sq-event": 1
+  }
+ },
+ "#829572": {
+  "color": 0,
+  "bg": 0,
+  "border": 0,
+  "other": 1,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "--sq-edge": 1
+  }
+ },
+ "#b8c9a6": {
+  "color": 1,
+  "bg": 0,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "color": 1
+  }
+ },
+ "#080b0980": {
+  "color": 0,
+  "bg": 2,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "living-organization.css": 2
+  },
+  "props": {
+   "background": 2
+  }
+ },
+ "#080b09eb": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "#080b0961": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "#080b0955": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "living-organization.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "rgba(36, 26, 35, 0.32)": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "mind-evidence.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "rgb(245 241 233 / .96)": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "signature.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "#eee4d9": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "signature.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "#826f70": {
+  "color": 0,
+  "bg": 0,
+  "border": 2,
+  "other": 0,
+  "files": {
+   "signature.css": 2
+  },
+  "props": {
+   "fill": 1,
+   "stroke": 1
+  }
+ },
+ "#a73e41": {
+  "color": 0,
+  "bg": 0,
+  "border": 2,
+  "other": 0,
+  "files": {
+   "signature.css": 2
+  },
+  "props": {
+   "fill": 1,
+   "stroke": 1
+  }
+ },
+ "rgb(56 30 42 / .035)": {
+  "color": 0,
+  "bg": 0,
+  "border": 0,
+  "other": 1,
+  "files": {
+   "signature.css": 1
+  },
+  "props": {
+   "box-shadow": 1
+  }
+ },
+ "#e9e1d5": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "signature.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "#ebe0d5": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "signature.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "#ad8b8d": {
+  "color": 0,
+  "bg": 0,
+  "border": 0,
+  "other": 1,
+  "files": {
+   "signature.css": 1
+  },
+  "props": {
+   "text-decoration-color": 1
+  }
+ },
+ "#ece2d5": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "signature.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "#faf6ef": {
+  "color": 0,
+  "bg": 2,
+  "border": 0,
+  "other": 1,
+  "files": {
+   "signature.css": 3
+  },
+  "props": {
+   "background": 2,
+   "box-shadow": 1
+  }
+ },
+ "#e6d9cd": {
+  "color": 0,
+  "bg": 0,
+  "border": 0,
+  "other": 2,
+  "files": {
+   "signature.css": 2
+  },
+  "props": {
+   "box-shadow": 2
+  }
+ },
+ "#c1afa1": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "signature.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "#d9c7b6": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "signature.css": 1
+  },
+  "props": {
+   "stroke": 1
+  }
+ },
+ "#b7a18e": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "signature.css": 1
+  },
+  "props": {
+   "stroke": 1
+  }
+ },
+ "#eee0d3": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "signature.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "rgba(84, 43, 58, 0.55)": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "silver-bullet.css": 1
+  },
+  "props": {
+   "border-color": 1
+  }
+ },
+ "rgba(84, 43, 58, 0.08)": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "silver-bullet.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "rgba(84, 43, 58, 0.45)": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "silver-bullet.css": 1
+  },
+  "props": {
+   "border-color": 1
+  }
+ },
+ "rgba(84, 43, 58, 0.6)": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "silver-bullet.css": 1
+  },
+  "props": {
+   "border-color": 1
+  }
+ },
+ "rgba(84, 43, 58, 0.06)": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "silver-bullet.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "#c99586": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "site-polish.css": 1
+  },
+  "props": {
+   "border": 1
+  }
+ },
+ "#fff5f0": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "site-polish.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "#e6ece4": {
+  "color": 1,
+  "bg": 0,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "site-polish.css": 1
+  },
+  "props": {
+   "color": 1
+  }
+ },
+ "#c9d4c8": {
+  "color": 1,
+  "bg": 0,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "site-polish.css": 1
+  },
+  "props": {
+   "color": 1
+  }
+ },
+ "#e4c18a": {
+  "color": 2,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "site-polish.css": 3
+  },
+  "props": {
+   "color": 2,
+   "background": 1
+  }
+ },
+ "#bce7d2": {
+  "color": 2,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "site-polish.css": 3
+  },
+  "props": {
+   "color": 2,
+   "background": 1
+  }
+ },
+ "#efb0a8": {
+  "color": 2,
+  "bg": 0,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "site-polish.css": 2
+  },
+  "props": {
+   "color": 2
+  }
+ },
+ "#394e43": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "site-polish.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "#658e77": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "site-polish.css": 1
+  },
+  "props": {
+   "border-color": 1
+  }
+ },
+ "#987b4d": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "site-polish.css": 1
+  },
+  "props": {
+   "border-color": 1
+  }
+ },
+ "#a16d65": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "site-polish.css": 1
+  },
+  "props": {
+   "border-color": 1
+  }
+ },
+ "#f1f5f9": {
+  "color": 2,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "site-polish.css": 3
+  },
+  "props": {
+   "color": 2,
+   "fill": 1
+  }
+ },
+ "#69deb9": {
+  "color": 2,
+  "bg": 0,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "site-polish.css": 2
+  },
+  "props": {
+   "color": 2
+  }
+ },
+ "#b4c3d1": {
+  "color": 1,
+  "bg": 0,
+  "border": 2,
+  "other": 0,
+  "files": {
+   "site-polish.css": 3
+  },
+  "props": {
+   "color": 1,
+   "fill": 2
+  }
+ },
+ "#a33": {
+  "color": 1,
+  "bg": 0,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "solutions.css": 1
+  },
+  "props": {
+   "color": 1
+  }
+ },
+ "#eef2ea": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "solutions.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "#c9d8c2": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "solutions.css": 1
+  },
+  "props": {
+   "border": 1
+  }
+ },
+ "#22421f": {
+  "color": 1,
+  "bg": 0,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "solutions.css": 1
+  },
+  "props": {
+   "color": 1
+  }
+ },
+ "#542b3a38": {
+  "color": 0,
+  "bg": 0,
+  "border": 0,
+  "other": 1,
+  "files": {
+   "solutions.css": 1
+  },
+  "props": {
+   "box-shadow": 1
+  }
+ },
+ "#f8ede9": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "exec.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ },
+ "rgba(36,26,35,0.04)": {
+  "color": 0,
+  "bg": 0,
+  "border": 0,
+  "other": 1,
+  "files": {
+   "exec.css": 1
+  },
+  "props": {
+   "box-shadow": 1
+  }
+ },
+ "rgba(36,26,35,0.08)": {
+  "color": 0,
+  "bg": 0,
+  "border": 0,
+  "other": 1,
+  "files": {
+   "exec.css": 1
+  },
+  "props": {
+   "box-shadow": 1
+  }
+ },
+ "#ece5d9": {
+  "color": 1,
+  "bg": 0,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "exec.css": 1
+  },
+  "props": {
+   "color": 1
+  }
+ },
+ "#51404b": {
+  "color": 0,
+  "bg": 0,
+  "border": 1,
+  "other": 0,
+  "files": {
+   "exec.css": 1
+  },
+  "props": {
+   "border": 1
+  }
+ },
+ "rgba(36,26,35,0.35)": {
+  "color": 0,
+  "bg": 1,
+  "border": 0,
+  "other": 0,
+  "files": {
+   "exec.css": 1
+  },
+  "props": {
+   "background": 1
+  }
+ }
+}

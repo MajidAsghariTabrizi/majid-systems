@@ -1,0 +1,252 @@
+/* =====================================================================
+   Quantiviq design system — tokens (v3, "Living System")
+   Single source of truth for colour, type, space, shape and motion.
+   Loaded LAST in every layout, after the legacy stylesheets: the legacy
+   token names at the bottom are re-bound here so that older components
+   adopt the system without being rewritten.
+   Contrast values in comments are computed against the stage tokens
+   (scripts/redesign/_colors.py).
+   ===================================================================== */
+
+:root {
+  color-scheme: dark;
+
+  /* ---- Stage: five near-black surfaces with a warm plum undertone ---- */
+  --stage-0: #060507;            /* void — hero scene backdrop, footer           */
+  --stage-1: #0c0b0d;            /* page                                         */
+  --stage-2: #141216;            /* raised — header bar, menus, panels           */
+  --stage-3: #1c191e;            /* cards, inputs                                */
+  --stage-4: #26222a;            /* hover, pressed                               */
+
+  /* ---- Ink: four text tiers ----------------------------------------- */
+  --ink-1: #f4efe8;              /* 17.2:1 on stage-1, 13.7:1 on stage-4 — primary */
+  --ink-2: #c9c1ba;              /* 11.1:1 — secondary                           */
+  --ink-3: #948c88;              /*  5.9:1 on stage-1, 4.7:1 on stage-4 — tertiary */
+  --ink-4: #6c6562;              /*  3.4:1 — disabled text, decorative glyphs only */
+
+  /* ---- Accent: the brand burgundy (#542b3a, hue 340) lifted for dark -- */
+  --accent: #e083a3;             /*  6.3:1 on stage-1 — links, active, focus     */
+  --accent-strong: #ec9bb6;      /*  7.3:1 — hover                               */
+  --accent-fill: #d96f93;        /* solid fill; pairs with --on-accent           */
+  --on-accent: #0c0b0d;          /*  6.6:1 on --accent-fill                      */
+  --accent-tint: rgba(224, 131, 163, .12);
+  --accent-line: rgba(224, 131, 163, .38);
+  --accent-glow: rgba(224, 131, 163, .22);
+
+  /* ---- Signal colours (data emphasis, status) — used sparingly ------ */
+  --amber: #e39663;              /*  8.2:1 — data emphasis, highlights           */
+  --amber-tint: rgba(227, 150, 99, .12);
+  --amber-line: rgba(227, 150, 99, .40);
+  --green: #6cd0ac;              /* 10.5:1 — success, live                       */
+  --green-tint: rgba(108, 208, 172, .12);
+  --green-line: rgba(108, 208, 172, .40);
+  --cyan: #63cee3;               /* 10.7:1 — information                         */
+  --cyan-tint: rgba(99, 206, 227, .10);
+  --danger: #f08c78;             /*  7.5:1 — errors                              */
+  --danger-tint: rgba(240, 140, 120, .12);
+  --danger-line: rgba(240, 140, 120, .42);
+  --sand: #d8b494;               /* decorative warm tone (from --celadon)        */
+  --warning: #e3b476;
+
+  /* ---- Lines: hairlines instead of borders and shadows -------------- */
+  --line: rgba(244, 239, 232, .10);
+  --line-quiet: rgba(244, 239, 232, .06);
+  --line-strong: rgba(244, 239, 232, .18);
+  --line-focus: var(--accent);
+
+  /* ---- Shape -------------------------------------------------------- */
+  --radius: 12px;
+  --radius-lg: 18px;
+  --radius-sm: 8px;
+  --radius-pill: 999px;
+  --shadow: 0 0 0 1px var(--line-quiet);
+  --shadow-lift: 0 0 0 1px var(--line), 0 24px 48px -28px rgba(0, 0, 0, .9);
+
+  /* ---- Layout ------------------------------------------------------- */
+  --max: 1200px;
+  --max-wide: 1360px;
+  --max-narrow: 720px;
+  --gutter: clamp(1rem, 3vw, 2.5rem);
+  --header-h: 64px;
+  --section-y: clamp(4.5rem, 12vh, 9rem);
+
+  /* ---- Type: Inter (EN) · Estedad (FA) · JetBrains Mono ------------- */
+  --font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --font-display: var(--font-sans);
+  --font-mono: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace;
+
+  --text-display: clamp(2.75rem, 1.5rem + 4.4vw, 5.25rem);   /* 44 → 84 px */
+  --text-h1: clamp(2.125rem, 1.45rem + 2.2vw, 3.25rem);       /* 34 → 52 px */
+  --text-h2: clamp(1.625rem, 1.28rem + 1.1vw, 2.375rem);      /* 26 → 38 px */
+  --text-h3: clamp(1.25rem, 1.12rem + .35vw, 1.375rem);       /* 20 → 22 px */
+  --text-h4: 1rem;                                             /* 16 px      */
+  --text-lead: clamp(1.125rem, 1.05rem + .35vw, 1.3125rem);   /* 18 → 21 px */
+  --text-body: 1rem;                                           /* 16 px      */
+  --text-support: .875rem;                                     /* 14 px      */
+  --text-micro: .75rem;                                        /* 12 px mono */
+  --text-code: .875rem;
+
+  /* legacy type tokens, re-bound to the scale above */
+  --fs-hero: var(--text-display);
+  --fs-h1: var(--text-h1);
+  --fs-h2: var(--text-h2);
+  --fs-h3: var(--text-h3);
+  --fs-h4: var(--text-h4);
+  --fs-body: var(--text-body);
+  --fs-support: var(--text-support);
+  --fs-btn: .9375rem;
+
+  --lh-display: 1.02;
+  --lh-heading: 1.08;
+  --lh-h2: 1.14;
+  --lh-h3: 1.3;
+  --lh-body: 1.7;
+  --lh-lead: 1.55;
+  --lh-tight: 1.25;
+
+  --ls-display: -.035em;
+  --ls-heading: -.025em;
+  --ls-h2: -.02em;
+  --ls-h3: -.01em;
+  --ls-micro: .14em;
+
+  /* ---- Motion ------------------------------------------------------- */
+  --ease-out: cubic-bezier(.22, 1, .36, 1);
+  --ease-in-out: cubic-bezier(.65, 0, .35, 1);
+  --ease-spring: cubic-bezier(.34, 1.56, .64, 1);
+  --dur-micro: 120ms;
+  --dur-fast: 180ms;
+  --dur-base: 280ms;
+  --dur-reveal: 720ms;
+  --dur-ambient: 9000ms;
+  --reveal-shift: 12px;
+
+  /* ---- Elevation / stacking ---------------------------------------- */
+  --z-header: 50;
+  --z-menu: 60;
+  --z-sheet: 70;
+  --z-toast: 80;
+
+  /* =====================================================================
+     Legacy token bridge — names that older components still consume.
+     ===================================================================== */
+  --canvas: var(--stage-1);
+  --bg: var(--stage-1);
+  --surface: var(--stage-2);
+  --surface-2: var(--stage-3);
+  --surface-dark: var(--stage-0);
+  --bg-elevated: var(--stage-3);
+  --bg-card: var(--stage-2);
+  --bg-card-hover: var(--stage-3);
+
+  --ink: var(--ink-1);
+  --text: var(--ink-1);
+  --fg: var(--ink-1);
+  --text-muted: var(--ink-2);
+  --muted: var(--ink-2);
+  --fg-muted: var(--ink-3);
+  --fg-subtle: var(--ink-3);
+
+  --brand: var(--accent);
+  --accent-warm: #e0a079;          /* AA warm text on dark */
+  --brass-ink: #d9b27a;
+  --celadon: var(--sand);
+  --copper: var(--amber);
+
+  /* Primary action = light fill, dark ink (reads as "the lit thing" on a dark stage) */
+  --action: var(--ink-1);
+  --action-hover: #ffffff;
+  --action-ink: var(--stage-1);
+  --on-accent: var(--stage-1);
+  --on-brand: var(--on-accent);
+  --on-action: var(--action-ink);
+
+  --focus: var(--accent);
+  --selected: var(--accent-tint);
+  --error: var(--danger);
+  --danger: var(--danger);
+  --success: var(--green);
+  --warning: var(--warning);
+  --disabled-fg: var(--ink-4);
+  --disabled-bg: var(--stage-3);
+
+  --inverse-fg: var(--ink-1);
+  --inverse-muted: var(--ink-2);
+  --border: var(--line);
+  --border-strong: var(--line-strong);
+  --border-quiet: var(--line-quiet);
+
+  --code-bg: var(--stage-0);
+  --code-fg: var(--ink-1);
+  --code-border: var(--line-strong);
+
+  --ok: var(--green);
+  --path: var(--accent);
+  --warn: var(--warning);
+  --disputed: var(--danger);
+  --unknown: var(--ink-3);
+  --stale: #cdb882;
+  --superseded: var(--ink-4);
+
+  --jv-fg: var(--ink-2);
+  --jv-sub: var(--ink-3);
+
+  --sq-bg: var(--stage-0);
+  --sq-surface: var(--stage-2);
+  --sq-elev: var(--stage-3);
+  --sq-border: var(--line-strong);
+  --sq-text: var(--ink-1);
+  --sq-text2: var(--ink-2);
+  --sq-agent: var(--sand);
+  --sq-human: var(--accent);
+  --sq-decision: var(--amber);
+  --sq-event: var(--cyan);
+  --sq-loss: var(--danger);
+  --sq-edge: var(--ink-3);
+
+  /* executive experience (/meet-majid) */
+  --ex-ivory: var(--stage-1);
+  --ex-ivory-deep: var(--stage-2);
+  --ex-ink: var(--ink-1);
+  --ex-ink-soft: var(--ink-2);
+  --ex-ink-mute: var(--ink-3);
+  --ex-ink-mute-ink: var(--ink-3);
+  --ex-forest: var(--accent-fill);
+  --ex-forest-deep: var(--accent);
+  --ex-brass: var(--amber);
+  --ex-brass-soft: var(--sand);
+  --ex-brass-ink: var(--amber);
+  --ex-line: var(--line);
+  --ex-card: var(--stage-2);
+  --ex-danger: var(--danger);
+}
+
+/* Persian: Estedad, no negative tracking (it damages joined script),
+   roomier line heights, a slightly larger body size for equal presence. */
+[lang="fa"] {
+  --font-sans: 'Estedad', 'Vazirmatn', Tahoma, 'Segoe UI', sans-serif;
+  --font-display: var(--font-sans);
+  --text-body: 1.0625rem;
+  --text-support: .9375rem;
+  --lh-display: 1.28;
+  --lh-heading: 1.32;
+  --lh-h2: 1.4;
+  --lh-h3: 1.55;
+  --lh-body: 1.95;
+  --lh-lead: 1.85;
+  --ls-display: 0;
+  --ls-heading: 0;
+  --ls-h2: 0;
+  --ls-h3: 0;
+  --ls-micro: .02em;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-micro: 0ms;
+    --dur-fast: 0ms;
+    --dur-base: 0ms;
+    --dur-reveal: 0ms;
+    --reveal-shift: 0px;
+  }
+}

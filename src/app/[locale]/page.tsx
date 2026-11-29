@@ -9,10 +9,10 @@ import { LivingAnatomy } from '@/components/living/LivingAnatomy';
 import { LivingSimulator } from '@/components/living/LivingSimulator';
 import { LivingHome, LivingMotionControl } from '@/components/living/LivingHome';
 import { SystemFlow } from '@/components/LearningLoop';
-import '../living-organization.css';
+import '../design-system/home.css';
 
 export const viewport: Viewport = {
-  themeColor: '#080b09', colorScheme: 'dark',
+  themeColor: '#060507', colorScheme: 'dark',
   width: 'device-width', initialScale: 1, maximumScale: 5,
 };
 
@@ -41,8 +41,7 @@ export default async function LocaleHome({ params }: { params: { locale: string 
   return (
     <LivingHome>
       {locale === 'en' && <link rel="preload" href="/fonts/Inter-Variable-latin.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />}
-      <link rel="preload" as="image" media="(min-width: 1001px)" href="/images/living-organization/tree-1536.webp" imageSrcSet="/images/living-organization/tree-768.webp 768w, /images/living-organization/tree-1280.webp 1280w, /images/living-organization/tree-1536.webp 1536w" imageSizes="75vw" fetchPriority="high" />
-      <link rel="preload" as="image" media="(max-width: 1000px)" href="/images/living-organization/tree-mobile-480.webp" imageSrcSet="/images/living-organization/tree-mobile-480.webp 480w, /images/living-organization/tree-mobile-768.webp 768w" imageSizes="(max-width: 500px) 100vw, 500px" fetchPriority="high" />
+      <link rel="preload" as="image" href="/scene/strata-poster-600.webp" imageSrcSet="/scene/strata-poster-600.webp 600w, /scene/strata-poster-1200.webp 1200w" imageSizes="(max-width: 1000px) 100vw, 52vw" fetchPriority="high" />
 
       <section className="lo-hero" aria-labelledby="lo-title">
         <div className="lo-container lo-hero-content">

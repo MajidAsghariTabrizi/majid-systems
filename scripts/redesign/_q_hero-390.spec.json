@@ -1,0 +1,22 @@
+{
+ "url": "https://darkwoods.ai/",
+ "viewport": [
+  390,
+  844
+ ],
+ "settleMs": 4500,
+ "jsFile": "scripts/redesign/_q_hero.js",
+ "out": "docs/redesign/reference/hero-composition-390x844.json",
+ "printLimit": 200,
+ "shots": [
+  {
+   "name": "hero-390x844-first-viewport",
+   "waitMs": 900
+  },
+  {
+   "name": "hero-canvas-only-390x844",
+   "only": "canvas",
+   "waitMs": 900
+  }
+ ]
+}

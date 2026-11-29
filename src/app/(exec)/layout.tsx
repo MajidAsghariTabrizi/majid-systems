@@ -1,5 +1,9 @@
 import type { ReactNode } from 'react';
 import './exec.css';
+import '../design-system/tokens.css';
+import '../design-system/base.css';
+import '../design-system/components.css';
+import '../design-system/migration.css';
 import { AnalyticsScript } from '@/components/AnalyticsScript';
 
 /**

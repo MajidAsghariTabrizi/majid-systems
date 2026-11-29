@@ -1,0 +1,1822 @@
+{
+"agg": {
+"color-contrast": {
+"impact": "serious",
+"pages": 14,
+"nodes": 60,
+"sample": [
+"section[aria-label=\"Choose your lens (optional)\"] > .role-row[role=\"group\"] > .on.role-chip.chip-btn > strong",
+"section[aria-label=\"Choose a business problem\"] > .role-row[role=\"group\"] > .on.role-chip.chip-btn > strong",
+"li[data-step=\"0\"]"
+],
+"html": "<strong>CEO</strong>"
+},
+"link-in-text-block": {
+"impact": "serious",
+"pages": 4,
+"nodes": 4,
+"sample": [
+"a[href$=\"methodology\"]"
+],
+"html": "<a href=\"/en/insights/methodology\">how we research</a>"
+},
+"target-size": {
+"impact": "serious",
+"pages": 2,
+"nodes": 4,
+"sample": [
+".repo-link",
+"a[href$=\"explore#source-onyx\"]"
+],
+"html": "<a class=\"repo-link\" href=\"https://github.com/onyx-dot-app/onyx\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub ↗</a>"
+},
+"scrollable-region-focusable": {
+"impact": "serious",
+"pages": 4,
+"nodes": 4,
+"sample": [
+"table"
+],
+"html": "<table>"
+},
+"nested-interactive": {
+"impact": "serious",
+"pages": 4,
+"nodes": 5,
+"sample": [
+"svg[viewBox=\"0 0 1150 700\"]"
+],
+"html": "<svg viewBox=\"0 0 1150 700\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"The system, as it actually connec"
+}
+},
+"pages": [
+{
+"route": "/en",
+"vp": "1440x900",
+"violations": [],
+"struct": {
+"lang": "en",
+"title": 54,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 17,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/en",
+"vp": "390x844",
+"violations": [],
+"struct": {
+"lang": "en",
+"title": 54,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 17,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/fa",
+"vp": "1440x900",
+"violations": [],
+"struct": {
+"lang": "fa",
+"title": 53,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 17,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/fa",
+"vp": "390x844",
+"violations": [],
+"struct": {
+"lang": "fa",
+"title": 53,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 17,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/en/about",
+"vp": "1440x900",
+"violations": [],
+"struct": {
+"lang": "en",
+"title": 66,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 2,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/en/about",
+"vp": "390x844",
+"violations": [],
+"struct": {
+"lang": "en",
+"title": 66,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 2,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/fa/about",
+"vp": "1440x900",
+"violations": [],
+"struct": {
+"lang": "fa",
+"title": 51,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 2,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/fa/about",
+"vp": "390x844",
+"violations": [],
+"struct": {
+"lang": "fa",
+"title": 51,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 2,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/en/contact",
+"vp": "1440x900",
+"violations": [],
+"struct": {
+"lang": "en",
+"title": 42,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 1,
+"imgsNoAlt": 0,
+"pressed": 2,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/en/contact",
+"vp": "390x844",
+"violations": [],
+"struct": {
+"lang": "en",
+"title": 42,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 1,
+"imgsNoAlt": 0,
+"pressed": 2,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/fa/contact",
+"vp": "1440x900",
+"violations": [],
+"struct": {
+"lang": "fa",
+"title": 39,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 1,
+"imgsNoAlt": 0,
+"pressed": 2,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/fa/contact",
+"vp": "390x844",
+"violations": [],
+"struct": {
+"lang": "fa",
+"title": 39,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 1,
+"imgsNoAlt": 0,
+"pressed": 2,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/en/explore",
+"vp": "1440x900",
+"violations": [
+{
+"id": "color-contrast",
+"impact": "serious",
+"n": 9,
+"targets": [
+"section[aria-label=\"Choose your lens (optional)\"] > .role-row[role=\"group\"] > .on.role-chip.chip-btn > strong",
+"section[aria-label=\"Choose a business problem\"] > .role-row[role=\"group\"] > .on.role-chip.chip-btn > strong",
+"li[data-step=\"0\"]"
+],
+"html": "<strong>CEO</strong>"
+}
+],
+"struct": {
+"lang": "en",
+"title": 73,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 20,
+"canvasAriaHidden": true,
+"liveRegions": 1
+},
+"error": null
+},
+{
+"route": "/en/explore",
+"vp": "390x844",
+"violations": [
+{
+"id": "color-contrast",
+"impact": "serious",
+"n": 17,
+"targets": [
+"section[aria-label=\"Choose your lens (optional)\"] > .role-row[role=\"group\"] > .on.role-chip.chip-btn > strong",
+"section[aria-label=\"Choose a business problem\"] > .role-row[role=\"group\"] > .on.role-chip.chip-btn > strong",
+".sm-k:nth-child(1)"
+],
+"html": "<strong>CEO</strong>"
+}
+],
+"struct": {
+"lang": "en",
+"title": 73,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 17,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/en/insights",
+"vp": "1440x900",
+"violations": [],
+"struct": {
+"lang": "en",
+"title": 75,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 2,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/en/insights",
+"vp": "390x844",
+"violations": [],
+"struct": {
+"lang": "en",
+"title": 75,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 2,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/en/insights/books",
+"vp": "1440x900",
+"violations": [
+{
+"id": "color-contrast",
+"impact": "serious",
+"n": 1,
+"targets": [
+".on"
+],
+"html": "<button class=\"chip chip-btn on\" aria-pressed=\"true\">All<!-- --> (<!-- -->10<!-- -->)</button>"
+}
+],
+"struct": {
+"lang": "en",
+"title": 70,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 9,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/en/insights/books",
+"vp": "390x844",
+"violations": [
+{
+"id": "color-contrast",
+"impact": "serious",
+"n": 1,
+"targets": [
+".on"
+],
+"html": "<button class=\"chip chip-btn on\" aria-pressed=\"true\">All<!-- --> (<!-- -->10<!-- -->)</button>"
+}
+],
+"struct": {
+"lang": "en",
+"title": 70,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 9,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/en/insights/books/ai-engineering",
+"vp": "1440x900",
+"violations": [],
+"struct": {
+"lang": "en",
+"title": 85,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 2,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/en/insights/books/ai-engineering",
+"vp": "390x844",
+"violations": [],
+"struct": {
+"lang": "en",
+"title": 85,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 2,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/en/insights/topics/ai-native-operations",
+"vp": "1440x900",
+"violations": [],
+"struct": {
+"lang": "en",
+"title": 69,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 2,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/en/insights/topics/ai-native-operations",
+"vp": "390x844",
+"violations": [],
+"struct": {
+"lang": "en",
+"title": 69,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 2,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/en/insights/author",
+"vp": "1440x900",
+"violations": [
+{
+"id": "link-in-text-block",
+"impact": "serious",
+"n": 1,
+"targets": [
+"a[href$=\"methodology\"]"
+],
+"html": "<a href=\"/en/insights/methodology\">how we research</a>"
+}
+],
+"struct": {
+"lang": "en",
+"title": 40,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 2,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/en/insights/author",
+"vp": "390x844",
+"violations": [
+{
+"id": "link-in-text-block",
+"impact": "serious",
+"n": 1,
+"targets": [
+"a[href$=\"methodology\"]"
+],
+"html": "<a href=\"/en/insights/methodology\">how we research</a>"
+}
+],
+"struct": {
+"lang": "en",
+"title": 40,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 2,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/en/insights/methodology",
+"vp": "1440x900",
+"violations": [],
+"struct": {
+"lang": "en",
+"title": 54,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 2,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/en/insights/methodology",
+"vp": "390x844",
+"violations": [],
+"struct": {
+"lang": "en",
+"title": 54,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 2,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/en/insights/enterprise-ai-stack",
+"vp": "1440x900",
+"violations": [
+{
+"id": "target-size",
+"impact": "serious",
+"n": 2,
+"targets": [
+".repo-link",
+"a[href$=\"explore#source-onyx\"]"
+],
+"html": "<a class=\"repo-link\" href=\"https://github.com/onyx-dot-app/onyx\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub ↗</a>"
+}
+],
+"struct": {
+"lang": "en",
+"title": 74,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 2,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/en/insights/enterprise-ai-stack",
+"vp": "390x844",
+"violations": [
+{
+"id": "target-size",
+"impact": "serious",
+"n": 2,
+"targets": [
+".repo-link",
+"a[href$=\"explore#source-onyx\"]"
+],
+"html": "<a class=\"repo-link\" href=\"https://github.com/onyx-dot-app/onyx\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub ↗</a>"
+}
+],
+"struct": {
+"lang": "en",
+"title": 74,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 2,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/en/insights/agentic-ai-for-fmcg-commercial-operations",
+"vp": "1440x900",
+"violations": [],
+"struct": {
+"lang": "en",
+"title": 74,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 17,
+"imgsNoAlt": 0,
+"pressed": 2,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/en/insights/agentic-ai-for-fmcg-commercial-operations",
+"vp": "390x844",
+"violations": [
+{
+"id": "scrollable-region-focusable",
+"impact": "serious",
+"n": 1,
+"targets": [
+"table"
+],
+"html": "<table>"
+}
+],
+"struct": {
+"lang": "en",
+"title": 74,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 17,
+"imgsNoAlt": 0,
+"pressed": 2,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/fa/insights/agentic-ai-for-fmcg-commercial-operations",
+"vp": "1440x900",
+"violations": [],
+"struct": {
+"lang": "fa",
+"title": 61,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 1,
+"imgsNoAlt": 0,
+"pressed": 2,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/fa/insights/agentic-ai-for-fmcg-commercial-operations",
+"vp": "390x844",
+"violations": [
+{
+"id": "scrollable-region-focusable",
+"impact": "serious",
+"n": 1,
+"targets": [
+"table"
+],
+"html": "<table>"
+}
+],
+"struct": {
+"lang": "fa",
+"title": 61,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 18,
+"imgsNoAlt": 0,
+"pressed": 2,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/en/lab",
+"vp": "1440x900",
+"violations": [
+{
+"id": "color-contrast",
+"impact": "serious",
+"n": 8,
+"targets": [
+".mute:nth-child(3) > .lab-mono:nth-child(2)",
+".mute:nth-child(3) > .lab-mono:nth-child(3)",
+".mute:nth-child(7) > .lab-mono:nth-child(2)"
+],
+"html": "<span class=\"lab-mono\">N/A</span>"
+},
+{
+"id": "nested-interactive",
+"impact": "serious",
+"n": 1,
+"targets": [
+"svg[viewBox=\"0 0 1150 700\"]"
+],
+"html": "<svg viewBox=\"0 0 1150 700\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"The system, as it actually connec"
+}
+],
+"struct": {
+"lang": "en",
+"title": 79,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 122,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/en/lab",
+"vp": "390x844",
+"violations": [
+{
+"id": "color-contrast",
+"impact": "serious",
+"n": 8,
+"targets": [
+".mute:nth-child(3) > .lab-mono:nth-child(2)",
+".mute:nth-child(3) > .lab-mono:nth-child(3)",
+".mute:nth-child(7) > .lab-mono:nth-child(2)"
+],
+"html": "<span class=\"lab-mono\">N/A</span>"
+},
+{
+"id": "nested-interactive",
+"impact": "serious",
+"n": 1,
+"targets": [
+"svg[viewBox=\"0 0 1150 700\"]"
+],
+"html": "<svg viewBox=\"0 0 1150 700\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"The system, as it actually connec"
+}
+],
+"struct": {
+"lang": "en",
+"title": 79,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 122,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/en/leadership",
+"vp": "1440x900",
+"violations": [],
+"struct": {
+"lang": "en",
+"title": 74,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 2,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/en/leadership",
+"vp": "390x844",
+"violations": [],
+"struct": {
+"lang": "en",
+"title": 74,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 2,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/en/method",
+"vp": "1440x900",
+"violations": [],
+"struct": {
+"lang": "en",
+"title": 44,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 2,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/en/method",
+"vp": "390x844",
+"violations": [],
+"struct": {
+"lang": "en",
+"title": 44,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 2,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/en/mind",
+"vp": "1440x900",
+"violations": [
+{
+"id": "color-contrast",
+"impact": "serious",
+"n": 1,
+"targets": [
+".on"
+],
+"html": "<button type=\"button\" class=\"chip chip-btn mind-scope-chip on\" aria-pressed=\"true\">Everything</button>"
+}
+],
+"struct": {
+"lang": "en",
+"title": 70,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 8,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/en/mind",
+"vp": "390x844",
+"violations": [
+{
+"id": "color-contrast",
+"impact": "serious",
+"n": 1,
+"targets": [
+".on"
+],
+"html": "<button type=\"button\" class=\"chip chip-btn mind-scope-chip on\" aria-pressed=\"true\">Everything</button>"
+}
+],
+"struct": {
+"lang": "en",
+"title": 70,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 8,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/en/mind/flows",
+"vp": "1440x900",
+"violations": [
+{
+"id": "color-contrast",
+"impact": "serious",
+"n": 2,
+"targets": [
+".book-filters > .on.chip-btn",
+".flow-mode-toggle > .on.chip-btn"
+],
+"html": "<button class=\"chip chip-btn on\" aria-pressed=\"true\">All domains<!-- --> (<!-- -->12<!-- -->)</button>"
+}
+],
+"struct": {
+"lang": "en",
+"title": 70,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 11,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/en/mind/flows",
+"vp": "390x844",
+"violations": [
+{
+"id": "color-contrast",
+"impact": "serious",
+"n": 2,
+"targets": [
+".book-filters > .on.chip-btn",
+".flow-mode-toggle > .on.chip-btn"
+],
+"html": "<button class=\"chip chip-btn on\" aria-pressed=\"true\">All domains<!-- --> (<!-- -->12<!-- -->)</button>"
+}
+],
+"struct": {
+"lang": "en",
+"title": 70,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 11,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/fa/mind/flows",
+"vp": "1440x900",
+"violations": [
+{
+"id": "color-contrast",
+"impact": "serious",
+"n": 1,
+"targets": [
+".book-filters > .on.chip-btn"
+],
+"html": "<button class=\"chip chip-btn on\" aria-pressed=\"true\">همه حوزه‌ها<!-- --> (<!-- -->۱۲<!-- -->)</button>"
+}
+],
+"struct": {
+"lang": "fa",
+"title": 53,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 11,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/fa/mind/flows",
+"vp": "390x844",
+"violations": [
+{
+"id": "color-contrast",
+"impact": "serious",
+"n": 1,
+"targets": [
+".book-filters > .on.chip-btn"
+],
+"html": "<button class=\"chip chip-btn on\" aria-pressed=\"true\">همه حوزه‌ها<!-- --> (<!-- -->۱۲<!-- -->)</button>"
+}
+],
+"struct": {
+"lang": "fa",
+"title": 53,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 11,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/en/privacy",
+"vp": "1440x900",
+"violations": [],
+"struct": {
+"lang": "en",
+"title": 49,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 2,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/en/privacy",
+"vp": "390x844",
+"violations": [],
+"struct": {
+"lang": "en",
+"title": 49,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 2,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/en/proof",
+"vp": "1440x900",
+"violations": [],
+"struct": {
+"lang": "en",
+"title": 65,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 2,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/en/proof",
+"vp": "390x844",
+"violations": [],
+"struct": {
+"lang": "en",
+"title": 65,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 2,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/en/services",
+"vp": "1440x900",
+"violations": [],
+"struct": {
+"lang": "en",
+"title": 68,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 2,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/en/services",
+"vp": "390x844",
+"violations": [],
+"struct": {
+"lang": "en",
+"title": 68,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 2,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/en/solutions",
+"vp": "1440x900",
+"violations": [],
+"struct": {
+"lang": "en",
+"title": 31,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 9,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/en/solutions",
+"vp": "390x844",
+"violations": [],
+"struct": {
+"lang": "en",
+"title": 31,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 9,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/en/solutions/find",
+"vp": "1440x900",
+"violations": [],
+"struct": {
+"lang": "en",
+"title": 30,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 7,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/en/solutions/find",
+"vp": "390x844",
+"violations": [],
+"struct": {
+"lang": "en",
+"title": 30,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 7,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/en/solutions/agent-ready-commerce",
+"vp": "1440x900",
+"violations": [],
+"struct": {
+"lang": "en",
+"title": 44,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 2,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/en/solutions/agent-ready-commerce",
+"vp": "390x844",
+"violations": [],
+"struct": {
+"lang": "en",
+"title": 44,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 2,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/fa/solutions/agent-ready-commerce",
+"vp": "1440x900",
+"violations": [],
+"struct": {
+"lang": "fa",
+"title": 48,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 1,
+"imgsNoAlt": 0,
+"pressed": 2,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/fa/solutions/agent-ready-commerce",
+"vp": "390x844",
+"violations": [],
+"struct": {
+"lang": "fa",
+"title": 48,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 1,
+"imgsNoAlt": 0,
+"pressed": 2,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/en/system",
+"vp": "1440x900",
+"violations": [],
+"struct": {
+"lang": "en",
+"title": 50,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 10,
+"canvasAriaHidden": true,
+"liveRegions": 1
+},
+"error": null
+},
+{
+"route": "/en/system",
+"vp": "390x844",
+"violations": [],
+"struct": {
+"lang": "en",
+"title": 50,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 10,
+"canvasAriaHidden": true,
+"liveRegions": 1
+},
+"error": null
+},
+{
+"route": "/journey",
+"vp": "1440x900",
+"violations": [
+{
+"id": "nested-interactive",
+"impact": "serious",
+"n": 2,
+"targets": [
+"svg[viewBox=\"0 0 1000 620\"]",
+"svg[viewBox=\"0 0 520 400\"]"
+],
+"html": "<svg viewBox=\"0 0 1000 620\" role=\"img\" aria-label=\"Career system map — layers converging into Quantiviq\">"
+}
+],
+"struct": {
+"lang": "en",
+"title": 51,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 2,
+"canvasAriaHidden": true,
+"liveRegions": 6
+},
+"error": null
+},
+{
+"route": "/journey",
+"vp": "390x844",
+"violations": [
+{
+"id": "nested-interactive",
+"impact": "serious",
+"n": 1,
+"targets": [
+"svg[viewBox=\"0 0 520 400\"]"
+],
+"html": "<svg viewBox=\"0 0 520 400\" role=\"img\" aria-label=\"Marketplace operating network — every domain connects\">"
+}
+],
+"struct": {
+"lang": "en",
+"title": 51,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 2,
+"canvasAriaHidden": true,
+"liveRegions": 6
+},
+"error": null
+},
+{
+"route": "/notes",
+"vp": "1440x900",
+"violations": [],
+"struct": {
+"lang": "en",
+"title": 23,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 2,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/notes",
+"vp": "390x844",
+"violations": [],
+"struct": {
+"lang": "en",
+"title": 23,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 2,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/notes/agents-need-a-kernel",
+"vp": "1440x900",
+"violations": [],
+"struct": {
+"lang": "en",
+"title": 51,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 2,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/notes/agents-need-a-kernel",
+"vp": "390x844",
+"violations": [],
+"struct": {
+"lang": "en",
+"title": 51,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 2,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/open-source",
+"vp": "1440x900",
+"violations": [],
+"struct": {
+"lang": "en",
+"title": 23,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 2,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/open-source",
+"vp": "390x844",
+"violations": [],
+"struct": {
+"lang": "en",
+"title": 23,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 2,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/profile",
+"vp": "1440x900",
+"violations": [],
+"struct": {
+"lang": "en",
+"title": 77,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 2,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/profile",
+"vp": "390x844",
+"violations": [],
+"struct": {
+"lang": "en",
+"title": 77,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 2,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/resume",
+"vp": "1440x900",
+"violations": [
+{
+"id": "color-contrast",
+"impact": "serious",
+"n": 4,
+"targets": [
+".r-proj:nth-child(2) > h3 > .r-status",
+".r-proj:nth-child(3) > h3 > .r-status",
+".r-proj:nth-child(4) > h3 > .r-status"
+],
+"html": "<span class=\"r-status\">— <!-- -->Retired 2026-09-17 — disciplined shutdown, measured negative result</span>"
+},
+{
+"id": "link-in-text-block",
+"impact": "serious",
+"n": 1,
+"targets": [
+"p:nth-child(1) > a[href$=\"journey\"]"
+],
+"html": "<a href=\"/journey\">THE CONVERGENCE →</a>"
+}
+],
+"struct": {
+"lang": "en",
+"title": 42,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 2,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/resume",
+"vp": "390x844",
+"violations": [
+{
+"id": "color-contrast",
+"impact": "serious",
+"n": 4,
+"targets": [
+".r-proj:nth-child(2) > h3 > .r-status",
+".r-proj:nth-child(3) > h3 > .r-status",
+".r-proj:nth-child(4) > h3 > .r-status"
+],
+"html": "<span class=\"r-status\">— <!-- -->Retired 2026-09-17 — disciplined shutdown, measured negative result</span>"
+},
+{
+"id": "link-in-text-block",
+"impact": "serious",
+"n": 1,
+"targets": [
+"p:nth-child(1) > a[href$=\"journey\"]"
+],
+"html": "<a href=\"/journey\">THE CONVERGENCE →</a>"
+},
+{
+"id": "scrollable-region-focusable",
+"impact": "serious",
+"n": 1,
+"targets": [
+"table"
+],
+"html": "<table class=\"r-layers\">"
+}
+],
+"struct": {
+"lang": "en",
+"title": 42,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 2,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/work",
+"vp": "1440x900",
+"violations": [],
+"struct": {
+"lang": "en",
+"title": 16,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 2,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/work",
+"vp": "390x844",
+"violations": [],
+"struct": {
+"lang": "en",
+"title": 16,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 2,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/work/free-best-router",
+"vp": "1440x900",
+"violations": [],
+"struct": {
+"lang": "en",
+"title": 41,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 2,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/work/free-best-router",
+"vp": "390x844",
+"violations": [
+{
+"id": "scrollable-region-focusable",
+"impact": "serious",
+"n": 1,
+"targets": [
+"pre"
+],
+"html": "<pre class=\"diagram\">"
+}
+],
+"struct": {
+"lang": "en",
+"title": 41,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 2,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/engineering",
+"vp": "1440x900",
+"violations": [],
+"struct": {
+"lang": "en",
+"title": 23,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 2,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/engineering",
+"vp": "390x844",
+"violations": [],
+"struct": {
+"lang": "en",
+"title": 23,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 2,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/admin/requests",
+"vp": "1440x900",
+"violations": [],
+"struct": {
+"lang": "en",
+"title": 54,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 2,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/admin/requests",
+"vp": "390x844",
+"violations": [],
+"struct": {
+"lang": "en",
+"title": 54,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": true,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 2,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/meet-majid",
+"vp": "1440x900",
+"violations": [],
+"struct": {
+"lang": "en",
+"title": 42,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": null,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 2,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+},
+{
+"route": "/meet-majid",
+"vp": "390x844",
+"violations": [],
+"struct": {
+"lang": "en",
+"title": 42,
+"h1": 1,
+"skipFirst": true,
+"skipVisibleOnFocus": null,
+"smallTargets": 0,
+"imgsNoAlt": 0,
+"pressed": 2,
+"canvasAriaHidden": true,
+"liveRegions": 0
+},
+"error": null
+}
+]
+}

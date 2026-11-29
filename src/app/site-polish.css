@@ -148,7 +148,7 @@ html[lang='fa'] .intel-map .im-t { font-size: 11px; }
 
 /* Forms and shared navigation. */
 .lead-form { padding: 28px; background: var(--surface); border: 1px solid var(--border); border-radius: 17px; gap: 22px; }
-.lead-error-summary { padding: 16px 18px; border: 1px solid #c99586; border-radius: 10px; color: var(--error); background: #fff5f0; font-size: 13px; line-height: 1.9; }
+.lead-error-summary { padding: 16px 18px; border: 1px solid #c99586; border-radius: 10px; color: var(--error); background: var(--stage-2); font-size: 13px; line-height: 1.9; }
 .lead-hint { line-height: 1.9; }
 .lead-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .lead-field { min-width: 0; }
@@ -273,16 +273,16 @@ html[lang='fa'] .intel-map .im-t { font-size: 11px; }
 
 /* Deliberate chart terminals retain light semantic colors. Their nested
    inspection panel returns to the public light-surface text palette. */
-.lab-replay-visual .lab-rv-ename { color: #e6ece4; }
-.lab-replay-visual .lab-rv-unc-row { color: #c9d4c8; }
+.lab-replay-visual .lab-rv-ename { color: var(--ink-1); }
+.lab-replay-visual .lab-rv-unc-row { color: var(--ink-2); }
 .lab-replay-visual .lab-rv-state-word,
 .lab-replay-visual .lab-rv-action { color: #e4c18a; }
-.lab-replay-visual .lab-rv-outcome.pos .lab-rv-y { color: #bce7d2; }
+.lab-replay-visual .lab-rv-outcome.pos .lab-rv-y { color: var(--ink-2); }
 .lab-replay-visual .lab-rv-outcome.neg .lab-rv-y { color: #efb0a8; }
-.lab-replay-visual .lab-bar { background: #394e43; }
-.lab-replay-visual .lab-bar-fill.lab-bar-ok { background: #bce7d2; }
+.lab-replay-visual .lab-bar { background: var(--stage-0); }
+.lab-replay-visual .lab-bar-fill.lab-bar-ok { background: var(--stage-3); }
 .lab-replay-visual .lab-bar-fill.lab-bar-warn { background: #e4c18a; }
-.lab-replay-visual .chip-ok { color: #bce7d2; border-color: #658e77; }
+.lab-replay-visual .chip-ok { color: var(--ink-2); border-color: #658e77; }
 .lab-replay-visual .chip-warn { color: #e4c18a; border-color: #987b4d; }
 .lab-replay-visual .chip-disputed { color: #efb0a8; border-color: #a16d65; }
 .lab-topo-detail { color: var(--ink); }

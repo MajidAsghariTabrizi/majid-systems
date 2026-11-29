@@ -1,0 +1,93 @@
+/* =====================================================================
+   Quantiviq design system — legacy corrections
+   Hand-written fixes for legacy rules whose colours cannot be expressed
+   as a one-to-one token substitution (text on fills, status colours,
+   inverse panels). Everything here is loaded after the legacy stylesheets.
+   ===================================================================== */
+
+/* Light text that sat on the old burgundy fill: on the dark stage the accent
+   fill carries dark ink (6.6:1). */
+.sol-card-actions .sol-link,
+.sim-cta.primary,
+.jv-flow-stage.on,
+.jv-ask-fab { color: var(--on-accent); }
+
+/* Simulator (engine untouched): its scoped --sq-* palette is rebound to the system.
+   Surfaces move from plum to the neutral stage ramp; roles keep their hues. */
+.sim-frame {
+  --sq-bg: var(--stage-1);
+  --sq-surface: var(--stage-3);
+  --sq-elev: var(--stage-4);
+  --sq-border: var(--line-strong);
+  --sq-text: var(--ink-1);
+  --sq-text2: var(--ink-2);
+  --sq-agent: var(--sand);
+  --sq-human: var(--accent);
+  --sq-decision: var(--amber);
+  --sq-event: var(--cyan);
+  --sq-loss: var(--danger);
+  --sq-edge: var(--ink-3);
+}
+.sim-frame .sim-stage { background: var(--stage-0); }
+.sim-frame .chip { background: var(--stage-3); border-color: var(--line-strong); color: var(--ink-2); }
+.sim-frame .chip.on { background: var(--accent-tint); border-color: var(--accent-line); color: var(--ink-1); }
+.sim-frame .sj-step .sj-dot { background: var(--ink-4); }
+.sim-frame .sj-step.idle { color: var(--ink-2); }
+.lab-dec-experts li.mute, .lab-app .mute, .mute { opacity: 1; color: var(--ink-3); }
+/* Simulator map: the de-emphasised era column keeps its labels at ≥ 4.5:1 (ink-2 @ .66) */
+.sim-m-flow[data-era='new'] .sim-m-col.old,
+.sim-m-flow[data-era='old'] .sim-m-col.new,
+.sim-m-col.new { opacity: .66; }
+.sim-m-col.old .sms-label, .sim-m-col.new .sms-label { color: var(--ink-2); }
+
+/* Links inside prose are underlined: the WCAG-sanctioned way to distinguish them from text */
+:is(p, li, dd, .footer-founder) > a:not(.btn):not(.chip):not(.tag):not(.lo-button):not([class*="button"]):not([class*="cta"]) {
+  text-decoration: underline;
+  text-decoration-color: var(--accent-line);
+  text-underline-offset: .18em;
+}
+:is(p, li, dd, .footer-founder) > a:not(.btn):not(.chip):not(.tag):not(.lo-button):not([class*="button"]):not([class*="cta"]):hover { text-decoration-color: var(--accent); }
+.sim-cta.primary:hover, .jv-flow-stage.on:hover, .jv-ask-fab:hover { color: var(--on-accent); }
+
+/* Simulator primary action: sand fill, dark ink (7.4:1) */
+.sim-frame .sim-cta.primary { color: var(--stage-1); background: var(--sand); border-color: var(--sand); }
+.sim-frame .sim-cta.primary:hover { background: #e6c9ad; border-color: #e6c9ad; }
+
+/* Status colours that were hard-coded for ivory paper */
+.r-layer, .r-links { color: var(--green); }
+.ins-meta-dot { color: var(--ink-3); }
+
+/* Solution request panel: raised dark panel with a hairline, primary button in light ink */
+.sol-request-panel {
+  background: var(--stage-2);
+  color: var(--ink-1);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+}
+.sol-request-panel h2 { color: var(--ink-1); }
+.sol-request-panel p { color: var(--ink-2); }
+.sol-request-panel a.btn { background: var(--ink-1); color: var(--action-ink); border: 1px solid var(--ink-1); }
+.sol-request-panel a.btn:hover { background: #ffffff; opacity: 1; }
+.sol-request-panel .sol-button { background: var(--ink-1); color: var(--action-ink); border-color: var(--ink-1); }
+.sol-request-panel .sol-button:hover { background: #ffffff; }
+
+/* Detail-page request panel: accent tint callout instead of a solid fill */
+.sol-detail-page .sol-request-panel { background: var(--accent-tint); border: 1px solid var(--accent-line); box-shadow: none; }
+.sol-detail-page .sol-request-panel .eyebrow { color: var(--accent); }
+.sol-detail-page .sol-request-panel h2 { color: var(--ink-1); }
+.sol-detail-page .sol-request-panel p:not(.eyebrow) { color: var(--ink-2); }
+
+/* Page hero: the old ivory end of the gradient becomes a soft accent glow over the stage */
+.q-hero {
+  background:
+    radial-gradient(50% 70% at 88% 0%, rgba(224, 131, 163, .09), transparent 65%),
+    linear-gradient(110deg, var(--stage-0), var(--stage-1));
+}
+[dir="rtl"] .q-hero {
+  background:
+    radial-gradient(50% 70% at 12% 0%, rgba(224, 131, 163, .09), transparent 65%),
+    linear-gradient(250deg, var(--stage-0), var(--stage-1));
+}
+
+/* Footer: void stage */
+.footer, .site-footer { background: var(--stage-0); }

@@ -209,7 +209,11 @@ export function Header({ locale }: { locale?: Locale }) {
     <header className={`site-header ${locale ? 'site-header-locale' : 'site-header-root'}`}>
       <div className="site-header-inner" ref={barRef}>
         <Link href={locale ? localePath(locale) : '/'} className="brand" aria-label={locale === 'fa' ? 'خانه کوانتی‌ویک' : 'Quantiviq home'} onClick={closeAll}>
-          <span className="brand-mark" aria-hidden />
+          <svg className="brand-mark" aria-hidden="true" focusable="false" viewBox="0 0 32 32" width="22" height="22">
+            <rect width="32" height="32" rx="7" fill="#542b3a" />
+            <rect x="5" y="5" width="22" height="22" rx="3" fill="none" stroke="#e7c5a6" strokeWidth="1.2" />
+            <path d="M11 11h10v10H11zm7 7 6 6" fill="none" stroke="#faf3e8" strokeWidth="2" />
+          </svg>
           <span className="brand-word">{BRAND.wordmark}</span>
         </Link>
 

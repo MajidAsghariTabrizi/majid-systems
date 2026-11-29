@@ -1,0 +1,61 @@
+{
+ "total": 5751,
+ "onLight": 113,
+ "perRoute": {
+  "/en": 0,
+  "/fa": 0,
+  "/en/about": 0,
+  "/fa/about": 0,
+  "/en/contact": 0,
+  "/fa/contact": 0,
+  "/en/explore": 0,
+  "/en/insights": 0,
+  "/en/insights/books": 0,
+  "/en/insights/books/ai-engineering": 0,
+  "/en/insights/topics/ai-native-operations": 0,
+  "/en/insights/author": 0,
+  "/en/insights/methodology": 0,
+  "/en/insights/enterprise-ai-stack": 0,
+  "/en/insights/agentic-ai-for-fmcg-commercial-operations": 0,
+  "/fa/insights/agentic-ai-for-fmcg-commercial-operations": 0,
+  "/en/lab": 0,
+  "/en/leadership": 0,
+  "/en/method": 0,
+  "/en/mind": 0,
+  "/en/mind/flows": 0,
+  "/fa/mind/flows": 0,
+  "/en/privacy": 0,
+  "/en/proof": 0,
+  "/en/services": 0,
+  "/en/solutions": 0,
+  "/en/solutions/find": 0,
+  "/en/solutions/agent-ready-commerce": 0,
+  "/fa/solutions/agent-ready-commerce": 0,
+  "/en/system": 0,
+  "/journey": 1,
+  "/notes": 0,
+  "/notes/agents-need-a-kernel": 0,
+  "/open-source": 0,
+  "/profile": 0,
+  "/resume": 0,
+  "/work": 0,
+  "/work/free-best-router": 0,
+  "/engineering": 0,
+  "/admin/requests": 0,
+  "/meet-majid": 0
+ },
+ "signatures": [
+  {
+   "sig": "section.jv-scene > div.jv-flow > div.jv-flow-stages > button.jv-flow-stage.on",
+   "color": "rgb(244, 239, 232)",
+   "bg": "rgb(224,131,163)",
+   "n": 1,
+   "routes": [
+    "/journey"
+   ],
+   "ratio": 2.31,
+   "size": "10.5px",
+   "text": "CODE"
+  }
+ ]
+}
