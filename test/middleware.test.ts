@@ -37,3 +37,14 @@ test('middleware: handler wires the hub map with a 308 and keeps the origin logi
   assert.match(src, /SITE\.canonicalUrl/);
   assert.match(src, /redirectTo\(legacy, 308\)/);
 });
+
+test('middleware: a locale URL is remembered only on real navigations, never on router prefetches', () => {
+  // Production 2026-11-30: prefetching the FA alternate (/fa/mind?_rsc=…) flipped an EN
+  // visitor's qv_locale cookie to fa; the next bare hub then opened in Persian.
+  const src = read('src/middleware.ts');
+  assert.match(src, /req\.headers\.get\('next-router-prefetch'\) === '1'/);
+  const guard = src.indexOf("req.headers.get('next-router-prefetch') === '1'");
+  const write = src.indexOf('res.cookies.set(LOCALE_COOKIE, seg');
+  assert.ok(guard > 0 && write > guard, 'guard must precede the cookie write');
+  assert.match(src, /if \(!isPrefetch\) \{\s*res\.cookies\.set\(LOCALE_COOKIE, seg/);
+});

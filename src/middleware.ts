@@ -88,11 +88,19 @@ export function middleware(req: NextRequest) {
     const res = NextResponse.next();
     // A direct visit to an explicit locale URL IS an explicit choice — remember it
     // so the root gateway can honor it later. URLs always take precedence anyway.
-    res.cookies.set(LOCALE_COOKIE, seg, {
-      path: '/',
-      maxAge: YEAR,
-      sameSite: 'lax',
-    });
+    // Exception: router PREFETCHES (Next-Router-Prefetch: 1) are not visits. Without
+    // this guard, prefetching the FA alternate of a page flipped an EN visitor's
+    // cookie to fa, and the next un-prefixed hub (/leadership, /explore…) opened in
+    // Persian (observed on production 2026-11-30). A real link navigation carries no
+    // prefetch header, so it still counts as the explicit choice.
+    const isPrefetch = req.headers.get('next-router-prefetch') === '1';
+    if (!isPrefetch) {
+      res.cookies.set(LOCALE_COOKIE, seg, {
+        path: '/',
+        maxAge: YEAR,
+        sameSite: 'lax',
+      });
+    }
     return res;
   }
 
