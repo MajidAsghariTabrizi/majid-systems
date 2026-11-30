@@ -7,6 +7,8 @@ import { SITE } from '@/content/shared';
  * - `/`            → 307 to /en (or /fa if the visitor explicitly chose FA before)
  * - `/en/...|/fa/...` → served; a qv_locale cookie remembers the last explicit locale
  * - legacy moved pages (/about, /contact, ...) → 308 to their /en equivalents
+ * - bare hub paths (/insights, /solutions, /mind, /leadership, /explore) → 308 to the
+ *   locale-prefixed route (same cookie rule as /)
  * - shared deep pages (/journey, /profile, /work, ...) and /api → untouched
  */
 
@@ -25,6 +27,25 @@ const LEGACY: Record<string, string> = {
   '/proof': '/en/proof',
   '/privacy': '/en/privacy',
 };
+
+/**
+ * Hub pages that exist only under a locale prefix (/en/... | /fa/...). The bare path
+ * 308-redirects to the visitor's locale using the SAME qv_locale cookie rule as
+ * "/" (EN default; FA only when explicitly chosen). The query string is preserved.
+ * Exported so tests can verify the list without running the middleware.
+ */
+export const LOCALE_HUBS: Record<string, string> = {
+  '/insights': '/insights',
+  '/solutions': '/solutions',
+  '/mind': '/mind',
+  '/leadership': '/leadership',
+  '/explore': '/explore',
+};
+
+/** The locale a bare path resolves to — the root gateway's rule, shared by the hub redirects. */
+export function preferredLocale(remembered: string | undefined): 'en' | 'fa' {
+  return remembered === 'fa' ? 'fa' : 'en';
+}
 
 export function middleware(req: NextRequest) {
   const { pathname, search } = req.nextUrl;
@@ -79,8 +100,14 @@ export function middleware(req: NextRequest) {
     // English default. The ONLY input besides the URL is the explicit cookie —
     // never Accept-Language, never IP/geolocation.
     const remembered = req.cookies.get(LOCALE_COOKIE)?.value;
-    const locale = remembered === 'fa' ? 'fa' : 'en';
+    const locale = preferredLocale(remembered);
     return redirectTo(`/${locale}`, 307);
+  }
+
+  const hub = LOCALE_HUBS[pathname];
+  if (hub) {
+    // e.g. /solutions?domain=cx → /fa/solutions?domain=cx when FA was explicitly chosen
+    return redirectTo(`/${preferredLocale(req.cookies.get(LOCALE_COOKIE)?.value)}${hub}`, 308);
   }
 
   const legacy = LEGACY[pathname];

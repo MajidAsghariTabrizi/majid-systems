@@ -33,7 +33,7 @@ export default async function ProfilePage() {
       <HomeJsonLd />
       <div className="profile-banner">
         <div className="container-wide">
-          <Link href="/">
+          <Link href="/en">
             <span aria-hidden>← </span> Quantiviq — AI-native organization transformation
           </Link>
           <span className="profile-banner-note">builder profile</span>
@@ -243,7 +243,7 @@ export default async function ProfilePage() {
               about it.
             </p>
             <div style={{ display: 'flex', gap: '0.75rem', flexWrap: 'wrap' }}>
-              <Link href="/contact" className="btn btn-primary">
+              <Link href="/en/contact" className="btn btn-primary">
                 Get in touch <span className="arrow" aria-hidden>→</span>
               </Link>
               <a href={SITE.githubUrl} className="btn" target="_blank" rel="noopener noreferrer">

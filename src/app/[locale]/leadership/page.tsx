@@ -6,6 +6,7 @@ import { dict, isLocale } from '@/content/i18n';
 import { socialMeta } from '@/lib/social';
 import { JOURNEY_LAYERS, JOURNEY_NODES } from '@/content/journey';
 import { Reveal } from '@/components/Reveal';
+import { LeadershipContactLink } from './LeadershipContactLink';
 
 const CAREER_FA: Record<string, string> = {
   'n-tech': 'نرم‌افزار چگونه کار می‌کند و در محیط عملیاتی پایدار می‌ماند؟',
@@ -198,10 +199,12 @@ export default async function LeadershipPage({ params }: { params: { locale: str
             <h2 className="q-display q-final-h2">{z.contactBlock.h2}</h2>
             <p className="q-lede">{z.contactBlock.body}</p>
             <div className="leadership-contact">
-              <a className="leadership-contact-mail" href="mailto:majid@quantiviq.xyz">{z.contactBlock.email}</a>
-              <a className="btn" href="https://www.linkedin.com/in/majid-asghari" target="_blank" rel="noopener noreferrer">
+              <LeadershipContactLink locale={l} channel="email" className="leadership-contact-mail" href="mailto:majid@quantiviq.xyz">
+                {z.contactBlock.email}
+              </LeadershipContactLink>
+              <LeadershipContactLink locale={l} channel="linkedin" className="btn" href="https://www.linkedin.com/in/majid-asghari" external>
                 {z.contactBlock.linkedin} <span className="arrow" aria-hidden>↗</span>
-              </a>
+              </LeadershipContactLink>
             </div>
             <p className="leadership-consulting">
               <Link href={`/${l}/services`}>{z.contactBlock.consulting}</Link>

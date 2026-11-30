@@ -54,3 +54,5 @@ captures-redesign/
 scripts/redesign/*.png
 scripts/redesign/**/__pycache__/
 scripts/redesign/scene/engine.bundle.js
+
+captures-ia/

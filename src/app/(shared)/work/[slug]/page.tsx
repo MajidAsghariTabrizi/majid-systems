@@ -6,6 +6,7 @@ import { PROJECTS, PROJECT_BY_SLUG } from '@/content/projects';
 import { getGitHubData, repoByName } from '@/content/github';
 import { socialMeta } from '@/lib/social';
 import { ProjectJsonLd } from '@/components/JsonLd';
+import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { SITE } from '@/content/shared';
 import { getArchitecture, getPipeline, getSafety } from '@/content/architecture';
 
@@ -73,6 +74,14 @@ export default async function ProjectDetailPage({
 
       <header>
         <div className="container-wide">
+          <Breadcrumbs
+            items={[
+              { label: 'Home', href: '/en' },
+              { label: 'Evidence', href: '/en/proof' },
+              { label: 'Built systems', href: '/work' },
+              { label: project.name, href: `/work/${slug}` },
+            ]}
+          />
           <span
             className={`status-pill ${
               project.status === 'production-no-alpha' || project.status === 'retired' ? 'warm' : ''

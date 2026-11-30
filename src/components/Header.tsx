@@ -2,15 +2,16 @@
 
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { useEffect, useRef, useState } from 'react';
+import { Fragment, useEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 
-import { BRAND, NAV } from '@/content/shared';
+import { BRAND } from '@/content/shared';
+import { primaryNav, isActivePath, activeGroup, type LocalizedNavItem, type LocalizedNavGroup } from '@/content/nav';
 import { dict, localePath, type Locale } from '@/content/i18n';
 import { LocaleSwitcher } from '@/components/LocaleSwitcher';
 
-type NavItem = { label: string; href: string; sharedEn?: boolean };
-type NavGroup = { key: string; label: string; href?: string; items?: NavItem[] };
+type NavItem = LocalizedNavItem & { sharedEn?: boolean };
+type NavGroup = LocalizedNavGroup;
 
 /**
  * SiteHeader (2026-10-29 redesign)
@@ -36,73 +37,14 @@ export function Header({ locale }: { locale?: Locale }) {
   const sheetRef = useRef<HTMLDialogElement>(null);
 
   const lp = (p: string) => (locale ? localePath(locale, p) : p);
-  const isActive = (href: string) =>
-    href === '/' ? pathname === '/' : pathname === href || pathname?.startsWith(href + '/');
+  const isActive = (href: string) => isActivePath(pathname ?? '/', href);
 
-  const groups: NavGroup[] = locale
-    ? [
-      {
-        key: 'solutions',
-        label: locale === 'fa' ? 'راهکارها' : 'Solutions',
-        items: [
-          { label: locale === 'fa' ? 'همه راهکارها' : 'All solutions', href: lp('/solutions') },
-          { label: locale === 'fa' ? 'راهکار خود را پیدا کنید' : 'Find your solution', href: lp('/solutions/find') },
-        ],
-      },
-        {
-          key: 'approach',
-          label: t.nav2.approach,
-          items: [
-            { label: t.nav.system, href: lp('/system') },
-            { label: t.nav.method, href: lp('/method') },
-            { label: t.nav.explore, href: lp('/explore') },
-          ],
-        },
-        { key: 'services', label: t.nav.services, href: lp('/services') },
-        {
-          key: 'evidence',
-          label: t.nav2.evidence,
-          items: [
-            { label: t.nav.proof, href: lp('/proof') },
-            { label: t.nav.lab, href: lp('/lab') },
-            { label: t.nav2.work, href: '/work', sharedEn: true },
-          ],
-        },
-        {
-          key: 'insights',
-          label: t.nav.insights,
-          items: [
-            { label: t.nav.insights, href: lp('/insights') },
-            { label: t.nav2.library, href: lp('/insights/books') },
-            { label: t.nav2.stack, href: lp('/insights/enterprise-ai-stack') },
-          ],
-        },
-        {
-          key: 'about',
-          label: t.nav.about,
-          items: [
-            { label: t.nav.about, href: lp('/about') },
-            { label: t.nav.leadership, href: lp('/leadership') },
-            { label: t.nav.mind, href: lp('/mind') },
-            { label: t.nav.journey, href: '/journey', sharedEn: true },
-          ],
-        },
-      ]
-    : [
-        { key: 'work', label: 'Work', href: '/work' },
-        { key: 'notes', label: 'Notes', href: '/notes' },
-        { key: 'engineering', label: 'Engineering', href: '/engineering' },
-        {
-          key: 'builder',
-          label: 'Profile',
-          items: NAV.filter((n) =>
-            ['/profile', '/journey', '/resume', '/open-source'].some((p) => n.href === p)
-          ).map((n) => ({ label: n.label, href: n.href })),
-        },
-      ];
+  // One navigation model for every layout (2026-11-30): the shared builder tree uses the
+  // same five groups, with localized hrefs (it is an English-only tree).
+  const groups: NavGroup[] = primaryNav(locale ?? 'en');
 
   const groupActive = (g: NavGroup) =>
-    g.href ? isActive(g.href) : (g.items ?? []).some((it) => isActive(it.href));
+    g.href ? isActive(g.href) : activeGroup(pathname ?? '/') === g.key;
 
   useEffect(() => {
     if (!openKey) return;
@@ -150,13 +92,7 @@ export function Header({ locale }: { locale?: Locale }) {
     };
   }, [mobileOpen]);
 
-  const livingHome = locale && pathname === `/${locale}`;
-  const desktopGroups: NavGroup[] = livingHome ? [
-    { key: 'architecture', label: locale === 'fa' ? 'معماری' : 'Architecture', href: '#anatomy' },
-    { key: 'simulator', label: locale === 'fa' ? 'شبیه‌ساز' : 'Simulator', href: '#experience' },
-    { key: 'insights', label: t.nav.insights, href: lp('/insights') },
-    { key: 'about', label: t.nav.about, href: lp('/about') },
-  ] : groups;
+  const desktopGroups: NavGroup[] = groups;
 
   const openMenu = (key: string) => {
     setOpenKey(key);
@@ -208,7 +144,7 @@ export function Header({ locale }: { locale?: Locale }) {
     <>
     <header className={`site-header ${locale ? 'site-header-locale' : 'site-header-root'}`}>
       <div className="site-header-inner" ref={barRef}>
-        <Link href={locale ? localePath(locale) : '/'} className="brand" aria-label={locale === 'fa' ? 'خانه کوانتی‌ویک' : 'Quantiviq home'} onClick={closeAll}>
+        <Link href={locale ? localePath(locale) : '/en'} className="brand" aria-label={locale === 'fa' ? 'خانه کوانتی‌ویک' : 'Quantiviq home'} onClick={closeAll}>
           <svg className="brand-mark" aria-hidden="true" focusable="false" viewBox="0 0 32 32" width="22" height="22">
             <rect width="32" height="32" rx="7" fill="#542b3a" />
             <rect x="5" y="5" width="22" height="22" rx="3" fill="none" stroke="#e7c5a6" strokeWidth="1.2" />
@@ -217,7 +153,7 @@ export function Header({ locale }: { locale?: Locale }) {
           <span className="brand-word">{BRAND.wordmark}</span>
         </Link>
 
-        <nav className="nv-bar" aria-label={locale === 'fa' ? 'راهبری اصلی کوانتی‌ویک' : locale ? 'Primary - Quantiviq' : 'Primary - builder'}>
+        <nav className="nv-bar" aria-label={locale === 'fa' ? 'راهبری اصلی کوانتی‌ویک' : 'Primary - Quantiviq'}>
           {desktopGroups.map((g) =>
             g.items ? (
               <div key={g.key} className="nv-group" data-group={g.key}>
@@ -235,9 +171,10 @@ export function Header({ locale }: { locale?: Locale }) {
                 </button>
                 {openKey === g.key && (
                   <div id={`nav-menu-${g.key}`} className="nv-menu" data-menu={g.key} role="menu" aria-label={g.label} onKeyDown={(e) => onMenuKey(e, g.key)}>
-                    {g.items.map((it) => (
+                    {g.items.map((it, idx) => (
+                      <Fragment key={it.href}>
+                      {it.group && g.items[idx - 1]?.group !== it.group ? <p className="nv-group-label">{it.group}</p> : null}
                       <Link
-                        key={it.href}
                         href={it.href}
                         role="menuitem"
                         className={'nv-item' + (isActive(it.href) ? ' is-here' : '')}
@@ -245,8 +182,9 @@ export function Header({ locale }: { locale?: Locale }) {
                         onClick={closeAll}
                       >
                         <span>{it.label}</span>
-                        {it.sharedEn ? <em className="nv-en" aria-label={locale === 'fa' ? 'محتوا به زبان انگلیسی' : 'English content'}>EN</em> : null}
+                        {it.shared && locale === 'fa' ? <em className="nv-en" aria-label="محتوا به زبان انگلیسی">EN</em> : null}
                       </Link>
+                      </Fragment>
                     ))}
                   </div>
                 )}
@@ -276,7 +214,7 @@ export function Header({ locale }: { locale?: Locale }) {
       {mobileOpen && createPortal(
         <dialog id="site-mobile-menu" ref={sheetRef} className="nv-sheet" dir={locale === 'fa' ? 'rtl' : 'ltr'} aria-label={t.nav2.menu} aria-modal="true" onCancel={(e) => { e.preventDefault(); closeAll(); }}>
           <div className="nv-sheet-head">
-            <Link href={locale ? localePath(locale) : '/'} className="brand" onClick={closeAll} aria-label={locale === 'fa' ? 'خانه کوانتی‌ویک' : 'Quantiviq home'}><span className="brand-mark" aria-hidden /><span className="brand-word">{BRAND.wordmark}</span></Link>
+            <Link href={locale ? localePath(locale) : '/en'} className="brand" onClick={closeAll} aria-label={locale === 'fa' ? 'خانه کوانتی‌ویک' : 'Quantiviq home'}><span className="brand-mark" aria-hidden /><span className="brand-word">{BRAND.wordmark}</span></Link>
             <button type="button" className="nv-sheet-close" onClick={closeAll}>{t.nav2.close}<span aria-hidden> ×</span></button>
           </div>
           <div className="nv-sheet-body">
@@ -301,7 +239,7 @@ export function Header({ locale }: { locale?: Locale }) {
                         <li key={it.href}>
                           <Link href={it.href} className={'nv-sheet-item' + (isActive(it.href) ? ' is-here' : '')} aria-current={pathname === it.href ? 'page' : undefined} onClick={closeAll}>
                             {it.label}
-                            {it.sharedEn ? <em className="nv-en" aria-label={locale === 'fa' ? 'محتوا به زبان انگلیسی' : 'English content'}>EN</em> : null}
+                            {it.shared && locale === 'fa' ? <em className="nv-en" aria-label="محتوا به زبان انگلیسی">EN</em> : null}
                           </Link>
                         </li>
                       ))}

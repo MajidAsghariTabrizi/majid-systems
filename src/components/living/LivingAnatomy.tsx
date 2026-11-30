@@ -77,7 +77,7 @@ export function LivingAnatomy({ locale, hero = false }: { locale: Locale; hero?:
         <div>
           <h3>{layer.title[locale]}</h3>
           {hero ? <p className="lo-tree-hint">{summaries[active][locale]}</p> : <><p>{layer.body[locale]}</p><span className="lo-layer-status">{layer.status[locale]}</span></>}
-          <Link prefetch={false} href={hero ? '#anatomy' : layer.shared ? layer.href : '/' + locale + layer.href} className="lo-text-link">{hero ? t.treeDetail : t.evidence}{!hero && layer.shared && locale === 'fa' ? ' · ' + t.english : ''}<span aria-hidden="true">↗</span></Link>
+          <Link prefetch={false} href={hero ? '/' + locale + '/system' : layer.shared ? layer.href : '/' + locale + layer.href} className="lo-text-link">{hero ? t.treeDetail : t.evidence}{!hero && layer.shared && locale === 'fa' ? ' · ' + t.english : ''}<span aria-hidden="true">↗</span></Link>
         </div>
       </div>
       {!hero && <noscript><ol className="lo-tree-fallback">{LIVING_LAYERS.map(item => <li key={item.key}><h3>{item.title[locale]}</h3><p>{item.body[locale]}</p><a href={item.shared ? item.href : '/' + locale + item.href}>{t.evidence}</a></li>)}</ol></noscript>}

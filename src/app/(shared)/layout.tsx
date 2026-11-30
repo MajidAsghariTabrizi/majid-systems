@@ -5,6 +5,8 @@ import { BRAND, SITE } from '@/content/shared';
 import { Header } from '@/components/Header';
 import { Footer } from '@/components/Footer';
 import { QuantiviqMind } from '@/components/mind/QuantiviqMind';
+import { QuantiviqJsonLd } from '@/components/JsonLd';
+import { AnalyticsScript } from '@/components/AnalyticsScript';
 
 import '../globals.css';
 import '../header-v2.css';
@@ -17,7 +19,7 @@ import '../design-system/migration.css';
 
 /**
  * Root layout for the shared deep-content tree (journey, profile, work,
- * notes, engineering, open-source, resume). These pages are locale-neutral
+ * notes, engineering, open-source, resume, admin). These pages are locale-neutral
  * builder content in English; the locale switcher links back into /en / /fa.
  */
 
@@ -48,6 +50,7 @@ export default function SharedLayout({ children }: { children: ReactNode }) {
         {/* Inter + JetBrains Mono are self-hosted variable fonts via
             @font-face in globals.css (public/fonts/). */}
         <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+        <QuantiviqJsonLd />
       </head>
       <body>
         <a className="skip-link" href="#main">Skip to content</a>
@@ -55,6 +58,7 @@ export default function SharedLayout({ children }: { children: ReactNode }) {
         <main id="main">{children}</main>
         <Footer />
         <QuantiviqMind locale="en" />
+        <AnalyticsScript page="site" />
       </body>
     </html>
   );

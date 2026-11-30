@@ -117,7 +117,7 @@ export const en = {
     },
     proof: {
       title: 'Proof — Primitives Built Before the Thesis Had a Name',
-      description: 'Publicly verifiable systems: company brain in daily use, production agent runtime, MIT-licensed router and agent kernel.',
+      description: 'Publicly verifiable systems: company brain in daily use, builder-attested agent runtime, MIT-licensed router and agent kernel.',
     },
     about: {
       title: 'About — Operator First, Systems Architect by Necessity',
@@ -266,7 +266,7 @@ export const en = {
           label: 'Open-source work',
           chip: 'VERIFIED',
           chipKind: 'ok',
-          body: 'Production agent kernel, MIT-licensed LLM router, engineering harness — public repositories, public history.',
+          body: 'Reference agent kernel, MIT-licensed LLM router, engineering harness — public repositories, public history.',
           href: '/open-source',
           linkLabel: 'See the repositories →',
         },
@@ -466,7 +466,7 @@ export const en = {
     profileCta: 'What he actually built',
     items: [
       { key: 'company-brain', name: 'Company Brain', status: 'IN DAILY USE', level: 'OWNER-ATTESTED', blurb: 'Persistent organizational memory with epistemic state — claims carry evidence, sensitivity, and supersession history.' },
-      { key: 'agent-runtime', name: 'Agent Runtime', status: 'PRODUCTION', level: 'OWNER-ATTESTED', blurb: 'Multi-stage missions with checkpoints, budgets, and classification of every failure.' },
+      { key: 'agent-runtime', name: 'Agent Runtime', status: 'BUILDER-ATTESTED', level: 'OWNER-ATTESTED', blurb: 'Multi-stage missions with checkpoints, budgets, and classification of every failure.' },
       { key: 'model-router', name: 'Model Router', status: 'MIT · v0.1.0', level: 'PUBLICLY VERIFIED', blurb: 'OpenAI-compatible router across free model providers with health scoring — deterministic test suite, CI green.' },
       { key: 'phoenix', name: 'Phoenix', status: 'RETIRED 2026-09-17', level: 'PUBLICLY VERIFIED', blurb: 'Fail-closed autonomous execution, run to a disciplined shutdown: 39,538 shadow decisions, 0 executions, $0 revenue — the negative result, measured.' },
       { key: 'uea', name: 'Universal Engineering Agent', status: 'MIT · REFERENCE', level: 'PUBLICLY VERIFIED', blurb: 'A profile-agnostic operating kernel contract for engineering agents: staged verification, failure classification, checkpointing.' },

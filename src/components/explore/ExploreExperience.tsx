@@ -13,7 +13,9 @@ import { useMemo, useState } from 'react';
 import Link from 'next/link';
 
 import { OrgSimulatorSection } from '@/components/OrgSimulator';
-import { dict, type Locale } from '@/content/i18n';
+import { dict, localePath, type Locale } from '@/content/i18n';
+import { mindAskHref, trackMindContextEntry } from '@/components/mind/context';
+import type { SolutionCategory } from '@/content/solutions';
 import { simLabels } from '@/content/i18n/sim';
 import { makeSimData } from '@/content/i18n/sim-data';
 import { SIM_SIGNALS, type SignalKey } from '@/content/simulator';
@@ -103,6 +105,14 @@ const LAYER_NODE_MAP: Record<string, { node: string; nodeFa: string }> = {
   holmesgpt: { node: 'EVALUATION', nodeFa: 'ارزیابی' },
 };
 
+/** Scenario → the business area whose solutions page continues the story (catalog keys only). */
+const SCENARIO_DOMAIN: Record<SignalKey, SolutionCategory> = {
+  'customer-issue': 'cx',
+  'product-signal': 'enterprise',
+  'production-incident': 'operations',
+  'revenue-drop': 'sales',
+};
+
 // Display translations only. Timeline order, durations and counters continue
 // to come from the existing deterministic simulator engine.
 const OLD_NOTES_FA: Record<string, string> = {
@@ -147,12 +157,18 @@ export default function ExploreExperience({ locale, embedded = false }: { locale
   const [signal, setSignal] = useState<SignalKey>('customer-issue');
   const [gate, setGate] = useState<GateChoice>('approve');
   const [drawer, setDrawer] = useState<string | null>(null);
+  // Set by the engine's once-per-run completion callback; unlocks the continuation links.
+  const [completed, setCompleted] = useState(false);
 
   const roles = t.roles as readonly { id: string; label: string; note: string }[];
   const outcome = GATE_OUTCOMES[signal][gate];
 
   const signalLabel = (k: SignalKey) => L[`signal_${k.replace(/-/g, '_')}` as keyof typeof L] ?? k;
   const signalNote = (k: SignalKey) => L[`signal_note_${k.replace(/-/g, '_')}` as keyof typeof L] ?? '';
+  const mindQuestion =
+    locale === 'fa'
+      ? `یک سازمان هوش مصنوعی‌محور چگونه به «${signalLabel(signal)}» پاسخ می‌دهد؟`
+      : `How would an AI-native organization respond to a ${signalLabel(signal).toLowerCase()}?`;
 
   const transcript = useMemo(() => {
     const oldPart = OLD_HOPS.map((h) => ({
@@ -186,7 +202,10 @@ export default function ExploreExperience({ locale, embedded = false }: { locale
               key={r.id}
               className={`chip chip-btn role-chip ${role === r.id ? 'on' : ''}`}
               aria-pressed={role === r.id}
-              onClick={() => setRole(r.id)}
+              onClick={() => {
+                setRole(r.id);
+                qEvent('simulator_lens', { lens: r.id, locale });
+              }}
             >
               <strong>{r.label}</strong>
               <span className="role-note">{r.note}</span>
@@ -221,7 +240,16 @@ export default function ExploreExperience({ locale, embedded = false }: { locale
       </section>
 
       <div className="explore-sim">
-        <OrgSimulatorSection locale={locale} signal={signal} onSignalChange={setSignal} />
+        <OrgSimulatorSection
+          locale={locale}
+          signal={signal}
+          onSignalChange={setSignal}
+          hideSignalPicker
+          onRunComplete={(s) => {
+            setCompleted(true);
+            qEvent('simulator_complete', { scenario: s, locale });
+          }}
+        />
       </div>
 
       <section className="explore-sources" aria-label={t.sourcesTitle}>
@@ -237,7 +265,10 @@ export default function ExploreExperience({ locale, embedded = false }: { locale
                   className="src-drawer-head"
                   aria-expanded={open}
                   aria-controls={`src-${layer.id}`}
-                  onClick={() => setDrawer(open ? null : layer.id)}
+                  onClick={() => {
+                    if (!open) qEvent('source_open', { category: 'simulator-evidence', sid: layer.id });
+                    setDrawer(open ? null : layer.id);
+                  }}
                 >
                   <span className="src-num" aria-hidden="true">0{layer.order}</span>
                   <span className="src-name">{layer.name[locale]}</span>
@@ -338,6 +369,20 @@ export default function ExploreExperience({ locale, embedded = false }: { locale
         <Link className="btn btn-primary" href={`/${locale}/services`}>{t.ctaWork}</Link>
         <Link className="btn" href={`/${locale}/lab`}>{t.ctaEvidence}</Link>
         <Link className="btn" href={`/${locale}/contact`}>{t.ctaTalk}</Link>
+        {completed && (
+          <>
+            <Link
+              className="btn"
+              href={mindAskHref(locale, mindQuestion)}
+              onClick={() => trackMindContextEntry('scenario', signal, 'simulator')}
+            >
+              {locale === 'fa' ? 'از دستیار هوشمند دربارهٔ این سناریو بپرسید' : 'Ask Quantiviq Mind about this scenario'}
+            </Link>
+            <Link className="btn" href={localePath(locale, '/solutions?domain=' + SCENARIO_DOMAIN[signal])}>
+              {locale === 'fa' ? 'حوزه کسب‌وکار مرتبط را بررسی کنید' : 'Explore the related business area'}
+            </Link>
+          </>
+        )}
       </section>
     </div>
   );

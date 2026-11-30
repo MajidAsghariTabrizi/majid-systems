@@ -259,11 +259,17 @@ export function OrgSimulatorSection({
   locale = 'en',
   signal,
   onSignalChange,
+  hideSignalPicker = false,
+  onRunComplete,
 }: {
   locale?: SimLocale;
   /** Controlled signal (single source of truth, e.g. the Explore wrapper). */
   signal?: SignalKey;
   onSignalChange?: (s: SignalKey) => void;
+  /** The wrapper owns the scenario chips (e.g. /explore): the engine must not offer a second, independent picker. */
+  hideSignalPicker?: boolean;
+  /** Fired once per run when the machine reaches its completed state (phase COMPARISON). */
+  onRunComplete?: (signal: SignalKey) => void;
 }) {
   const S = useMemo(() => makeSimData(locale), [locale]);
   const [state, dispatch] = useReducer(machine, initialMachine);
@@ -285,6 +291,33 @@ export function OrgSimulatorSection({
     if (onSignalChange && state.signal !== controlledSignal) onSignalChange(state.signal);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [state.signal]);
+  // Completion callback (2026-11-30 IA refactor) — once per run. Re-armed only when a
+  // new run starts (any phase before LEARNING), so scroll jitter across the
+  // LEARNING → COMPARISON boundary or slider moves never double-fire.
+  const onRunCompleteRef = useRef(onRunComplete);
+  onRunCompleteRef.current = onRunComplete;
+  const prevPhaseRef = useRef(state.phase);
+  const completionFiredRef = useRef(false);
+  useEffect(() => {
+    const prev = prevPhaseRef.current;
+    prevPhaseRef.current = state.phase;
+    if (state.phase !== prev && state.phase === 'COMPARISON' && prev === 'LEARNING' && !completionFiredRef.current) {
+      completionFiredRef.current = true;
+      onRunCompleteRef.current?.(state.signal);
+    }
+    if (
+      state.phase === 'IDLE_OLD' ||
+      state.phase === 'SIGNAL_OLD' ||
+      state.phase === 'OLD_COMPLETE' ||
+      state.phase === 'TRANSFORMING' ||
+      state.phase === 'IDLE_NEW' ||
+      state.phase === 'SIGNAL_NEW'
+    ) {
+      completionFiredRef.current = false;
+    }
+    // Fires on the phase transition only; the signal cannot change without one.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [state.phase]);
   const [isMobile, setIsMobile] = useState(false);
   const [reduced, setReduced] = useState(false);
   const [edgeTip, setEdgeTip] = useState<{ id: string; x: number; y: number } | null>(null);
@@ -1663,6 +1696,7 @@ export function OrgSimulatorSection({
   /** Step 1 + Step 2: the scenario controls, at the top near the graph title. */
   const commandBar = (
     <div className="sim-command">
+      {hideSignalPicker ? null : (
       <div className="cmd-step cmd-choose">
         <span className="cmd-k">{S.cmd.step1}</span>
         <div className="sim-signals" role="group" aria-label={S.a11y.chooseSignal}>
@@ -1679,6 +1713,7 @@ export function OrgSimulatorSection({
           ))}
         </div>
       </div>
+      )}
       <div className="cmd-step cmd-run">
         <span className="cmd-k">{S.cmd.step2}</span>
         <div className="sim-main-actions">{primaryCta}</div>

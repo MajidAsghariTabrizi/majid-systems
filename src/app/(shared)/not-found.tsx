@@ -27,7 +27,7 @@ export default function NotFound() {
         work index or the home page.
       </p>
       <div style={{ display: 'flex', gap: '0.75rem', justifyContent: 'center', marginTop: '2rem', flexWrap: 'wrap' }}>
-        <Link href="/" className="btn btn-primary">
+        <Link href="/en" className="btn btn-primary">
           Home
         </Link>
         <Link href="/work" className="btn">

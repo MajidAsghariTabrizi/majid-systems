@@ -10,7 +10,7 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: '*',
         allow: '/',
-        disallow: ['/.next/', '/api/internal/', '/api/public-mind/', '/smart-trader/', '/api/lead'],
+        disallow: ['/.next/', '/api/internal/', '/api/public-mind/', '/smart-trader/', '/api/lead', '/admin/requests', '/api/admin/requests'],
         // NOTE: the unlisted executive route is intentionally NOT disallowed
         // here — a robots.txt Disallow would hide its noindex meta from
         // crawlers. The meta robots noindex + X-Robots-Tag remain the

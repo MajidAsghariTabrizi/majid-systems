@@ -266,7 +266,7 @@ export const fa = {
           label: 'متن‌باز',
           chip: 'اثبات‌شده',
           chipKind: 'ok',
-          body: 'هسته اجرایی عامل، مسیریاب مدل با مجوز MIT و چارچوب مهندسی؛ همراه مخازن و تاریخچه تغییرات عمومی.',
+          body: 'هسته اجرایی عامل (پیاده‌سازی مرجع)، مسیریاب مدل با مجوز MIT و چارچوب مهندسی؛ همراه مخازن و تاریخچه تغییرات عمومی.',
           href: '/open-source',
           linkLabel: 'دیدن مخازن ←',
         },
@@ -466,7 +466,7 @@ export const fa = {
     profileCta: 'پروژه‌های ساخته‌شده را ببینید',
     items: [
       { key: 'company-brain', name: 'مغز شرکت', status: 'IN DAILY USE', level: 'OWNER-ATTESTED', blurb: 'حافظه پایدار سازمانی؛ همراه منابع هر ادعا، سطح اطمینان، میزان حساسیت و سابقه اصلاح آن.' },
-      { key: 'agent-runtime', name: 'محیط اجرای عامل', status: 'PRODUCTION', level: 'OWNER-ATTESTED', blurb: 'اجرای مأموریت‌های چندمرحله‌ای با نقاط کنترل، بودجه مشخص و ثبت و طبقه‌بندی خطاها.' },
+      { key: 'agent-runtime', name: 'محیط اجرای عامل', status: 'BUILDER-ATTESTED', level: 'OWNER-ATTESTED', blurb: 'اجرای مأموریت‌های چندمرحله‌ای با نقاط کنترل، بودجه مشخص و ثبت و طبقه‌بندی خطاها.' },
       { key: 'model-router', name: 'روتر مدل', status: 'MIT · v0.1.0', level: 'PUBLICLY VERIFIED', blurb: 'روتر سازگار با OpenAI روی ارائه‌دهندگان مدل رایگان با امتیازدهی سلامت — مجموعهٔ تست قطعی، CI سبز.' },
       { key: 'phoenix', name: 'Phoenix', status: 'RETIRED 2026-09-17', level: 'PUBLICLY VERIFIED', blurb: 'اجرای خودمختارِ شکست‌بسته (fail-closed) تا خاموشیِ منضبط: ۳۹٬۵۳۸ تصمیم سایه‌ای، ۰ اجرا، ۰ دلار درآمد — نتیجهٔ منفی، اندازه‌گرفته‌شده.' },
       { key: 'uea', name: 'Universal Engineering Agent', status: 'MIT · REFERENCE', level: 'PUBLICLY VERIFIED', blurb: 'قرارداد هستهٔ عملیاتیِ مستقل از پروفایل برای ایجنت‌های مهندسی: راستی‌آزمایی مرحله‌ای، طبقه‌بندی خطا، چک‌پوینت‌گذاری.' },

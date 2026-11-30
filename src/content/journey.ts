@@ -423,7 +423,7 @@ export const JOURNEY_NODES: JourneyNode[] = [
     thesis: 'From model to worker — governed execution, recovery, verification.',
     evidence: [
       { kind: 'OPEN SOURCE', detail: 'Universal Engineering Agent: MIT reference implementation of the operating-kernel contract', basis: 'GH' },
-      { kind: 'PRODUCTION', detail: 'Phoenix: fail-closed autonomous execution architecture on Arbitrum — retired with a proven negative result', basis: 'REPO · GH · BRAIN' },
+      { kind: 'NEGATIVE RESULT', detail: 'Phoenix: fail-closed autonomous execution architecture on Arbitrum — retired with a proven negative result', basis: 'REPO · GH · BRAIN' },
     ],
     capabilities: ['9-stage lifecycle', 'context budgeting', 'staged missions', 'tool hygiene', 'failure classification', 'bounded retries', 'checkpoints', 'bounded authority'],
     artifacts: [

@@ -11,10 +11,10 @@ const BASE = SITE.canonicalUrl;
 const FA_ARTICLES = getArticles('fa');
 const faArticleBySlug = new Map(FA_ARTICLES.map((a) => [a.slug, a]));
 
-/** Locale-prefixed routes with EN/FA alternates. */
-function loc(p: string): MetadataRoute.Sitemap[number] {
+/** Locale-prefixed route (emitted for BOTH locales), each URL carrying the EN/FA/x-default alternates. */
+function loc(p: string, locale: 'en' | 'fa' = 'en'): MetadataRoute.Sitemap[number] {
   return {
-    url: `${BASE}/en${p}`,
+    url: `${BASE}/${locale}${p}`,
     lastModified: new Date(),
     changeFrequency: 'monthly',
     priority: p === '' ? 1.0 : 0.8,
@@ -30,9 +30,14 @@ function loc(p: string): MetadataRoute.Sitemap[number] {
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();
-  const items: MetadataRoute.Sitemap = ['', '/explore', '/services', '/system', '/lab', '/method', '/proof', '/about', '/contact', '/privacy', '/mind', '/mind/flows', '/insights/enterprise-ai-stack', '/insights/books'].map((p) =>
-    loc(p)
-  );
+  // Core localized pages (2026-11-30 IA refactor): listed in BOTH locales, every
+  // URL carrying the reciprocal EN/FA/x-default alternates. /leadership is the
+  // executive/hiring pathway.
+  const CORE_LOCALIZED = [
+    '', '/explore', '/services', '/system', '/lab', '/method', '/proof', '/about', '/contact', '/privacy',
+    '/mind', '/mind/flows', '/insights/enterprise-ai-stack', '/insights/books', '/leadership',
+  ];
+  const items: MetadataRoute.Sitemap = CORE_LOCALIZED.flatMap((p) => [loc(p, 'en'), loc(p, 'fa')]);
 
   /* Silver-bullet knowledge library: 10 book detail pages (bilingual). */
   items.push(

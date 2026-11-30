@@ -1,6 +1,6 @@
 'use client';
 
-import { qEvent } from '@/lib/analytics';
+import { qEvent, oncePerSession } from '@/lib/analytics';
 
 import { useSearchParams } from 'next/navigation';
 import { useEffect, useRef, useState } from 'react';
@@ -29,6 +29,9 @@ export function LeadForm({ locale }: { locale: Locale }) {
   const formRef = useRef<HTMLFormElement>(null);
   const successRef = useRef<HTMLDivElement>(null);
   const pendingRef = useRef(false);
+  // per-mount idempotency key (safe network retry) + journey attribution from ?src= (enumeration only)
+  const idemKey = useRef(typeof crypto !== 'undefined' && 'randomUUID' in crypto ? crypto.randomUUID() : Date.now() + '-' + Math.random().toString(36).slice(2));
+  const [source] = useState(() => { const v = (search?.get('src') ?? '').toLowerCase().replace(/[^a-z-]/g, '').slice(0, 40); return v || 'contact'; });
 
   useEffect(() => {
     const q = search?.get('intent');
@@ -70,10 +73,12 @@ export function LeadForm({ locale }: { locale: Locale }) {
       website: fd.get('website'), role: fd.get('role'), message: fd.get('message'),
       preferred: fd.get('preferred'), preferredLink: fd.get('preferredLink'),
       consent: fd.get('consent') === 'on', company_site: fd.get('company_site'), locale,
+      idempotencyKey: idemKey.current, source,
     };
     const validation = validateLead(payload);
     if (!validation.ok) {
       reportValidation(validation.errors);
+      qEvent('contact_submit_failure', { intent: String(intent).slice(0, 40), locale, reason: 'validation' });
       return;
     }
     pendingRef.current = true;
@@ -85,6 +90,7 @@ export function LeadForm({ locale }: { locale: Locale }) {
         body: JSON.stringify(payload),
       });
       if (res.status === 429) {
+        qEvent('contact_submit_failure', { intent: String(intent).slice(0, 40), locale, reason: 'rate' });
         setErrKind('rate');
         setStatus('error');
         return;
@@ -102,12 +108,15 @@ export function LeadForm({ locale }: { locale: Locale }) {
       }
       if (data.errors) {
         reportValidation(data.errors);
+        qEvent('contact_submit_failure', { intent: String(intent).slice(0, 40), locale, reason: data.errors.form === 'idempotency_conflict' ? 'idempotency_conflict' : 'validation' });
       } else {
         setErrKind('server');
+        qEvent('contact_submit_failure', { intent: String(intent).slice(0, 40), locale, reason: 'server' });
       }
       setStatus('error');
     } catch {
       setErrKind('server');
+      qEvent('contact_submit_failure', { intent: String(intent).slice(0, 40), locale, reason: 'network' });
       setStatus('error');
     } finally {
       pendingRef.current = false;
@@ -127,7 +136,7 @@ export function LeadForm({ locale }: { locale: Locale }) {
   }
 
   return (
-    <form className="lead-form" ref={formRef} onSubmit={onSubmit} noValidate aria-busy={status === 'sending'}>
+    <form onFocusCapture={() => { if (oncePerSession('contact-start-' + locale)) qEvent('contact_start', { intent: String(intent).slice(0, 40), locale }); }} className="lead-form" ref={formRef} onSubmit={onSubmit} noValidate aria-busy={status === 'sending'}>
       {/* honeypot — invisible to humans, irresistible to bots */}
       <div className="hp-field" aria-hidden="true">
         <label htmlFor="company_site">{t.honeypotLabel}</label>

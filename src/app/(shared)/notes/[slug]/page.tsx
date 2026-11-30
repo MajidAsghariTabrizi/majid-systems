@@ -5,6 +5,7 @@ import type { Metadata } from 'next';
 import { NOTES, NOTE_BY_SLUG } from '@/content/notes';
 import { PROJECT_BY_SLUG } from '@/content/projects';
 import { NoteJsonLd } from '@/components/JsonLd';
+import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { SITE } from '@/content/shared';
 
 type Params = { slug: string };
@@ -52,6 +53,14 @@ export default async function NoteDetailPage({
       <NoteJsonLd note={note} />
       <header>
         <div className="container">
+          <Breadcrumbs
+            items={[
+              { label: 'Home', href: '/en' },
+              { label: 'Knowledge', href: '/en/insights' },
+              { label: 'Field notes', href: '/notes' },
+              { label: note.title, href: `/notes/${slug}` },
+            ]}
+          />
           <span className="eyebrow">
             Note {note.number} · {note.category}
           </span>
@@ -59,6 +68,11 @@ export default async function NoteDetailPage({
           <p className="lede" style={{ fontSize: '1.15rem', color: 'var(--fg-muted)', maxWidth: '60ch' }}>
             {note.lede}
           </p>
+          {note.relatedProjects?.includes('phoenix') ? (
+            <p style={{ margin: '0 0 .75rem', padding: '.6rem .9rem', borderLeft: '2px solid var(--accent)', background: 'var(--accent-tint)', fontSize: '.9rem', lineHeight: 1.55, color: 'var(--fg-muted)', maxWidth: '72ch' }}>
+              Written in {note.date}, before Phoenix was retired on 2026-09-17 as a measured negative result. The note is preserved unchanged.
+            </p>
+          ) : null}
         </div>
       </header>
 

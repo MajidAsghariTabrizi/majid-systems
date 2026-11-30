@@ -351,7 +351,7 @@ export const PRIMITIVES: Primitive[] = [
     name: 'Agent Runtime',
     oneLiner: 'Governed environment where agents are scheduled, scoped, and logged.',
     proof: 'DeepSeek Harness deployment running multi-stage missions with checkpoints, budgets, and classification of every failure.',
-    status: 'PRODUCTION',
+    status: 'BUILDER-ATTESTED',
     statusKind: 'ok',
     href: '/engineering',
   },

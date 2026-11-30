@@ -5,6 +5,7 @@ import { notFound } from 'next/navigation';
 import { dict, isLocale } from '@/content/i18n';
 import { socialMeta } from '@/lib/social';
 import { Reveal } from '@/components/Reveal';
+import { livingContent } from '@/content/living-organization';
 
 export async function generateMetadata({ params }: { params: { locale: string } }): Promise<Metadata> {
   if (!isLocale(params.locale)) return {};
@@ -26,6 +27,7 @@ export default async function MethodPage({ params }: { params: { locale: string 
   if (!isLocale(params.locale)) notFound();
   const l = params.locale;
   const t = dict(l).method;
+  const lc = livingContent(l);
 
   return (
     <>
@@ -53,6 +55,30 @@ export default async function MethodPage({ params }: { params: { locale: string 
           <Reveal>
             <p className="q-founder-p">{t.close}</p>
           </Reveal>
+        </div>
+      </section>
+
+      {/* Relocated from the homepage (IA refactor 2026-11-30): what the method preserves. */}
+      <section className="q-section" aria-labelledby="method-learning-title">
+        <div className="container-wide">
+          <span className="eyebrow sig">{lc.intelligenceEyebrow}</span>
+          <h2 id="method-learning-title" className="q-h2">{lc.intelligenceTitle}</h2>
+          <p className="q-hero-body" style={{ maxWidth: '62ch' }}>{lc.intelligenceBody}</p>
+          <ol className="steps-list">
+            {lc.intelligenceDetails.map((item, i) => (
+              <Reveal as="li" key={item.title} delay={i * 70} className="step-row">
+                <span className="step-num">{new Intl.NumberFormat(l, { minimumIntegerDigits: 2 }).format(i + 1)}</span>
+                <div><h3>{item.title}</h3><p>{item.body}</p></div>
+              </Reveal>
+            ))}
+          </ol>
+          <Reveal><p className="q-founder-p"><Link prefetch={false} href={'/' + l + '/proof'}>{lc.intelligenceLink}</Link></p></Reveal>
+        </div>
+      </section>
+
+
+      <section className="q-section" aria-label={t.h1}>
+        <div className="container-wide">
           <Reveal>
             <div className="hero-actions" style={{ marginTop: '2.5rem' }}>
               <Link href={`/${l}/contact`} className="btn btn-primary">

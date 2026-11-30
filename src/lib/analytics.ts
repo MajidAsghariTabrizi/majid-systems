@@ -48,6 +48,19 @@ const ALLOWED: Record<string, string[]> = {
   solution_request_success: ['solution', 'locale'],
   solution_request_failure: ['solution', 'locale', 'reason'],
   solution_related_insight_click: ['solution', 'locale'],
+  // Journey layer (2026-11-30 IA refactor, ANALYTICS_EVENT_CONTRACT.md) — enumerations and
+  // catalog ids only; search text, form fields and chat text are never recorded.
+  solution_domain_select: ['domain', 'locale'],
+  solution_search: ['locale', 'results'],
+  solution_filter: ['filter', 'value', 'locale'],
+  solution_finder_recommendation_click: ['solution', 'locale', 'position'],
+  solution_finder_start_step: ['locale', 'step'],
+  simulator_complete: ['scenario', 'locale'],
+  simulator_lens: ['lens', 'locale'],
+  mind_context_entry: ['surface', 'context', 'id'],
+  contact_start: ['intent', 'locale'],
+  contact_submit_failure: ['intent', 'locale', 'reason'],
+  leadership_contact_intent: ['locale', 'channel'],
 };
 
 function sanitize(v: unknown): string {

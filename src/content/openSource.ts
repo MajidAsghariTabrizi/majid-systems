@@ -38,7 +38,7 @@ export const OPEN_SOURCE_ITEMS: OpenSourceItem[] = [
     url: 'https://github.com/MajidAsghariTabrizi/anti-gravity-phoenix-v4',
     kind: 'own-original',
     description:
-      'Production-grade, AI-assisted financial intelligence and execution system for Arbitrum. Public defaults remain safe; production secrets and activation authority live server-side.',
+      'Retired 2026-09-17 — measured negative result. Fail-closed, AI-assisted financial intelligence and execution system for Arbitrum; public defaults remained safe, production secrets and activation authority lived server-side.',
     language: 'Rust',
     role: 'maintainer',
   },

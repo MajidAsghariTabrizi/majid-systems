@@ -2,6 +2,7 @@ import Link from 'next/link';
 
 import { SITE } from '@/content/shared';
 import { dict, localePath, type Locale } from '@/content/i18n';
+import { primaryNav } from '@/content/nav';
 import styles from './Footer.module.css';
 
 type FooterLink = { label: string; href: string; english?: boolean; external?: boolean };
@@ -12,62 +13,17 @@ export function Footer({ locale }: { locale?: Locale }) {
   const t = dict(locale ?? 'en');
   const fa = locale === 'fa';
   const lp = (path: string) => localePath(locale ?? 'en', path);
-  const groups: FooterGroup[] = locale ? [
-    {
-      title: fa ? 'برای تیم شما' : 'For your team',
-      links: [
-        { href: lp('/solutions/find'), label: fa ? 'راهکار مناسب را پیدا کنید' : 'Find your solution' },
-        { href: lp('/solutions'), label: fa ? 'همهٔ راهکارها' : 'All solutions' },
-        { href: lp('/services'), label: t.nav.services },
-        { href: lp('/method'), label: t.nav.method },
-        { href: lp('/contact'), label: fa ? 'دربارهٔ مسئله‌تان صحبت کنیم' : 'Discuss your challenge' },
-      ],
-    },
-    {
-      title: fa ? 'ایده‌ها و شواهد' : 'Ideas & evidence',
-      links: [
-        { href: lp('/mind'), label: fa ? 'از دستیار هوش مصنوعی بپرسید' : 'Ask Quantiviq Mind' },
-        { href: lp('/proof'), label: t.nav.proof },
-        { href: lp('/system'), label: t.nav.system },
-        { href: lp('/insights'), label: t.nav.insights },
-        { href: lp('/insights/books'), label: t.nav2.library },
-      ],
-    },
-    {
-      title: fa ? 'مسیر و پروژه‌ها' : 'Background & projects',
-      links: [
-        { href: '/journey', label: t.nav.journey, english: true },
-        { href: '/profile', label: t.nav.builder, english: true },
-        { href: '/work', label: fa ? 'پروژه‌ها' : 'Work', english: true },
-        { href: '/notes', label: fa ? 'یادداشت‌ها' : 'Notes', english: true },
-      ],
-    },
-  ] : [
-    {
-      title: 'Explore Quantiviq',
-      links: [
-        { href: '/en', label: 'Quantiviq home' },
-        { href: '/en/solutions', label: 'Solutions for your team' },
-        { href: '/en/mind', label: 'Ask Quantiviq Mind' },
-        { href: '/en/contact', label: 'Start a conversation' },
-      ],
-    },
-    {
-      title: 'Work & writing',
-      links: [
-        { href: '/profile', label: 'Builder profile' },
-        { href: '/work', label: 'Work' },
-        { href: '/notes', label: 'Notes' },
-        { href: '/journey', label: 'The journey' },
-      ],
-    },
-    {
-      title: 'Elsewhere',
-      links: [
-        { href: SITE.githubUrl, label: 'GitHub', external: true },
-        { href: SITE.linkedinUrl, label: 'LinkedIn', external: true },
-      ],
-    },
+  // Footer groups mirror the five primary navigation groups (src/content/nav.ts) so the
+  // header and footer always describe the same architecture. "Elsewhere" is appended.
+  const groups: FooterGroup[] = [
+    ...primaryNav(locale ?? 'en').map((g) => ({
+      title: g.label,
+      links: g.items.map((it) => ({ label: it.label, href: it.href, english: Boolean(it.shared) })),
+    })),
+    { title: 'Elsewhere', links: [
+      { href: SITE.githubUrl, label: 'GitHub', external: true },
+      { href: SITE.linkedinUrl, label: 'LinkedIn', external: true },
+    ] },
   ];
 
   return (

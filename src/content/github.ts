@@ -57,7 +57,7 @@ const FALLBACK_REPOS: GitHubRepo[] = [
     full_name: 'MajidAsghariTabrizi/anti-gravity-phoenix-v4',
     html_url: 'https://github.com/MajidAsghariTabrizi/anti-gravity-phoenix-v4',
     description:
-      'Production-grade, AI-assisted financial intelligence and execution system for Arbitrum: Aave V3 liquidation screening, Atlas auction solver readiness, and DEX arbitrage research. Fail-closed, exact-state authority, protected execution. RETIRED 2026-09-17 — run to a disciplined, measured shutdown (39,538 shadow decisions, 0 executions, $0 revenue); kept public as a case study.',
+      'Fail-closed, AI-assisted financial intelligence and execution system for Arbitrum: Aave V3 liquidation screening, Atlas auction solver readiness, and DEX arbitrage research. Fail-closed, exact-state authority, protected execution. RETIRED 2026-09-17 — run to a disciplined, measured shutdown (39,538 shadow decisions, 0 executions, $0 revenue); kept public as a case study.',
     fork: false,
     archived: false,
     language: 'Rust',
