@@ -88,12 +88,12 @@ export default async function AuthorPage({ params }: { params: Params }) {
             {locale === 'fa' ? (
               <>
                 {formatInsightNumber(stats.articles, locale)} مقاله · {formatInsightNumber(stats.sources, locale)} منبع راستی‌آزمایی‌شده ·{' '}
-                <Link href="/fa/insights/methodology">روش پژوهش ما</Link>.
+                <a href="/fa/insights/methodology">روش پژوهش ما</a>.
               </>
             ) : (
               <>
                 {stats.articles} articles · {stats.sources} verified sources · methodology:{' '}
-                <Link href="/en/insights/methodology">how we research</Link>.
+                <a href="/en/insights/methodology">how we research</a>.
               </>
             )}
           </p>

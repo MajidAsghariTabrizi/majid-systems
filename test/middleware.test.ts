@@ -43,6 +43,8 @@ test('middleware: a locale URL is remembered only on real navigations, never on 
   // visitor's qv_locale cookie to fa; the next bare hub then opened in Persian.
   const src = read('src/middleware.ts');
   assert.match(src, /req\.headers\.get\('next-router-prefetch'\) === '1'/);
+  assert.match(src, /req\.headers\.get\('rsc'\) === '1'/);
+  assert.match(src, /secFetchDest !== null && secFetchDest !== 'document'/);
   const guard = src.indexOf("req.headers.get('next-router-prefetch') === '1'");
   const write = src.indexOf('res.cookies.set(LOCALE_COOKIE, seg');
   assert.ok(guard > 0 && write > guard, 'guard must precede the cookie write');

@@ -88,12 +88,18 @@ export function middleware(req: NextRequest) {
     const res = NextResponse.next();
     // A direct visit to an explicit locale URL IS an explicit choice — remember it
     // so the root gateway can honor it later. URLs always take precedence anyway.
-    // Exception: router PREFETCHES (Next-Router-Prefetch: 1) are not visits. Without
-    // this guard, prefetching the FA alternate of a page flipped an EN visitor's
+    // Exception: prefetches and RSC data fetches are not visits. Without this guard,
+    // prefetching the FA alternate of a page (/fa/mind?_rsc=…) flipped an EN visitor's
     // cookie to fa, and the next un-prefixed hub (/leadership, /explore…) opened in
-    // Persian (observed on production 2026-11-30). A real link navigation carries no
-    // prefetch header, so it still counts as the explicit choice.
-    const isPrefetch = req.headers.get('next-router-prefetch') === '1';
+    // Persian (observed on production 2026-11-30). Browsers mark document navigations
+    // with Sec-Fetch-Dest: document; fetches carry 'empty'. Non-browser clients send no
+    // Sec-Fetch-Dest and keep the old behaviour. In-app locale changes go through the
+    // LocaleSwitcher, which sets the cookie itself, so no navigation path loses memory.
+    const secFetchDest = req.headers.get('sec-fetch-dest');
+    const isPrefetch =
+      req.headers.get('next-router-prefetch') === '1' ||
+      req.headers.get('rsc') === '1' ||
+      (secFetchDest !== null && secFetchDest !== 'document');
     if (!isPrefetch) {
       res.cookies.set(LOCALE_COOKIE, seg, {
         path: '/',
