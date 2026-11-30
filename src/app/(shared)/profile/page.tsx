@@ -7,7 +7,6 @@ import { PRINCIPLES } from '@/content/principles';
 import { NOTES } from '@/content/notes';
 import { SITE } from '@/content/shared';
 import { getGitHubData, repoByName } from '@/content/github';
-import { HomeJsonLd } from '@/components/JsonLd';
 import { socialMeta } from '@/lib/social';
 
 export const metadata: Metadata = {
@@ -30,7 +29,6 @@ export default async function ProfilePage() {
 
   return (
     <>
-      <HomeJsonLd />
       <div className="profile-banner">
         <div className="container-wide">
           <Link href="/en">

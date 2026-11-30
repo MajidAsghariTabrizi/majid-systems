@@ -36,8 +36,15 @@ Branch `refactor/ia-content-system-20261129` (from `main` 690478f). Visual ident
 | `solutions.css` | +46 token-based lines (section nav, fit card, empty state) |
 | `test/solutions-finder.test.ts` (new, 10 cases) | Commerce reachable through the area answer; no raw keys in reasons; URL-state parse/serialize; `relatedSolutions` deterministic and excludes self |
 
+## Commits 4–5 — `e6a5f22` verification set · `b3bc7da` `/profile` JSON-LD follow-up
+
+- `E2E_VERIFICATION_REPORT.md` (47/47 journeys, link audit 615 hrefs / 0 broken / 0 redirects, perf deltas), `BEFORE_AFTER_VISUAL_REPORT.md`, audit evidence under `docs/ia/audit/`, re-runnable checks in `scripts/ia/`.
+- `projects.ts` Phoenix description retired wording; `/journey` logo + CTA links absolute (`/en`, `/en/contact`) — removes the last two redirect hops.
+- `(shared)/profile/page.tsx`: the page's own `HomeJsonLd` (Person + "Majid Asghari — Portfolio" WebSite) removed — the shared layout now emits the canonical Organization + founder graph, so `/profile` no longer carries a competing WebSite entity and a second Person node.
+
 ## Deferred / out of scope (documented, not done)
 - `quantiviq.ts` shadow copy remains for its 4 legacy importers (new code reads layers/steps through the model).
 - Dead code (`home-guide.ts`, `FeaturedSolutions`, `HomeStartGuide`, `ROOT_NAV*`) not deleted in this branch — importers verified none, removal proposed as a follow-up PR to keep this diff reviewable.
 - `/smart-trader/*` (nginx static) and the Mind upstream untouched.
 - `SolutionCard` still used by the catalog/finder; homepage curated cards use server markup (no client JS).
+- Shell-audit leftovers (pre-existing, not IA): `--max-wide` defined twice (globals.css 1280 vs tokens.css 1360 — a container-width change would alter the visual layout, so left alone); `/notes/[slug]` has no OG image/Twitter card; solution Service JSON-LD uses EN text on FA pages; robots lists `/api/internal/` (no such route); `HomeJsonLd` export and `NAV` in `content/shared.ts` are now unused.
