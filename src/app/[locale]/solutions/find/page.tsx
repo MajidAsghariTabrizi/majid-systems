@@ -16,15 +16,15 @@ export async function generateMetadata({ params }: { params: { locale: string } 
   return {
     title: l === 'fa' ? 'راهکار خود را پیدا کنید' : 'Find Your Solution',
     description: l === 'fa'
-      ? 'سه پرسش کوتاه، بدون ثبت‌نام — راهکار مناسب کسب‌وکار خود را پیدا کنید.'
-      : 'Three quick questions, no sign-in — find the solution that fits your business.',
+      ? 'چهار پرسش کوتاه، بدون ثبت‌نام — راهکار مناسب کسب‌وکار خود را پیدا کنید.'
+      : 'Four short questions, no sign-in — find the solution that fits your business.',
     alternates: {
       canonical: `${base}/${params.locale}/solutions/find`,
       languages: { en: `${base}/en/solutions/find`, fa: `${base}/fa/solutions/find` },
     },
     ...socialMeta({
       title: l === 'fa' ? 'راهکار خود را پیدا کنید — راهکارهای کوانتی‌ویک' : 'Find Your Solution — Quantiviq Solutions',
-      description: l === 'fa' ? 'سه پرسش کوتاه، بدون ثبت‌نام — راهکار مناسب کسب‌وکار خود را پیدا کنید.' : 'Three quick questions, no sign-in — find the solution that fits your business.',
+      description: l === 'fa' ? 'چهار پرسش کوتاه، بدون ثبت‌نام — راهکار مناسب کسب‌وکار خود را پیدا کنید.' : 'Four short questions, no sign-in — find the solution that fits your business.',
       path: `/${params.locale}/solutions/find`,
       locale: l,
       languages: { en: `${base}/en/solutions/find`, fa: `${base}/fa/solutions/find` },

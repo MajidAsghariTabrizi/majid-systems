@@ -43,7 +43,7 @@ const ALLOWED: Record<string, string[]> = {
   solutions_view: ['locale', 'source'],
   solution_view: ['solution', 'locale'],
   solution_finder_start: ['locale'],
-  solution_finder_complete: ['locale', 'outcome', 'bottleneck', 'type'],
+  solution_finder_complete: ['locale', 'outcome', 'bottleneck', 'type', 'domain'],
   solution_request_start: ['solution', 'locale'],
   solution_request_success: ['solution', 'locale'],
   solution_request_failure: ['solution', 'locale', 'reason'],

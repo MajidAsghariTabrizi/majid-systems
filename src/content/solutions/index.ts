@@ -5,6 +5,7 @@ import { SALES, type L, type SolutionCategory, type SolutionEntry, type Solution
 import { FINANCE } from './entries-b';
 import { OPERATIONS } from './entries-c';
 import { CX, ENTERPRISE, COMMERCE } from './entries-d';
+import { faMatch } from './search';
 
 export type { SolutionEntry, SolutionCategory, SolutionStatus, L };
 
@@ -88,10 +89,13 @@ export const SOLUTION_UI = {
   },
   finder: {
     title: { en: 'Find Your Solution', fa: 'راهکار خود را پیدا کنید' },
-    lead: { en: 'Three quick questions — answers stay on your device; we only count anonymous category totals for the suggestions you view. Nothing containing your contact details is sent until you submit a request.', fa: 'با پاسخ به سه پرسش کوتاه، پیشنهادهای نزدیک‌تر به نیازتان را ببینید. پاسخ‌ها روی دستگاه شما می‌مانند و فقط آمار بی‌نام دسته‌های انتخابی ثبت می‌شود. اطلاعات تماس تنها هنگام ثبت درخواست ارسال خواهد شد.' },
+    lead: { en: 'Four short questions — answers stay on your device; we only count anonymous category totals for the suggestions you view. Nothing containing your contact details is sent until you submit a request.', fa: 'با پاسخ به چهار پرسش کوتاه، پیشنهادهای نزدیک‌تر به نیازتان را ببینید. پاسخ‌ها روی دستگاه شما می‌مانند و فقط آمار بی‌نام دسته‌های انتخابی ثبت می‌شود. اطلاعات تماس تنها هنگام ثبت درخواست ارسال خواهد شد.' },
     q1: { en: 'Which outcome matters most right now?', fa: 'در حال حاضر کدام نتیجه برایتان مهم‌تر است؟' },
     q2: { en: 'What is your current bottleneck?', fa: 'گلوگاه فعلی شما چیست؟' },
     q3: { en: 'What type of business are you?', fa: 'نوع کسب‌وکار شما چیست؟' },
+    q4: { en: 'Which business area is it in?', fa: 'این مسئله در کدام حوزه کسب‌وکار است؟' },
+    q4Hint: { en: 'Optional. Narrow the suggestions to one business area.', fa: 'اختیاری است. پیشنهادها را به یک حوزه کسب‌وکار محدود کنید.' },
+    urlNote: { en: 'Your selections are kept in this page’s address so the suggestions are restored when you come back. Exploring never submits anything.', fa: 'انتخاب‌های شما در نشانی همین صفحه می‌ماند تا در بازگشت، پیشنهادها دوباره نمایش داده شوند. بررسی‌کردن هیچ چیزی ارسال نمی‌کند.' },
     matches: { en: 'Suggested for you', fa: 'راهکارهای نزدیک‌تر به نیاز شما' },
     why: { en: 'Why this matches', fa: 'چرا این پیشنهاد مناسب است' },
     custom: { en: 'Prefer a custom engagement?', fa: 'مسئله شما به راهکار اختصاصی نیاز دارد؟' },
@@ -192,19 +196,151 @@ export function bottleneckOptions(outcome?: string): { key: string; label: L<str
   return keys.filter((k) => BOTTLENECK_LABELS[k]).map((k) => ({ key: k, label: BOTTLENECK_LABELS[k] }));
 }
 
-/** Deterministic finder: score = 2*outcome + 2*bottleneck (if chosen) + 1*type match. */
-export function finderMatch(answers: { outcome?: string; bottleneck?: string; type?: string }): { solution: SolutionEntry; score: number; reasons: L<string>[] }[] {
+/** Finder answers — every value is a catalog enumeration key (outcome / bottleneck / type / category). */
+export type FinderAnswers = { outcome?: string; bottleneck?: string; type?: string; domain?: string };
+type Lang = 'en' | 'fa';
+
+/** Deterministic finder: score = 2*outcome + 2*bottleneck (if chosen) + 1*type match + 2*business-area match.
+ *  Reasons are ALWAYS human labels (BOTTLENECK_LABELS / option labels) — a raw tag key is never rendered. */
+export function finderMatch(answers: FinderAnswers): { solution: SolutionEntry; score: number; reasons: L<string>[] }[] {
   const scored = SOLUTIONS.map((s) => {
     let score = 0;
     const reasons: L<string>[] = [];
-    if (answers.outcome && s.tags.outcomes.includes(answers.outcome)) { score += 2; reasons.push(OUTCOME_OPTIONS.find((o) => o.key === answers.outcome)!.label); }
-    if (answers.bottleneck && s.tags.bottlenecks.includes(answers.bottleneck)) { score += 2; reasons.push(bottleneckOptions().find((b) => b.key === answers.bottleneck)?.label ?? { en: answers.bottleneck, fa: answers.bottleneck }); }
-    if (answers.type && s.tags.types.includes(answers.type)) { score += 1; reasons.push(TYPE_OPTIONS.find((t) => t.key === answers.type)!.label); }
+    const add = (matched: boolean, points: number, label: L<string> | undefined) => {
+      if (!matched) return;
+      score += points;
+      if (label) reasons.push(label);
+    };
+    add(Boolean(answers.outcome) && s.tags.outcomes.includes(answers.outcome as string), 2, OUTCOME_OPTIONS.find((o) => o.key === answers.outcome)?.label);
+    add(Boolean(answers.bottleneck) && s.tags.bottlenecks.includes(answers.bottleneck as string), 2, answers.bottleneck ? BOTTLENECK_LABELS[answers.bottleneck] : undefined);
+    add(Boolean(answers.type) && s.tags.types.includes(answers.type as string), 1, TYPE_OPTIONS.find((t) => t.key === answers.type)?.label);
+    add(Boolean(answers.domain) && s.category === answers.domain, 2, CATEGORIES.find((c) => c.key === answers.domain)?.label);
     return { solution: s, score, reasons };
   })
     .filter((x) => x.score >= 2)
     .sort((a, b) => b.score - a.score || b.reasons.length - a.reasons.length || a.solution.id.localeCompare(b.solution.id));
   return scored.slice(0, 3);
+}
+
+// ---------------------------------------------------------------------------
+// URL state (shareable, back/forward-safe) — pure parse/serialize helpers.
+// Only catalog enumeration keys travel in the URL; the catalog search text (q)
+// stays in the address bar and is never sent to analytics.
+// ---------------------------------------------------------------------------
+
+export const FINDER_PARAMS = ['outcome', 'bottleneck', 'type', 'domain'] as const;
+export const BROWSER_PARAMS = ['domain', 'q', 'readiness'] as const;
+
+/** 'documented' = flagship (defined delivery path); 'discovery' = scoping. */
+export type Readiness = 'documented' | 'discovery';
+export type BrowserState = { q: string; domain: SolutionCategory | 'all'; readiness: Readiness | 'all' };
+
+type QueryInput = string | URLSearchParams | Record<string, string | string[] | undefined>;
+
+function queryEntries(search?: QueryInput): [string, string][] {
+  if (!search) return [];
+  if (typeof search === 'string') {
+    // Tolerate a full URL or an absolute path: only the part after the first '?' is the query.
+    const qs = /^(https?:)?\/\//i.test(search) || search.startsWith('/') ? search.slice(search.indexOf('?') + 1) : search;
+    return [...new URLSearchParams(qs)];
+  }
+  if (typeof URLSearchParams !== 'undefined' && search instanceof URLSearchParams) return [...search];
+  return Object.entries(search).flatMap(([k, v]): [string, string][] =>
+    Array.isArray(v) ? v.map((x) => [k, String(x)]) : v === undefined ? [] : [[k, String(v)]]);
+}
+
+const isOutcomeKey = (k: string) => OUTCOME_OPTIONS.some((o) => o.key === k);
+const isBottleneckKey = (k: string) => Object.prototype.hasOwnProperty.call(BOTTLENECK_LABELS, k);
+const isTypeKey = (k: string) => TYPE_OPTIONS.some((t) => t.key === k);
+const isDomainKey = (k: string) => CATEGORIES.some((c) => c.key === k);
+
+/** Read finder answers from a query string, URLSearchParams or Next searchParams.
+ *  Unknown names and non-enumerated values are dropped (first value wins). */
+export function parseFinderState(search?: QueryInput): FinderAnswers {
+  const out: FinderAnswers = {};
+  for (const [k, v] of queryEntries(search)) {
+    if (v.length > 64) continue;
+    if (k === 'outcome' && out.outcome === undefined && isOutcomeKey(v)) out.outcome = v;
+    else if (k === 'bottleneck' && out.bottleneck === undefined && isBottleneckKey(v)) out.bottleneck = v;
+    else if (k === 'type' && out.type === undefined && isTypeKey(v)) out.type = v;
+    else if (k === 'domain' && out.domain === undefined && isDomainKey(v)) out.domain = v;
+  }
+  return out;
+}
+
+/** Serialize finder answers in FINDER_PARAMS order; empty answers → ''. */
+export function serializeFinderState(answers: FinderAnswers): string {
+  const p = new URLSearchParams();
+  for (const k of FINDER_PARAMS) { const v = answers[k]; if (v) p.set(k, v); }
+  return p.toString();
+}
+
+/** Human labels of the finder answers in a locale — enumeration labels only. */
+export function finderAnswerLabels(answers: FinderAnswers, l: Lang): string[] {
+  const out: string[] = [];
+  const push = (label: L<string> | undefined) => { if (label) out.push(label[l]); };
+  push(OUTCOME_OPTIONS.find((o) => o.key === answers.outcome)?.label);
+  push(answers.bottleneck ? BOTTLENECK_LABELS[answers.bottleneck] : undefined);
+  push(TYPE_OPTIONS.find((t) => t.key === answers.type)?.label);
+  push(CATEGORIES.find((c) => c.key === answers.domain)?.label);
+  return out;
+}
+
+/** Short context line appended to a request message ONLY on explicit submit.
+ *  Enumeration labels, never what the visitor typed; '' when there is no finder context. */
+export function finderContextLine(answers: FinderAnswers, l: Lang, separator = ' · '): string {
+  const labels = finderAnswerLabels(answers, l);
+  if (labels.length === 0) return '';
+  return (l === 'fa' ? 'انتخاب‌های شما در راهنمای انتخاب راهکار:' : 'Your selections in the solution finder:') + ' ' + labels.join(separator);
+}
+
+/** Read the catalog browser state (?domain=&q=&readiness=). Non-catalog values are dropped; q is bounded. */
+export function parseBrowserState(search?: QueryInput): BrowserState {
+  const out: BrowserState = { q: '', domain: 'all', readiness: 'all' };
+  const entries = queryEntries(search);
+  const get = (k: string) => entries.find(([n]) => n === k)?.[1];
+  const domain = get('domain');
+  if (domain && isDomainKey(domain)) out.domain = domain as SolutionCategory;
+  const readiness = get('readiness');
+  if (readiness === 'documented' || readiness === 'discovery') out.readiness = readiness;
+  const q = get('q');
+  if (q) out.q = q.trim().slice(0, 120);
+  return out;
+}
+
+/** Serialize the catalog browser state in BROWSER_PARAMS order; default state → ''. */
+export function serializeBrowserState(state: BrowserState): string {
+  const p = new URLSearchParams();
+  if (state.domain !== 'all') p.set('domain', state.domain);
+  const q = state.q.trim();
+  if (q) p.set('q', q);
+  if (state.readiness !== 'all') p.set('readiness', state.readiness);
+  return p.toString();
+}
+
+/** Every whitespace-separated term must match some haystack (AND). Case-insensitive;
+ *  faMatch handles ZWNJ/space/Arabic-variant spellings and small EN↔FA aliases. */
+function matchesAll(needle: string, haystacks: (string | undefined)[]): boolean {
+  const terms = needle.toLowerCase().split(/\s+/).filter(Boolean);
+  if (terms.length === 0) return true;
+  const hs = haystacks.filter((h): h is string => Boolean(h));
+  return terms.every((term) => hs.some((h) => faMatch(h, term) || h.toLowerCase().includes(term)));
+}
+
+/** Filter the catalog for the browser: domain chip, readiness chip, then search over the
+ *  title, one-liner, problem, capabilities and the human labels of the solution's
+ *  bottleneck tags (synonyms) in the current locale — plus the other-locale title and
+ *  the id so product names keep resolving for every visitor. */
+export function filterSolutions(state: BrowserState, locale: Lang): SolutionEntry[] {
+  const other: Lang = locale === 'fa' ? 'en' : 'fa';
+  const needle = state.q.trim();
+  return SOLUTIONS.filter((s) => {
+    if (state.domain !== 'all' && s.category !== state.domain) return false;
+    if (state.readiness !== 'all' && (s.status === 'flagship') !== (state.readiness === 'documented')) return false;
+    if (!needle) return true;
+    const synonyms = s.tags.bottlenecks.map((b) => BOTTLENECK_LABELS[b]?.[locale]);
+    return matchesAll(needle, [s.title[locale], s.oneLiner[locale], s.problem[locale], ...s.capabilities[locale], ...synonyms, s.title[other], s.id]);
+  });
 }
 
 /** Relation registry: articleId (filename id, e.g. '07-the-real-cost-of-enterprise-ai-agents') -> solutions. */

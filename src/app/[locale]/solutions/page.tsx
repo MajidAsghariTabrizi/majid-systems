@@ -83,7 +83,7 @@ export default async function SolutionsPage({ params }: { params: { locale: stri
             ['Decide how to expand', 'Use pilot findings to agree integrations, team training and ongoing support.'],
           ]).map(([title, body], i) => <li key={title}><span className="sol-step-num">{l === 'fa' ? (i + 1).toLocaleString('fa-IR') : `0${i + 1}`}</span><h3>{title}</h3><p>{body}</p></li>)}
         </ol>
-        <div className="sol-help-panel"><div><h3>{l === 'fa' ? 'هنوز نمی‌دانید کدام راهکار مناسب شماست؟' : 'Still deciding where to begin?'}</h3><p>{l === 'fa' ? 'با سه پرسش کوتاه، گزینه‌های نزدیک‌تر به نیازتان را پیدا کنید؛ بدون ثبت‌نام.' : 'Answer three short questions to narrow the options. No account needed.'}</p></div><Link className="sol-button" href={`/${locale}/solutions/find`}>{l === 'fa' ? 'پیدا کردن راهکار مناسب' : 'Find a suitable solution'}<span aria-hidden="true">{l === 'fa' ? '←' : '→'}</span></Link></div>
+        <div className="sol-help-panel"><div><h3>{l === 'fa' ? 'هنوز نمی‌دانید کدام راهکار مناسب شماست؟' : 'Still deciding where to begin?'}</h3><p>{l === 'fa' ? 'با چهار پرسش کوتاه، گزینه‌های نزدیک‌تر به نیازتان را پیدا کنید؛ بدون ثبت‌نام.' : 'Answer four short questions to narrow the options. No account needed.'}</p></div><Link className="sol-button" href={`/${locale}/solutions/find`}>{l === 'fa' ? 'پیدا کردن راهکار مناسب' : 'Find a suitable solution'}<span aria-hidden="true">{l === 'fa' ? '←' : '→'}</span></Link></div>
       </section>
     </div>
   );

@@ -3,11 +3,14 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 
 import { CATEGORIES, getSolution, SOLUTIONS, SOLUTION_UI, STATUS_LABEL } from '@/content/solutions';
+import { evidenceForSolution, relatedSolutions, solutionView, type EvidenceItem } from '@/content/model';
 import { getArticleBySlug } from '@/content/insights';
 import { socialMeta } from '@/lib/social';
 import { isLocale, LOCALES, type Locale } from '@/content/i18n';
 import { getSolutionDetail } from '@/content/solutions/detail-content';
 import { SolutionVisual } from '@/components/solutions/SolutionVisual';
+import { SolutionCard } from '@/components/solutions/SolutionCard';
+import { MindAskLink, SolutionViewTracker } from '@/components/solutions/SolutionDetailClient';
 
 export function generateStaticParams() {
   return LOCALES.flatMap((locale) => SOLUTIONS.map((s) => ({ locale, slug: s.id })));
@@ -40,6 +43,11 @@ export async function generateMetadata({ params }: { params: { locale: string; s
   };
 }
 
+/** Evidence routes are recorded once (en or the shared unlocalized tree); localize only the localized ones. */
+function evidenceRoute(route: string, locale: Locale): string {
+  return route.startsWith('/en/') ? `/${locale}/${route.slice(4)}` : route;
+}
+
 export default async function SolutionDetailPage({ params }: { params: { locale: string; slug: string } }) {
   if (!isLocale(params.locale)) notFound();
   const s = getSolution(params.slug);
@@ -48,8 +56,12 @@ export default async function SolutionDetailPage({ params }: { params: { locale:
   const l = locale === 'fa' ? 'fa' : 'en';
   const cat = CATEGORIES.find((c) => c.key === s.category);
   const st = STATUS_LABEL[s.status];
+  const view = solutionView(s);
   const detail = getSolutionDetail(s);
-  const requestHref = `/${locale}/solutions/${s.id}/request`;
+  const evidence = evidenceForSolution(s.id);
+  const related = relatedSolutions(s.id).map((v) => getSolution(v.id)).filter((item): item is NonNullable<typeof item> => Boolean(item));
+  const requestHref = `/${locale}/solutions/${s.id}/request?src=solution`;
+  const diagnosticHref = `/${locale}/contact?intent=diagnostic&src=solution&solution=${s.id}`;
   const t = l === 'fa' ? {
     home: 'خانه', catalog: 'راهکارها', overview: 'معرفی راهکار', workflow: 'فرایند اجرا',
     delivery: 'ورودی‌ها و خروجی‌ها', evaluation: 'سنجش نتیجه', questions: 'پرسش‌های متداول',
@@ -69,6 +81,11 @@ export default async function SolutionDetailPage({ params }: { params: { locale:
     related: 'مسیرهای مرتبط برای ادامه بررسی', research: 'مطالعه بیشتر درباره این رویکرد',
     researchType: 'مقاله و تحلیل', english: 'به زبان انگلیسی', next: 'این مسئله در سازمان شما هم وجود دارد؟',
     back: 'همه راهکارها', seeWorkflow: 'فرایند را ببینید', navigation: 'بخش‌های این راهکار',
+    governance: 'اختیار انسانی و حاکمیت', scope: 'آمادگی و دامنه',
+    evidence: 'شواهد', evidenceTitle: 'چه چیزی واقعاً ساخته یا آزموده شده است',
+    evidenceNote: 'دستاوردهای مهندسی مرتبط با این حوزه کسب‌وکار، هر کدام با وضعیت چرخه عمر و سطح راستی‌آزمایی مشخص. این‌ها استقرار این راهکار نزد مشتری نیستند.',
+    openEvidence: 'مشاهده شواهد', discussFirst: 'ابتدا درباره مسئله گفت‌وگو کنیم',
+    notShipped: ' نه محصول آماده و نه استقرار تأییدشده نزد مشتری.',
   } : {
     home: 'Home', catalog: 'Solutions', overview: 'Overview', workflow: 'Workflow',
     delivery: 'Inputs & deliverables', evaluation: 'Success measures', questions: 'Questions',
@@ -88,16 +105,39 @@ export default async function SolutionDetailPage({ params }: { params: { locale:
     related: 'Related paths to explore', research: 'Read more about the approach',
     researchType: 'Research & analysis', english: 'In English', next: 'Does this problem sound familiar?',
     back: 'All solutions', seeWorkflow: 'Explore the workflow', navigation: 'On this page',
+    governance: 'Human authority & governance', scope: 'Readiness & scope',
+    evidence: 'Evidence', evidenceTitle: 'What has actually been built or tested',
+    evidenceNote: 'Engineering artifacts relevant to this business area, each with an explicit lifecycle and verification status. They are not deployments of this solution.',
+    openEvidence: 'View evidence', discussFirst: 'Discuss the problem first',
+    notShipped: ' Not a shipped product or a verified deployment.',
   };
   const faq = [...(s.flagship?.faq[l] ?? []), ...detail.faq[l]]
     .filter((item, i, all) => all.findIndex((other) => other.q === item.q) === i);
-  const related = s.related.map(getSolution).filter((item): item is NonNullable<typeof item> => Boolean(item));
   const articles = s.articles.flatMap((id) => {
     const slug = id.replace(/^\d+-/, '');
     const local = getArticleBySlug(slug, l);
     const article = local ?? getArticleBySlug(slug, 'en');
     return article ? [{ article, slug, articleLocale: local ? l : 'en' }] : [];
   });
+  // ONE source of inputs / deliverables: the detail list, else the flagship sentence.
+  const inputs = detail.inputs[l];
+  const deliverables = detail.deliverables[l];
+  // Every detail page states the readiness wording explicitly (model hint + the fixed qualifier for discovery-first).
+  const readinessHint = view.readinessHint[l] + (s.status === 'scoping' ? t.notShipped : '');
+  // In-page navigation: only sections that exist; hidden when fewer than four.
+  const sections = [
+    { id: 'overview', label: t.overview },
+    { id: 'workflow', label: t.workflow },
+    { id: 'delivery', label: t.delivery },
+    { id: 'governance', label: t.governance },
+    { id: 'scope', label: t.scope },
+    { id: 'evaluation', label: t.evaluation },
+    { id: 'questions', label: t.questions },
+    { id: 'evidence', label: t.evidence, present: evidence.length > 0 },
+    { id: 'research', label: SOLUTION_UI.relatedInsightsLabel[l], present: articles.length > 0 },
+    { id: 'related', label: SOLUTION_UI.relatedLabel[l], present: related.length > 0 },
+  ].filter((x) => x.present !== false);
+  const showNav = sections.length >= 4;
 
   const jsonLd = {
     '@context': 'https://schema.org',
@@ -113,6 +153,7 @@ export default async function SolutionDetailPage({ params }: { params: { locale:
   return (
     <div className="sol-detail-page">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <SolutionViewTracker solution={s.id} locale={locale} />
       <div className="sol-section">
         <nav className="sol-breadcrumb" aria-label={l === 'fa' ? 'مسیر صفحه' : 'Breadcrumb'}>
           <Link href={`/${locale}`}>{t.home}</Link><span aria-hidden="true">/</span>
@@ -131,17 +172,15 @@ export default async function SolutionDetailPage({ params }: { params: { locale:
               <Link className="sol-button" href={requestHref}>{SOLUTION_UI.cta[l]}</Link>
               <a className="sol-text-link" href="#workflow">{t.seeWorkflow}<span aria-hidden="true">↓</span></a>
             </div>
-            <p className="sol-hero-note">{st.hint[l]}</p>
+            <p className="sol-hero-note">{readinessHint}</p>
           </div>
           <SolutionVisual locale={locale} category={s.category} />
         </header>
-        <nav className="sol-section-nav" aria-label={t.navigation}>
-          <a href="#overview">{t.overview}</a>
-          <a href="#workflow">{t.workflow}</a>
-          <a href="#delivery">{t.delivery}</a>
-          <a href="#evaluation">{t.evaluation}</a>
-          <a href="#questions">{t.questions}</a>
-        </nav>
+        {showNav && (
+          <nav className="sol-section-nav sol-section-nav--inline" aria-label={t.navigation}>
+            {sections.map((x) => <a key={x.id} href={'#' + x.id}>{x.label}</a>)}
+          </nav>
+        )}
 
         <div className="sol-detail-layout">
           <div className="sol-detail-content">
@@ -191,16 +230,43 @@ export default async function SolutionDetailPage({ params }: { params: { locale:
                   <div><h3>{stage.title}</h3><p>{stage.body}</p></div>
                 </li>)}
               </ol>
+              <p className="sol-mind-row"><MindAskLink solution={s.id} title={s.title[l]} locale={locale} /></p>
             </section>
 
             <section id="delivery" className="sol-content-section" aria-labelledby="delivery-title">
               <p className="eyebrow">{t.delivery}</p>
               <h2 id="delivery-title">{t.deliveryTitle}</h2>
               <div className="sol-delivery-grid">
-                <div><h3>{t.inputs}</h3><ul>{detail.inputs[l].map((item) => <li key={item}>{item}</li>)}</ul>{s.flagship && <p className="sol-delivery-note">{s.flagship.inputs[l]}</p>}</div>
-                <div><h3>{t.outputs}</h3><ul>{detail.deliverables[l].map((item) => <li key={item}>{item}</li>)}</ul>{s.flagship && <p className="sol-delivery-note">{s.flagship.deliverables[l]}</p>}</div>
+                <div>
+                  <h3>{t.inputs}</h3>
+                  {inputs.length > 0 ? <ul>{inputs.map((item) => <li key={item}>{item}</li>)}</ul> : <p className="sol-delivery-note">{s.flagship?.inputs[l]}</p>}
+                </div>
+                <div>
+                  <h3>{t.outputs}</h3>
+                  {deliverables.length > 0 ? <ul>{deliverables.map((item) => <li key={item}>{item}</li>)}</ul> : <p className="sol-delivery-note">{s.flagship?.deliverables[l]}</p>}
+                </div>
               </div>
-              <div className="sol-boundary"><h3>{t.boundary}</h3><p>{detail.boundary[l]}</p></div>
+            </section>
+
+            <section id="governance" className="sol-content-section" aria-labelledby="governance-title">
+              <p className="eyebrow">{t.governance}</p>
+              <h2 id="governance-title">{t.boundary}</h2>
+              <div className="sol-boundary"><p>{detail.boundary[l]}</p></div>
+            </section>
+
+            <section id="scope" className="sol-content-section" aria-labelledby="scope-title">
+              <p className="eyebrow">{t.scope}</p>
+              <h2 id="scope-title">{t.brief}</h2>
+              <div className="sol-readiness">
+                <span className={`sol-badge ${s.status}`}>{view.readinessLabel[l]}</span>
+                <p>{readinessHint}</p>
+              </div>
+              <dl className="sol-scope-list">
+                <div><dt>{t.start}</dt><dd>{t.startValue}</dd></div>
+                <div><dt>{t.control}</dt><dd>{t.controlValue}</dd></div>
+                <div><dt>{t.timing}</dt><dd>{t.timingValue}</dd></div>
+              </dl>
+              <p className="sol-scope-note">{t.briefNote}</p>
             </section>
 
             <section id="evaluation" className="sol-content-section" aria-labelledby="evaluation-title">
@@ -215,46 +281,57 @@ export default async function SolutionDetailPage({ params }: { params: { locale:
               <h2 id="questions-title">{SOLUTION_UI.faqLabel[l]}</h2>
               <div className="sol-faq">{faq.map((item) => <details key={item.q}><summary>{item.q}</summary><p>{item.a}</p></details>)}</div>
             </section>
+
+            {evidence.length > 0 && <section id="evidence" className="sol-content-section" aria-labelledby="evidence-title">
+              <p className="eyebrow">{t.evidence}</p>
+              <h2 id="evidence-title">{t.evidenceTitle}</h2>
+              <p className="sol-evidence-note">{t.evidenceNote}</p>
+              <div className="sol-explore-grid">
+                {evidence.map((e: EvidenceItem) => <Link className="sol-resource-link" key={e.id} href={evidenceRoute(e.route, locale)}>
+                  <span className="eyebrow">{e.lifecycleLabel[l]} · {e.verificationLabel[l]}</span>
+                  <h3>{e.title[l]}</h3><p>{e.summary[l]}</p>
+                  <span className="sol-evidence-scope">{e.scope[l]}</span>
+                  <span className="sol-text-link">{t.openEvidence}<span aria-hidden="true">{l === 'fa' ? '←' : '→'}</span></span>
+                </Link>)}
+              </div>
+            </section>}
+
+            {articles.length > 0 && <section id="research" className="sol-content-section" aria-labelledby="research-title">
+              <p className="eyebrow">{SOLUTION_UI.relatedInsightsLabel[l]}</p>
+              <h2 id="research-title">{t.research}</h2>
+              <div className="sol-explore-grid">{articles.map(({ article, slug, articleLocale }) => <Link className="sol-resource-link" key={slug} href={`/${articleLocale}/insights/${slug}`}>
+                <span className="eyebrow">{t.researchType}{articleLocale !== l ? ` · ${t.english}` : ''}</span>
+                <h3 lang={articleLocale}>{article.title}</h3><span className="sol-text-link">{l === 'fa' ? 'مطالعه مقاله' : 'Read article'}<span aria-hidden="true">{l === 'fa' ? '←' : '→'}</span></span>
+              </Link>)}</div>
+            </section>}
+
+            {related.length > 0 && <section id="related" className="sol-content-section" aria-labelledby="related-title">
+              <p className="eyebrow">{SOLUTION_UI.relatedLabel[l]}</p>
+              <h2 id="related-title">{t.related}</h2>
+              <div className="sol-grid sol-grid--related">
+                {related.map((item) => <SolutionCard key={item.id} s={item} locale={locale} />)}
+              </div>
+            </section>}
+
+            <p className="sol-detail-back"><Link className="sol-text-link" href={`/${locale}/solutions`}>{t.back}<span aria-hidden="true">{l === 'fa' ? '←' : '→'}</span></Link></p>
           </div>
 
-          <aside className="sol-detail-aside" aria-labelledby="solution-summary-title">
-            <div className="sol-summary-card">
-              <p className="eyebrow">{cat?.label[l]}</p>
-              <h2 id="solution-summary-title">{t.brief}</h2>
-              <dl>
-                <div><dt>{t.status}</dt><dd><span className={`sol-badge ${s.status}`}>{st[l]}</span></dd></div>
-                <div><dt>{t.start}</dt><dd>{t.startValue}</dd></div>
-                <div><dt>{t.control}</dt><dd>{t.controlValue}</dd></div>
-                <div><dt>{t.timing}</dt><dd>{t.timingValue}</dd></div>
-              </dl>
-              <Link className="sol-button" href={requestHref}>{SOLUTION_UI.cta[l]}</Link>
-              <p className="sol-summary-note">{t.briefNote}</p>
-              <Link className="sol-text-link" href={`/${locale}/solutions`}>{t.back}<span aria-hidden="true">{l === 'fa' ? '←' : '→'}</span></Link>
-            </div>
-          </aside>
+          {showNav && (
+            <aside className="sol-detail-aside">
+              <nav className="sol-section-nav sol-section-nav--aside" aria-label={t.navigation}>
+                <p className="eyebrow">{t.navigation}</p>
+                {sections.map((x) => <a key={x.id} href={'#' + x.id}>{x.label}</a>)}
+              </nav>
+            </aside>
+          )}
         </div>
-
-        {related.length > 0 && <section className="sol-explore-section" aria-labelledby="related-title">
-          <p className="eyebrow">{SOLUTION_UI.relatedLabel[l]}</p>
-          <h2 id="related-title">{t.related}</h2>
-          <div className="sol-explore-grid">{related.map((item) => <Link className="sol-resource-link" key={item.id} href={`/${locale}/solutions/${item.id}`}>
-            <span className={`sol-badge ${item.status}`}>{STATUS_LABEL[item.status][l]}</span>
-            <h3>{item.title[l]}</h3><p>{item.oneLiner[l]}</p><span className="sol-text-link">{SOLUTION_UI.viewDetails[l]}<span aria-hidden="true">{l === 'fa' ? '←' : '→'}</span></span>
-          </Link>)}</div>
-        </section>}
-
-        {articles.length > 0 && <section className="sol-explore-section" aria-labelledby="research-title">
-          <p className="eyebrow">{SOLUTION_UI.relatedInsightsLabel[l]}</p>
-          <h2 id="research-title">{t.research}</h2>
-          <div className="sol-explore-grid">{articles.map(({ article, slug, articleLocale }) => <Link className="sol-resource-link" key={slug} href={`/${articleLocale}/insights/${slug}`}>
-            <span className="eyebrow">{t.researchType}{articleLocale !== l ? ` · ${t.english}` : ''}</span>
-            <h3 lang={articleLocale}>{article.title}</h3><span className="sol-text-link">{l === 'fa' ? 'مطالعه مقاله' : 'Read article'}<span aria-hidden="true">{l === 'fa' ? '←' : '→'}</span></span>
-          </Link>)}</div>
-        </section>}
 
         <section className="sol-request-panel" aria-labelledby="request-title">
           <div><p className="eyebrow">{l === 'fa' ? 'گام بعدی' : 'The next step'}</p><h2 id="request-title">{t.next}</h2><p>{SOLUTION_UI.requestNote[l]}</p></div>
-          <Link className="sol-button" href={requestHref}>{SOLUTION_UI.cta[l]}</Link>
+          <div className="sol-request-actions">
+            <Link className="sol-button" href={requestHref}>{SOLUTION_UI.cta[l]}</Link>
+            <Link className="sol-text-link" href={diagnosticHref}>{t.discussFirst}<span aria-hidden="true">{l === 'fa' ? '←' : '→'}</span></Link>
+          </div>
         </section>
       </div>
     </div>

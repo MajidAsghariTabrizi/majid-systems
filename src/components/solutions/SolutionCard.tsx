@@ -3,7 +3,6 @@ import Link from 'next/link';
 
 import { CATEGORIES, STATUS_LABEL, type SolutionEntry } from '@/content/solutions';
 import type { Locale } from '@/content/i18n';
-import { qEvent } from '@/lib/analytics';
 import { SolutionVisual } from './SolutionVisual';
 
 export function SolutionCard({ s, locale }: { s: SolutionEntry; locale: Locale }) {
@@ -15,7 +14,7 @@ export function SolutionCard({ s, locale }: { s: SolutionEntry; locale: Locale }
     <article className="sol-card" data-category={cat}>
       <div className="sol-card-top"><span className="sol-cat">{catLabel}</span><SolutionVisual category={cat} locale={locale} variant="card" /></div>
       <h3>
-        <Link href={`/${locale}/solutions/${s.id}`} onClick={() => qEvent('solution_view', { solution: s.id, locale })}>{s.title[l]}</Link>
+        <Link href={`/${locale}/solutions/${s.id}`}>{s.title[l]}</Link>
       </h3>
       <p className="sol-one">{s.oneLiner[l]}</p>
       <div className="sol-badges">

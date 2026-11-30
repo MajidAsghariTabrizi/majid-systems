@@ -68,7 +68,9 @@ function phoneOk(raw: string): boolean {
   return v === '' || /^[+0-9\s()-]{4,30}$/.test(v);
 }
 
-export function SolutionRequestForm({ solution, locale, source }: { solution: SolutionEntry; locale: Locale; source?: string }) {
+/** contextLine: a short line of enumeration labels coming from the finder (?src=finder&…).
+ *  It is appended to the message ONLY when the visitor explicitly submits — never before. */
+export function SolutionRequestForm({ solution, locale, source, contextLine }: { solution: SolutionEntry; locale: Locale; source?: string; contextLine?: string }) {
   const l = locale === 'fa' ? 'fa' : 'en';
   const t = T[l];
   const [values, setValues] = useState({ name: '', email: '', org: '', phone: '', need: '' });
@@ -118,6 +120,8 @@ export function SolutionRequestForm({ solution, locale, source }: { solution: So
     }
     setBusy(true);
     qEvent('solution_request_start', { solution: solution.id, locale });
+    const need = values.need.trim();
+    const message = contextLine ? (need ? need + '\n\n' + contextLine : contextLine) : need;
     try {
       const res = await fetch('/api/lead', {
         method: 'POST',
@@ -131,7 +135,7 @@ export function SolutionRequestForm({ solution, locale, source }: { solution: So
           email: values.email.trim(),
           org: values.org.trim(),
           phone: values.phone.trim(),
-          message: values.need.trim(),
+          message,
           preferred: 'email',
           consent: true,
           idempotencyKey: idemKey.current,
