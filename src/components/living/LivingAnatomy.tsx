@@ -59,7 +59,7 @@ export function LivingAnatomy({ locale, hero = false }: { locale: Locale; hero?:
     <div className={'lo-tree-explorer ' + (hero ? 'lo-tree-hero' : 'lo-tree-full')}>
       <div ref={stage} className={'lo-tree-stage' + (motionAllowed ? ' is-moving' : '')}>
         <div className="lo-tree-plane">
-          <LivingScene concept={SCENE_CONCEPT} layer={active} paused={!motionAllowed} mirror={locale === 'fa'} reduced={!home?.motionAllowed} poster={poster} posterAlt={t.treeAlt} priority={hero} />
+          <LivingScene concept={SCENE_CONCEPT} layer={active} paused={!motionAllowed} mirror={locale === 'fa'} reduced={home?.reducedMotion ?? true} poster={poster} posterAlt={t.treeAlt} priority={hero} />
           <div className="lo-tree-hotspots" role="group" aria-label={t.anatomyMap}>
             {LIVING_LAYERS.map((item, i) => {
               const point = TREE_POINTS[item.key];

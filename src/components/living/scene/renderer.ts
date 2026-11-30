@@ -11,7 +11,7 @@ import { buildScene, LAYER_ORDER, PLANE_H, PLANE_W } from './geometry';
 import type { Concept, LayerKey } from './geometry';
 
 export type SceneOptions = { layer: LayerKey | null; paused: boolean; mirror: boolean; reducedMotion: boolean; seed?: number; growth?: boolean };
-export type SceneHandle = { setLayer(layer: LayerKey | null): void; setPaused(paused: boolean): void; setMirror(mirror: boolean): void; destroy(): void; _debug?: () => unknown };
+export type SceneHandle = { setLayer(layer: LayerKey | null): void; setPaused(paused: boolean): void; setMirror(mirror: boolean): void; setReducedMotion(reduced: boolean): void; destroy(): void; _debug?: () => unknown };
 
 const STAGE = [0.0235, 0.0196, 0.0275]; // #060507
 const IVORY = [0.957, 0.937, 0.910];    // #f4efe8
@@ -59,10 +59,10 @@ const lineVS = [
   '  vec2 aCorner = vec2((gl_VertexID == 1 || gl_VertexID == 3) ? 1.0 : -1.0, gl_VertexID >= 2 ? 1.0 : -1.0);',
   '  float g1 = min(1.0, aProps.w + 0.04);',
   '  float f = clamp((uGrowth - aProps.w) / max(0.0001, g1 - aProps.w), 0.0, 1.0);',
-  '  float swayA = aProps.z * 16.0 * sin(uTime * 0.55 + aSeg.y * 0.011 + aSeg.x * 0.006);',
-  '  float swayB = aProps.z * 22.0 * sin(uTime * 0.55 + aSeg.w * 0.011 + aSeg.z * 0.006 + 0.6);',
-  '  vec2 a = vec2(aSeg.x + swayA, aSeg.y);',
-  '  vec2 b = vec2(aSeg.z + swayB, aSeg.w);',
+  // Connected endpoints and their interactive anchors stay registered. Life
+  // comes from the light moving through the tree, rather than tearing limbs.
+  '  vec2 a = aSeg.xy;',
+  '  vec2 b = aSeg.zw;',
   '  b = mix(a, b, f);',
   '  float scale = uRes.x / uPlane.x;',
   '  vec2 pa = a * scale;',
@@ -72,14 +72,14 @@ const lineVS = [
   '  vec2 n = len > 0.0001 ? vec2(-d.y, d.x) / len : vec2(0.0, 1.0);',
   '  float on = (aMeta.y > 0.5 && abs(aMeta.y - uActive) < 0.5) ? 1.0 : 0.0;',
   '  float boost = 1.0 + on * uActiveMix * 0.9;',
-  '  float wpx = max(0.9, aProps.x * scale * boost) * mix(1.0, 3.0, uGlow);',
+  '  float wpx = max(0.7, aProps.x * scale * boost) * mix(1.0, 2.4, uGlow);',
   '  vec2 p = mix(pa, pb, aCorner.x * 0.5 + 0.5) + n * aCorner.y * wpx * 0.5;',
   '  vec2 clip = vec2(p.x / uRes.x * 2.0 - 1.0, 1.0 - p.y / uRes.y * 2.0);',
   '  clip.x *= mix(1.0, -1.0, uMirror);',
   '  gl_Position = vec4(clip, 0.0, 1.0);',
   '  float depth = 0.58 + 0.42 * (aMeta.x + 1.0) * 0.5;',
   '  float thin = clamp(aProps.x * scale / 0.9, 0.0, 1.0);',
-  '  vAlpha = aProps.y * depth * mix(thin, 1.0, 0.35) * mix(1.0, on * uActiveMix * 0.6 + 0.4, uGlow);',
+  '  vAlpha = aProps.y * depth * thin * mix(1.0, on * uActiveMix * 0.6 + 0.4, uGlow);',
   '  vAcross = aCorner.y;',
   '  vColor = mix(vec3(0.957, 0.937, 0.910), vec3(0.878, 0.514, 0.639), on * uActiveMix * (1.0 - uGlow) * 0.35);',
   '}'
@@ -119,15 +119,17 @@ const pointVS = [
   'out float vAlpha;',
   'out vec3 vColor;',
   'void main() {',
-  '  float breath = aProps.z > 0.0 ? 1.0 + 0.14 * sin(uTime * 1.3 + aProps.z) : 1.0;',
+  '  float breath = aProps.z > 0.0 ? 1.0 + 0.06 * sin(uTime * 0.65 + aProps.z) : 1.0;',
   '  float scale = uRes.x / uPlane.x;',
     '  // anchor activation is baked into aColor by the CPU each frame; keep the shader simple',
-  '  gl_PointSize = max(2.0, aProps.x * scale * 2.0 * breath);',
+  '  float diameter = aProps.x * scale * 2.0 * breath;',
+  '  gl_PointSize = max(1.25, diameter);',
   '  vec2 p = aPos * scale;',
   '  vec2 clip = vec2(p.x / uRes.x * 2.0 - 1.0, 1.0 - p.y / uRes.y * 2.0);',
   '  clip.x *= mix(1.0, -1.0, uMirror);',
   '  gl_Position = vec4(clip, 0.0, 1.0);',
-  '  vAlpha = aProps.y * clamp((uGrowth - uGrowthAt) * 6.0, 0.0, 1.0);',
+  '  float coverage = min(1.0, diameter * diameter / 1.5625);',
+  '  vAlpha = aProps.y * coverage * clamp((uGrowth - uGrowthAt) * 6.0, 0.0, 1.0);',
   '  vColor = aColor;',
   '}'
 ].join('\n');
@@ -233,24 +235,18 @@ export function mountScene(canvas: HTMLCanvasElement, concept: Concept, opts: Sc
   const pu = { res: U(pointProg, 'uRes'), plane: U(pointProg, 'uPlane'), time: U(pointProg, 'uTime'), growth: U(pointProg, 'uGrowth'), growthAt: U(pointProg, 'uGrowthAt'), mirror: U(pointProg, 'uMirror') };
 
   // --- state ----------------------------------------------------------------
-  const state = { layer: opts.layer, paused: opts.paused, mirror: opts.mirror, reduced: opts.reducedMotion, visible: true, mix: opts.layer ? 1 : 0, start: -1, w: 0, h: 0, raf: 0, destroyed: false, contextLost: false };
+  const state = { layer: opts.layer, paused: opts.paused, mirror: opts.mirror, reduced: opts.reducedMotion, visible: true, mix: opts.layer ? 1 : 0, elapsed: 0, lastTick: -1, lastDraw: -1, frames: 0, w: 0, h: 0, raf: 0, destroyed: false, contextLost: false };
   const ease = (t: number) => 1 - Math.pow(1 - Math.min(1, Math.max(0, t)), 3);
 
-  const pointAt = (pts: Array<[number, number]>, u: number): [number, number] => {
-    let total = 0;
-    const lens: number[] = [];
-    for (let i = 1; i < pts.length; i++) {
-      const l = Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]);
-      lens.push(l);
-      total += l;
-    }
-    let target = (u % 1) * total;
-    for (let i = 0; i < lens.length; i++) {
-      if (target <= lens[i] || i === lens.length - 1) {
-        const t = lens[i] ? target / lens[i] : 0;
+  const paths = scene.paths.map(path => ({ ...path, lengths: path.pts.slice(1).map((p, i) => Math.hypot(p[0] - path.pts[i][0], p[1] - path.pts[i][1])) }));
+  const pointAt = ({ pts, lengths, length }: typeof paths[number], u: number): [number, number] => {
+    let target = (u % 1) * length;
+    for (let i = 0; i < lengths.length; i++) {
+      if (target <= lengths[i] || i === lengths.length - 1) {
+        const t = lengths[i] ? target / lengths[i] : 0;
         return [pts[i][0] + (pts[i + 1][0] - pts[i][0]) * t, pts[i][1] + (pts[i + 1][1] - pts[i][1]) * t];
       }
-      target -= lens[i];
+      target -= lengths[i];
     }
     return pts[pts.length - 1];
   };
@@ -268,10 +264,12 @@ export function mountScene(canvas: HTMLCanvasElement, concept: Concept, opts: Sc
     }
   };
 
+  let lastNodeLayer: LayerKey | null | undefined;
+  let lastNodeMix = -1;
   const render = (time: number) => {
     if (state.destroyed || state.contextLost || !state.w) return;
-    const t = state.reduced || state.paused ? 37.0 : time;
-    const growth = state.reduced || !opts.growth ? 1 : state.start < 0 ? 0 : ease((time - state.start) / GROWTH_SECONDS);
+    const t = time;
+    const growth = state.reduced || !opts.growth ? 1 : ease(time / GROWTH_SECONDS);
     const active = layerIndex(state.layer);
     const mix = state.reduced ? (state.layer ? 1 : 0) : state.mix;
     gl.disable(gl.DEPTH_TEST);
@@ -312,38 +310,42 @@ export function mountScene(canvas: HTMLCanvasElement, concept: Concept, opts: Sc
       }
     };
     // node colours: anchors of the active layer → accent
-    nodes.forEach((n, i) => {
+    if (lastNodeLayer !== state.layer || lastNodeMix !== mix) {
+      nodes.forEach((n, i) => {
       const on = n.kind === 'anchor' && n.layer === state.layer;
       const base = n.kind === 'root' ? AMBER : IVORY;
       for (let c = 0; c < 3; c++) nodeColor[i * 3 + c] = base[c] * (1 - mix) + (on ? ACCENT[c] * 1.25 : base[c]) * mix;
       nodeProps[i * 4 + 1] = n.a * (1 + (on ? mix * 0.6 : 0));
-    });
-    gl.bindBuffer(gl.ARRAY_BUFFER, nodeColorBuf);
-    gl.bufferSubData(gl.ARRAY_BUFFER, 0, nodeColor);
-    gl.bindBuffer(gl.ARRAY_BUFFER, nodePropBuf);
-    gl.bufferSubData(gl.ARRAY_BUFFER, 0, nodeProps);
+      });
+      gl.bindBuffer(gl.ARRAY_BUFFER, nodeColorBuf);
+      gl.bufferSubData(gl.ARRAY_BUFFER, 0, nodeColor);
+      gl.bindBuffer(gl.ARRAY_BUFFER, nodePropBuf);
+      gl.bufferSubData(gl.ARRAY_BUFFER, 0, nodeProps);
+      lastNodeLayer = state.layer;
+      lastNodeMix = mix;
+    }
     setPointAttribs(nodePosBuf, nodePropBuf, nodeColorBuf);
     gl.uniform1f(pu.growthAt, 0.6);
     gl.drawArrays(gl.POINTS, 0, nodes.length);
 
     // pulses
     let n = 0;
-    scene.paths.forEach((p) => {
+    paths.forEach((p) => {
       const isActive = p.layer === state.layer;
-      const count = isActive ? 3 : 1;
+      const count = isActive ? 2 : 1;
       const period = p.length / PULSE_SPEED;
       for (let k = 0; k < count; k++) {
         const head = ((t / period) * 0.35 + k / count + LAYER_ORDER.indexOf(p.layer) * 0.137) % 1;
         for (let j = 0; j <= TRAIL; j++) {
           const u = head - j * 0.014;
           if (u < 0) continue;
-          const [x, y] = pointAt(p.pts, u);
+          const [x, y] = pointAt(p, u);
           pulsePos[n * 2] = x;
           pulsePos[n * 2 + 1] = y;
           const fade = 1 - j / (TRAIL + 1);
           const size = (isActive ? 3.2 : 2.2) * (0.55 + fade * 0.45);
           pulseProps[n * 4] = size;
-          pulseProps[n * 4 + 1] = (isActive ? 0.95 : 0.4) * fade * fade * growth;
+          pulseProps[n * 4 + 1] = (isActive ? 0.8 : 0.18) * fade * fade * growth;
           pulseProps[n * 4 + 2] = 0;
           pulseProps[n * 4 + 3] = 3;
           const col = isActive ? ACCENT : IVORY;
@@ -363,21 +365,28 @@ export function mountScene(canvas: HTMLCanvasElement, concept: Concept, opts: Sc
       gl.uniform1f(pu.growthAt, -1);
       gl.drawArrays(gl.POINTS, 0, n);
     }
+    state.frames++;
   };
 
   const loop = (timeMs: number) => {
-    if (state.destroyed) return;
-    if (state.start < 0 && !state.reduced) state.start = timeMs / 1000;
-    const time = timeMs / 1000;
-    // ease the active-layer mix
+    state.raf = 0;
+    if (state.destroyed || state.contextLost) return;
+    if (!state.visible || document.hidden) { state.lastTick = -1; return; }
+    const running = !state.paused && !state.reduced;
+    const delta = running && state.lastTick >= 0 ? Math.min(0.1, (timeMs - state.lastTick) / 1000) : 0;
+    state.elapsed += delta;
+    state.lastTick = running ? timeMs : -1;
     const target = state.layer ? 1 : 0;
-    state.mix += (target - state.mix) * 0.12;
-    if (!state.paused && !state.reduced && state.visible && !document.hidden) {
-      render(time);
+    state.mix = running ? state.mix + (target - state.mix) * (1 - Math.exp(-delta / 0.18)) : state.reduced ? target : state.mix;
+    if (Math.abs(target - state.mix) < 0.002) state.mix = target;
+    // 30 fps is ample for quiet light pulses; paused frames keep their exact
+    // accumulated time, so resuming never jumps to a different tree state.
+    if (!running || state.lastDraw < 0 || timeMs - state.lastDraw >= 1000 / 30 - 1) {
+      render(state.elapsed);
+      state.lastDraw = timeMs;
+    }
+    if (running) {
       state.raf = requestAnimationFrame(loop);
-    } else {
-      render(time);
-      state.raf = 0;
     }
   };
   const kick = () => {
@@ -388,15 +397,17 @@ export function mountScene(canvas: HTMLCanvasElement, concept: Concept, opts: Sc
 
   const ro = new ResizeObserver(() => {
     resize();
-    if (!state.raf) render(performance.now() / 1000);
+    if (!state.raf) render(state.elapsed);
   });
   ro.observe(canvas);
   const io = typeof IntersectionObserver !== 'undefined' ? new IntersectionObserver((entries) => {
     state.visible = entries.some((e) => e.isIntersecting);
+    state.lastTick = -1;
     if (state.visible) kick();
   }, { rootMargin: '120px' }) : null;
   io?.observe(canvas);
   const onVis = () => {
+    state.lastTick = -1;
     if (!document.hidden) kick();
   };
   document.addEventListener('visibilitychange', onVis);
@@ -408,17 +419,28 @@ export function mountScene(canvas: HTMLCanvasElement, concept: Concept, opts: Sc
   canvas.addEventListener('webglcontextlost', onLost);
 
   return {
-    _debug: () => ({ segs: segs.length, err: gl.getError(), w: state.w, h: state.h, seg: Array.from(segData.slice(0, 8)), prop: Array.from(propData.slice(0, 8)), gmax: Math.max(...propData.filter((_, i) => i % 4 === 3)), gmin: Math.min(...propData.filter((_, i) => i % 4 === 3)), nan: segData.some(Number.isNaN) }),
+    _debug: () => ({ segs: segs.length, nodes: nodes.length, frames: state.frames, elapsed: state.elapsed, paused: state.paused, reduced: state.reduced, running: !!state.raf, err: gl.getError(), w: state.w, h: state.h, seg: Array.from(segData.slice(0, 8)), prop: Array.from(propData.slice(0, 8)), nan: segData.some(Number.isNaN) }),
     setLayer(layer) {
       state.layer = layer;
+      state.mix = state.paused || state.reduced ? (layer ? 1 : 0) : 0;
+      state.lastDraw = -1;
       kick();
     },
     setPaused(paused) {
       state.paused = paused;
+      state.lastTick = -1;
+      state.lastDraw = -1;
       kick();
     },
     setMirror(mirror) {
       state.mirror = mirror;
+      state.lastDraw = -1;
+      kick();
+    },
+    setReducedMotion(reduced) {
+      state.reduced = reduced;
+      state.lastTick = -1;
+      state.lastDraw = -1;
       kick();
     },
     destroy() {

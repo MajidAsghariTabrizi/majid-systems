@@ -210,15 +210,48 @@ export function strata(seed: number): SceneGeometry {
     grow({ x: ex, y: ey, z: (r() - 0.5) * 0.6, ang, len, w: 8, depth: 1, g: 0.1, pts }, []);
   }
 
+  // Tips must terminate on the emitted branch, including ceiling-clamped runs.
+  for (const tip of tips) {
+    const end = tip.chain[tip.chain.length - 1]?.pts.at(-1);
+    if (end) { tip.x = end[0]; tip.y = end[1]; }
+  }
+
+  // A shared ancestor has one joint sprite, regardless of its descendant count.
+  const joints = new Set<string>();
   // Tip points and joints
   for (const t of tips) {
     nodes.push({ x: t.x, y: t.y, r: 0.9 + (1 - t.depth / 10) * 0.9, a: 0.3 + 0.3 * (1 - t.depth / 10), phase: r() * 6.28, layer: null, kind: 'tip' });
     const j = t.chain[t.chain.length - 3];
-    if (j) nodes.push({ x: j.x, y: j.y, r: 1.6, a: 0.5, phase: r() * 6.28, layer: null, kind: 'joint' });
+    if (j) {
+      const phase = r() * 6.28;
+      const key = j.x.toFixed(4) + ':' + j.y.toFixed(4);
+      if (!joints.has(key)) {
+        joints.add(key);
+        nodes.push({ x: j.x, y: j.y, r: 1.6, a: 0.5, phase, layer: null, kind: 'joint' });
+      }
+    }
   }
 
   const rest = finalise(tips, segments, nodes);
-  return { segments, nodes, ...rest };
+  const scene = { segments, nodes, ...rest };
+  for (const path of scene.paths) path.pts = [...trunkPts, ...path.pts.slice(1)];
+  // Keep the original branching identity: open the crown vertically, shorten
+  // the bare trunk, and give the root fan a firmer base without extra geometry.
+  const project = (x: number, y: number): [number, number] => [
+    y > GROUND ? 500 + (x - 500) * 1.25 : x,
+    y <= CROWN_BASE ? y * 810 / CROWN_BASE : y <= GROUND ? 810 + (y - CROWN_BASE) * (GROUND - 810) / (GROUND - CROWN_BASE) : y,
+  ];
+  for (const segment of segments) {
+    [segment.x1, segment.y1] = project(segment.x1, segment.y1);
+    [segment.x2, segment.y2] = project(segment.x2, segment.y2);
+  }
+  for (const node of nodes) [node.x, node.y] = project(node.x, node.y);
+  for (const anchor of Object.values(scene.anchors)) [anchor.x, anchor.y] = project(anchor.x, anchor.y);
+  for (const path of scene.paths) {
+    path.pts = path.pts.map(([x, y]) => project(x, y));
+    path.length = path.pts.slice(1).reduce((sum, p, i) => sum + dist(path.pts[i][0], path.pts[i][1], p[0], p[1]), 0);
+  }
+  return scene;
 }
 
 /**

@@ -37,7 +37,9 @@ export default function LivingScene({ concept = 'strata', layer, paused, mirror,
       fallback.current?.();
       return;
     }
-    const h = mountScene(c, concept, { layer, paused, mirror, reducedMotion: reduced, growth: true });
+    // The symbol is complete from the first frame; motion carries information
+    // through it instead of replacing the full poster with an empty growth pass.
+    const h = mountScene(c, concept, { layer, paused, mirror, reducedMotion: reduced, growth: false });
     if (!h) {
       fallback.current?.();
       return;
@@ -68,10 +70,13 @@ export default function LivingScene({ concept = 'strata', layer, paused, mirror,
   useEffect(() => {
     handle.current?.setMirror(mirror);
   }, [mirror]);
+  useEffect(() => {
+    handle.current?.setReducedMotion(reduced);
+  }, [reduced]);
 
   return (
-    <div className={'lo-scene' + (live ? ' is-live' : '') + (className ? ' ' + className : '')} data-scene={concept}>
-      <img className="lo-scene-poster" src={poster} alt={posterAlt} width={1200} height={1600} fetchPriority={priority ? 'high' : 'auto'} decoding="async" sizes="(max-width: 1000px) 100vw, 52vw" />
+    <div className={'lo-scene' + (live ? ' is-live' : '') + (className ? ' ' + className : '')} data-scene={concept} data-mirror={mirror || undefined}>
+      <img className="lo-scene-poster" src={poster} srcSet={'/scene/' + concept + '-poster-600.webp 600w, /scene/' + concept + '-poster-1200.webp 1200w'} alt={posterAlt} width={1200} height={1600} fetchPriority={priority ? 'high' : 'auto'} decoding="async" sizes="(max-width: 1000px) 100vw, 52vw" />
       <canvas ref={ref} className="lo-scene-canvas" aria-hidden="true" />
     </div>
   );

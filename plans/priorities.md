@@ -1,5 +1,9 @@
 # The Living Organization — evidence merge
 
+## Homepage symbol — 30 November 2026
+
+The user requested only the homepage tree's size, style and animation. Read-only geometry and layout audits identified detached endpoints, duplicate joint sprites, a reduced-motion initialization bug, tearing branch sway, mismatched Persian fallback mirroring and an overlapping inspector. Root corrected the shared coordinate projection, fixed the animation clock and motion setters, refined responsive placement and regenerated the posters. The independent final geometry review found no blocking defect: all seven path endpoints match their anchors, the 17,472 segments remain in bounds, and 1,294 redundant sprites were removed. Verification: 195 tests passed, typecheck and optimized build passed, and real-browser canvas hashes prove running motion and exact pause freezing. See `docs/living-organization/HERO_SYMBOL_20261130.md`.
+
 Updated 28 November 2026. Root is the only repository writer; delegated reviews were read-only.
 
 ## Completed priorities

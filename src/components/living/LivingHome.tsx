@@ -10,6 +10,7 @@ type HomeState = {
   paused: boolean;
   toggle: () => void;
   motionAllowed: boolean;
+  reducedMotion: boolean;
 };
 const HomeContext = createContext<HomeState | null>(null);
 export const useLivingHome = () => useContext(HomeContext);
@@ -19,9 +20,13 @@ export function LivingHome({ children }: { children: ReactNode }) {
   const [active, select] = useState<LivingLayerKey>('brain');
   const [paused, setPaused] = useState(false);
   const [available, setAvailable] = useState(false);
+  const [reducedMotion, setReducedMotion] = useState(true);
   useEffect(() => {
     const preference = window.matchMedia('(prefers-reduced-motion: reduce)');
-    const sync = () => setAvailable(!preference.matches && !document.hidden);
+    const sync = () => {
+      setReducedMotion(preference.matches);
+      setAvailable(!preference.matches && !document.hidden);
+    };
     preference.addEventListener('change', sync);
     document.addEventListener('visibilitychange', sync);
     sync();
@@ -30,7 +35,7 @@ export function LivingHome({ children }: { children: ReactNode }) {
       document.removeEventListener('visibilitychange', sync);
     };
   }, []);
-  const value = useMemo(() => ({ active, select, paused, toggle: () => setPaused(p => !p), motionAllowed: available && !paused }), [active, paused, available]);
+  const value = useMemo(() => ({ active, select, paused, toggle: () => setPaused(p => !p), motionAllowed: available && !paused, reducedMotion }), [active, paused, available, reducedMotion]);
   return <HomeContext.Provider value={value}><div className="lo-home" data-motion={value.motionAllowed ? 'running' : 'paused'}>{children}</div></HomeContext.Provider>;
 }
 
