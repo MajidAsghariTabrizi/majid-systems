@@ -1,6 +1,6 @@
 # CURRENT_STATE_AUDIT.md — ground truth before the IA refactor
 
-Baseline: branch `refactor/ia-content-system-20261129` from `main` 690478f (= production build of e03f500). Live crawl of 213 routes on the production build (`captures-ia/link_audit_before.json`), three parallel source audits (`_audit_shell.md` 442 lines, `_audit_content.md` 265 lines, `_audit_platform.md` 534 lines), BEFORE screenshots of 25 routes × 5 viewports (`captures-ia/shots/before`), perf baseline (`scripts/ia/_perf_before.json`). All numbers Observed on 2026-11-30.
+Baseline: branch `refactor/ia-content-system-20261129` from `main` 690478f (= production build of e03f500). Live crawl of 213 routes on the production build (`captures-ia/link_audit_before.json`), three parallel source audits (`audit/_audit_shell.md` 442 lines, `audit/_audit_content.md` 265 lines, `audit/_audit_platform.md` 534 lines), BEFORE screenshots of 25 routes × 5 viewports (`captures-ia/shots/before`), perf baseline (`scripts/ia/_perf_before.json`). All numbers Observed on 2026-11-30.
 
 ## Headlines
 
@@ -19,14 +19,14 @@ Baseline: branch `refactor/ia-content-system-20261129` from `main` 690478f (= pr
 
 | Measure | Value | Source |
 | --- | ---: | --- |
-| Public routes (excl. noindex `/request` pages) | 213 (190 localized + 21 shared + `/meet-majid` + `/admin/requests`) | `_audit_shell.md` |
+| Public routes (excl. noindex `/request` pages) | 213 (190 localized + 21 shared + `/meet-majid` + `/admin/requests`) | `audit/_audit_shell.md` |
 | Unique internal hrefs / broken / redirected | 361 / **0** / 2 (`/`→`/en`, `/contact`→`/en/contact`) | `link_audit_before.json` |
-| Solutions / domains / documented delivery path | 40 / 6 / 8 | `_audit_content.md` |
-| Articles EN+FA / books / notes / pillars | 40 / 20 (10×2) / 10 / 5 | `_audit_content.md` |
-| Header/footer hard-coded strings (bypassing dictionaries) | ~40 | `_audit_shell.md` |
-| Distinct definitions of the 8 OS layers / 7 method steps | 2 / 2 (+3 stage lists) | `_audit_content.md` D1–D3 |
-| Analytics events allowlisted / fired / dead | 17 / 16 / 1 | `_audit_platform.md` |
-| Tests | 19 files, 156–167 cases (node --test) | `_audit_platform.md` |
+| Solutions / domains / documented delivery path | 40 / 6 / 8 | `audit/_audit_content.md` |
+| Articles EN+FA / books / notes / pillars | 40 / 20 (10×2) / 10 / 5 | `audit/_audit_content.md` |
+| Header/footer hard-coded strings (bypassing dictionaries) | ~40 | `audit/_audit_shell.md` |
+| Distinct definitions of the 8 OS layers / 7 method steps | 2 / 2 (+3 stage lists) | `audit/_audit_content.md` D1–D3 |
+| Analytics events allowlisted / fired / dead | 17 / 16 / 1 | `audit/_audit_platform.md` |
+| Tests | 19 files, 156–167 cases (node --test) | `audit/_audit_platform.md` |
 | LCP @4× CPU (desktop) — /en/solutions 1.69 s · /en/solutions/find 1.84 s · /en/lab **3.93 s** · /en/system 1.81 s · /en/insights 1.94 s · /en/about 2.22 s | `scripts/ia/_perf_before.json` |
 | LCP desktop (no throttle) — /en/solutions 0.92 s · find 0.45 s · lab 1.72 s · system 0.52 s · insights 1.35 s · about 1.49 s | same |
 

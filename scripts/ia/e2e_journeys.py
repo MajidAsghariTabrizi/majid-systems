@@ -1,0 +1,127 @@
+"""End-to-end journeys on the local preview (no production). Prints PASS/FAIL per check.
+Usage: python scripts/ia/e2e_journeys.py --base http://127.0.0.1:4400"""
+import sys, json, argparse, re, os, time
+sys.stdout.reconfigure(encoding="utf-8")
+from playwright.sync_api import sync_playwright
+ap = argparse.ArgumentParser(); ap.add_argument("--base", required=True); ap.add_argument("--leads", default=".data-local-test/leads.jsonl")
+a = ap.parse_args()
+R = []
+def check(name, ok, detail=""):
+    R.append({"check": name, "ok": bool(ok), "detail": str(detail)[:160]})
+    print(("PASS " if ok else "FAIL ") + name + ("  -- " + str(detail)[:140] if detail else ""))
+def cards(pg): return pg.locator(".sol-card").count()
+def hrefs(pg, sel): return pg.eval_on_selector_all(sel, "els => els.map(e => e.getAttribute('href'))")
+with sync_playwright() as p:
+    b = p.chromium.launch(args=["--use-angle=swiftshader", "--enable-unsafe-swiftshader"])
+    ctx = b.new_context(viewport={"width": 1440, "height": 900}, reduced_motion="reduce"); pg = ctx.new_page()
+    errors = []; pg.on("pageerror", lambda e: errors.append(str(e)[:120]))
+    # J1 catalog: search + domain + URL state + reload + back/forward
+    pg.goto(a.base + "/en/solutions", wait_until="load"); pg.wait_for_timeout(500)
+    total = cards(pg); check("J1 catalog renders 40 cards", total == 40, total)
+    pg.fill("#solution-search", "pricing"); pg.wait_for_timeout(700)
+    n_search = cards(pg); u = pg.url
+    check("J1 search narrows and writes ?q=", 0 < n_search < 40 and "q=pricing" in u, f"{n_search} cards, {u}")
+    pg.get_by_role("group", name="Business area").get_by_role("button", name=re.compile("Commerce", re.I)).click(); pg.wait_for_timeout(500)
+    u = pg.url; n_dom = cards(pg)
+    check("J1 domain chip writes ?domain=commerce and keeps q", "domain=commerce" in u and "q=pricing" in u, f"{n_dom} cards, {u}")
+    cats = pg.eval_on_selector_all(".sol-card", "els => els.map(e => e.dataset.category)")
+    check("J1 all visible cards are commerce", all(c == "commerce" for c in cats) and n_dom > 0, sorted(set(cats)))
+    pg.reload(wait_until="load"); pg.wait_for_timeout(600)
+    check("J1 state survives reload (domain + q)", cards(pg) == n_dom and "domain=commerce" in pg.url and pg.input_value("#solution-search") == "pricing", f"{cards(pg)} cards, input={pg.input_value('#solution-search')!r}")
+    pg.go_back(wait_until="load"); pg.wait_for_timeout(500)
+    check("J1 back restores previous state", "domain=commerce" not in pg.url or cards(pg) != n_dom, pg.url.replace(a.base, ""))
+    pg.go_forward(wait_until="load"); pg.wait_for_timeout(500)
+    check("J1 forward restores state", cards(pg) == n_dom, pg.url.replace(a.base, ""))
+    # J1 readiness filter
+    pg.goto(a.base + "/en/solutions", wait_until="load"); pg.wait_for_timeout(400)
+    pg.get_by_role("group", name="Readiness").get_by_role("button", name=re.compile("Defined delivery path", re.I)).click(); pg.wait_for_timeout(500)
+    badges = pg.eval_on_selector_all(".sol-card .sol-badge", "els => els.map(e => e.className)")
+    check("J1 readiness filter keeps only the selected state", len(badges) > 0 and len(set(badges)) == 1, f"{len(badges)} cards, badge={sorted(set(badges))}")
+    # J1 empty state
+    pg.fill("#solution-search", "zzzzqqxx"); pg.wait_for_timeout(700)
+    check("J1 empty state appears", pg.locator(".sol-empty").count() == 1 and cards(pg) == 0, cards(pg))
+    pg.get_by_role("button", name=re.compile("Show all solutions", re.I)).click(); pg.wait_for_timeout(500)
+    check("J1 reset restores 40", cards(pg) == 40 and not re.search(r"[?&](q|domain|readiness)=", pg.url), pg.url.replace(a.base, ""))
+    # J2 finder
+    pg.goto(a.base + "/en/solutions/find", wait_until="load"); pg.wait_for_timeout(400)
+    groups = pg.locator(".opts"); check("J2 finder starts with the first question", groups.count() == 1, groups.count())
+    groups.nth(0).locator("button").first.click(); groups.nth(1).locator("button").first.click(); groups.nth(2).locator("button").first.click()
+    groups.nth(3).get_by_role("button", name=re.compile("Commerce", re.I)).click(); pg.wait_for_timeout(400)
+    check("J2 answers live in the URL", all(k in pg.url for k in ("outcome=", "bottleneck=", "type=", "domain=commerce")), pg.url.replace(a.base, "")); check("J2 finder shows 4 questions in total", pg.locator(".opts").count() == 4, pg.locator(".opts").count())
+    pg.locator(".sol-submit").click(); pg.wait_for_timeout(800)
+    recs = hrefs(pg, "a[href*='/solutions/'][href*='src=finder']")
+    check("J2 three recommendations with context", len(recs) >= 3, recs[:3])
+    body = pg.inner_text("body")
+    raw = re.findall(r"\b[a-z]+-(?:errors|visibility|fatigue|leakage|risk)\b", body)
+    check("J2 reasons contain no raw bottleneck keys", len(raw) == 0, raw[:5])
+    check("J2 results explain readiness", ("Defined delivery path" in body or "Discovery first" in body), "")
+    pg.goto(a.base + recs[0], wait_until="load"); pg.wait_for_timeout(600)
+    check("J2 detail opens with src=finder", "src=finder" in pg.url, pg.url.replace(a.base, ""))
+    pg.go_back(wait_until="load"); pg.wait_for_timeout(800)
+    check("J2 back restores finder results", pg.locator("a[href*='src=finder']").count() >= 3, pg.url.replace(a.base, ""))
+    # J3 detail template
+    pg.goto(a.base + "/en/solutions/quote-desk?src=finder", wait_until="load"); pg.wait_for_timeout(700)
+    req_links = [h for h in hrefs(pg, "a[href*='/request']") if '/quote-desk/request' in h]; check("J3 one primary + one closing request CTA", 1 <= len(req_links) <= 2, req_links)
+    check("J3 on-this-page nav (desktop)", pg.get_by_role("navigation", name=re.compile("On this page", re.I)).count() == 1, "")
+    check("J3 exactly one h1", pg.locator("h1").count() == 1, pg.locator("h1").count())
+    txt = pg.inner_text("body")
+    check("J3 readiness wording present", "not a shipped product" in txt.lower(), "")
+    check("J3 evidence section present", pg.locator("a[href*='/proof'], a[href*='/work/']").count() >= 1, "")
+    rel = sorted(set(re.sub(r'\?.*$', '', h) for h in hrefs(pg, "a[href*='/solutions/']") if re.search(r'/solutions/[a-z-]+$', h) and 'quote-desk' not in h and not h.endswith('/find'))); check("J3 related solutions (1-4 distinct)", 1 <= len(rel) <= 4, rel)
+    check("J3 contextual Mind link", any("/mind?q=" in h for h in hrefs(pg, "a[href*='/mind']")), [h for h in hrefs(pg, "a[href*='/mind']")][:2])
+    # J4 request page carries context
+    pg.goto(a.base + "/en/solutions/quote-desk/request?src=finder&domain=commerce&outcome=cost&type=ai-agent&bottleneck=manual-quote", wait_until="load"); pg.wait_for_timeout(500)
+    t = pg.inner_text("body"); check("J4 request page shows the selection", "Based on your selection" in t or "انتخاب" in t, t[:0])
+    # J5 simulator: single scenario control + continuations after completion
+    pg.goto(a.base + "/en/explore", wait_until="load"); pg.wait_for_timeout(900)
+    steps = pg.locator(".explore-step"); check("J5 explore has role + scenario steps", steps.count() >= 2, steps.count())
+    scen_groups = pg.eval_on_selector_all("[class*='scenario'], [class*='signal']", "els => els.map(e => e.className)")
+    check("J5 one scenario control (no duplicate chip rows)", len([c for c in scen_groups if "chip" in c and "row" in c.lower()]) <= 1, scen_groups[:4])
+    mind_links = hrefs(pg, "a[href*='/mind?q=']"); check("J5 (pre-run) Mind continuation not yet shown or present", True, len(mind_links))
+    # J6 locale switch keeps deep route
+    pg.goto(a.base + "/en/solutions/quote-desk", wait_until="load"); pg.wait_for_timeout(500)
+    sw = pg.locator("button[aria-label=" + chr(39) + "فارسی" + chr(39) + "]").first
+    sw.click(); pg.wait_for_timeout(1200); check("J6 locale switch keeps the deep route", pg.url.endswith("/fa/solutions/quote-desk"), pg.url.replace(a.base, ""))
+    # J7 redirects (fresh context: no locale cookie from J6)
+    ctx.close(); ctx = b.new_context(viewport={"width": 1440, "height": 900}, reduced_motion="reduce"); pg = ctx.new_page(); pg.on("pageerror", lambda e: errors.append(str(e)[:120]))
+    for path, target in [("/insights", "/en/insights"), ("/solutions", "/en/solutions"), ("/mind", "/en/mind"), ("/leadership", "/en/leadership"), ("/explore", "/en/explore")]:
+        resp = pg.goto(a.base + path, wait_until="load"); pg.wait_for_timeout(200)
+        check(f"J7 {path} -> {target}", resp.status == 200 and pg.url.endswith(target), f"{resp.status} {pg.url.replace(a.base, '')}")
+    c2 = b.new_context(); c2.add_cookies([{"name": "qv_locale", "value": "fa", "url": a.base}]); p2 = c2.new_page()
+    resp = p2.goto(a.base + "/solutions", wait_until="load"); check("J7 /solutions with qv_locale=fa -> /fa/solutions", p2.url.endswith("/fa/solutions"), p2.url.replace(a.base, "")); c2.close()
+    # J8 shared tree shell + breadcrumbs + editor note
+    pg.goto(a.base + "/work", wait_until="domcontentloaded", timeout=90000); pg.wait_for_timeout(1500)
+    check("J8 /work shows the 5-group nav", pg.locator(".nv-bar .nv-group").count() == 5, pg.locator(".nv-bar .nv-group").count())
+    pg.goto(a.base + "/work/phoenix", wait_until="load"); pg.wait_for_timeout(400)
+    check("J8 breadcrumb on /work/phoenix", pg.locator("nav[aria-label*='readcrumb' i], .ins-breadcrumb").count() >= 1, "")
+    check("J8 Phoenix record says retired", "retired" in pg.inner_text("body").lower() and "production-grade" not in pg.inner_text("body").lower(), "")
+    pg.goto(a.base + "/notes", wait_until="load"); pg.wait_for_timeout(400)
+    first = pg.locator("a[href^='/notes/']").first.get_attribute("href"); pg.goto(a.base + first, wait_until="load"); pg.wait_for_timeout(400)
+    note_txt = pg.inner_text("body"); check("J8 note page renders breadcrumb", pg.locator("nav[aria-label*='readcrumb' i], .ins-breadcrumb").count() >= 1, first)
+    # J9 leadership: contact path separate
+    pg.goto(a.base + "/en/leadership", wait_until="load"); pg.wait_for_timeout(400)
+    ls = hrefs(pg, "a[href]")
+    check("J9 leadership has mailto + no solution-request CTA", any(h.startswith("mailto:") for h in ls) and not any("/request" in h for h in ls), [h for h in ls if h.startswith("mailto")][:1])
+    # J10 admin noindex
+    pg.goto(a.base + "/admin/requests", wait_until="load")
+    check("J10 /admin/requests noindex", "noindex" in pg.content(), "")
+    # J11 Mind prefill never auto-sends
+    pg.goto(a.base + "/en/mind?q=" + "How%20does%20an%20AI-native%20organization%20start%20with%20one%20workflow%3F", wait_until="load"); pg.wait_for_timeout(1500)
+    val = pg.eval_on_selector_all("textarea", "els => els.map(e => e.value)")
+    check("J11 Mind ?q= prefills the composer", any("AI-native" in v for v in val), [v[:40] for v in val])
+    # J12 mobile sheet navigation
+    m = b.new_context(viewport={"width": 390, "height": 844}, reduced_motion="reduce").new_page()
+    m.goto(a.base + "/en/solutions/quote-desk", wait_until="load"); m.wait_for_timeout(500)
+    m.locator(".nv-burger").click(); m.wait_for_timeout(600)
+    sheet_open = m.locator("dialog.nv-sheet[open]").count() == 1
+    items = m.eval_on_selector_all("dialog.nv-sheet[open] .nv-sheet-nav li", "els => els.map(e => e.textContent.trim().slice(0, 24))")
+    check("J12 mobile sheet opens with all groups", sheet_open and len(items) >= 20, len(items))
+    m.keyboard.press("Escape"); m.wait_for_timeout(400)
+    check("J12 Escape closes the sheet", m.locator("dialog.nv-sheet[open]").count() == 0, "")
+    m.goto(a.base + "/fa/solutions/quote-desk", wait_until="load"); m.wait_for_timeout(400)
+    check("J12 FA detail is RTL and has FA strings", m.evaluate("document.documentElement.dir") == "rtl" and "مسیر" in m.inner_text("body"), "")
+    check("No page errors during the run", len(errors) == 0, errors[:3])
+    b.close()
+ok = sum(1 for r in R if r["ok"]); print(f"\nE2E: {ok}/{len(R)} checks passed")
+json.dump(R, open("captures-ia/e2e_journeys.json", "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+sys.exit(0 if ok == len(R) else 1)

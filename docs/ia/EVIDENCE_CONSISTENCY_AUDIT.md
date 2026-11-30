@@ -1,6 +1,6 @@
 # EVIDENCE_CONSISTENCY_AUDIT.md
 
-Sources: `_audit_content.md` `4 (line-verified), registries under `src/content` (Observed 2026-11-30). Canonical vocabulary now defined once in `src/content/model/index.ts` (`EVIDENCE`): **lifecycle** (released · in-use · reference · retired · archived · experimental) × **verification** (PUBLICLY_VERIFIED · OWNER-ATTESTED · DEMONSTRATION) × **scope** (where it runs / ran) + `lastVerified` (null = no date).
+Sources: `audit/_audit_content.md` `4 (line-verified), registries under `src/content` (Observed 2026-11-30). Canonical vocabulary now defined once in `src/content/model/index.ts` (`EVIDENCE`): **lifecycle** (released · in-use · reference · retired · archived · experimental) × **verification** (PUBLICLY_VERIFIED · OWNER-ATTESTED · DEMONSTRATION) × **scope** (where it runs / ran) + `lastVerified` (null = no date).
 
 ## System-by-system verdicts
 

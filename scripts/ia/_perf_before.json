@@ -1,0 +1,422 @@
+{
+"desktop": {
+"/en/solutions": {
+"lcp": 924,
+"cls": 0.0028,
+"ttfb": 137,
+"kb": 400,
+"reqs": 33,
+"lcpEl": "H1.",
+"inpProxy": null,
+"runs": [
+[
+1380,
+0.0028
+],
+[
+924,
+0.0027
+],
+[
+748,
+0.0028
+]
+]
+},
+"/en/solutions/find": {
+"lcp": 448,
+"cls": 0.001,
+"ttfb": 49,
+"kb": 338,
+"reqs": 23,
+"lcpEl": "P.lead",
+"inpProxy": null,
+"runs": [
+[
+704,
+0.001
+],
+[
+352,
+0.001
+],
+[
+448,
+0.0009
+]
+]
+},
+"/en/lab": {
+"lcp": 1724,
+"cls": 0.0046,
+"ttfb": 174,
+"kb": 312,
+"reqs": 21,
+"lcpEl": "H1.q-display",
+"inpProxy": null,
+"runs": [
+[
+1724,
+0.0046
+],
+[
+1812,
+0.0046
+],
+[
+1696,
+0.0046
+]
+]
+},
+"/en/system": {
+"lcp": 524,
+"cls": 0.0003,
+"ttfb": 99,
+"kb": 321,
+"reqs": 23,
+"lcpEl": "H1.q-display",
+"inpProxy": null,
+"runs": [
+[
+740,
+0.0003
+],
+[
+524,
+0.0003
+],
+[
+496,
+0.0003
+]
+]
+},
+"/en/insights": {
+"lcp": 1352,
+"cls": 0.0007,
+"ttfb": 72,
+"kb": 367,
+"reqs": 33,
+"lcpEl": "IMG.",
+"inpProxy": null,
+"runs": [
+[
+1424,
+0.0007
+],
+[
+1352,
+0.0007
+],
+[
+656,
+0.0007
+]
+]
+},
+"/en/about": {
+"lcp": 1488,
+"cls": 0.0055,
+"ttfb": 124,
+"kb": 295,
+"reqs": 21,
+"lcpEl": "P.q-founder-p",
+"inpProxy": null,
+"runs": [
+[
+1840,
+0.0003
+],
+[
+452,
+0.0055
+],
+[
+1488,
+0.0003
+]
+]
+}
+},
+"desktop-4xcpu": {
+"/en/solutions": {
+"lcp": 1692,
+"cls": 0.0028,
+"ttfb": 306,
+"kb": 373,
+"reqs": 28,
+"lcpEl": "H1.",
+"inpProxy": null,
+"runs": [
+[
+1692,
+0.0028
+],
+[
+2264,
+0.0028
+],
+[
+1400,
+0.0027
+]
+]
+},
+"/en/solutions/find": {
+"lcp": 1844,
+"cls": 0.0009,
+"ttfb": 413,
+"kb": 338,
+"reqs": 23,
+"lcpEl": "P.lead",
+"inpProxy": null,
+"runs": [
+[
+1844,
+0.0009
+],
+[
+1020,
+0.0009
+],
+[
+3484,
+0.0009
+]
+]
+},
+"/en/lab": {
+"lcp": 3928,
+"cls": 0.0047,
+"ttfb": 104,
+"kb": 312,
+"reqs": 21,
+"lcpEl": "H1.q-display",
+"inpProxy": null,
+"runs": [
+[
+4888,
+0.0046
+],
+[
+3448,
+0.0046
+],
+[
+3928,
+0.0047
+]
+]
+},
+"/en/system": {
+"lcp": 1812,
+"cls": 0.0003,
+"ttfb": 187,
+"kb": 321,
+"reqs": 23,
+"lcpEl": "H1.q-display",
+"inpProxy": null,
+"runs": [
+[
+1764,
+0.0003
+],
+[
+1812,
+0.0003
+],
+[
+2128,
+0.0003
+]
+]
+},
+"/en/insights": {
+"lcp": 1944,
+"cls": 0.0007,
+"ttfb": 95,
+"kb": 303,
+"reqs": 22,
+"lcpEl": "IMG.",
+"inpProxy": null,
+"runs": [
+[
+1936,
+0.0007
+],
+[
+2124,
+0.0007
+],
+[
+1944,
+0.0007
+]
+]
+},
+"/en/about": {
+"lcp": 2216,
+"cls": 0.0003,
+"ttfb": 193,
+"kb": 295,
+"reqs": 21,
+"lcpEl": "P.q-founder-p",
+"inpProxy": null,
+"runs": [
+[
+2216,
+0.0003
+],
+[
+2980,
+0.0003
+],
+[
+2200,
+0.0003
+]
+]
+}
+},
+"mobile-4xcpu": {
+"/en/solutions": {
+"lcp": 1252,
+"cls": 0,
+"ttfb": 66,
+"kb": 345,
+"reqs": 22,
+"lcpEl": "H1.",
+"inpProxy": null,
+"runs": [
+[
+1252,
+0
+],
+[
+1072,
+0
+],
+[
+1340,
+0
+]
+]
+},
+"/en/solutions/find": {
+"lcp": 884,
+"cls": 0,
+"ttfb": 24,
+"kb": 338,
+"reqs": 23,
+"lcpEl": "P.lead",
+"inpProxy": null,
+"runs": [
+[
+716,
+0
+],
+[
+904,
+0
+],
+[
+884,
+0
+]
+]
+},
+"/en/lab": {
+"lcp": 2512,
+"cls": 0,
+"ttfb": 24,
+"kb": 312,
+"reqs": 21,
+"lcpEl": "P.q-hero-body",
+"inpProxy": null,
+"runs": [
+[
+2512,
+0
+],
+[
+2164,
+0
+],
+[
+3736,
+0
+]
+]
+},
+"/en/system": {
+"lcp": 1156,
+"cls": 0,
+"ttfb": 37,
+"kb": 321,
+"reqs": 23,
+"lcpEl": "H1.q-display",
+"inpProxy": null,
+"runs": [
+[
+1156,
+0
+],
+[
+1080,
+0
+],
+[
+1580,
+0
+]
+]
+},
+"/en/insights": {
+"lcp": 1384,
+"cls": 0,
+"ttfb": 60,
+"kb": 303,
+"reqs": 22,
+"lcpEl": "IMG.",
+"inpProxy": null,
+"runs": [
+[
+1384,
+0
+],
+[
+992,
+0
+],
+[
+2024,
+0
+]
+]
+},
+"/en/about": {
+"lcp": 2248,
+"cls": 0.0298,
+"ttfb": 64,
+"kb": 295,
+"reqs": 21,
+"lcpEl": "P.q-founder-p",
+"inpProxy": null,
+"runs": [
+[
+2236,
+0.0298
+],
+[
+2268,
+0
+],
+[
+2248,
+0
+]
+]
+}
+}
+}

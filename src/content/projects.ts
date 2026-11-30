@@ -47,7 +47,7 @@ export const PROJECTS: Project[] = [
     status: 'retired',
     statusLabel: 'Retired 2026-09-17 — disciplined shutdown, measured negative result',
     oneLiner:
-      'Production-grade, fail-closed financial intelligence and execution system for Arbitrum — retired after measurement, with the negative result kept public.',
+      'Fail-closed financial intelligence and execution system for Arbitrum — retired 2026-09-17 after measurement, with the negative result kept public.',
     thesis:
       'A profitable-looking opportunity is irrelevant if the underlying state is uncertain. Phoenix exists to keep intelligence, authority, and execution strictly separate — and to refuse action until every gate agrees. It refused so consistently that no opportunity ever cleared the economics: that measurement is the result.',
     problem:

@@ -47,7 +47,7 @@ export function SolutionsBrowser({ locale }: { locale: Locale }) {
   countRef.current = filtered.length;
   const hasFilters = state.q.trim().length > 0 || state.domain !== 'all' || state.readiness !== 'all';
 
-  useEffect(() => { qEvent('solutions_view', { locale }); }, []);
+  useEffect(() => { qEvent('solutions_view', { locale }); }, [locale]);
 
   // Anonymous search signal — debounced, COUNT ONLY (never the query text), only for a non-empty query.
   useEffect(() => {

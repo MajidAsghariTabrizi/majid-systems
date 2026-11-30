@@ -1,6 +1,6 @@
 # USER_JOURNEY_MAP.md
 
-Personas and journeys from the audit (`_audit_shell.md` `5, `_audit_content.md` `7). Columns: current path → target path; the last column is the signal that proves the step happened (`ANALYTICS_EVENT_CONTRACT.md`).
+Personas and journeys from the audit (`audit/_audit_shell.md` `5, `audit/_audit_content.md` `7). Columns: current path → target path; the last column is the signal that proves the step happened (`ANALYTICS_EVENT_CONTRACT.md`).
 
 ## Persona A — Business / operations leader ("which function should think better?")
 

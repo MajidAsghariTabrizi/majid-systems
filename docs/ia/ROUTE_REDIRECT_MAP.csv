@@ -1,13 +1,13 @@
-"From","To (en)","To (fa)","Type","Reason","Status"
-"/insights","/en/insights","/fa/insights","308 (middleware, qv_locale cookie)","Un-prefixed hub 404 while 8 sibling legacy roots redirect","In progress"
-"/solutions","/en/solutions","/fa/solutions","308","same","In progress"
-"/mind","/en/mind","/fa/mind","308","same","In progress"
-"/leadership","/en/leadership","/fa/leadership","308","same + sitemap listing","In progress"
-"/explore","/en/explore","/fa/explore","308","same","In progress"
-"/contact (from shared tree)","/en/contact","/fa/contact","link fix (was relative → 308 chain)","Profile CTA /contact resolved against root → redirect chain","In progress"
-"/ (from /admin/requests)","/en","/fa","link fix","Banner root link in shared shell","In progress"
-"/profile, /journey, /work, /notes, /resume, /engineering, /open-source","unchanged","unchanged (EN tree, labeled)","Keep","Legacy shared routes remain canonical; linked from About/Evidence/Knowledge with EN badge","Kept"
-"/smart-trader/*","unchanged","unchanged","Keep (nginx static)","Out of scope (served by nginx, not Next)","Kept"
-"/api/lead, /api/public-mind/chat, /api/admin/requests, /api/lab/status","unchanged","unchanged","Keep","API contracts preserved","Kept"
-"8 existing legacy roots (middleware LEGACY map)","unchanged","unchanged","308","Already redirected before this refactor","Kept"
-"/{l}/solutions/[slug]/request (80)","unchanged","unchanged","Keep (noindex)","Conversion pages stay out of the index","Kept"
+From,To (en),To (fa),Type,Reason,Status
+/insights,/en/insights,/fa/insights,"308 (middleware, qv_locale cookie)",Un-prefixed hub 404 while 8 sibling legacy roots redirect,Done
+/solutions,/en/solutions,/fa/solutions,308,same,Done
+/mind,/en/mind,/fa/mind,308,same,Done
+/leadership,/en/leadership,/fa/leadership,308,same + sitemap listing,Done
+/explore,/en/explore,/fa/explore,308,same,Done
+/contact (from shared tree),/en/contact,/fa/contact,link fix (was relative → 308 chain),Profile CTA /contact resolved against root → redirect chain,Done
+/ (from /admin/requests),/en,/fa,link fix,Banner root link in shared shell,Done
+"/profile, /journey, /work, /notes, /resume, /engineering, /open-source",unchanged,"unchanged (EN tree, labeled)",Keep,Legacy shared routes remain canonical; linked from About/Evidence/Knowledge with EN badge,Kept
+/smart-trader/*,unchanged,unchanged,Keep (nginx static),"Out of scope (served by nginx, not Next)",Kept
+"/api/lead, /api/public-mind/chat, /api/admin/requests, /api/lab/status",unchanged,unchanged,Keep,API contracts preserved,Kept
+8 existing legacy roots (middleware LEGACY map),unchanged,unchanged,308,Already redirected before this refactor,Kept
+/{l}/solutions/[slug]/request (80),unchanged,unchanged,Keep (noindex),Conversion pages stay out of the index,Kept

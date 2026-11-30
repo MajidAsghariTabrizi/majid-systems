@@ -147,7 +147,7 @@ export const JOURNEY_ESCAPE = {
   profile: { label: 'VIEW TRADITIONAL PROFILE', href: '/profile' },
   resume: { label: 'VIEW RÉSUMÉ', href: '/resume' },
   github: { label: 'VIEW GITHUB', href: 'https://github.com/MajidAsghariTabrizi' },
-  contact: { label: 'TALK TO MAJID', href: '/contact' },
+  contact: { label: 'TALK TO MAJID', href: '/en/contact' },
 } as const;
 
 /* ------------------------------------------------------------------ */
@@ -936,8 +936,8 @@ export const JOURNEY_FINAL = {
     'AI taught me that intelligence can become infrastructure.',
     'Now I am exploring what happens when organizations themselves can learn.',
   ],
-  ctaPrimary: { label: 'EXPLORE QUANTIVIQ →', href: '/' },
-  ctaSecondary: { label: 'TALK TO MAJID →', href: '/contact' },
+  ctaPrimary: { label: 'EXPLORE QUANTIVIQ →', href: '/en' },
+  ctaSecondary: { label: 'TALK TO MAJID →', href: '/en/contact' },
   ctaTertiary: { label: 'VIEW GITHUB →', href: 'https://github.com/MajidAsghariTabrizi' },
 } as const;
 

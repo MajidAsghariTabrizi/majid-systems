@@ -448,7 +448,7 @@ export function JourneyExperience() {
     <div className={`jv ${reduced ? 'reduced' : ''}`}>
       {/* chrome */}
       <header className="jv-top">
-        <Link href="/" className="jv-logo">
+        <Link href="/en" className="jv-logo">
           QUANTIVIQ<span> / JOURNEY</span>
         </Link>
         <nav className="jv-top-nav" aria-label="Journey utilities">

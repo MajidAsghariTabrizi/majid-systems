@@ -19,7 +19,7 @@ Status: **release-ready candidate, NOT deployed.** The active profile is `generi
 | Unit / content tests | `node --import tsx --test test/*.test.ts` | 0 fail | ✅ 191 / 191 |
 | Content freeze | `python scripts/ia/content_freeze.py --base 690478f` | only the 7 documented corrections | ✅ 7 (all logged in EVIDENCE_CONSISTENCY_AUDIT / migration matrix M11–M14) |
 | Build | `npx next build` | exit 0 | see E2E_VERIFICATION_REPORT.md |
-| Link audit (after) | `python scripts/ia/link_audit.py --base http://127.0.0.1:4400 --routes docs/ia/routes.json --out captures-ia/link_audit_after.json` | 0 broken | see E2E_VERIFICATION_REPORT.md |
+| Link audit (after) | `python scripts/ia/link_audit.py --base http://127.0.0.1:4400 --routes docs/ia/audit/routes.json --out captures-ia/link_audit_after.json` | 0 broken | see E2E_VERIFICATION_REPORT.md |
 | Lint | `npx next lint` | no new warnings | see report |
 | Visual | `python scripts/ia/shots.py --base http://127.0.0.1:4400 --phase after` | 5 viewports, no overflow / clipped content | see BEFORE_AFTER_VISUAL_REPORT.md |
 | Performance | `scripts/ia/_perf_after.json` vs `_perf_before.json` | no regression > 10 % on LCP | see report |
