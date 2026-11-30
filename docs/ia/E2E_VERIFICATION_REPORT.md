@@ -63,4 +63,4 @@ Takeaway: every throttled measurement improved 29–77 % and CLS is 0 everywhere
 - ~~Umami delivery locally~~ → verified on production (table above).
 - Post-simulator-completion continuation block in a running browser (code-reviewed; not scripted).
 - Visual quality by a human reviewer (see visual report `5).
-- Production deploy — intentionally not performed (profile `local_only`, owner instruction required).
+- ~~Production deploy~~ → performed 2026-11-30 on the owner's explicit instruction (RELEASE_RECORD_20261130.md).
