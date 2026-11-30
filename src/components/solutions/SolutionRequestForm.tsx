@@ -163,7 +163,7 @@ export function SolutionRequestForm({ solution, locale, source, contextLine }: {
         const se = data.errors ?? {};
         const mapped: Errors = { form: t.fail };
         if (se.org === 'required') mapped.org = t.orgReq;
-        if (se.email === 'invalid') mapped.email = t.emailReq;
+        if (se.email === 'invalid' || se.email === 'invalid_email') mapped.email = t.emailReq;
         if (se.phone === 'invalid_phone') mapped.phone = t.phoneBad;
         if (se.solution === 'required' || se.solution === 'unknown' || se.solution === 'invalid') {
           mapped.form = t.srvInvalid;

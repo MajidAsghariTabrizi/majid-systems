@@ -42,7 +42,15 @@ Branch `refactor/ia-content-system-20261129` (from `main` 690478f). Visual ident
 - `projects.ts` Phoenix description retired wording; `/journey` logo + CTA links absolute (`/en`, `/en/contact`) — removes the last two redirect hops.
 - `(shared)/profile/page.tsx`: the page's own `HomeJsonLd` (Person + "Majid Asghari — Portfolio" WebSite) removed — the shared layout now emits the canonical Organization + founder graph, so `/profile` no longer carries a competing WebSite entity and a second Person node.
 
+## Commit 6 — platform-audit follow-ups
+
+- `.gitignore`: `.data-tmp-*.json` (Umami/nginx exports with visitor attributes that sat untracked at the repo root), `__pycache__/`, `*.pyc` — `git add -A` can no longer leak them.
+- `SolutionRequestForm.tsx`: server field error `invalid_email` is now mapped to the localized email message (the client only checked `invalid`, so a rejected email showed the generic failure).
+- Simulator honesty: the scripted engine timeline caption `AUTHORITY GRANTED — the gate opens.` → `AUTHORITY DECISION — the approved path is shown.` (EN + FA) — the animation depicts the approved path while the wrapper's Approve / Reject / Evidence choice changes the outcome log; the caption now says so instead of implying the visitor's rejection was overridden.
+
 ## Deferred / out of scope (documented, not done)
+
+**Security / platform hardening flagged by the platform audit (not IA; owner decision):** Mind gateway — `hourly_request_limit` defined but not enforced in `mind_service.py`, client-chosen session ids reset quotas (only the daily USD budget is a hard guard), gateway comment claims an IP-hash header that is not implemented, 17 env vars undocumented (`.env.example` lists 2); `/api/lead` GET health probe exposes notify channel + outbox depth; `ipHash` is 32-bit (reversible); `listLeads()` has no try/catch. **Repo hygiene:** ~60 tracked scratch `scripts/_*.py` + tracked `.pyc`, no CI config. **Simulator/Mind depth:** wrapper gate choice does not branch the engine timeline (see commit 6), `OrgTransform.tsx` (566 lines) dead, hard-coded English aria strings / latency units in `OrgSimulator.tsx` on FA pages, Mind panel has no page-context scope (`?book=` emitted but never read), dead duplicate `renderInline`.
 - `quantiviq.ts` shadow copy remains for its 4 legacy importers (new code reads layers/steps through the model).
 - Dead code (`home-guide.ts`, `FeaturedSolutions`, `HomeStartGuide`, `ROOT_NAV*`) not deleted in this branch — importers verified none, removal proposed as a follow-up PR to keep this diff reviewable.
 - `/smart-trader/*` (nginx static) and the Mind upstream untouched.

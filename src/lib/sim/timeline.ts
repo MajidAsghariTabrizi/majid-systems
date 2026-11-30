@@ -200,7 +200,7 @@ export const NEW_STEPS: NewStep[] = [
   { kind: 'wait', node: NEW_IDS.agents, dur: 1.0, caption: 'AGENT — analyzes, investigates, proposes.' },
   { kind: 'travel', from: NEW_IDS.agents, to: NEW_IDS.gate, dur: 0.6, caption: 'Every proposal meets explicit authority.' },
   { kind: 'gate', dur: 1.4, caption: 'AUTHORITY GATE — risk, permission, reversibility.' },
-  { kind: 'gate-open', dur: 0.3, caption: 'AUTHORITY GRANTED — the gate opens.' },
+  { kind: 'gate-open', dur: 0.3, caption: 'AUTHORITY DECISION — the approved path is shown.' },
   { kind: 'travel', from: NEW_IDS.gate, to: NEW_IDS.systems, dur: 0.6, caption: 'Executing in systems of record.' },
   { kind: 'wait', node: NEW_IDS.systems, dur: 0.8, caption: 'ACTION — executed where the truth lives.' },
   { kind: 'travel', from: NEW_IDS.systems, to: NEW_IDS.evaluation, dur: 0.7, caption: 'OUTCOME OBSERVED.' },

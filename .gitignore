@@ -49,6 +49,13 @@ captures-journey/
 
 .data-local-test/
 
+# Analytics / nginx exports with visitor attributes (never commit)
+.data-tmp-*.json
+
+# Python bytecode
+__pycache__/
+*.pyc
+
 # redesign QA captures and probe screenshots (scripts/redesign/*.png)
 captures-redesign/
 scripts/redesign/*.png

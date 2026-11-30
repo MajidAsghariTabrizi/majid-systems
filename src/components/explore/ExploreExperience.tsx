@@ -136,7 +136,7 @@ const NEW_CAPTIONS_FA: Record<string, string> = {
   'AGENT — analyzes, investigates, proposes.': 'عامل تحلیل می‌کند، بررسی می‌کند و پیشنهاد می‌دهد.',
   'Every proposal meets explicit authority.': 'هر پیشنهاد با حدود اختیار مشخص بررسی می‌شود.',
   'AUTHORITY GATE — risk, permission, reversibility.': 'کنترل اختیار؛ ریسک، مجوز و امکان بازگشت.',
-  'AUTHORITY GRANTED — the gate opens.': 'مجوز داده شده و مسیر اقدام باز می‌شود.',
+  'AUTHORITY DECISION — the approved path is shown.': 'تصمیم اختیار — مسیر تأییدشده نمایش داده می‌شود.',
   'Executing in systems of record.': 'اقدام در سیستم‌های مرجع اجرا می‌شود.',
   'ACTION — executed where the truth lives.': 'اقدام در محل ثبت اطلاعات مرجع انجام شد.',
   'OUTCOME OBSERVED.': 'نتیجه مشاهده شد.',
