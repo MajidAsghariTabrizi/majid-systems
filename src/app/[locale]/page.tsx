@@ -94,12 +94,12 @@ export default async function LocaleHome({ params }: { params: { locale: string 
           <div className="lo-section-heading"><p className="lo-eyebrow">{I.entryEyebrow}</p><h2 id="lo-entry-title" className="lo-heading">{I.entryTitle}</h2><p className="lo-section-intro">{I.entryBody}</p></div>
           <div className="lo-entry-grid">
             {CATEGORIES.map((c) => (
-              <Link key={c.key} prefetch={false} className="lo-entry-card" href={`${locale}/solutions?domain=` + c.key}>
+              <Link key={c.key} prefetch={false} className="lo-entry-card" href={`/${locale}/solutions?domain=` + c.key}>
                 <span className="lo-entry-count">{String(SOLUTIONS.filter((x) => x.category === c.key).length).padStart(2, '0')}</span>
                 <span className="lo-entry-name">{c.label[locale]}</span>
               </Link>
             ))}
-            <Link prefetch={false} className="lo-entry-card lo-entry-card-finder" href={`${locale}/solutions/find`}>
+            <Link prefetch={false} className="lo-entry-card lo-entry-card-finder" href={`/${locale}/solutions/find`}>
               <span className="lo-entry-count" aria-hidden="true">?</span>
               <span className="lo-entry-name">{I.finder}</span>
               <span className="lo-entry-note">{I.finderNote}</span>
@@ -116,20 +116,20 @@ export default async function LocaleHome({ params }: { params: { locale: string 
             {curated.map((s) => (
               <article className="sol-card" data-category={s.category} key={s.id}>
                 <div className="sol-card-top"><span className="sol-cat">{CATEGORIES.find((c) => c.key === s.category)!.label[locale]}</span></div>
-                <h3><Link href={`${locale}/solutions/` + s.id}>{s.title[locale]}</Link></h3>
+                <h3><Link href={`/${locale}/solutions/` + s.id}>{s.title[locale]}</Link></h3>
                 <p className="sol-one">{s.oneLiner[locale]}</p>
                 <div className="sol-badges"><span className="sol-badge flagship">{STATUS_LABEL.flagship[locale]}</span></div>
               </article>
             ))}
           </div>
-          <div className="lo-section-actions"><Link prefetch={false} className="lo-button lo-button-secondary" href={`${locale}/solutions`}>{I.allSolutions}</Link></div>
+          <div className="lo-section-actions"><Link prefetch={false} className="lo-button lo-button-secondary" href={`/${locale}/solutions`}>{I.allSolutions}</Link></div>
         </div>
       </section>
 
       {/* ---- 04 · How Quantiviq works: one operating logic, then the two full experiences ---- */}
       <section className="lo-section lo-execution" id="how" aria-labelledby="lo-execution-title">
         <div className="lo-container">
-          <div className="lo-editorial-grid"><div><p className="lo-eyebrow">{t.executionEyebrow}</p><h2 id="lo-execution-title" className="lo-heading">{t.executionTitle}</h2></div><div className="lo-editorial-body"><p>{t.executionBody}</p><p className="lo-model-note">{t.modelNote}</p><Link prefetch={false} className="lo-text-link" href={`${locale}/mind/flows`}>{t.executionLink}</Link></div></div>
+          <div className="lo-editorial-grid"><div><p className="lo-eyebrow">{t.executionEyebrow}</p><h2 id="lo-execution-title" className="lo-heading">{t.executionTitle}</h2></div><div className="lo-editorial-body"><p>{t.executionBody}</p><p className="lo-model-note">{t.modelNote}</p><Link prefetch={false} className="lo-text-link" href={`/${locale}/mind/flows`}>{t.executionLink}</Link></div></div>
           <SystemFlow steps={flow} locale={locale} />
           <aside className="lo-authority"><span className="lo-authority-seal" aria-hidden="true"><svg viewBox="0 0 36 36"><path d="M18 3 30 8v10c0 7-5 12-12 15C11 30 6 25 6 18V8Z"/><path d="m12 18 4 4 8-9"/></svg></span><div><h3>{t.authority}</h3><p>{t.authorityBody}</p></div></aside>
           <div className="lo-continue-grid">
@@ -138,14 +138,14 @@ export default async function LocaleHome({ params }: { params: { locale: string 
               <h3>{t.experienceTitle}</h3>
               <p>{t.experienceBody}</p>
               <p className="lo-experience-label">{t.experienceLabel}</p>
-              <Link prefetch={false} className="lo-button lo-button-primary" href={`${locale}/explore#simulator`}>{t.experienceOpen}</Link>
+              <Link prefetch={false} className="lo-button lo-button-primary" href={`/${locale}/explore#simulator`}>{t.experienceOpen}</Link>
             </article>
             <article className="lo-continue-card">
               <p className="lo-eyebrow">{t.anatomyEyebrow}</p>
               <h3>{t.anatomyTitle}</h3>
               <p>{t.anatomyBody}</p>
               <p className="lo-experience-label">{I.systemNote}</p>
-              <Link prefetch={false} className="lo-button lo-button-secondary" href={`${locale}/system`}>{t.secondary}</Link>
+              <Link prefetch={false} className="lo-button lo-button-secondary" href={`/${locale}/system`}>{t.secondary}</Link>
             </article>
           </div>
         </div>
@@ -154,7 +154,7 @@ export default async function LocaleHome({ params }: { params: { locale: string 
       {/* ---- 05 · Evidence: explicit status, canonical records, no customer results claimed ---- */}
       <section className="lo-section" id="evidence" aria-labelledby="lo-evidence-title">
         <div className="lo-container lo-editorial-grid">
-          <div><p className="lo-eyebrow">{I.evidenceEyebrow}</p><h2 id="lo-evidence-title" className="lo-heading">{I.evidenceTitle}</h2><p className="lo-section-intro">{I.evidenceBody}</p><Link prefetch={false} href={`${locale}/proof`} className="lo-text-link">{I.evidenceLink}</Link></div>
+          <div><p className="lo-eyebrow">{I.evidenceEyebrow}</p><h2 id="lo-evidence-title" className="lo-heading">{I.evidenceTitle}</h2><p className="lo-section-intro">{I.evidenceBody}</p><Link prefetch={false} href={`/${locale}/proof`} className="lo-text-link">{I.evidenceLink}</Link></div>
           <ul className="lo-evidence-list">
             {evidence.map((e) => (
               <li key={e.id}>
@@ -170,7 +170,7 @@ export default async function LocaleHome({ params }: { params: { locale: string 
       {/* ---- 06 · Engagement method: from problem to evaluated implementation ---- */}
       <section className="lo-section" id="method" aria-labelledby="lo-method-title">
         <div className="lo-container">
-          <div className="lo-editorial-grid"><div><p className="lo-eyebrow">{m.eyebrow}</p><h2 id="lo-method-title" className="lo-heading">{m.h1}</h2></div><div className="lo-editorial-body"><p className="lo-lead">{m.lede}</p><p>{m.close}</p><div className="lo-section-actions"><Link prefetch={false} className="lo-text-link" href={`${locale}/method`}>{dict(locale).home2.methodMore}</Link><Link prefetch={false} className="lo-text-link" href={`${locale}/services`}>{I.servicesLink}</Link></div></div></div>
+          <div className="lo-editorial-grid"><div><p className="lo-eyebrow">{m.eyebrow}</p><h2 id="lo-method-title" className="lo-heading">{m.h1}</h2></div><div className="lo-editorial-body"><p className="lo-lead">{m.lede}</p><p>{m.close}</p><div className="lo-section-actions"><Link prefetch={false} className="lo-text-link" href={`/${locale}/method`}>{dict(locale).home2.methodMore}</Link><Link prefetch={false} className="lo-text-link" href={`/${locale}/services`}>{I.servicesLink}</Link></div></div></div>
           <ol className="lo-method-strip">{m.stages.map((st) => <li key={st.title}><span>{st.title}</span><small>{st.note}</small></li>)}</ol>
         </div>
       </section>
@@ -179,7 +179,7 @@ export default async function LocaleHome({ params }: { params: { locale: string 
       <section className="lo-section" id="founder" aria-labelledby="lo-founder-title">
         <div className="lo-container lo-editorial-grid">
           <div><p className="lo-eyebrow">{dict(locale).home2.founderEyebrow}</p><h2 id="lo-founder-title" className="lo-heading">{SITE.fullName}</h2><p className="lo-section-intro">{h.bodyP2}</p></div>
-          <div className="lo-editorial-body"><p>{h.bodyP1}</p><p>{h.sub}</p><nav className="lo-founder-links" aria-label={I.founderLinksLabel}><Link prefetch={false} className="lo-text-link" href={`${locale}/leadership`}>{I.leadership}</Link><Link prefetch={false} className="lo-text-link" href="/journey">{I.journey}</Link><Link prefetch={false} className="lo-text-link" href="/work">{I.work}</Link></nav></div>
+          <div className="lo-editorial-body"><p>{h.bodyP1}</p><p>{h.sub}</p><nav className="lo-founder-links" aria-label={I.founderLinksLabel}><Link prefetch={false} className="lo-text-link" href={`/${locale}/leadership`}>{I.leadership}</Link><Link prefetch={false} className="lo-text-link" href="/journey">{I.journey}</Link><Link prefetch={false} className="lo-text-link" href="/work">{I.work}</Link></nav></div>
         </div>
       </section>
 
@@ -187,7 +187,7 @@ export default async function LocaleHome({ params }: { params: { locale: string 
       <section className="lo-closing" aria-labelledby="lo-closing-title">
         <LivingAtmosphere locale={locale} />
         <div className="lo-container lo-closing-content"><p className="lo-eyebrow">{t.finalEyebrow}</p><h2 id="lo-closing-title" className="lo-display">{t.finalTitle}</h2><p>{t.finalBody}</p>
-          <div className="lo-experience-actions"><Link prefetch={false} href={`${locale}/contact`} className="lo-button lo-button-primary">{t.finalSecondary}</Link><Link prefetch={false} href={mindAskHref(locale, I.mindQuestion)} className="lo-button lo-button-secondary">{I.askMind}</Link></div>
+          <div className="lo-experience-actions"><Link prefetch={false} href={`/${locale}/contact`} className="lo-button lo-button-primary">{t.finalSecondary}</Link><Link prefetch={false} href={mindAskHref(locale, I.mindQuestion)} className="lo-button lo-button-secondary">{I.askMind}</Link></div>
         </div>
       </section>
     </LivingHome>
