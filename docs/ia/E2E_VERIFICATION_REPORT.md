@@ -49,8 +49,18 @@ Environment: Windows 11, 22 cores, Node 20, Next 14.2.18 production build (`next
 
 Takeaway: every throttled measurement improved 29–77 % and CLS is 0 everywhere; the two unthrottled "regressions" are within measurement noise — an unthrottled re-probe of `/en/solutions` gave 320 / 776 / 1616 / 1988 ms across runs on this SwiftShader machine (`scripts/ia/_lcp_probe.py`, deleted after use), so unthrottled desktop LCP here is not a reliable gate. The before baseline was captured on a production build with the same method but not the same day/load; treat absolute values as indicative and the throttled deltas as the signal.
 
+## Production (2026-11-30, https://quantiviq.xyz @ 2f3bf6f)
+
+| Check | Result |
+| --- | --- |
+| E2E journeys on production | ✅ **47 / 47** (first run on 2e61cc8: 45/47 — exposed the locale-cookie prefetch defect, fixed in 2f3bf6f; see RELEASE_RECORD_20261130.md) |
+| Link audit on production | ✅ 213 routes, 615 unique internal hrefs, **0 broken, 0 redirected** (both on 2e61cc8 and 2f3bf6f) |
+| Headers | /en, /fa/solutions, /sitemap.xml, /admin/requests 200 · /insights → 308 → /en/insights · /meet-majid X-Robots-Tag noindex · sitemap 135 urls |
+| Umami | tag present after hydration on /en, /work (shared tree — previously untracked), /fa/solutions/quote-desk; `GET /_q/script.js` + `POST /_q/api/send` observed |
+| Locale memory | prefetch of the FA alternate no longer flips `qv_locale`; explicit /fa/ visits and the switcher still do |
+
 ## Not verified / not known
-- Umami delivery (no `NEXT_PUBLIC_UMAMI_WEBSITE_ID` locally; the shared layout mounts the same `AnalyticsScript` as `[locale]` — verified in source, not in network).
+- ~~Umami delivery locally~~ → verified on production (table above).
 - Post-simulator-completion continuation block in a running browser (code-reviewed; not scripted).
 - Visual quality by a human reviewer (see visual report `5).
 - Production deploy — intentionally not performed (profile `local_only`, owner instruction required).
