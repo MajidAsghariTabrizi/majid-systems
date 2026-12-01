@@ -15,6 +15,9 @@ type Props = {
   posterAlt: string;
   className?: string;
   priority?: boolean;
+  interactive?: boolean;
+  activationId?: number;
+  onSignalComplete?: () => void;
   onFallback?: () => void;
 };
 
@@ -24,12 +27,14 @@ type Props = {
  * LCP element and the no-JS / no-WebGL / context-loss fallback; the canvas
  * fades in over it once the first frame exists.
  */
-export default function LivingScene({ concept = 'strata', layer, paused, mirror, reduced, poster, posterAlt, className = '', priority = false, onFallback }: Props) {
+export default function LivingScene({ concept = 'strata', layer, paused, mirror, reduced, poster, posterAlt, className = '', priority = false, interactive = false, activationId = 0, onSignalComplete, onFallback }: Props) {
   const ref = useRef<HTMLCanvasElement>(null);
   const handle = useRef<SceneHandle | null>(null);
   const [live, setLive] = useState(false);
   const fallback = useRef(onFallback);
   fallback.current = onFallback;
+  const complete = useRef(onSignalComplete);
+  complete.current = onSignalComplete;
 
   useEffect(() => {
     const c = ref.current;
@@ -39,7 +44,7 @@ export default function LivingScene({ concept = 'strata', layer, paused, mirror,
     }
     // The symbol is complete from the first frame; motion carries information
     // through it instead of replacing the full poster with an empty growth pass.
-    const h = mountScene(c, concept, { layer, paused, mirror, reducedMotion: reduced, growth: false });
+    const h = mountScene(c, concept, { layer, paused, mirror, reducedMotion: reduced, growth: false, interactive });
     if (!h) {
       fallback.current?.();
       return;
@@ -51,8 +56,11 @@ export default function LivingScene({ concept = 'strata', layer, paused, mirror,
       fallback.current?.();
     };
     c.addEventListener('scene-fallback', fb);
+    const received = () => complete.current?.();
+    c.addEventListener('scene-signal-end', received);
     return () => {
       c.removeEventListener('scene-fallback', fb);
+      c.removeEventListener('scene-signal-end', received);
       h.destroy();
       handle.current = null;
       setLive(false);
@@ -73,6 +81,11 @@ export default function LivingScene({ concept = 'strata', layer, paused, mirror,
   useEffect(() => {
     handle.current?.setReducedMotion(reduced);
   }, [reduced]);
+  useEffect(() => {
+    if (activationId && layer) handle.current?.activateLayer(layer);
+    // A repeated click on the same layer intentionally replays the signal.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [activationId]);
 
   return (
     <div className={'lo-scene' + (live ? ' is-live' : '') + (className ? ' ' + className : '')} data-scene={concept} data-mirror={mirror || undefined}>

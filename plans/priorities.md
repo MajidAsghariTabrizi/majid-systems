@@ -1,5 +1,9 @@
 # The Living Organization — evidence merge
 
+## Homepage first impression — 1 December 2026
+
+The user requested an immersive, clearly interactive opening experience, with Darkwoods as a visual reference. Read-only layout review identified the fixed copy column, undersized tree and mobile ordering; geometry review identified the very slow ambient light and recommended a separate activation signal. Root implemented a larger normalized tree stage, explicit 2.2-second signals, real connection highlights, fine-pointer response, related-layer navigation and a tree-first mobile sequence. Independent final review verified all seven paths remain on emitted branches and found two repaired lifecycle/CSS pause details. Existing site sections and route content are retained. Evidence: `docs/living-organization/HERO_EXPERIENCE_20261201.md`.
+
 ## Homepage symbol — 30 November 2026
 
 The user requested only the homepage tree's size, style and animation. Read-only geometry and layout audits identified detached endpoints, duplicate joint sprites, a reduced-motion initialization bug, tearing branch sway, mismatched Persian fallback mirroring and an overlapping inspector. Root corrected the shared coordinate projection, fixed the animation clock and motion setters, refined responsive placement and regenerated the posters. The independent final geometry review found no blocking defect: all seven path endpoints match their anchors, the 17,472 segments remain in bounds, and 1,294 redundant sprites were removed. Verification: 195 tests passed, typecheck and optimized build passed, and real-browser canvas hashes prove running motion and exact pause freezing. See `docs/living-organization/HERO_SYMBOL_20261130.md`.

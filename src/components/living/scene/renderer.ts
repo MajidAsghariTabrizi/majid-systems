@@ -10,8 +10,8 @@
 import { buildScene, LAYER_ORDER, PLANE_H, PLANE_W } from './geometry';
 import type { Concept, LayerKey } from './geometry';
 
-export type SceneOptions = { layer: LayerKey | null; paused: boolean; mirror: boolean; reducedMotion: boolean; seed?: number; growth?: boolean };
-export type SceneHandle = { setLayer(layer: LayerKey | null): void; setPaused(paused: boolean): void; setMirror(mirror: boolean): void; setReducedMotion(reduced: boolean): void; destroy(): void; _debug?: () => unknown };
+export type SceneOptions = { layer: LayerKey | null; paused: boolean; mirror: boolean; reducedMotion: boolean; seed?: number; growth?: boolean; interactive?: boolean };
+export type SceneHandle = { setLayer(layer: LayerKey | null): void; activateLayer(layer: LayerKey): void; setPaused(paused: boolean): void; setMirror(mirror: boolean): void; setReducedMotion(reduced: boolean): void; destroy(): void; _debug?: () => unknown };
 
 const STAGE = [0.0235, 0.0196, 0.0275]; // #060507
 const IVORY = [0.957, 0.937, 0.910];    // #f4efe8
@@ -20,6 +20,7 @@ const AMBER = [0.89, 0.588, 0.388];     // #e39663
 const GROWTH_SECONDS = 2.8;
 const PULSE_SPEED = 150; // plane units per second
 const TRAIL = 6;
+const SIGNAL_SECONDS = 2.2;
 
 function compile(gl: WebGL2RenderingContext, type: number, src: string) {
   const sh = gl.createShader(type)!;
@@ -52,6 +53,7 @@ const lineVS = [
   'uniform float uActiveMix;',// 0..1
   'uniform float uGlow;',     // 1 = halo pass
   'uniform float uMirror;',
+  'uniform float uPathOnly;',
   'out float vAlpha;',
   'out float vAcross;',
   'out vec3 vColor;',
@@ -64,7 +66,7 @@ const lineVS = [
   '  vec2 a = aSeg.xy;',
   '  vec2 b = aSeg.zw;',
   '  b = mix(a, b, f);',
-  '  float scale = uRes.x / uPlane.x;',
+  '  vec2 scale = uRes / uPlane;',
   '  vec2 pa = a * scale;',
   '  vec2 pb = b * scale;',
   '  vec2 d = pb - pa;',
@@ -72,16 +74,16 @@ const lineVS = [
   '  vec2 n = len > 0.0001 ? vec2(-d.y, d.x) / len : vec2(0.0, 1.0);',
   '  float on = (aMeta.y > 0.5 && abs(aMeta.y - uActive) < 0.5) ? 1.0 : 0.0;',
   '  float boost = 1.0 + on * uActiveMix * 0.9;',
-  '  float wpx = max(0.7, aProps.x * scale * boost) * mix(1.0, 2.4, uGlow);',
+  '  float wpx = max(0.7, aProps.x * min(scale.x, scale.y) * boost) * mix(1.0, 2.4, uGlow);',
   '  vec2 p = mix(pa, pb, aCorner.x * 0.5 + 0.5) + n * aCorner.y * wpx * 0.5;',
   '  vec2 clip = vec2(p.x / uRes.x * 2.0 - 1.0, 1.0 - p.y / uRes.y * 2.0);',
   '  clip.x *= mix(1.0, -1.0, uMirror);',
   '  gl_Position = vec4(clip, 0.0, 1.0);',
   '  float depth = 0.58 + 0.42 * (aMeta.x + 1.0) * 0.5;',
-  '  float thin = clamp(aProps.x * scale / 0.9, 0.0, 1.0);',
-  '  vAlpha = aProps.y * depth * thin * mix(1.0, on * uActiveMix * 0.6 + 0.4, uGlow);',
+  '  float thin = clamp(aProps.x * min(scale.x, scale.y) / 0.9, 0.0, 1.0);',
+  '  vAlpha = aProps.y * depth * thin * mix(1.0, on * uActiveMix * 0.6 + 0.4, uGlow) * mix(1.0, on, uPathOnly);',
   '  vAcross = aCorner.y;',
-  '  vColor = mix(vec3(0.957, 0.937, 0.910), vec3(0.878, 0.514, 0.639), on * uActiveMix * (1.0 - uGlow) * 0.35);',
+  '  vColor = mix(vec3(0.957, 0.937, 0.910), vec3(0.878, 0.514, 0.639), on * uActiveMix * (1.0 - uGlow) * mix(0.35, 0.85, uPathOnly));',
   '}'
 ].join('\n');
 
@@ -120,9 +122,9 @@ const pointVS = [
   'out vec3 vColor;',
   'void main() {',
   '  float breath = aProps.z > 0.0 ? 1.0 + 0.06 * sin(uTime * 0.65 + aProps.z) : 1.0;',
-  '  float scale = uRes.x / uPlane.x;',
+  '  vec2 scale = uRes / uPlane;',
     '  // anchor activation is baked into aColor by the CPU each frame; keep the shader simple',
-  '  float diameter = aProps.x * scale * 2.0 * breath;',
+  '  float diameter = aProps.x * min(scale.x, scale.y) * 2.0 * breath;',
   '  gl_PointSize = max(1.25, diameter);',
   '  vec2 p = aPos * scale;',
   '  vec2 clip = vec2(p.x / uRes.x * 2.0 - 1.0, 1.0 - p.y / uRes.y * 2.0);',
@@ -191,7 +193,7 @@ export function mountScene(canvas: HTMLCanvasElement, concept: Concept, opts: Sc
     nodeProps.set([n.r, n.a, n.phase, n.kind === 'anchor' ? 1 : n.kind === 'root' ? 2 : 0], i * 4);
     nodeColor.set(n.kind === 'root' ? AMBER : IVORY, i * 3);
   });
-  const pulseMax = scene.paths.length * (TRAIL + 1) * 2;
+  const pulseMax = scene.paths.length * (TRAIL + 1) * 2 + 24;
   const pulsePos = new Float32Array(pulseMax * 2);
   const pulseProps = new Float32Array(pulseMax * 4);
   const pulseColor = new Float32Array(pulseMax * 3);
@@ -222,6 +224,19 @@ export function mountScene(canvas: HTMLCanvasElement, concept: Concept, opts: Sc
   attrib(lineProg, 'aProps', 4, propBuf, 1);
   attrib(lineProg, 'aMeta', 2, metaBuf, 1);
 
+  // The chosen connection is the actual curved branch path, not a straight
+  // decorative shortcut. Its normalized coordinates also match HTML anchors
+  // in the wider homepage projection and the portrait mobile projection.
+  const connectionSegments = scene.paths.flatMap(path => path.pts.slice(1).map((p, i) => ({ a: path.pts[i], b: p, layer: path.layer })));
+  const connectionData = new Float32Array(connectionSegments.flatMap(s => [...s.a, ...s.b]));
+  const connectionProps = new Float32Array(connectionSegments.flatMap(() => [2.4, 0.6, 0, 0]));
+  const connectionMeta = new Float32Array(connectionSegments.flatMap(s => [0.8, layerIndex(s.layer)]));
+  const connectionVao = gl.createVertexArray()!;
+  gl.bindVertexArray(connectionVao);
+  attrib(lineProg, 'aSeg', 4, buf(connectionData), 1);
+  attrib(lineProg, 'aProps', 4, buf(connectionProps), 1);
+  attrib(lineProg, 'aMeta', 2, buf(connectionMeta), 1);
+
   const pvao = gl.createVertexArray()!;
   const nodePosBuf = buf(nodePos);
   const nodePropBuf = buf(nodeProps);
@@ -231,11 +246,12 @@ export function mountScene(canvas: HTMLCanvasElement, concept: Concept, opts: Sc
   const pulseColorBuf = buf(pulseColor);
 
   const U = (p: WebGLProgram, n: string) => gl.getUniformLocation(p, n);
-  const lu = { res: U(lineProg, 'uRes'), plane: U(lineProg, 'uPlane'), time: U(lineProg, 'uTime'), growth: U(lineProg, 'uGrowth'), active: U(lineProg, 'uActive'), mix: U(lineProg, 'uActiveMix'), glow: U(lineProg, 'uGlow'), mirror: U(lineProg, 'uMirror') };
+  const lu = { res: U(lineProg, 'uRes'), plane: U(lineProg, 'uPlane'), time: U(lineProg, 'uTime'), growth: U(lineProg, 'uGrowth'), active: U(lineProg, 'uActive'), mix: U(lineProg, 'uActiveMix'), glow: U(lineProg, 'uGlow'), mirror: U(lineProg, 'uMirror'), pathOnly: U(lineProg, 'uPathOnly') };
   const pu = { res: U(pointProg, 'uRes'), plane: U(pointProg, 'uPlane'), time: U(pointProg, 'uTime'), growth: U(pointProg, 'uGrowth'), growthAt: U(pointProg, 'uGrowthAt'), mirror: U(pointProg, 'uMirror') };
 
   // --- state ----------------------------------------------------------------
   const state = { layer: opts.layer, paused: opts.paused, mirror: opts.mirror, reduced: opts.reducedMotion, visible: true, mix: opts.layer ? 1 : 0, elapsed: 0, lastTick: -1, lastDraw: -1, frames: 0, w: 0, h: 0, raf: 0, destroyed: false, contextLost: false };
+  let signal: { layer: LayerKey; start: number } | null = null;
   const ease = (t: number) => 1 - Math.pow(1 - Math.min(1, Math.max(0, t)), 3);
 
   const paths = scene.paths.map(path => ({ ...path, lengths: path.pts.slice(1).map((p, i) => Math.hypot(p[0] - path.pts[i][0], p[1] - path.pts[i][1])) }));
@@ -283,14 +299,26 @@ export function mountScene(canvas: HTMLCanvasElement, concept: Concept, opts: Sc
     gl.uniform1f(lu.time, t);
     gl.uniform1f(lu.growth, growth);
     gl.uniform1f(lu.active, active);
-    gl.uniform1f(lu.mix, mix);
+    // On the interactive hero, emphasize the continuous chosen connection
+    // rather than unrelated branch fragments that share its vertical band.
+    gl.uniform1f(lu.mix, opts.interactive ? 0 : mix);
     gl.uniform1f(lu.mirror, state.mirror ? 1 : 0);
+    gl.uniform1f(lu.pathOnly, 0);
     gl.bindVertexArray(vao);
     gl.uniform1f(lu.glow, 1);
     gl.drawArraysInstanced(gl.TRIANGLE_STRIP, 0, 4, segs.length);
     gl.uniform1f(lu.glow, 0);
     gl.drawArraysInstanced(gl.TRIANGLE_STRIP, 0, 4, segs.length);
 
+    if (opts.interactive && active) {
+      gl.bindVertexArray(connectionVao);
+      gl.uniform1f(lu.pathOnly, 1);
+      gl.uniform1f(lu.mix, 1);
+      gl.uniform1f(lu.glow, 1);
+      gl.drawArraysInstanced(gl.TRIANGLE_STRIP, 0, 4, connectionSegments.length);
+      gl.uniform1f(lu.glow, 0);
+      gl.drawArraysInstanced(gl.TRIANGLE_STRIP, 0, 4, connectionSegments.length);
+    }
     // points: nodes + pulses
     gl.useProgram(pointProg);
     gl.uniform2f(pu.res, state.w, state.h);
@@ -335,7 +363,7 @@ export function mountScene(canvas: HTMLCanvasElement, concept: Concept, opts: Sc
       const count = isActive ? 2 : 1;
       const period = p.length / PULSE_SPEED;
       for (let k = 0; k < count; k++) {
-        const head = ((t / period) * 0.35 + k / count + LAYER_ORDER.indexOf(p.layer) * 0.137) % 1;
+        const head = ((t / period) * (opts.interactive ? 0.85 : 0.35) + k / count + LAYER_ORDER.indexOf(p.layer) * 0.137) % 1;
         for (let j = 0; j <= TRAIL; j++) {
           const u = head - j * 0.014;
           if (u < 0) continue;
@@ -354,6 +382,25 @@ export function mountScene(canvas: HTMLCanvasElement, concept: Concept, opts: Sc
         }
       }
     });
+    if (signal && !state.reduced) {
+      const progress = Math.min(1, (t - signal.start) / SIGNAL_SECONDS);
+      const path = paths.find(p => p.layer === signal!.layer)!;
+      for (let j = 0; j < 20; j++) {
+        const u = progress - j * 0.008;
+        if (u < 0) continue;
+        const [x, y] = pointAt(path, Math.min(0.99999, u));
+        const fade = 1 - j / 20;
+        pulsePos.set([x, y], n * 2);
+        pulseProps.set([j === 0 ? 8 : 3.8, fade * 0.95, 0, 3], n * 4);
+        pulseColor.set(j < 3 ? IVORY : ACCENT, n * 3);
+        n++;
+      }
+      if (progress === 1) {
+        const layer = signal.layer;
+        signal = null;
+        canvas.dispatchEvent(new CustomEvent('scene-signal-end', { detail: layer }));
+      }
+    }
     if (n) {
       gl.bindBuffer(gl.ARRAY_BUFFER, pulsePosBuf);
       gl.bufferSubData(gl.ARRAY_BUFFER, 0, pulsePos.subarray(0, n * 2));
@@ -419,8 +466,17 @@ export function mountScene(canvas: HTMLCanvasElement, concept: Concept, opts: Sc
   canvas.addEventListener('webglcontextlost', onLost);
 
   return {
-    _debug: () => ({ segs: segs.length, nodes: nodes.length, frames: state.frames, elapsed: state.elapsed, paused: state.paused, reduced: state.reduced, running: !!state.raf, err: gl.getError(), w: state.w, h: state.h, seg: Array.from(segData.slice(0, 8)), prop: Array.from(propData.slice(0, 8)), nan: segData.some(Number.isNaN) }),
+    _debug: () => ({ segs: segs.length, nodes: nodes.length, frames: state.frames, elapsed: state.elapsed, paused: state.paused, reduced: state.reduced, running: !!state.raf, signal: signal && { layer: signal.layer, progress: (state.elapsed - signal.start) / SIGNAL_SECONDS }, err: gl.getError(), w: state.w, h: state.h, seg: Array.from(segData.slice(0, 8)), prop: Array.from(propData.slice(0, 8)), nan: segData.some(Number.isNaN) }),
+    activateLayer(layer) {
+      state.layer = layer;
+      state.mix = 1;
+      signal = !state.reduced && !state.paused ? { layer, start: state.elapsed } : null;
+      if (!signal) canvas.dispatchEvent(new CustomEvent('scene-signal-end', { detail: layer }));
+      state.lastDraw = -1;
+      kick();
+    },
     setLayer(layer) {
+      if (signal && signal.layer !== layer) signal = null;
       state.layer = layer;
       state.mix = state.paused || state.reduced ? (layer ? 1 : 0) : 0;
       state.lastDraw = -1;
@@ -439,6 +495,11 @@ export function mountScene(canvas: HTMLCanvasElement, concept: Concept, opts: Sc
     },
     setReducedMotion(reduced) {
       state.reduced = reduced;
+      if (reduced && signal) {
+        const layer = signal.layer;
+        signal = null;
+        canvas.dispatchEvent(new CustomEvent('scene-signal-end', { detail: layer }));
+      }
       state.lastTick = -1;
       state.lastDraw = -1;
       kick();
@@ -454,7 +515,7 @@ export function mountScene(canvas: HTMLCanvasElement, concept: Concept, opts: Sc
       // the same canvas in development, and a lost context cannot be revived there.
       for (const b of buffers) { gl.deleteBuffer(b); }
       gl.deleteProgram(lineProg); gl.deleteProgram(pointProg);
-      gl.deleteVertexArray(vao); gl.deleteVertexArray(pvao);
+      gl.deleteVertexArray(vao); gl.deleteVertexArray(pvao); gl.deleteVertexArray(connectionVao);
     },
   };
 }
