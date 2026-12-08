@@ -6,6 +6,7 @@ import { Fragment, useEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 
 import { BRAND } from '@/content/shared';
+import { PILOT_CTA } from '@/content/mind-pilots';
 import { primaryNav, isActivePath, activeGroup, type LocalizedNavItem, type LocalizedNavGroup } from '@/content/nav';
 import { dict, localePath, type Locale } from '@/content/i18n';
 import { LocaleSwitcher } from '@/components/LocaleSwitcher';
@@ -223,7 +224,7 @@ export function Header({ locale }: { locale?: Locale }) {
               <h2>{locale === 'fa' ? 'دوست دارید چه کاری انجام دهید؟' : 'What would you like to do?'}</h2>
               <div className="nv-sheet-shortcuts">
                 <Link href={lp('/solutions/find')} onClick={closeAll}><span>{locale === 'fa' ? 'راهکار مناسب را پیدا کنید' : 'Find the right solution'}</span><small>{locale === 'fa' ? 'از مسئله واقعی تیم شروع کنید' : 'Start with your team’s bottleneck'}</small><b aria-hidden>↗</b></Link>
-                <Link href={lp('/mind')} onClick={closeAll}><span>{locale === 'fa' ? 'از دستیار هوشمند بپرسید' : 'Ask Quantiviq Mind'}</span><small>{locale === 'fa' ? 'پاسخ‌ها را همراه منبع بررسی کنید' : 'Explore answers and their sources'}</small><b aria-hidden>↗</b></Link>
+                <Link href={lp('/mind')} onClick={closeAll}><span>{PILOT_CTA[locale]}</span><small>{locale === 'fa' ? 'یک فرایند را انتخاب کنید و طرح بگیرید' : 'Pick a workflow and get a starting plan'}</small><b aria-hidden>↗</b></Link>
               </div>
             </div>}
             <nav className="nv-sheet-nav" aria-label={locale === 'fa' ? 'همه بخش‌های سایت' : 'Explore the site'}>

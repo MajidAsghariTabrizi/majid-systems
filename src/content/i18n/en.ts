@@ -142,9 +142,9 @@ export const en = {
         'Executive summary for CEOs, founders and hiring teams: the organizational problems Majid leads, what is actually proven, verified career layers, and a direct hiring contact path.',
     },
     mind: {
-      title: 'Quantiviq Mind — Explore the Thinking, Inspect the Sources',
+      title: 'Quantiviq Mind — Plan Your First AI Pilot',
       description:
-        "An AI assistant grounded in Majid Asghari Tabrizi's projects, articles and frameworks. Ask about product leadership, AI transformation and agentic AI.",
+        'Get a practical AI pilot plan for a workflow, free and without an account. Ask a follow-up and inspect the sources in Quantiviq Mind.',
     },
   },
   skipToContent: 'Skip to content',

@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useId, useRef, useState } from 'react';
-import { primaryNav } from '@/content/nav';
+import { PILOT_CTA } from '@/content/mind-pilots';
 import { createPortal } from 'react-dom';
 import dynamic from 'next/dynamic';
 import Link from 'next/link';
@@ -15,11 +15,8 @@ const ExploreExperience = dynamic(() => import('@/components/explore/ExploreExpe
   loading: () => <div className="lo-demo-loading" role="status"><span className="lo-loading-ring" aria-hidden="true" /><p>Quantiviq</p></div>,
 });
 
-const finderLabelOf = (locale: 'en' | 'fa') => primaryNav(locale)[0].items.find((i) => i.href.endsWith('/solutions/find'))!.label;
-
 export function LivingSimulator({ locale, hero = false }: { locale: Locale; hero?: boolean }) {
   const t = livingContent(locale);
-  const finderLabel = finderLabelOf(locale);
   const [open, setOpen] = useState(false);
   const dialogRef = useRef<HTMLDialogElement>(null);
   const buttonRef = useRef<HTMLAnchorElement>(null);
@@ -45,7 +42,7 @@ export function LivingSimulator({ locale, hero = false }: { locale: Locale; hero
   return (
     <>
       <div className="lo-experience-actions">
-        {hero && <Link prefetch={false} href={`/${locale}/solutions/find`} className="lo-button lo-button-primary">{finderLabel}</Link>}
+        {hero && <Link prefetch={false} href={`/${locale}/mind`} className="lo-button lo-button-primary">{PILOT_CTA[locale]}</Link>}
         <a ref={buttonRef} href={`/${locale}/explore#simulator`} className={"lo-button " + (hero ? "lo-button-secondary" : "lo-button-primary")} aria-haspopup="dialog" onClick={(event) => {
           if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
           event.preventDefault(); setOpen(true);

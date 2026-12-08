@@ -510,12 +510,14 @@ html.lo-demo-open { overflow: hidden; }
   .lo-hero .lo-eyebrow { grid-row: 1; margin-bottom: .625rem; }
   .lo-hero .lo-display { grid-row: 2; font-size: clamp(2rem, 5vw, 3rem); max-width: 600px; margin-bottom: .5rem; }
   [lang="fa"] .lo-hero .lo-display { font-size: clamp(1.875rem, 4.5vw, 2.75rem); line-height: 1.45; }
-  .lo-tree-hero .lo-tree-stage { grid-column: 1; grid-row: 3; min-height: 0; padding-block: 1rem .5rem; }
+  .lo-tree-hero .lo-tree-stage { grid-column: 1; grid-row: 4; min-height: 0; padding-block: 1rem .5rem; }
   .lo-tree-invitation { display: none; }
   .lo-tree-plane, .lo-tree-hero .lo-tree-plane { width: min(100%, 440px); min-width: 0; aspect-ratio: 3 / 4; }
-  .lo-tree-hero .lo-tree-inspector { grid-column: 1; grid-row: 4; width: min(100%, 500px); margin: .25rem auto 1.25rem; }
-  .lo-hero .lo-hero-intro { grid-row: 5; font-size: 1rem; max-width: 50ch; margin-bottom: 1rem; }
-  .lo-hero .lo-experience-actions { grid-row: 6; }
+  .lo-tree-hero .lo-tree-inspector { grid-column: 1; grid-row: 5; width: min(100%, 500px); margin: .25rem auto 1.25rem; }
+  .lo-hero .lo-hero-intro { grid-row: 6; font-size: 1rem; max-width: 50ch; margin-bottom: 1rem; }
+  .lo-hero .lo-experience-actions { display: contents; }
+  .lo-hero .lo-experience-actions .lo-button-primary { grid-row: 3; justify-self: start; margin-block: .5rem; }
+  .lo-hero .lo-experience-actions .lo-button-secondary { grid-row: 7; justify-self: start; }
   .lo-editorial-grid, .lo-experience-grid, .lo-tree-full { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
   .lo-tree-full .lo-tree-plane { max-width: 480px; margin-inline: auto; }
   .lo-experience-plate { max-width: 560px; }

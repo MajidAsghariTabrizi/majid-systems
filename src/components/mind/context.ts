@@ -11,7 +11,7 @@ import { localePath, type Locale } from '@/content/i18n';
 export type MindContextType = 'solution' | 'system-layer' | 'scenario' | 'evidence' | 'article' | 'book';
 
 export function mindAskHref(locale: Locale, question: string): string {
-  return localePath(locale, '/mind') + '?q=' + encodeURIComponent(question);
+  return localePath(locale, '/mind') + '?q=' + encodeURIComponent(question) + '#mind-chat';
 }
 
 /** Fire when a contextual "ask about this" link is used. id = catalog id (slug), never free text. */

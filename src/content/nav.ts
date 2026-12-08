@@ -1,5 +1,6 @@
 import { localePath, type Locale } from './i18n';
 import { CATEGORIES } from './solutions/index';
+import { PILOT_CTA } from './mind-pilots';
 
 /**
  * One navigation model for the whole site (2026-11-30 information-architecture refactor).
@@ -31,6 +32,7 @@ const RAW: NavGroup[] = [
     items: [
       { label: { en: 'All solutions', fa: 'همه راهکارها' }, href: '/solutions' },
       { label: { en: 'Find your solution', fa: 'راهکار خود را پیدا کنید' }, href: '/solutions/find' },
+      { label: PILOT_CTA, href: '/mind' },
       ...CATEGORIES.map((c) => ({ label: c.label, href: '/solutions?domain=' + c.key, group: NAV_LABELS.byArea })),
     ],
   },
@@ -62,7 +64,7 @@ const RAW: NavGroup[] = [
       { label: { en: 'Insights', fa: 'تحلیل‌ها' }, href: '/insights' },
       { label: { en: 'Book Library', fa: 'کتابخانه' }, href: '/insights/books' },
       { label: { en: 'Field notes', fa: 'یادداشت‌ها' }, href: '/notes', shared: true },
-      { label: { en: 'Ask Quantiviq Mind', fa: 'از دستیار هوشمند بپرسید' }, href: '/mind' },
+      { label: { en: 'Ask Quantiviq Mind', fa: 'از دستیار هوشمند بپرسید' }, href: '/mind#mind-chat' },
     ],
   },
   {

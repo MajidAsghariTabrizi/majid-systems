@@ -73,18 +73,14 @@ function MindPageInner({ locale, s }: { locale: 'en' | 'fa'; s: MindStrings }) {
   };
 
   return (
-    <section className="mind-full" data-locale={locale}>
+    <section className="mind-full mind-workspace" id="mind-chat" aria-labelledby="mind-chat-title" data-locale={locale}>
       {/* ===== HEADER ===== */}
       <div className="mind-full-head">
         <div className="container-wide">
           <div className="mind-full-head-row">
             <div className="mind-full-head-l">
-              <span className="eyebrow sig">Quantiviq Mind</span>
-              <h1 className="q-display mind-full-h1">
-                <span className="h1-line">{s.headline}</span>
-                {s.headlineSecond && <span className="h1-line">{s.headlineSecond}</span>}
-              </h1>
-              <p className="mind-full-sub">{s.subtitle}</p>
+              <h2 id="mind-chat-title" className="q-display mind-full-h1">{locale === 'fa' ? 'از کوانتی‌ویک مایند بپرسید' : 'Ask Quantiviq Mind'}</h2>
+              <p className="mind-full-sub">{locale === 'fa' ? 'سؤال خود را مطرح کنید و منابع پاسخ را بررسی کنید.' : 'Ask a question and inspect the sources behind the answer.'}</p>
             </div>
             <div className="mind-full-head-actions">
               <Link href={other} className="mind-full-switch" lang={locale === 'fa' ? 'en' : 'fa'}>
@@ -106,8 +102,8 @@ function MindPageInner({ locale, s }: { locale: 'en' | 'fa'; s: MindStrings }) {
           <div className="mind-full-card">
             <div className="mind-full-scroll" ref={follow.ref} role="region" aria-label={locale === 'fa' ? 'متن گفت‌وگو' : 'Conversation transcript'} tabIndex={0}>
               {messages.length === 0 ? (
-                <div className="mind-full-empty">
-                  <p className="mind-full-starters-title">{s.startersTitle}</p>
+                <details className="mind-full-empty">
+                  <summary>{s.startersTitle}</summary>
                   <div className="mind-full-starters">
                     {s.starters.map((sg) => (
                       <button key={sg} type="button" className="mind-full-starter" onClick={() => submit(sg)}>
@@ -115,7 +111,7 @@ function MindPageInner({ locale, s }: { locale: 'en' | 'fa'; s: MindStrings }) {
                       </button>
                     ))}
                   </div>
-                </div>
+                </details>
               ) : (
                 <>
                   {messages.map((m) => (
@@ -153,7 +149,7 @@ function MindPageInner({ locale, s }: { locale: 'en' | 'fa'; s: MindStrings }) {
                       <div className="mind-contact-actions">
                         <a
                           className="mind-contact-btn"
-                          href={locale === 'fa' ? '/fa/contact?intent=hiring' : '/en/contact?intent=hiring'}
+                          href={'/' + locale + '/contact?intent=diagnostic'}
                         >
                           {s.contactLink}
                         </a>
@@ -181,8 +177,9 @@ function MindPageInner({ locale, s }: { locale: 'en' | 'fa'; s: MindStrings }) {
               )}
             </div>
 
-            {/* ===== SCOPE SWITCH (always visible) ===== */}
-            <div className="mind-scope-row mind-scope-row-composer" role="group" aria-label={s.scopeTitle}>
+            <details className="mind-source-options">
+              <summary>{locale === 'fa' ? 'محدوده منابع' : 'Source filters'}{scope !== 'all' ? ' · ' + (s.scopes.find(item => item.id === scope)?.label ?? '') : ''}</summary>
+              <div className="mind-scope-row mind-scope-row-composer" role="group" aria-label={s.scopeTitle}>
               {s.scopes.map((sc) => (
                 <button
                   key={sc.id}
@@ -194,7 +191,8 @@ function MindPageInner({ locale, s }: { locale: 'en' | 'fa'; s: MindStrings }) {
                   {sc.label}
                 </button>
               ))}
-            </div>
+              </div>
+            </details>
 
             {/* ===== COMPOSER (sticky) ===== */}
             <form
@@ -266,7 +264,7 @@ function MindPageInner({ locale, s }: { locale: 'en' | 'fa'; s: MindStrings }) {
 
 export function MindFullPage({ locale, s }: { locale: 'en' | 'fa'; s: MindStrings }) {
   return (
-    <Suspense fallback={<div className="mind-full" data-locale={locale} />}>
+    <Suspense fallback={<div id="mind-chat" className="mind-full mind-workspace" data-locale={locale} />}>
       <MindPageInner locale={locale} s={s} />
     </Suspense>
   );

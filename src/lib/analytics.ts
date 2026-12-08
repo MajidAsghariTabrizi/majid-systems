@@ -32,6 +32,8 @@ const ALLOWED: Record<string, string[]> = {
   meet_majid_view: [],
   mind_session_start: ['surface'],
   mind_session_complete: ['surface'],
+  mind_pilot_view: ['locale'],
+  mind_pilot_first_value: ['locale', 'pilot', 'seconds'],
   insight_read: ['slug', 'locale'],
   contact_click: ['source'],
   contact_submit_success: ['intent', 'locale'],

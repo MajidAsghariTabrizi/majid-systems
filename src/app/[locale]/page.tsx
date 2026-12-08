@@ -80,7 +80,9 @@ export default async function LocaleHome({ params }: { params: { locale: string 
           <div className="lo-hero-copy" dir={locale === 'fa' ? 'rtl' : 'ltr'}>
             <p className="lo-eyebrow">{t.eyebrow}</p>
             <h1 id="lo-title" className="lo-display"><span>{t.headline}</span><em>{t.headlineSecond}</em></h1>
-            <p className="lo-hero-intro">{t.intro}</p>
+            <p className="lo-hero-intro">{locale === 'fa'
+              ? 'از یک کار تکراری شروع کنید. ببینید هوش مصنوعی کجا کمک می‌کند، نتیجه را چطور می‌سنجید و چه کسی آن را تأیید می‌کند.'
+              : 'Start with one repeatable task. See where AI can help, how to measure the result, and who should approve it.'}</p>
             <LivingSimulator locale={locale} hero />
           </div>
           <LivingAnatomy locale={locale} hero />

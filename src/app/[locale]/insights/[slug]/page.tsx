@@ -20,6 +20,7 @@ import { ArticleJsonLd } from '@/components/InsightsJsonLd';
 import { InsightRead } from '@/components/InsightRead';
 import { ArticleSolutionBridge } from '@/components/solutions/ArticleSolutionBridge';
 import { SITE } from '@/content/shared';
+import { PILOT_CTA } from '@/content/mind-pilots';
 import { formatInsightDate, formatInsightNumber } from '@/lib/insights-format';
 
 type Params = { locale: string; slug: string };
@@ -236,6 +237,13 @@ export default async function ArticlePage({ params }: { params: Params }) {
 
           {/* Editorial bridge: one restrained panel from the central registry */}
       <ArticleSolutionBridge articleId={`${article.id}-${article.slug}`} locale={l} />
+
+          {(article.slug === 'ai-adoption-is-not-ai-transformation' || article.slug === 'measuring-ai-value-beyond-productivity') && (
+            <aside className="ins-cta">
+              <p>{l === 'fa' ? 'این روش را روی یکی از فرایندهای تیم خود امتحان کنید.' : 'Apply this method to a workflow your team already runs.'}</p>
+              <Link prefetch={false} href={`/${l}/mind`} className="btn btn-primary">{PILOT_CTA[l]}</Link>
+            </aside>
+          )}
 
             {related.length > 0 && (
             <section className="ins-related" aria-label={t.related}>

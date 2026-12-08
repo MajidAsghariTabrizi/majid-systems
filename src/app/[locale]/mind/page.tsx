@@ -5,6 +5,8 @@ import { dict, isLocale, type Locale } from '@/content/i18n';
 import { socialMeta } from '@/lib/social';
 import { MIND_STRINGS } from '@/components/mind/strings';
 import { MindFullPage } from '@/components/mind/MindFullPage';
+import { MindPilot } from '@/components/mind/MindPilot';
+import '../../mind-pilot.css';
 
 /**
  * /en/mind + /fa/mind — the standalone, shareable Quantiviq Mind page.
@@ -38,6 +40,7 @@ export default async function MindPage({ params }: { params: { locale: string } 
   // (F2, 2026-10-30) without changing the interactive UI above it.
   return (
     <>
+      <MindPilot locale={l} />
       <MindFullPage locale={l} s={MIND_STRINGS[l]} />
       <section className="mind-seo" aria-label={en ? 'About Quantiviq Mind' : 'دربارهٔ ذهن Quantiviq'}>
         <div className="container-wide">
