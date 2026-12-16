@@ -10,7 +10,7 @@ export const en = {
   lab: labEn,
   explore: {
     meta: {
-      title: 'The Living Organization — Step Inside an AI-Native Enterprise',
+      title: 'The Living Organization — Step Inside a Decision System',
       description:
         'An interactive, fully synthetic organization: pick a role and a problem, follow one signal through evidence, decision, human authority, action and learning — every step inspectable.',
     },
@@ -38,7 +38,7 @@ export const en = {
   },
   booksPage: {
     meta: {
-      title: 'The Library — 10 Books on AI-Native Business & Engineering',
+      title: 'The Library — 10 Books on Decision Systems & Applied AI',
       description:
         'Ten carefully chosen editions — strategy, leadership, economics, human collaboration, engineering and governance — each with verified bibliographic records, real covers and honest ingestion status.',
     },
@@ -417,7 +417,7 @@ export const en = {
       },
       {
         key: 'partnership',
-        name: 'AI Transformation Partnership',
+        name: 'Decision-System Partnership',
         oneLiner: 'Strategic and operational ownership, case by case.',
         whoFor: 'Leadership teams that want a partner who has both restructured organizations and built the machinery.',
         symptoms: 'The board wants an AI-native operating model; nobody internally owns both the org and the systems side.',
@@ -611,7 +611,7 @@ export const en = {
         diagnostic: 'AI opportunity diagnostic',
         'rebuild-function': 'Rebuild one function',
         infrastructure: 'Agent & intelligence infrastructure',
-        partnership: 'Transformation partnership',
+        partnership: 'Decision-system partnership',
         other: 'Collaboration / other',
       },
       name: 'Full name',

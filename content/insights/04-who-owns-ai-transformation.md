@@ -1,7 +1,7 @@
 ---
 id: "04"
 slug: who-owns-ai-transformation
-title: Who Should Own AI Transformation?
+title: Who Owns the Decision System?
 subtitle: >-
   No single owner fixes AI transformation — a contract over six decision rights
   does. Here is the matrix, the two-person core, and the CFO as referee.
@@ -23,7 +23,7 @@ hero_caption: >-
   The decision-rights grid: six AI transformation decisions, eight executive
   seats, one accountable owner per row.
 seo_title: >-
-  AI Transformation Ownership: The Decision-Rights Answer
+  Decision-System Ownership: Who Owns What
 seo_description: >-
   A decision-rights matrix for AI transformation: who selects missions, funds
   them, sets agent autonomy, verifies value, and owns adoption.

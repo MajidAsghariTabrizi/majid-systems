@@ -400,7 +400,7 @@
       "publisher": "Prosci",
       "author": "Prosci research",
       "publication_date": "rolling series (latest editions 2023+)",
-      "source_url": "http://www.prosci.com/hubfs/Website_English/2.downloads/thought-leadership/Best-Practices-in-Change-Management-TL-Article.pdf",
+      "source_url": "https://www.prosci.com/change-management",
       "accessed_at": "2026-10-23",
       "supported_claims": [
         "Active and visible executive sponsorship is the top driver of change success across Prosci's longitudinal studies.",
@@ -491,6 +491,217 @@
       "article_ids_using_source": [
         "17",
         "19"
+      ]
+    },
+    {
+      "source_id": "amz-referral-fees",
+      "title": "Selling fees: referral fees by category",
+      "publisher": "Amazon (sell.amazon.com)",
+      "author": "Amazon Seller Services",
+      "publication_date": "rolling schedule, US defaults (accessed 2026-12-16)",
+      "source_url": "https://sell.amazon.com/pricing",
+      "accessed_at": "2026-12-16",
+      "supported_claims": [
+        "Amazon charges a referral fee on each item sold, set by category; many categories apply 15% of the total sales price with a $0.30 per-item minimum.",
+        "Several categories price on portions of the sales price instead of one flat rate: Appliances - Compact 15% up to $300.00 then 8% above $300.00; Watches 16% up to $1,500.00 then 3% above $1,500.00.",
+        "Category rates include large outliers (Amazon Device Accessories 45%), so the schedule is an explicit price list rather than a single take rate."
+      ],
+      "methodology_notes": "Published seller fee schedule; page text retrieved and the fee table inspected on 2026-12-16.",
+      "limitations": "US default schedule that changes over time; quoted rows are examples, not a complete schedule; referral fees are one of several seller charges (fulfilment, storage).",
+      "article_ids_using_source": [
+        "21"
+      ]
+    },
+    {
+      "source_id": "apple-smb-program",
+      "title": "App Store Small Business Program",
+      "publisher": "Apple Developer",
+      "author": "Apple",
+      "publication_date": "programme page (accessed 2026-12-16)",
+      "source_url": "https://developer.apple.com/app-store/small-business-program/",
+      "accessed_at": "2026-12-16",
+      "supported_claims": [
+        "Apple's Small Business Program applies a reduced commission rate of 15% on paid apps and in-app purchases.",
+        "Eligibility is tied to prior-year proceeds: existing developers who made up to 1 million USD in proceeds in the prior calendar year, plus developers new to the App Store, can qualify."
+      ],
+      "methodology_notes": "Programme page text retrieved on 2026-12-16.",
+      "limitations": "Programme terms and the standard rate are set by Apple and can change; the page states the reduced rate, not the full standard schedule.",
+      "article_ids_using_source": [
+        "21"
+      ]
+    },
+    {
+      "source_id": "gplay-service-fees",
+      "title": "Service fees - Play Console Help",
+      "publisher": "Google Play",
+      "author": "Google",
+      "publication_date": "help page (accessed 2026-12-16)",
+      "source_url": "https://support.google.com/googleplay/android-developer/answer/112622?hl=en",
+      "accessed_at": "2026-12-16",
+      "supported_claims": [
+        "Google Play charges a 15% service fee on the first 1 million USD of revenue a developer earns each year and 30% on earnings above that threshold.",
+        "Subscriptions carry a 15% service fee for automatically renewing subscriptions.",
+        "Google states that 99% of developers subject to a service fee are eligible for a fee of 15% or less through its programmes."
+      ],
+      "methodology_notes": "Help page text retrieved on 2026-12-16.",
+      "limitations": "Applies to Play-distributed transactions under Google's terms; regional and programme variations exist; the page is Google's own account of its fees.",
+      "article_ids_using_source": [
+        "21"
+      ]
+    },
+    {
+      "source_id": "etsy-payment-fees",
+      "title": "What are Payment Processing Fees for Selling on Etsy?",
+      "publisher": "Etsy Help",
+      "author": "Etsy",
+      "publication_date": "help article (accessed 2026-12-16)",
+      "source_url": "https://help.etsy.com/hc/en-us/articles/115015628847",
+      "accessed_at": "2026-12-16",
+      "supported_claims": [
+        "Etsy documents payment processing as a distinct seller charge for selling on Etsy, separate from its transaction fee, so the total seller cost is a stack of named fees rather than a single take rate."
+      ],
+      "methodology_notes": "HTTP 200 and article title verified on 2026-12-16; the help-centre body is rendered client-side and was not parsed.",
+      "limitations": "Only the page's existence and title were machine-verified; no rate from this page is quoted in the article.",
+      "article_ids_using_source": [
+        "21"
+      ]
+    },
+    {
+      "source_id": "stripe-pricing",
+      "title": "Pricing and fees",
+      "publisher": "Stripe",
+      "author": "Stripe",
+      "publication_date": "pricing page (accessed 2026-12-16)",
+      "source_url": "https://stripe.com/en-us/pricing",
+      "accessed_at": "2026-12-16",
+      "supported_claims": [
+        "Stripe publishes payment pricing per transaction as a percentage plus a fixed amount, with the published rates varying by country and payment method."
+      ],
+      "methodology_notes": "HTTP 200 verified on 2026-12-16; the page served a localised (German, EUR) variant whose text was retrieved.",
+      "limitations": "Rates are jurisdiction- and method-specific and the page localises by visitor; no specific rate is quoted in the article for that reason.",
+      "article_ids_using_source": [
+        "21"
+      ]
+    },
+    {
+      "source_id": "upwork-connects",
+      "title": "About Connects: costs, uses, balances, and expiration",
+      "publisher": "Upwork Customer Support",
+      "author": "Upwork",
+      "publication_date": "help article (accessed 2026-12-16)",
+      "source_url": "https://support.upwork.com/hc/en-us/articles/211062898",
+      "accessed_at": "2026-12-16",
+      "supported_claims": [
+        "Upwork sells Connects, a paid in-platform currency that freelancers spend to submit proposals, as a monetisation mechanism separate from a percentage of contract value."
+      ],
+      "methodology_notes": "HTTP 200 and article title verified on 2026-12-16; body rendered client-side and not parsed.",
+      "limitations": "Prices and rules are set by Upwork and change; no figure from this page is quoted in the article.",
+      "article_ids_using_source": [
+        "21"
+      ]
+    },
+    {
+      "source_id": "rochet-tirole-2003",
+      "title": "Platform Competition in Two-Sided Markets",
+      "publisher": "Journal of the European Economic Association",
+      "author": "Rochet, Jean-Charles; Tirole, Jean",
+      "publication_date": "2003",
+      "source_url": "https://doi.org/10.1162/154247603322493212",
+      "accessed_at": "2026-12-16",
+      "supported_claims": [
+        "In two-sided markets the price structure, not only the price level, determines whether both sides participate: platforms subsidise the more elastic side and charge the other.",
+        "The platform's privately optimal price structure need not coincide with the social optimum, so welfare can improve without changing the total fee."
+      ],
+      "methodology_notes": "DOI resolved and CSL metadata retrieved on 2026-12-16 (vol. 1, no. 4, pp. 990-1029).",
+      "limitations": "Theoretical model with stylised assumptions; not evidence about any specific platform's realised fees.",
+      "article_ids_using_source": [
+        "21"
+      ]
+    },
+    {
+      "source_id": "parker-vanalstyne-2005",
+      "title": "Two-Sided Network Effects: A Theory of Information Product Design",
+      "publisher": "Management Science",
+      "author": "Parker, Geoffrey G.; Van Alstyne, Marshall W.",
+      "publication_date": "2005",
+      "source_url": "https://doi.org/10.1287/mnsc.1050.0400",
+      "accessed_at": "2026-12-16",
+      "supported_claims": [
+        "With strong two-sided network effects an information-product provider can optimally price below cost on one side, even giving access away, to build demand that the other side pays for."
+      ],
+      "methodology_notes": "DOI resolved and CSL metadata retrieved on 2026-12-16 (vol. 51, no. 10, pp. 1494-1504).",
+      "limitations": "Theory of information-product design; the result is about optimal structure, not a template for fee levels.",
+      "article_ids_using_source": [
+        "21"
+      ]
+    },
+    {
+      "source_id": "rochet-tirole-2006",
+      "title": "Two-sided markets: a progress report",
+      "publisher": "The RAND Journal of Economics",
+      "author": "Rochet, Jean-Charles; Tirole, Jean",
+      "publication_date": "2006",
+      "source_url": "https://doi.org/10.1111/j.1756-2171.2006.tb00036.x",
+      "accessed_at": "2026-12-16",
+      "supported_claims": [
+        "Synthesising the two-sided literature, platform pricing depends on the elasticity of demand on both sides and on which side benefits from the interaction externality; membership and usage fees have different allocative effects."
+      ],
+      "methodology_notes": "DOI resolved and CSL metadata retrieved on 2026-12-16 (vol. 37, no. 3, pp. 645-667).",
+      "limitations": "Survey/progress report; stylised models rather than empirical fee data.",
+      "article_ids_using_source": [
+        "21"
+      ]
+    },
+    {
+      "source_id": "armstrong-2006",
+      "title": "Competition in two-sided markets",
+      "publisher": "The RAND Journal of Economics",
+      "author": "Armstrong, Mark",
+      "publication_date": "2006",
+      "source_url": "https://doi.org/10.1111/j.1756-2171.2006.tb00037.x",
+      "accessed_at": "2026-12-16",
+      "supported_claims": [
+        "When one side multihomes and the other single-homes, platforms compete to attract the side that chooses one platform, which shapes how fees are distributed across the two sides."
+      ],
+      "methodology_notes": "DOI resolved and CSL metadata retrieved on 2026-12-16 (vol. 37, no. 3, pp. 668-691).",
+      "limitations": "Theoretical competition model; single-homing assumptions may not hold for every marketplace.",
+      "article_ids_using_source": [
+        "21"
+      ]
+    },
+    {
+      "source_id": "hinterhuber-2004",
+      "title": "Towards value-based pricing - An integrative framework for decision making",
+      "publisher": "Industrial Marketing Management",
+      "author": "Hinterhuber, Andreas",
+      "publication_date": "2004",
+      "source_url": "https://doi.org/10.1016/j.indmarman.2003.10.006",
+      "accessed_at": "2026-12-16",
+      "supported_claims": [
+        "Value-based pricing sets price from the customer's assessed value rather than from cost or competitor prices, and requires a structured method for quantifying the value of differentiation.",
+        "Firms under-adopt value-based pricing because value assessment and quantification are the hardest steps in practice."
+      ],
+      "methodology_notes": "DOI resolved and CSL metadata retrieved on 2026-12-16 (vol. 33, no. 8, pp. 765-778).",
+      "limitations": "Managerial framework for industrial pricing; does not address two-sided platform fee structures directly.",
+      "article_ids_using_source": [
+        "21"
+      ]
+    },
+    {
+      "source_id": "spence-1975",
+      "title": "Monopoly, Quality, and Regulation",
+      "publisher": "The Bell Journal of Economics",
+      "author": "Spence, A. Michael",
+      "publication_date": "1975",
+      "source_url": "https://doi.org/10.2307/3003237",
+      "accessed_at": "2026-12-16",
+      "supported_claims": [
+        "A monopolist choosing price and quality responds to the marginal consumer rather than the average one, so the quality it supplies can differ from the socially optimal level."
+      ],
+      "methodology_notes": "DOI resolved and CSL metadata retrieved on 2026-12-16 (vol. 6, no. 2, pp. 417-429).",
+      "limitations": "Classic monopoly model; used here only for the marginal-consumer intuition behind tiered pricing.",
+      "article_ids_using_source": [
+        "21"
       ]
     }
   ]

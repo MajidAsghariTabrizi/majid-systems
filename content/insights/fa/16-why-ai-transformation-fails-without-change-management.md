@@ -1,7 +1,7 @@
 ---
 id: "16"
 slug: why-ai-transformation-fails-without-change-management
-title: چرا تحول با هوش مصنوعی بدون مدیریت تغییر شکست می‌خورد
+title: چرا سیستم‌های تصمیم بدون مدیریت تغییر شکست می‌خورند
 subtitle: >-
   فناوری توانمند بدون تغییر در شیوه کار به نتیجه پایدار نمی‌رسد. حمایت فعال مدیران، توانمندسازی سرپرستان و طراحی مسیر پذیرش، بخشی از خود محصول و برنامه تحول‌اند.
 excerpt: >-
@@ -18,7 +18,7 @@ hero_alt: >-
 hero_caption: >-
   طرح مفهومی: پذیرش به پشتیبانی، آموزش و پیگیری نیاز دارد؛ تعداد مجوزها به‌تنهایی نشان‌دهنده استفاده مؤثر نیست.
 seo_title: >-
-  چرا تحول AI بدون مدیریت تغییر شکست می‌خورد
+  چرا سیستم‌های تصمیم بدون مدیریت تغییر شکست می‌خورند
 seo_description: >-
   نقش مدیریت تغییر در تحول هوش مصنوعی: حمایت اجرایی، توانمندسازی مدیران و طراحی تجربه پذیرش برای تبدیل استفاده از ابزار به نتیجه کسب‌وکار.
 primary_term: مدیریت تغییر تحول هوش مصنوعی
@@ -126,7 +126,7 @@ related_article_ids: ["01", "12", "10"]
 
 ## منابع
 
-1. <a id="ref-prosci-cm"></a>**Prosci** — *Best Practices in Change Management* (سری پژوهشی طولی). [prosci.com](http://www.prosci.com/hubfs/Website_English/2.downloads/thought-leadership/Best-Practices-in-Change-Management-TL-Article.pdf) — حمایت فعال/مرئی به‌عنوان برترین عامل موفقیت؛ همبستگی مدیریت تغییر ساخت‌یافته؛ توانمندی مدیران به‌عنوان حلقهٔ ضعیف تکرارشونده. پرسشگری خوداظهاری متخصصان؛ پژوهش تأمین‌کننده — جهت‌دار.
+1. <a id="ref-prosci-cm"></a>**Prosci** — *Best Practices in Change Management* (سری پژوهشی طولی). [prosci.com](https://www.prosci.com/change-management) — حمایت فعال/مرئی به‌عنوان برترین عامل موفقیت؛ همبستگی مدیریت تغییر ساخت‌یافته؛ توانمندی مدیران به‌عنوان حلقهٔ ضعیف تکرارشونده. پرسشگری خوداظهاری متخصصان؛ پژوهش تأمین‌کننده — جهت‌دار.
 2. <a id="ref-mck-2026-org"></a>**McKinsey & Company** — *AI is changing work. Now it has to change the organization*، ۵ اکتبر ۲۰۲۶. [mckinsey.com](https://www.mckinsey.com/no/our-insights/ai-is-changing-work-now-it-has-to-change-the-organization) — بازطراحی سازمانی به‌عنوان پیش‌شرط ارزش AI.
 3. <a id="ref-mit-nanda-2025"></a>**MIT Media Lab / Project NANDA** — *The GenAI Divide: State of AI in Business 2025*، ۱۸ اوت ۲۰۲۵؛ نقل از پوشش Fortune. [fortune.com](https://fortune.com/2025/08/18/mit-report-95-percent-generative-ai-pilots-at-companies-failing-cfo/) — عدم‌بازگشت حدود ۹۵٪ پایلوت‌ها (دامنه محل مناقشه)؛ یکپارچه‌سازی جریان کار، حمایت پذیرش و سنجش در شمار علل؛ پوشش ثانویه.
 4. <a id="ref-msft-wti-2025"></a>**Microsoft** — *Work Trend Index 2025 ("Frontier Firms")*، ۲۴ آوریل ۲۰۲۵؛ نقل از پوشش Guardian. [theguardian.com](https://www.theguardian.com/technology/2025/apr/25/microsoft-says-everyone-will-be-a-boss-in-the-future-of-ai-employees) — پژوهش تأمین‌شده توسط فروشنده؛ نشانه‌راهِ جهت‌دار دربارهٔ جابه‌جایی نقش رئیس-عامل‌ها.

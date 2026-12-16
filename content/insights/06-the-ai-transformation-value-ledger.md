@@ -1,7 +1,7 @@
 ---
 id: "06"
 slug: the-ai-transformation-value-ledger
-title: Building an AI Transformation Value Ledger
+title: "The Value Ledger: Booking Decision-System Benefits"
 subtitle: >-
   A financial-governance artifact that books AI benefits and costs with stated
   attribution and confidence — so value survives budget review.
@@ -23,7 +23,7 @@ hero_caption: >-
   The value ledger: one entry per mission, benefits and costs booked with
   method and confidence, reviewed like a portfolio.
 seo_title: >-
-  Building an AI Transformation Value Ledger
+  The Value Ledger: Booking Decision-System Benefits
 seo_description: >-
   Open a ledger for every AI mission: baselines, counterfactuals, graded
   benefit bookings, honest build-and-run costs, quarterly scale-or-kill

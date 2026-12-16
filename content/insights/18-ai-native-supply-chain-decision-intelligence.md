@@ -1,7 +1,7 @@
 ---
 id: "18"
 slug: ai-native-supply-chain-decision-intelligence
-title: AI-Native Supply Chain Decision Intelligence
+title: Supply Chain Decision Intelligence in Practice
 subtitle: >-
   Forecasting was the start; decision intelligence is the operating model —
   agents that propose, humans who decide, exceptions that surface themselves,
@@ -24,7 +24,7 @@ hero_caption: >-
   Original conceptual artwork: a demand signal crossing the operational
   stack, with agents at each band and humans at the gates.
 seo_title: >-
-  Supply Chain Decision Intelligence: Beyond Forecasting
+  Supply Chain Decision Intelligence in Practice
 seo_description: >-
   From 20-50% forecast-error reduction to exception-centric operations,
   with designed override gates and data-light forecasting included.

@@ -1,7 +1,7 @@
 ---
 id: "16"
 slug: why-ai-transformation-fails-without-change-management
-title: Why AI Transformation Fails Without Change Management
+title: Why Decision Systems Fail Without Change Management
 subtitle: >-
   Adoption is the product, and it is a change-management product. Sponsorship,
   manager enablement and workflow redesign decide whether capable AI reaches
@@ -24,7 +24,7 @@ hero_caption: >-
   Original conceptual artwork: adoption as a managed surface — sponsored,
   enabled and maintained — rather than a license count.
 seo_title: >-
-  Why AI Transformation Fails Without Change Management
+  Why Decision Systems Fail Without Change Management
 seo_description: >-
   Sponsorship, manager enablement and adoption-as-product: the change
   management evidence behind AI programs that move outcomes instead of
@@ -134,7 +134,7 @@ The measurement makes the investment defensible. Because the dashboard tracks ad
 
 ## References
 
-1. <a id="ref-prosci-cm"></a>**Prosci** — *Best Practices in Change Management* (longitudinal research series). [prosci.com](http://www.prosci.com/hubfs/Website_English/2.downloads/thought-leadership/Best-Practices-in-Change-Management-TL-Article.pdf) — active/visible sponsorship as top success driver; structured change management correlation; manager capability as recurring weak link. Practitioner self-report survey; vendor research — directional.
+1. <a id="ref-prosci-cm"></a>**Prosci** — *Best Practices in Change Management* (longitudinal research series). [prosci.com](https://www.prosci.com/change-management) — active/visible sponsorship as top success driver; structured change management correlation; manager capability as recurring weak link. Practitioner self-report survey; vendor research — directional.
 2. <a id="ref-mck-2026-org"></a>**McKinsey & Company** — *AI is changing work. Now it has to change the organization*, Oct 5, 2026. [mckinsey.com](https://www.mckinsey.com/no/our-insights/ai-is-changing-work-now-it-has-to-change-the-organization) — organizational redesign as the precondition for AI value.
 3. <a id="ref-mit-nanda-2025"></a>**MIT Media Lab / Project NANDA** — *The GenAI Divide: State of AI in Business 2025*, Aug 18, 2025; cited via Fortune's coverage. [fortune.com](https://fortune.com/2025/08/18/mit-report-95-percent-generative-ai-pilots-at-companies-failing-cfo/) — ~95% pilot non-return (scope-contested); workflow integration, adoption support and measurement among causes; secondary coverage.
 4. <a id="ref-msft-wti-2025"></a>**Microsoft** — *Work Trend Index 2025 ("Frontier Firms")*, Apr 24, 2025; cited via Guardian coverage. [theguardian.com](https://www.theguardian.com/technology/2025/apr/25/microsoft-says-everyone-will-be-a-boss-in-the-future-of-ai-employees) — vendor-sponsored research; directional signpost on the agent-boss role shift.

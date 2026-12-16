@@ -44,7 +44,7 @@ const published = articles.filter((a) => a.fm.status === 'published');
 console.log(`insights-validate: ${files.length} file(s), ${published.length} published`);
 
 /* ---- cardinality ---- */
-if (published.length !== 20) err('count', `expected exactly 20 published articles, found ${published.length}`);
+if (published.length < 20) err('count', `expected at least 20 published articles, found ${published.length}`);
 if (published.length < 20) {
   console.error(`FAIL [count] cannot continue meaningfully with ${published.length} articles`);
 }
@@ -162,7 +162,7 @@ for (const [sid, uses] of sourceUse) {
 /* ---- pillar coverage ---- */
 const perPillar = PILLARS.map((p) => [p, published.filter((a) => a.fm.pillar === p).length]);
 for (const [p, n] of perPillar) {
-  if (n !== 4) err('pillars', `pillar '${p}' has ${n} articles (need exactly 4)`);
+  if (n < 4) err('pillars', `pillar '${p}' has ${n} articles (need at least 4)`);
 }
 
 /* ---- auto-fix ledger usage ---- */
@@ -186,7 +186,7 @@ const faArticles = faFiles.map((f) => {
 const faPublished = faArticles.filter((a) => a.fm.status === 'published');
 
 console.log(`insights-validate-fa: ${faFiles.length} file(s), ${faPublished.length} published`);
-if (faPublished.length !== 20) err('fa-count', `expected exactly 20 published FA articles, found ${faPublished.length}`);
+if (faPublished.length < 20) err('fa-count', `expected at least 20 published FA articles, found ${faPublished.length}`);
 
 const enSlugId = new Map(published.map((a) => [a.fm.slug, String(a.fm.id)]));
 const faSeenSlugs = new Map();
@@ -269,7 +269,7 @@ for (const a of faPublished) {
   }
 }
 for (const [p, n] of faPerPillar) {
-  if (n !== 4) err('fa-pillars', `FA pillar '${p}' has ${n} articles (need exactly 4)`);
+  if (n < 4) err('fa-pillars', `FA pillar '${p}' has ${n} articles (need at least 4)`);
 }
 
 if (errors > 0) {

@@ -1,7 +1,7 @@
 ---
 id: "12"
 slug: the-90-day-ai-transformation-roadmap
-title: نقشهٔ راه ۹۰ روزهٔ تحول با هوش مصنوعی
+title: نقشهٔ راه ۹۰ روزهٔ سیستم تصمیم
 subtitle: >-
   سه مرحله ۳۰ روزه برای اثبات، آماده‌سازی عملیاتی و گسترش؛ هر مرحله با شواهد و تصمیم روشن برای ادامه یا توقف پایان می‌یابد.
 excerpt: >-
@@ -18,7 +18,7 @@ hero_alt: >-
 hero_caption: >-
   در هر مرحله، تصمیم ادامه بر اساس نتیجه مستند گرفته می‌شود؛ نمایش دمو به‌تنهایی معیار عبور نیست.
 seo_title: >-
-  نقشهٔ راه ۹۰ روزهٔ تحول با هوش مصنوعی
+  نقشهٔ راه ۹۰ روزهٔ سیستم تصمیم
 seo_description: >-
   نقشه راه ۹۰ روزه تحول: اثبات مأموریت در ۳۰ روز، افزایش آمادگی عملیاتی و ثبت ارزش تا روز ۶۰، سپس گسترش با فرایند قابل بررسی.
 primary_term: نقشه راه ۹۰ روزه تحول هوش مصنوعی
@@ -214,5 +214,5 @@ related_article_ids: ["08", "11", "20"]
 1. <a id="ref-mck-2026-org"></a>**McKinsey & Company (People & Organizational Performance)** — *AI is changing work. Now it has to change the organization*، ۵ اکتبر ۲۰۲۶. [mckinsey.com](https://www.mckinsey.com/no/our-insights/ai-is-changing-work-now-it-has-to-change-the-organization) — استدلال بازطراحی سازمانی: کار سریع‌تر از ساختارهای اطرافش (برنامه‌ریزی، بودجه‌بندی، مدیریت عملکرد، اختیارات تصمیم) تغییر می‌کند؛ ارزش در مقیاس نیازمند تغییر مدل عملیاتی است. بزرگی نمودارها پشت صفحه است.
 2. <a id="ref-bcg-2026-formula"></a>**Boston Consulting Group** — *The Formula for Agentic AI Value*، ۳۰ سپتامبر ۲۰۲۶. [bcg.com](https://www.bcg.com/publications/2026/the-formula-for-agentic-ai-value) — کنترل نظام‌مند عامل (حکمرانی، ارزیابی، اثبات ارزش) ارزشِ محقق‌شدهٔ AI عامل‌محور را تکثیر می‌کند؛ ضریب حدود ۳ برابر و جزئیات نمونه از تحلیل ثانویهٔ validant.ai — جهت‌دار.
 3. <a id="ref-gartner-2025-agentic"></a>**Gartner** — *Gartner Predicts Over 40% of Agentic AI Projects Will Be Canceled by End of 2027*، ۲۵ ژوئن ۲۰۲۵. [gartner.com](https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027) — پیش‌بینی لغو (یک پیش‌بینی، نه نتیجهٔ مشاهده‌شده) با علل: هزینه‌های فزاینده، ارزش مبهم، کنترل‌های ناکافی ریسک؛ نیز مشاهدهٔ «شست‌وشوی عاملی». روش‌شناسی اختصاصی.
-4. <a id="ref-prosci-cm"></a>**Prosci** — *Prosci Best Practices in Change Management (سری پژوهشی)*، سری پیوسته (آخرین ویراست‌ها ۲۰۲۳+). [prosci.com](http://www.prosci.com/hubfs/Website_English/2.downloads/thought-leadership/Best-Practices-in-Change-Management-TL-Article.pdf) — حمایت اجراییِ فعال و مرئی به‌عنوان برترین عامل موفقیت تغییر؛ پرسشگری خوداظهاریِ متخصصان از یک تأمین‌کنندهٔ آموزشی — جهت‌دار، نه تجربی.
+4. <a id="ref-prosci-cm"></a>**Prosci** — *Prosci Best Practices in Change Management (سری پژوهشی)*، سری پیوسته (آخرین ویراست‌ها ۲۰۲۳+). [prosci.com](https://www.prosci.com/change-management) — حمایت اجراییِ فعال و مرئی به‌عنوان برترین عامل موفقیت تغییر؛ پرسشگری خوداظهاریِ متخصصان از یک تأمین‌کنندهٔ آموزشی — جهت‌دار، نه تجربی.
 5. <a id="ref-mck-soai-2026"></a>**McKinsey & Company (نظرسنجی)؛ پوشش Economic Times CIO، ANI و Jornal Económico** — *The State of AI, 2026 survey (به‌روایت ET CIO / ANI / Jornal Económico)*، ۱۶ اکتبر ۲۰۲۶. [cio.economictimes.indiatimes.com](https://cio.economictimes.indiatimes.com/news/artificial-intelligence/only-6-of-companies-see-significant-financial-gains-from-ai/134990221) — رقم حدود ۶٪ دستاورد مالی قابل‌توجه در برابر حدود ۸۰٪ بهره‌وریِ خوداظهاری کارکنان و حدود ۳۷٪ بهبود درآمد؛ پوشش ثانویه، دیدِ محدود به نمونه — بزرگی‌های جهت‌دار.

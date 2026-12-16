@@ -5,7 +5,7 @@
   <text x="96" y="136" font-family="Inter, sans-serif" font-size="19" letter-spacing="3" fill="#f5b968">ECONOMICS &amp; BUSINESS VALUE</text>
   <text x="1104" y="150" text-anchor="end" font-family="Inter, sans-serif" font-size="96" font-weight="800" fill="none" stroke="#f5b968" stroke-width="2.5">06</text>
   <rect x="96" y="168" width="120" height="5" fill="#f5b968"/>
-  <text x="96" y="300" font-family="Inter, system-ui, sans-serif" font-size="62" font-weight="800" fill="#f1f5f9">Building an AI Transformation Value Ledger</text>
+  <text x="96" y="267.6" font-family="Inter, system-ui, sans-serif" font-size="54" font-weight="800" fill="#f1f5f9">The Value Ledger: Booking Decision-System</text><text x="96" y="331.32000000000005" font-family="Inter, system-ui, sans-serif" font-size="54" font-weight="800" fill="#f1f5f9">Benefits</text>
   <text x="96" y="560" font-family="JetBrains Mono, monospace" font-size="20" letter-spacing="2" fill="#64748b">quantiviq.xyz/en/insights</text>
   <rect x="0.5" y="0.5" width="1199" height="629" fill="none" stroke="#1c2733"/>
 </svg>

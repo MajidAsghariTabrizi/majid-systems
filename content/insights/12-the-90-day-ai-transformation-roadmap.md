@@ -1,7 +1,7 @@
 ---
 id: "12"
 slug: the-90-day-ai-transformation-roadmap
-title: The 90-Day AI Transformation Roadmap
+title: The 90-Day Decision-System Roadmap
 subtitle: >-
   Three gated 30-day phases — prove, harden, scale — that turn an AI program
   into an operating capability, each closing with a numbers-based go/no-go.
@@ -23,7 +23,7 @@ hero_caption: >-
   The 90-day roadmap as three gated phases; every gate closes on a decision
   artifact — numbers, not a demo.
 seo_title: >-
-  The 90-Day AI Transformation Roadmap
+  The 90-Day Decision-System Roadmap
 seo_description: >-
   Prove one AI mission against a baseline in 30 days, harden and book honest
   value by day 60, then scale with an operating rhythm the board can inspect.
@@ -218,5 +218,5 @@ Gate 3 is the expensive failure: it converts a working capability back into an u
 1. <a id="ref-mck-2026-org"></a>**McKinsey & Company (People & Organizational Performance)** — *AI is changing work. Now it has to change the organization*, Oct 5, 2026. [mckinsey.com](https://www.mckinsey.com/no/our-insights/ai-is-changing-work-now-it-has-to-change-the-organization) — organizational redesign argument: work changes faster than the structures around it (planning, budgeting, performance management, decision rights); value at scale requires operating-model change. Exhibit magnitudes sit behind the page.
 2. <a id="ref-bcg-2026-formula"></a>**Boston Consulting Group** — *The Formula for Agentic AI Value*, Sep 30, 2026. [bcg.com](https://www.bcg.com/publications/2026/the-formula-for-agentic-ai-value) — systematic agent control (governance, evaluation, proof of value) multiplies realized agentic-AI value; ~3x multiplier and sample detail via validant.ai's secondary analysis — directional.
 3. <a id="ref-gartner-2025-agentic"></a>**Gartner** — *Gartner Predicts Over 40% of Agentic AI Projects Will Be Canceled by End of 2027*, Jun 25, 2025. [gartner.com](https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027) — the cancellation forecast (a prediction, not an observed result) citing escalating costs, unclear value and inadequate risk controls; also the "agent washing" observation. Methodology proprietary.
-4. <a id="ref-prosci-cm"></a>**Prosci** — *Prosci Best Practices in Change Management (research series)*, rolling series (latest editions 2023+). [prosci.com](http://www.prosci.com/hubfs/Website_English/2.downloads/thought-leadership/Best-Practices-in-Change-Management-TL-Article.pdf) — active, visible executive sponsorship as the top driver of change success; practitioner self-report surveys from a training vendor — directional, not experimental.
+4. <a id="ref-prosci-cm"></a>**Prosci** — *Prosci Best Practices in Change Management (research series)*, rolling series (latest editions 2023+). [prosci.com](https://www.prosci.com/change-management) — active, visible executive sponsorship as the top driver of change success; practitioner self-report surveys from a training vendor — directional, not experimental.
 5. <a id="ref-mck-soai-2026"></a>**McKinsey & Company (survey); Economic Times CIO, ANI, Jornal Económico (coverage)** — *The State of AI, 2026 survey (as reported by ET CIO / ANI / Jornal Económico)*, Oct 16, 2026. [cio.economictimes.indiatimes.com](https://cio.economictimes.indiatimes.com/news/artificial-intelligence/only-6-of-companies-see-significant-financial-gains-from-ai/134990221) — the ~6% significant-financial-gains figure against ~80% employee-reported productivity and ~37% revenue improvement; secondary coverage, limited sample visibility — directional magnitudes.

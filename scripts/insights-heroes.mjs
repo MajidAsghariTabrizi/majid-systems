@@ -51,6 +51,7 @@ const ART = [
   { id: '18', pillar: 'applied-industry', family: 'signal', phrase: 'Decision intelligence' },
   { id: '19', pillar: 'applied-industry', family: 'waterfall', phrase: 'Revenue left behind' },
   { id: '20', pillar: 'applied-industry', family: 'roadmap', phrase: 'Inside a mission' },
+  { id: '21', pillar: 'economics-value', family: 'waterfall', phrase: 'Charge for the increment' },
 ];
 
 /* deterministic pseudo-random from seed */

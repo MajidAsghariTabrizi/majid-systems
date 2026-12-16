@@ -1,7 +1,7 @@
 ---
 id: "09"
 slug: the-ai-native-product-operating-model
-title: The AI-Native Product Operating Model
+title: The Decision-First Product Operating Model
 subtitle: >-
   Feature factories ship outputs against a roadmap. AI-native product teams
   ship outcomes against measured behavior — with learning loops and data as
@@ -24,7 +24,7 @@ hero_caption: >-
   Original conceptual artwork: the learning loop that replaces the release
   conveyor — every user interaction feeds the next guarded improvement.
 seo_title: >-
-  The AI-Native Product Operating Model: A Practical Guide
+  The Decision-First Product Operating Model: A Practical Guide
 seo_description: >-
   Outcome ownership, learning loops and data as product surface: the three
   structural changes that turn AI features into self-improving products.

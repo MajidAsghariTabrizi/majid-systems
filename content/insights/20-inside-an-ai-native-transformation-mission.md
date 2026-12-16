@@ -1,7 +1,7 @@
 ---
 id: "20"
 slug: inside-an-ai-native-transformation-mission
-title: Inside an AI-Native Business Transformation Mission
+title: Inside a Decision-System Mission
 subtitle: >-
   The Quantiviq reference blueprint: one mission, twelve weeks, five gates —
   from outcome charter to harvested capability, with every artifact named.
@@ -24,7 +24,7 @@ hero_caption: >-
   on artifacts, not opinions, and the ending is a capability, not a
   presentation.
 seo_title: >-
-  Inside an AI-Native Transformation Mission: The Blueprint
+  Inside a Decision-System Mission: The Blueprint
 seo_description: >-
   Quantiviq's reference blueprint for an AI transformation mission: the
   12-week lifecycle, gate artifacts, team contracts and operating rhythm.
@@ -160,7 +160,7 @@ It does not claim: guaranteed outcomes, universal fit, or freedom from context. 
 ## References
 
 1. <a id="ref-bcg-2026-formula"></a>**Boston Consulting Group** — *The Formula for Agentic AI Value*, Sep 30, 2026; ~3x systematic-control multiplier as analyzed by validant.ai. [bcg.com](https://www.bcg.com/publications/2026/the-formula-for-agentic-ai-value) — control and proof of value as the multiplier; figures via secondary summary.
-2. <a id="ref-prosci-cm"></a>**Prosci** — *Best Practices in Change Management* (longitudinal research series). [prosci.com](http://www.prosci.com/hubfs/Website_English/2.downloads/thought-leadership/Best-Practices-in-Change-Management-TL-Article.pdf) — active/visible sponsorship as top success driver; structured change correlation; practitioner self-report, vendor research — directional.
+2. <a id="ref-prosci-cm"></a>**Prosci** — *Best Practices in Change Management* (longitudinal research series). [prosci.com](https://www.prosci.com/change-management) — active/visible sponsorship as top success driver; structured change correlation; practitioner self-report, vendor research — directional.
 3. <a id="ref-mck-soai-2026"></a>**McKinsey & Company** — *The State of AI, 2026 survey* (figures via ET CIO / ANI / Jornal Económico coverage, Oct 2026). [cio.economictimes.indiatimes.com](https://cio.economictimes.indiatimes.com/news/artificial-intelligence/only-6-of-companies-see-significant-financial-gains-from-ai/134990221) — ~6% significant financial gains; ~80% employee productivity gains; secondary coverage, directional.
 4. <a id="ref-nist-airmf-2023"></a>**NIST** — *Artificial Intelligence Risk Management Framework (AI RMF 1.0)*, NIST AI 100-1, Jan 26, 2023. [airc.nist.gov](https://airc.nist.gov/airmf-resources/airmf/5-sec-core/) — Govern/Map/Measure/Manage; continuous, proportional risk management.
 5. <a id="ref-mck-2026-org"></a>**McKinsey & Company** — *AI is changing work. Now it has to change the organization*, Oct 5, 2026. [mckinsey.com](https://www.mckinsey.com/no/our-insights/ai-is-changing-work-now-it-has-to-change-the-organization) — organizational redesign as the precondition for AI value.

@@ -8,7 +8,7 @@ import { renderMarkdown } from '../src/content/insights';
 test('all Persian articles retain their published heading fragments after label improvements', () => {
   const directory = path.join(process.cwd(), 'content/insights/fa');
   const files = fs.readdirSync(directory).filter((file) => file.endsWith('.md'));
-  assert.equal(files.length, 20);
+  assert.equal(files.length, 21);
   for (const file of files) {
     const { content } = matter(fs.readFileSync(path.join(directory, file), 'utf8'));
     const legacy = renderMarkdown(content, 'en'); // Unmodified source labels.

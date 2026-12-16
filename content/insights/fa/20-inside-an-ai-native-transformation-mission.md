@@ -1,7 +1,7 @@
 ---
 id: "20"
 slug: inside-an-ai-native-transformation-mission
-title: درون یک مأموریت تحول کسب‌وکارِ بومی هوش مصنوعی
+title: درون یک مأموریت سیستم تصمیم
 subtitle: >-
   طرح مرجع کوانتی‌ویک: یک مأموریت، دوازده هفته و پنج نقطه تصمیم؛ از تعریف نتیجه تا ثبت قابلیت‌های قابل استفاده مجدد، با خروجی مشخص برای هر مرحله.
 excerpt: >-
@@ -18,7 +18,7 @@ hero_alt: >-
 hero_caption: >-
   طرح مرجع: عبور از هر مرحله به خروجی مستند و تصمیم روشن نیاز دارد؛ پایان مأموریت، قابلیتی قابل استفاده مجدد است.
 seo_title: >-
-  درون یک مأموریت تحول با هوش مصنوعی: طرح مرجع
+  درون یک مأموریت سیستم تصمیم: نقشهٔ مرجع
 seo_description: >-
   طرح مرجع کوانتی‌ویک برای مأموریت تحول: چرخه ۱۲ هفته‌ای، اسناد تصمیم، مسئولیت تیم و برنامه بازبینی عملیاتی.
 primary_term: طرح مأموریت تحول بومی هوش مصنوعی
@@ -153,7 +153,7 @@ related_article_ids: ["01", "02", "12"]
 ## منابع
 
 1. <a id="ref-bcg-2026-formula"></a>**Boston Consulting Group** — *The Formula for Agentic AI Value*، ۳۰ سپتامبر ۲۰۲۶؛ ضریب حدود ۳ برابرِ کنترل نظام‌مند به‌تحلیل validant.ai. [bcg.com](https://www.bcg.com/publications/2026/the-formula-for-agentic-ai-value) — کنترل و اثبات ارزش به‌عنوان ضریب؛ ارقام از خلاصهٔ ثانویه.
-2. <a id="ref-prosci-cm"></a>**Prosci** — *Best Practices in Change Management* (سری پژوهشی طولی). [prosci.com](http://www.prosci.com/hubfs/Website_English/2.downloads/thought-leadership/Best-Practices-in-Change-Management-TL-Article.pdf) — حمایت فعال/مرئی به‌عنوان برترین عامل موفقیت؛ همبستگی تغییر ساخت‌یافته؛ خوداظهاری متخصصان، پژوهش فروشنده — جهت‌دار.
+2. <a id="ref-prosci-cm"></a>**Prosci** — *Best Practices in Change Management* (سری پژوهشی طولی). [prosci.com](https://www.prosci.com/change-management) — حمایت فعال/مرئی به‌عنوان برترین عامل موفقیت؛ همبستگی تغییر ساخت‌یافته؛ خوداظهاری متخصصان، پژوهش فروشنده — جهت‌دار.
 3. <a id="ref-mck-soai-2026"></a>**McKinsey & Company** — *The State of AI, 2026 survey* (ارقام از پوشش ET CIO / ANI / Jornal Económico، اکتبر ۲۰۲۶). [cio.economictimes.indiatimes.com](https://cio.economictimes.indiatimes.com/news/artificial-intelligence/only-6-of-companies-see-significant-financial-gains-from-ai/134990221) — حدود ۶٪ دستاورد مالی قابل‌توجه؛ حدود ۸۰٪ بهره‌وری کارکنان؛ پوشش ثانویه، جهت‌دار.
 4. <a id="ref-nist-airmf-2023"></a>**NIST** — *Artificial Intelligence Risk Management Framework (AI RMF 1.0)*، NIST AI 100-1، ۲۶ ژانویهٔ ۲۰۲۳. [airc.nist.gov](https://airc.nist.gov/airmf-resources/airmf/5-sec-core/) — حکمرانی/نگاشت/سنجش/مدیریت؛ مدیریت ریسک پیوسته و متناسب.
 5. <a id="ref-mck-2026-org"></a>**McKinsey & Company** — *AI is changing work. Now it has to change the organization*، ۵ اکتبر ۲۰۲۶. [mckinsey.com](https://www.mckinsey.com/no/our-insights/ai-is-changing-work-now-it-has-to-change-the-organization) — بازطراحی سازمانی به‌عنوان پیش‌شرط ارزش AI.
