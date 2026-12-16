@@ -142,7 +142,9 @@ export function MarketNetwork({ domains }: { domains: string[] }) {
   const isHot = (i: number) => hot !== null && MARKET_EDGES.some(([a, b]) => (a === hot && b === i) || (b === hot && a === i));
   return (
     <div className="jv-net">
-      <svg viewBox="0 0 520 400" role="img" aria-label="Marketplace operating network — every domain connects">
+      {/* role="group", not "img": the domain nodes are focusable role="button" targets
+          (axe nested-interactive, production axe run 2026-12-16). */}
+      <svg viewBox="0 0 520 400" role="group" aria-label="Marketplace operating network — every domain connects">
         {MARKET_EDGES.map(([a, b], i) => (
           <line
             key={i}

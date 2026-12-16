@@ -115,7 +115,9 @@ function ConvergenceGraph({ active, onJump }: { active: number; onJump: (sceneId
   const isActive = (k: GraphLayerKey) => scene.layers.includes(k);
   return (
     <div className={`jv-graph ${zoomed ? 'zoom' : ''}`} data-era={scene.layers[scene.layers.length - 1]}>
-      <svg viewBox="0 0 1000 620" role="img" aria-label="Career system map — layers converging into Quantiviq">
+      {/* role="group", not "img": the map nodes are focusable role="button" targets, and a
+          widget nested inside role="img" fails axe nested-interactive (production axe run, 2026-12-16). */}
+      <svg viewBox="0 0 1000 620" role="group" aria-label="Career system map — layers converging into Quantiviq">
         <g className="jv-graph-zoom">
           {edges.map(({ from, to }) => {
             const a = SLOT_BY_KEY[from];
