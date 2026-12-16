@@ -24,9 +24,9 @@ export const SITE = {
 
 export const BRAND = {
   wordmark: 'QUANTIVIQ',
-  title: 'Quantiviq — Design the Company Around Better Decisions',
+title: 'Quantiviq — AI Product & Decision Systems Studio',
   description:
-    'AI-native organization design: structure, workflows, agents, decision systems and a persistent company brain engineered as one operating model.',
+    'AI Product & Decision Systems Studio: practical AI-powered products, decision systems, product strategy and dependable engineering.',
   ogImage: '/og/quantiviq-og.png',
 } as const;
 

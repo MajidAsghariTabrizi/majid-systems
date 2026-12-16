@@ -223,8 +223,8 @@ export function Header({ locale }: { locale?: Locale }) {
               <p className="nv-sheet-kicker">{locale === 'fa' ? 'از اینجا شروع کنید' : 'Start here'}</p>
               <h2>{locale === 'fa' ? 'دوست دارید چه کاری انجام دهید؟' : 'What would you like to do?'}</h2>
               <div className="nv-sheet-shortcuts">
-                <Link href={lp('/solutions/find')} onClick={closeAll}><span>{locale === 'fa' ? 'راهکار مناسب را پیدا کنید' : 'Find the right solution'}</span><small>{locale === 'fa' ? 'از مسئله واقعی تیم شروع کنید' : 'Start with your team’s bottleneck'}</small><b aria-hidden>↗</b></Link>
-                <Link href={lp('/mind')} onClick={closeAll}><span>{PILOT_CTA[locale]}</span><small>{locale === 'fa' ? 'یک فرایند را انتخاب کنید و طرح بگیرید' : 'Pick a workflow and get a starting plan'}</small><b aria-hidden>↗</b></Link>
+                <Link href={lp('/services')} onClick={closeAll}><span>{locale === 'fa' ? 'کاری که انجام می‌دهیم' : 'What we do'}</span><small>{locale === 'fa' ? 'سه شیوه همکاری با یک استودیو' : 'Three ways to work with one studio'}</small></Link>
+                <Link href={lp('/proof')} onClick={closeAll}><span>{locale === 'fa' ? 'کارها را ببینید' : 'See our work'}</span><small>{locale === 'fa' ? 'مطالعه‌های موردی با وضعیت واقعی' : 'Case studies with their real status'}</small></Link>
               </div>
             </div>}
             <nav className="nv-sheet-nav" aria-label={locale === 'fa' ? 'همه بخش‌های سایت' : 'Explore the site'}>

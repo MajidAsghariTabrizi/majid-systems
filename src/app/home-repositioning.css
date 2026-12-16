@@ -1,0 +1,54 @@
+/* Homepage repositioning (2026-12-16). Layout only: colours, type and spacing tokens are
+   the existing design system's (home.css, tokens.css). */
+.lo-trust {
+  margin: 1.1rem 0 0;
+  max-width: 54ch;
+  font-size: 0.95rem;
+  line-height: 1.55;
+  color: var(--fg-muted);
+}
+.lo-pillars {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+  margin-top: 1.75rem;
+}
+.lo-pillars .lo-continue-card h3 { margin: 0.25rem 0 0.45rem; }
+@media (max-width: 960px) {
+  .lo-pillars { grid-template-columns: 1fr; }
+}
+.lo-entry-card .lo-entry-name { line-height: 1.4; }
+.lo-entry-card small {
+  display: block;
+  margin-top: 0.35rem;
+  font-size: 0.8rem;
+  color: var(--fg-muted);
+}
+.lo-pov-quote {
+  margin: 0.35rem 0 0.9rem;
+  font-size: clamp(1.45rem, 3.1vw, 2.35rem);
+  line-height: 1.15;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+.lo-pov-quote em { display: block; font-style: normal; }
+.lo-insight-list {
+  list-style: none;
+  margin: 0.9rem 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr));
+  gap: 0.8rem;
+}
+.lo-insight-list a {
+  display: grid;
+  align-content: start;
+  height: 100%;
+  padding: 0.95rem 1.05rem;
+  border: 1px solid var(--line, rgba(127, 127, 127, 0.35));
+  border-radius: 10px;
+  color: inherit;
+  text-decoration: none;
+}
+.lo-insight-list a:hover,
+.lo-insight-list a:focus-visible { border-color: currentColor; }

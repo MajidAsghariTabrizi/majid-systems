@@ -59,7 +59,7 @@ export async function generateMetadata({ params }: { params: { locale: string } 
       siteName: 'Quantiviq',
       title: BRAND.title,
       description: BRAND.description,
-      images: [{ url: BRAND.ogImage, width: 1200, height: 630, alt: 'Quantiviq — Design the Company Around Better Decisions' }],
+      images: [{ url: BRAND.ogImage, width: 1200, height: 630, alt: BRAND.title }],
     },
     twitter: {
       card: 'summary_large_image',
