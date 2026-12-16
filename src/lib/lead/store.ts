@@ -24,6 +24,9 @@ export type LeadRecord = {
     message: string;
     preferred: string;
     preferredLink: string;
+    /** Optional context (Stage 4): allowlisted budget / timeline codes; absent on older lines. */
+    budget?: string;
+    timeline?: string;
   };
   /** Commercial layer (optional): catalog solution id, optional phone, attribution. */
   solution?: string;

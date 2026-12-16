@@ -50,8 +50,10 @@ test('crawlable identity: footer renders both names + title + LinkedIn on every 
 });
 
 test('i18n: founder title/link labels exist and match in both locales', () => {
-  assert.equal(en.about.founderTitle, 'Founder & AI Transformation Architect');
-  assert.equal(en.footer.founderTitle, 'Founder & AI Transformation Architect');
+  // 2026-12-16 (D2): the hiring-era title "Founder & AI Transformation Architect" was replaced.
+  assert.equal(en.about.founderTitle, 'Founder · Product Lead — AI — Systems');
+  assert.equal(en.footer.founderTitle, en.about.founderTitle);
+  assert.ok(/Founder/.test(en.about.founderTitle) && !/Transformation/.test(en.about.founderTitle));
   assert.ok(fa.about.founderTitle.length > 5, 'fa about founder title present');
   assert.ok(fa.footer.founderTitle.length > 5, 'fa footer founder title present');
 });

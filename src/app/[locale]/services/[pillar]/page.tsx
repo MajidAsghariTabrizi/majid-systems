@@ -9,49 +9,18 @@ import { SOLUTIONS } from '@/content/solutions/index';
 import { socialMeta } from '@/lib/social';
 import { SITE } from '@/content/shared';
 import { Reveal } from '@/components/Reveal';
+import { PILLAR_DEEP, PILLAR_PAGE_COPY } from './pillar-content';
 
 /**
- * Pillar page (repositioning brief `6.2–6.4), 2026-12-16.
+ * Pillar page (repositioning brief `6.2–6.4; deepened in Stage 4).
  *
  * Everything on the page REGROUPS content the site already publishes: the four service
- * paths, the 40-solution library and the evidence registry with its lifecycle and
- * verification labels. No "included / not included" list appears until the owner confirms
- * deliverability (claims register O-3). The scope note is the existing services copy, so
- * nothing new is promised here.
+ * paths, the 40-solution library, the evidence registry with its lifecycle and
+ * verification labels, the eight-layer model on /system and the method. No "included /
+ * not included" list appears until the owner confirms deliverability (claims register
+ * O-3); the limitations section only repeats the existing notPromised lines and the
+ * registry's scope statements. Copy: ./pillar-content.ts (EN source, FA mirror).
  */
-
-const COPY = {
-  en: {
-    eyebrow: 'What we do',
-    whoFor: 'Who it is for',
-    howWeHelp: 'How we help',
-    solutions: 'From the solution library',
-    evidence: 'Evidence behind this work',
-    methodTitle: 'How an engagement runs',
-    methodBody: 'A clear owner, practical deliverables and a way to assess the result — step by step.',
-    methodLink: 'See how we work',
-    ctaTitle: 'Start with a conversation',
-    ctaBody: 'Bring a problem, a workflow or a decision. You will be told honestly whether this is the right starting point.',
-    workLink: 'See the work',
-    lifecycle: 'Status',
-    verification: 'Evidence level',
-  },
-  fa: {
-    eyebrow: 'کاری که انجام می‌دهیم',
-    whoFor: 'برای چه کسانی',
-    howWeHelp: 'چطور کمک می‌کنیم',
-    solutions: 'از کتابخانه راهکارها',
-    evidence: 'شواهد این کار',
-    methodTitle: 'یک همکاری چگونه پیش می‌رود',
-    methodBody: 'مسئول روشن، خروجی‌های عملی و راهی برای سنجش نتیجه — گام‌به‌گام.',
-    methodLink: 'روش کار ما را ببینید',
-    ctaTitle: 'با یک گفت‌وگو شروع کنید',
-    ctaBody: 'یک مسئله، یک گردش‌کار یا یک تصمیم را مطرح کنید. صادقانه گفته می‌شود که این نقطه شروع مناسبی هست یا نه.',
-    workLink: 'کارها را ببینید',
-    lifecycle: 'وضعیت',
-    verification: 'سطح شواهد',
-  },
-} as const;
 
 function findPillar(slug: string): ServicePillar | undefined {
   return SERVICE_PILLARS.find((p) => p.href === '/services/' + slug);
@@ -86,13 +55,16 @@ export default async function PillarPage({ params }: { params: { locale: string;
   const l = params.locale;
   const pillar = findPillar(params.pillar);
   if (!pillar) notFound();
-  const c = COPY[l];
+  const c = PILLAR_PAGE_COPY[l];
+  const deep = PILLAR_DEEP[pillar.id][l];
   const t = dict(l);
+  const layers = t.system.osLayers;
 
   const services = t.services.offers.filter((o) => pillar.serviceKeys.includes(o.key));
   const related = SOLUTIONS.filter((s) => pillar.categories.includes(s.category));
   const evidence = EVIDENCE.filter((e) => pillar.evidence.includes(e.id));
   const intent = services[0]?.intent;
+  const num = (i: number) => new Intl.NumberFormat(l, { minimumIntegerDigits: 2 }).format(i + 1);
 
   const crumbs = [
     { name: 'Quantiviq', href: localePath(l) },
@@ -132,15 +104,27 @@ export default async function PillarPage({ params }: { params: { locale: string;
               </ul>
             </Reveal>
             <Reveal delay={80}>
-              <h2>{c.howWeHelp}</h2>
-              <p>{pillar.short[l]}</p>
+              <h2>{deep.problemsTitle}</h2>
+              <ul className="pillar-list">
+                {deep.problems.map((p) => (
+                  <li key={p}>{p}</li>
+                ))}
+              </ul>
             </Reveal>
           </div>
+
+          <Reveal>
+            <h2>{c.howWeHelp}</h2>
+            {deep.approach.map((p) => (
+              <p className="q-founder-p" key={p.slice(0, 32)}>{p}</p>
+            ))}
+            <p className="q-honesty">{c.serviceIntro}</p>
+          </Reveal>
 
           {services.map((o, i) => (
             <Reveal key={o.key} delay={i * 60} className="service-card">
               <div className="service-head">
-                <span className="service-num">{new Intl.NumberFormat(l, { minimumIntegerDigits: 2 }).format(i + 1)}</span>
+                <span className="service-num">{num(i)}</span>
                 <div>
                   <h3 className="service-name">{o.name}</h3>
                   <p className="service-one">{o.oneLiner}</p>
@@ -165,7 +149,7 @@ export default async function PillarPage({ params }: { params: { locale: string;
                 </div>
               </dl>
               <div className="hero-actions">
-                <Link href={`/${l}/contact?intent=${o.intent}`} className="btn btn-primary">
+                <Link href={`/${l}/contact?intent=${o.intent}`} className="btn">
                   {t.services.cta} <span className="arrow" aria-hidden>→</span>
                 </Link>
               </div>
@@ -175,11 +159,44 @@ export default async function PillarPage({ params }: { params: { locale: string;
             <p className="q-honesty">{t.services.notPackaged}</p>
           </Reveal>
 
+          {deep.architecture && (
+            <Reveal>
+              <h2>{deep.architecture.title}</h2>
+              <p className="q-founder-p">{deep.architecture.intro}</p>
+              <ul className="pillar-list pillar-cards">
+                {layers.map((ly) => (
+                  <li key={ly.num}>
+                    <Link href={localePath(l, '/system')}>
+                      <strong>{ly.num} · {ly.name}</strong>
+                      <span>{ly.role}</span>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+              <div className="hero-actions" style={{ marginTop: '1rem' }}>
+                <Link href={localePath(l, '/system')} className="btn">{deep.architecture.link} <span className="arrow" aria-hidden>→</span></Link>
+              </div>
+            </Reveal>
+          )}
+
+          {deep.evaluation && (
+            <Reveal>
+              <h2>{deep.evaluation.title}</h2>
+              <p className="q-founder-p">{deep.evaluation.intro}</p>
+              <ul className="pillar-list">
+                {deep.evaluation.points.map((p) => (
+                  <li key={p.slice(0, 32)}>{p}</li>
+                ))}
+              </ul>
+            </Reveal>
+          )}
+
           {related.length > 0 && (
-            <>
+            <Reveal>
               <h2>
                 {c.solutions} <span className="pillar-count">{new Intl.NumberFormat(l).format(related.length)}</span>
               </h2>
+              <p className="q-founder-p">{c.solutionsIntro}</p>
               <ul className="pillar-list pillar-cards">
                 {related.map((s) => (
                   <li key={s.id}>
@@ -190,12 +207,13 @@ export default async function PillarPage({ params }: { params: { locale: string;
                   </li>
                 ))}
               </ul>
-            </>
+            </Reveal>
           )}
 
           {evidence.length > 0 && (
-            <>
+            <Reveal>
               <h2>{c.evidence}</h2>
+              <p className="q-founder-p">{c.evidenceIntro}</p>
               <ul className="pillar-list pillar-cards">
                 {evidence.map((e) => (
                   <li key={e.id}>
@@ -210,8 +228,18 @@ export default async function PillarPage({ params }: { params: { locale: string;
                   </li>
                 ))}
               </ul>
-            </>
+            </Reveal>
           )}
+
+          <Reveal>
+            <h2>{deep.limitsTitle}</h2>
+            <p className="q-founder-p">{deep.limitsIntro}</p>
+            <ul className="pillar-list">
+              {[...services.map((o) => o.notPromised), ...deep.limits].map((p) => (
+                <li key={p}>{p}</li>
+              ))}
+            </ul>
+          </Reveal>
 
           <div className="pillar-two">
             <Reveal>

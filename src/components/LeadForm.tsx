@@ -6,15 +6,17 @@ import { useSearchParams } from 'next/navigation';
 import { useEffect, useRef, useState } from 'react';
 
 import { dict, type Locale } from '@/content/i18n';
-import { LEAD_INTENTS, validateLead } from '@/lib/lead/validate';
+import { LEAD_INTENT_OPTIONS, validateLead } from '@/lib/lead/validate';
 
 type Status = 'idle' | 'sending' | 'success' | 'error';
 
-/** Single source of truth: LEAD_INTENTS in lib/lead/validate.ts (server truth).
- *  The select and the ?intent= preselect must never drift from the API's set. */
-// 'solution_request' is a programmatic intent set by Solutions pages, never a
-// dropdown option in the general contact form.
-const INTENT_KEYS = LEAD_INTENTS.filter((k) => k !== 'solution_request');
+/**
+ * Single source of truth: LEAD_INTENT_OPTIONS in lib/lead/validate.ts (server truth).
+ * The select and the ?intent= preselect must never drift from the API's set. The
+ * 'hiring' topic was retired from the company flow (owner decision D2, Stage 4):
+ * the API still accepts the code, the form no longer offers it.
+ */
+const INTENT_KEYS = LEAD_INTENT_OPTIONS;
 
 export function LeadForm({ locale }: { locale: Locale }) {
   const t = dict(locale).contact.form;
@@ -51,11 +53,16 @@ export function LeadForm({ locale }: { locale: Locale }) {
       if (code === 'too_long') localized[key] = t.errors.tooLong;
       else if (code === 'invalid_email') localized[key] = t.errors.email;
       else if (code === 'invalid_url') localized[key] = key === 'preferredLink' ? t.errors.preferredLink : t.errors.website;
+      else if (code === 'invalid_budget') localized[key] = t.errors.budget;
+      else if (code === 'invalid_timeline') localized[key] = t.errors.timeline;
       else if (key === 'name') localized[key] = t.errors.name;
       else if (key === 'consent') localized[key] = t.errors.consent;
+      else if (key === 'org') localized[key] = t.errors.org;
       else localized[key] = t.errors.message;
     }
-    if (errors.org || errors.role || errors.website) setMoreOpen(true);
+    // Optional-context fields live inside the disclosure: open it so the
+    // highlighted field (and its message) is visible before focus moves to it.
+    if (errors.website || errors.budget || errors.timeline) setMoreOpen(true);
     setFieldErrors(localized);
     setErrKind('validation');
     setStatus('error');
@@ -70,7 +77,9 @@ export function LeadForm({ locale }: { locale: Locale }) {
     setFieldErrors({});
     const payload = {
       intent, name: fd.get('name'), email: fd.get('email'), org: fd.get('org'),
-      website: fd.get('website'), role: fd.get('role'), message: fd.get('message'),
+      role: fd.get('role'), message: fd.get('message'),
+      budget: fd.get('budget'), timeline: fd.get('timeline'),
+      website: fd.get('website'),
       preferred: fd.get('preferred'), preferredLink: fd.get('preferredLink'),
       consent: fd.get('consent') === 'on', company_site: fd.get('company_site'), locale,
       idempotencyKey: idemKey.current, source,
@@ -96,7 +105,9 @@ export function LeadForm({ locale }: { locale: Locale }) {
         return;
       }
       const data = (await res.json()) as { ok: boolean; id?: string; errors?: Record<string, string> };
-      if (res.ok && data.ok && data.id) {
+      // Success is shown ONLY on a durable reference the server confirmed. The
+      // honeypot ack ('QV-ignored') stores nothing, so it is never a success here.
+      if (res.ok && data.ok && data.id && data.id.startsWith('QV-') && data.id !== 'QV-ignored') {
         setRef(data.id);
         setStatus('success');
         form.reset();
@@ -135,9 +146,12 @@ export function LeadForm({ locale }: { locale: Locale }) {
     );
   }
 
+  const optional = (k: string) => (fieldErrors[k] ? { 'aria-invalid': true as const, 'aria-describedby': 'err-' + k } : {});
+
   return (
     <form onFocusCapture={() => { if (oncePerSession('contact-start-' + locale)) qEvent('contact_start', { intent: String(intent).slice(0, 40), locale }); }} className="lead-form" ref={formRef} onSubmit={onSubmit} noValidate aria-busy={status === 'sending'}>
-      {/* honeypot — invisible to humans, irresistible to bots */}
+      {/* honeypot — off-screen and hidden from assistive technology (see stage4.css);
+          never shown, never tabbable. Must stay in the DOM and stay empty for humans. */}
       <div className="hp-field" aria-hidden="true">
         <label htmlFor="company_site">{t.honeypotLabel}</label>
         <input id="company_site" name="company_site" type="text" tabIndex={-1} autoComplete="off" />
@@ -155,15 +169,11 @@ export function LeadForm({ locale }: { locale: Locale }) {
           </select>
         </label>
         <label className="lead-field">
-          <span className="lead-label">{t.preferred}</span>
-          <select
-            name="preferred"
-            value={preferred}
-            onChange={(e) => setPreferred(e.target.value as 'email' | 'linkedin')}
-          >
-            <option value="email">{t.preferredOptions.email}</option>
-            <option value="linkedin">{t.preferredOptions.linkedin}</option>
-          </select>
+          <span className="lead-label">{t.org}</span>
+          <input name="org" type="text" maxLength={150} autoComplete="organization" {...optional('org')} />
+          {fieldErrors.org && (
+            <span className="lead-error" id="err-org">{fieldErrors.org}</span>
+          )}
         </label>
       </div>
 
@@ -201,6 +211,25 @@ export function LeadForm({ locale }: { locale: Locale }) {
         </label>
       </div>
 
+      <div className="lead-row">
+        <label className="lead-field">
+          <span className="lead-label">{t.role}</span>
+          <input name="role" type="text" maxLength={100} autoComplete="organization-title" {...optional('role')} />
+          {fieldErrors.role && <span className="lead-error" id="err-role">{fieldErrors.role}</span>}
+        </label>
+        <label className="lead-field">
+          <span className="lead-label">{t.preferred}</span>
+          <select
+            name="preferred"
+            value={preferred}
+            onChange={(e) => setPreferred(e.target.value as 'email' | 'linkedin')}
+          >
+            <option value="email">{t.preferredOptions.email}</option>
+            <option value="linkedin">{t.preferredOptions.linkedin}</option>
+          </select>
+        </label>
+      </div>
+
       {preferred === 'linkedin' && (
         <div className="lead-row">
           <label className="lead-field">
@@ -221,37 +250,6 @@ export function LeadForm({ locale }: { locale: Locale }) {
         </div>
       )}
 
-      <details className="lead-more" open={moreOpen} onToggle={(e) => setMoreOpen(e.currentTarget.open)}>
-        <summary>{t.moreLabel}</summary>
-        <div className="lead-row">
-          <label className="lead-field">
-            <span className="lead-label">{t.org}</span>
-            <input name="org" type="text" maxLength={150} autoComplete="organization" aria-invalid={!!fieldErrors.org} aria-describedby={fieldErrors.org ? 'err-org' : undefined} />
-            {fieldErrors.org && <span className="lead-error" id="err-org">{fieldErrors.org}</span>}
-          </label>
-          <label className="lead-field">
-            <span className="lead-label">{t.role}</span>
-            <input name="role" type="text" maxLength={100} autoComplete="organization-title" aria-invalid={!!fieldErrors.role} aria-describedby={fieldErrors.role ? 'err-role' : undefined} />
-            {fieldErrors.role && <span className="lead-error" id="err-role">{fieldErrors.role}</span>}
-          </label>
-        </div>
-        <div className="lead-row">
-          <label className="lead-field">
-            <span className="lead-label">{t.website}</span>
-            <input
-              name="website"
-              type="url"
-              maxLength={300}
-              placeholder="https://…"
-              dir="ltr"
-              aria-invalid={!!fieldErrors.website}
-              aria-describedby={fieldErrors.website ? 'err-website' : undefined}
-            />
-            {fieldErrors.website && <span className="lead-error" id="err-website">{fieldErrors.website}</span>}
-          </label>
-        </div>
-      </details>
-
       <label className="lead-field">
         <span className="lead-label">{t.message} *</span>
         <textarea
@@ -267,6 +265,47 @@ export function LeadForm({ locale }: { locale: Locale }) {
           <span className="lead-error" id="err-message">{fieldErrors.message}</span>
         )}
       </label>
+
+      <details className="lead-more" open={moreOpen} onToggle={(e) => setMoreOpen(e.currentTarget.open)}>
+        <summary>{t.moreLabel}</summary>
+        <div className="lead-row">
+          <label className="lead-field">
+            <span className="lead-label">{t.budget}</span>
+            <select name="budget" defaultValue="" {...optional('budget')}>
+              <option value="">{t.notSpecified}</option>
+              {Object.entries(t.budgets).map(([code, label]) => (
+                <option key={code} value={code}>{label}</option>
+              ))}
+            </select>
+            <span className="lead-hint">{t.budgetHint}</span>
+            {fieldErrors.budget && <span className="lead-error" id="err-budget">{fieldErrors.budget}</span>}
+          </label>
+          <label className="lead-field">
+            <span className="lead-label">{t.timeline}</span>
+            <select name="timeline" defaultValue="" {...optional('timeline')}>
+              <option value="">{t.notSpecified}</option>
+              {Object.entries(t.timelines).map(([code, label]) => (
+                <option key={code} value={code}>{label}</option>
+              ))}
+            </select>
+            {fieldErrors.timeline && <span className="lead-error" id="err-timeline">{fieldErrors.timeline}</span>}
+          </label>
+        </div>
+        <div className="lead-row">
+          <label className="lead-field">
+            <span className="lead-label">{t.website}</span>
+            <input
+              name="website"
+              type="url"
+              maxLength={300}
+              placeholder="https://…"
+              dir="ltr"
+              {...optional('website')}
+            />
+            {fieldErrors.website && <span className="lead-error" id="err-website">{fieldErrors.website}</span>}
+          </label>
+        </div>
+      </details>
 
       <label className="lead-consent">
         <input

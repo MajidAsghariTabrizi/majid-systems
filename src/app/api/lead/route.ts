@@ -136,6 +136,9 @@ export async function POST(req: NextRequest) {
       message: parsed.value.message,
       preferred: parsed.value.preferred,
       preferredLink: parsed.value.preferredLink || '',
+      // Stage 4 optional context: only allowlisted codes ever reach the stored line.
+      ...(parsed.value.budget ? { budget: parsed.value.budget } : {}),
+      ...(parsed.value.timeline ? { timeline: parsed.value.timeline } : {}),
     },
     ipHash: ipKey,
     status: 'stored',
