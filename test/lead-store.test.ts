@@ -103,6 +103,28 @@ test('notify: solution requests carry the selected solution', () => {
   assert.ok(m.text.includes('Source: solutions'));
 });
 
+test('store: optional budget/timeline codes round-trip with the record (older lines without them still load)', () => {
+  const d = tmpDir();
+  const base = rec('QV-bt', '2026-01-01T00:00:00Z');
+  appendLead({ ...base, fields: { ...base.fields, budget: '5k-25k', timeline: 'within-3-months' } }, d);
+  appendLead(rec('QV-legacy', '2026-01-02T00:00:00Z'), d);
+  const all = listLeads(d);
+  assert.equal(all.length, 2);
+  assert.equal(all[0].fields.budget, '5k-25k');
+  assert.equal(all[0].fields.timeline, 'within-3-months');
+  assert.equal(all[1].fields.budget, undefined);
+});
+
+test('notify: optional budget and timeline are rendered for the owner when present', () => {
+  const base = rec('QV-bt', '2026-01-01T00:00:00Z');
+  const m = renderOwnerNotification({ ...base, fields: { ...base.fields, budget: '5k-25k', timeline: 'within-3-months' } });
+  assert.ok(m.text.includes('Budget:  5k-25k'));
+  assert.ok(m.text.includes('Timeline: within-3-months'));
+  const plain = renderOwnerNotification(base);
+  assert.ok(!plain.text.includes('Budget:'));
+  assert.ok(!plain.text.includes('Timeline:'));
+});
+
 test('notify: SMTP unconfigured → smtpConfigured false, health falls back', () => {
   const hadHost = process.env.SMTP_HOST;
   const hadMail = process.env.LEAD_NOTIFY_EMAIL;

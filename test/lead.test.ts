@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 
-import { ipHash, validateLead, LEAD_INTENTS } from '../src/lib/lead/validate';
+import { ipHash, validateLead, LEAD_INTENTS, LEAD_INTENT_OPTIONS, LEAD_BUDGETS, LEAD_TIMELINES } from '../src/lib/lead/validate';
 
 const VALID = {
   intent: 'diagnostic',
@@ -54,6 +54,43 @@ test('invalid intent rejected; all canonical intents pass', () => {
   assert.equal(validateLead({ ...VALID, intent: 'solution_request', solution: 'quote-desk', org: 'Acme Co' }).ok, true);
   assert.equal(validateLead({ ...VALID, intent: 'solution_request' }).ok, false);
   assert.equal(validateLead({ ...VALID, intent: 'solution_request', solution: 'quote-desk', org: '' }).ok, false);
+});
+
+test('topic options: retired hiring topic and programmatic solution_request are not offered; every option is a valid intent', () => {
+  // Owner decision D2 (Stage 4): the company contact form no longer offers "Hiring".
+  assert.ok(!LEAD_INTENT_OPTIONS.includes('hiring' as never));
+  // solution_request is set programmatically by /solutions/<slug>/request pages only.
+  assert.ok(!LEAD_INTENT_OPTIONS.includes('solution_request' as never));
+  for (const k of LEAD_INTENT_OPTIONS) assert.ok((LEAD_INTENTS as readonly string[]).includes(k), k);
+  // The API itself keeps accepting the legacy code so a stale bundle is stored, not rejected.
+  assert.equal(validateLead({ ...VALID, intent: 'hiring' }).ok, true);
+});
+
+test('optional budget/timeline: allowlisted codes pass and are returned; anything else is a field error', () => {
+  const ok = validateLead({ ...VALID, budget: '5k-25k', timeline: 'within-3-months' });
+  assert.equal(ok.ok, true);
+  if (ok.ok) {
+    assert.equal(ok.value.budget, '5k-25k');
+    assert.equal(ok.value.timeline, 'within-3-months');
+  }
+  for (const b of LEAD_BUDGETS) assert.equal(validateLead({ ...VALID, budget: b }).ok, true, b);
+  for (const tl of LEAD_TIMELINES) assert.equal(validateLead({ ...VALID, timeline: tl }).ok, true, tl);
+  // blank = not provided (the form's "Not specified" option) — nothing is stored
+  const blank = validateLead({ ...VALID, budget: '', timeline: '' });
+  assert.equal(blank.ok, true);
+  if (blank.ok) {
+    assert.equal(blank.value.budget, undefined);
+    assert.equal(blank.value.timeline, undefined);
+  }
+  // free text, lookup-like injection and oversized values are rejected with stable codes
+  const bad = validateLead({ ...VALID, budget: '$5k', timeline: 'soon' });
+  assert.equal(bad.ok, false);
+  if (!bad.ok) {
+    assert.equal(bad.errors.budget, 'invalid_budget');
+    assert.equal(bad.errors.timeline, 'invalid_timeline');
+  }
+  assert.equal(validateLead({ ...VALID, budget: 'x'.repeat(500) }).ok, false);
+  assert.equal(validateLead({ ...VALID, budget: ' 5k-25k ' }).ok, true); // trimmed like every other field
 });
 
 test('oversized fields rejected', () => {

@@ -7,6 +7,24 @@
 export const LEAD_INTENTS = ['hiring', 'diagnostic', 'rebuild-function', 'infrastructure', 'partnership', 'solution_request', 'other'] as const;
 export type LeadIntent = (typeof LEAD_INTENTS)[number];
 
+/**
+ * Intents the general contact form OFFERS in its topic select (2026-12, Stage 4).
+ *  - 'solution_request' is programmatic (set by the /solutions/<slug>/request pages).
+ *  - 'hiring' was retired from the company flow (owner decision D2): it is still
+ *    ACCEPTED by the API so a stale client bundle or a legacy link is never rejected,
+ *    but it is no longer a selectable topic and no page links to it.
+ * The select must never drift from this set: the dictionaries type their labels with
+ * LeadIntentOption, so a new intent without a label fails typecheck.
+ */
+export type LeadIntentOption = Exclude<LeadIntent, 'solution_request' | 'hiring'>;
+export const LEAD_INTENT_OPTIONS = LEAD_INTENTS.filter((k): k is LeadIntentOption => k !== 'solution_request' && k !== 'hiring');
+
+/** Optional commercial context — fixed codes only (never free text), localized in the dictionaries. */
+export const LEAD_BUDGETS = ['lt-5k', '5k-25k', '25k-100k', 'gt-100k'] as const;
+export type LeadBudget = (typeof LEAD_BUDGETS)[number];
+export const LEAD_TIMELINES = ['asap', 'within-3-months', '3-6-months', 'later', 'exploring'] as const;
+export type LeadTimeline = (typeof LEAD_TIMELINES)[number];
+
 export const LEAD_MAX = {
   name: 100,
   email: 254,
@@ -18,6 +36,8 @@ export const LEAD_MAX = {
   phone: 30,
   solution: 80,
   source: 100,
+  budget: 20,
+  timeline: 20,
 } as const;
 
 export type LeadInput = {
@@ -36,10 +56,13 @@ export type LeadInput = {
   solution?: string;
   phone?: string;
   source?: string;
+  /** Optional context (Stage 4): allowlisted budget / timeline codes. */
+  budget?: string;
+  timeline?: string;
 };
 
 export type LeadErrors = Partial<Record<
-  'intent' | 'name' | 'email' | 'org' | 'website' | 'role' | 'message' | 'preferred' | 'preferredLink' | 'consent' | 'phone' | 'solution' | 'source',
+  'intent' | 'name' | 'email' | 'org' | 'website' | 'role' | 'message' | 'preferred' | 'preferredLink' | 'consent' | 'phone' | 'solution' | 'source' | 'budget' | 'timeline',
   string
 >>;
 
@@ -123,11 +146,22 @@ export function validateLead(raw: unknown): { ok: true; value: LeadInput } | { o
   const source = clean(b.source).slice(0, LEAD_MAX.source);
   const normalizedSource = /^[a-z0-9_.:-]{2,100}$/i.test(source) ? source : '';
 
+  // Optional commercial context: fixed codes only. An unknown code is a client
+  // bug or a probe, never something to store — reject it with a field error.
+  const budget = clean(b.budget);
+  if (budget && (!(LEAD_BUDGETS as readonly string[]).includes(budget) || budget.length > LEAD_MAX.budget)) errors.budget = 'invalid_budget';
+  const timeline = clean(b.timeline);
+  if (timeline && (!(LEAD_TIMELINES as readonly string[]).includes(timeline) || timeline.length > LEAD_MAX.timeline)) errors.timeline = 'invalid_timeline';
+
   if (Object.keys(errors).length > 0) return { ok: false, errors };
 
   return {
     ok: true,
-    value: { intent, name, email, org, website, role, message, preferred, preferredLink, consent: true, ...(phone && { phone: normalizeDigits(phoneRaw) }), ...(solution && { solution }), ...(normalizedSource && { source: normalizedSource }) },
+    value: {
+      intent, name, email, org, website, role, message, preferred, preferredLink, consent: true,
+      ...(phone && { phone: normalizeDigits(phoneRaw) }), ...(solution && { solution }), ...(normalizedSource && { source: normalizedSource }),
+      ...(budget && { budget }), ...(timeline && { timeline }),
+    },
   };
 }
 

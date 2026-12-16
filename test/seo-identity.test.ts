@@ -17,7 +17,7 @@ const read = (p: string) => fs.readFileSync(path.resolve(process.cwd(), p), 'utf
 test('identity constants: full bilingual names + accurate founder title', () => {
   assert.equal(SITE.fullName, 'Majid Asghari Tabrizi');
   assert.equal(SITE.fullNameFa, 'مجید اصغری تبریزی');
-  assert.equal(SITE.founderTitle, 'Founder & AI Transformation Architect');
+  assert.equal(SITE.founderTitle, 'Founder & Product Strategist');
   assert.equal(SITE.linkedinUrl, 'https://www.linkedin.com/in/majid-asghari/');
 });
 
@@ -50,8 +50,10 @@ test('crawlable identity: footer renders both names + title + LinkedIn on every 
 });
 
 test('i18n: founder title/link labels exist and match in both locales', () => {
-  assert.equal(en.about.founderTitle, 'Founder & AI Transformation Architect');
-  assert.equal(en.footer.founderTitle, 'Founder & AI Transformation Architect');
+  // 2026-12-16 (D2): the hiring-era title "Founder & AI Transformation Architect" was replaced.
+  assert.equal(en.about.founderTitle, 'Founder & Product Strategist');
+  assert.equal(en.footer.founderTitle, en.about.founderTitle);
+  assert.ok(/Founder/.test(en.about.founderTitle) && !/Transformation/.test(en.about.founderTitle));
   assert.ok(fa.about.founderTitle.length > 5, 'fa about founder title present');
   assert.ok(fa.footer.founderTitle.length > 5, 'fa footer founder title present');
 });

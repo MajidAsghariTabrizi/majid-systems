@@ -7,6 +7,7 @@ import { dict, isLocale, type Locale } from '@/content/i18n';
 import { socialMeta } from '@/lib/social';
 import { LeadForm } from '@/components/LeadForm';
 import { SITE } from '@/content/shared';
+import '../../stage4.css';
 
 export async function generateMetadata({ params }: { params: { locale: string } }): Promise<Metadata> {
   if (!isLocale(params.locale)) return {};

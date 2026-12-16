@@ -60,6 +60,8 @@ export function renderOwnerNotification(r: LeadRecord): { subject: string; text:
     `Org:     ${f.org || '—'}`,
     `Website: ${f.website || '—'}`,
     `Role:    ${f.role || '—'}`,
+    f.budget ? `Budget:  ${f.budget}` : null,
+    f.timeline ? `Timeline: ${f.timeline}` : null,
     `Preferred contact: ${f.preferred}${f.preferredLink ? ` (${f.preferredLink})` : ''}`,
     ``,
     `Message:`,
