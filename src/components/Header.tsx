@@ -17,8 +17,8 @@ type NavGroup = LocalizedNavGroup;
 /**
  * SiteHeader (2026-10-29 redesign)
  *
- * Desktop: brand + five primary entries (Approach, Services, Evidence,
- * Insights, About) + locale control + ONE CTA. Groups with items open
+ * Desktop: brand + four primary destinations (What We Do, Work, Insights,
+ * About) + locale control + ONE CTA. Model: src/content/nav.ts (2026-12-16). Groups with items open
  * accessible dropdown menus; plain groups link directly. Keyboard:
  * Enter/Space/ArrowDown open, ArrowUp/Down move, Escape closes and
  * restores focus, click-outside closes. Current page is marked with
@@ -40,8 +40,8 @@ export function Header({ locale }: { locale?: Locale }) {
   const lp = (p: string) => (locale ? localePath(locale, p) : p);
   const isActive = (href: string) => isActivePath(pathname ?? '/', href);
 
-  // One navigation model for every layout (2026-11-30): the shared builder tree uses the
-  // same five groups, with localized hrefs (it is an English-only tree).
+  // One navigation model for every layout: the shared builder tree uses the same four
+  // groups, with localized hrefs (it is an English-only tree).
   const groups: NavGroup[] = primaryNav(locale ?? 'en');
 
   const groupActive = (g: NavGroup) =>
@@ -233,8 +233,24 @@ export function Header({ locale }: { locale?: Locale }) {
                 {g.href ? (
                   <Link href={g.href} className={'nv-sheet-link' + (groupActive(g) ? ' is-here' : '')} aria-current={pathname === g.href ? 'page' : undefined} onClick={closeAll}>{g.label}</Link>
                 ) : (
-                  <>
-                    <h3 className="nv-sheet-h">{g.label}</h3>
+                  <h3 className="nv-sheet-h">{g.label}</h3>
+                )}
+                {g.href && g.items.length > 0 && (
+                  <details className="nv-sheet-more">
+                    <summary>{locale === 'fa' ? 'بیشتر' : 'More'}</summary>
+                      <ul>
+                        {(g.items ?? []).map((it) => (
+                          <li key={it.href}>
+                            <Link href={it.href} className={'nv-sheet-item' + (isActive(it.href) ? ' is-here' : '')} aria-current={pathname === it.href ? 'page' : undefined} onClick={closeAll}>
+                              {it.label}
+                              {it.shared && locale === 'fa' ? <em className="nv-en" aria-label="محتوا به زبان انگلیسی">EN</em> : null}
+                            </Link>
+                          </li>
+                        ))}
+                      </ul>
+                  </details>
+                )}
+                {!g.href && (
                     <ul>
                       {(g.items ?? []).map((it) => (
                         <li key={it.href}>
@@ -245,7 +261,6 @@ export function Header({ locale }: { locale?: Locale }) {
                         </li>
                       ))}
                     </ul>
-                  </>
                 )}
               </section>
             ))}

@@ -1,0 +1,204 @@
+{
+ "/en/services/ai-decision-intelligence": {
+  "title": "AI & Decision Intelligence · Quantiviq",
+  "h1": "Make AI useful where decisions matter.",
+  "h2s": [
+   "Who it is for",
+   "How we help",
+   "From the solution library 17",
+   "Evidence behind this work",
+   "How an engagement runs",
+   "Start with a conversation"
+  ],
+  "serviceCards": 1,
+  "solutionLinks": 17,
+  "evidenceLinks": 3,
+  "canonical": "https://quantiviq.xyz/en/services/ai-decision-intelligence",
+  "hreflang": [
+   "en=https://quantiviq.xyz/en/services/ai-decision-intelligence",
+   "fa=https://quantiviq.xyz/fa/services/ai-decision-intelligence",
+   "x-default=https://quantiviq.xyz/en/services/ai-decision-intelligence"
+  ],
+  "robots": "index, follow",
+  "words": 678,
+  "overflow": 0,
+  "lang": "en",
+  "dir": "ltr",
+  "jsonld": [
+   null,
+   "BreadcrumbList"
+  ],
+  "overflow390": 0,
+  "overflow320": 0,
+  "status": 200,
+  "brokenLinks": []
+ },
+ "/en/services/product-strategy-and-transformation": {
+  "title": "Product Strategy & Transformation · Quantiviq",
+  "h1": "Build the right product, for the right reason.",
+  "h2s": [
+   "Who it is for",
+   "How we help",
+   "From the solution library 23",
+   "Evidence behind this work",
+   "How an engagement runs",
+   "Start with a conversation"
+  ],
+  "serviceCards": 2,
+  "solutionLinks": 23,
+  "evidenceLinks": 2,
+  "canonical": "https://quantiviq.xyz/en/services/product-strategy-and-transformation",
+  "hreflang": [
+   "en=https://quantiviq.xyz/en/services/product-strategy-and-transformation",
+   "fa=https://quantiviq.xyz/fa/services/product-strategy-and-transformation",
+   "x-default=https://quantiviq.xyz/en/services/product-strategy-and-transformation"
+  ],
+  "robots": "index, follow",
+  "words": 801,
+  "overflow": 0,
+  "lang": "en",
+  "dir": "ltr",
+  "jsonld": [
+   null,
+   "BreadcrumbList"
+  ],
+  "overflow390": 0,
+  "overflow320": 0,
+  "status": 200,
+  "brokenLinks": []
+ },
+ "/en/services/ai-product-engineering": {
+  "title": "AI Product Engineering · Quantiviq",
+  "h1": "From promising idea to dependable product.",
+  "h2s": [
+   "Who it is for",
+   "How we help",
+   "Evidence behind this work",
+   "How an engagement runs",
+   "Start with a conversation"
+  ],
+  "serviceCards": 1,
+  "solutionLinks": 0,
+  "evidenceLinks": 2,
+  "canonical": "https://quantiviq.xyz/en/services/ai-product-engineering",
+  "hreflang": [
+   "en=https://quantiviq.xyz/en/services/ai-product-engineering",
+   "fa=https://quantiviq.xyz/fa/services/ai-product-engineering",
+   "x-default=https://quantiviq.xyz/en/services/ai-product-engineering"
+  ],
+  "robots": "index, follow",
+  "words": 327,
+  "overflow": 0,
+  "lang": "en",
+  "dir": "ltr",
+  "jsonld": [
+   null,
+   "BreadcrumbList"
+  ],
+  "overflow390": 0,
+  "overflow320": 0,
+  "status": 200,
+  "brokenLinks": []
+ },
+ "/fa/services/ai-decision-intelligence": {
+  "title": "هوش مصنوعی و هوش تصمیم · Quantiviq",
+  "h1": "هوش مصنوعی را آنجا کارآمد کنید که تصمیم مهم است.",
+  "h2s": [
+   "برای چه کسانی",
+   "چطور کمک می‌کنیم",
+   "از کتابخانه راهکارها ۱۷",
+   "شواهد این کار",
+   "یک همکاری چگونه پیش می‌رود",
+   "با یک گفت‌وگو شروع کنید"
+  ],
+  "serviceCards": 1,
+  "solutionLinks": 17,
+  "evidenceLinks": 3,
+  "canonical": "https://quantiviq.xyz/fa/services/ai-decision-intelligence",
+  "hreflang": [
+   "en=https://quantiviq.xyz/en/services/ai-decision-intelligence",
+   "fa=https://quantiviq.xyz/fa/services/ai-decision-intelligence",
+   "x-default=https://quantiviq.xyz/en/services/ai-decision-intelligence"
+  ],
+  "robots": "index, follow",
+  "words": 799,
+  "overflow": 0,
+  "lang": "fa",
+  "dir": "rtl",
+  "jsonld": [
+   null,
+   "BreadcrumbList"
+  ],
+  "overflow390": 0,
+  "overflow320": 0,
+  "status": 200,
+  "brokenLinks": []
+ },
+ "/fa/services/product-strategy-and-transformation": {
+  "title": "استراتژی محصول و تحول · Quantiviq",
+  "h1": "محصول درست را برای دلیل درست بسازید.",
+  "h2s": [
+   "برای چه کسانی",
+   "چطور کمک می‌کنیم",
+   "از کتابخانه راهکارها ۲۳",
+   "شواهد این کار",
+   "یک همکاری چگونه پیش می‌رود",
+   "با یک گفت‌وگو شروع کنید"
+  ],
+  "serviceCards": 2,
+  "solutionLinks": 23,
+  "evidenceLinks": 2,
+  "canonical": "https://quantiviq.xyz/fa/services/product-strategy-and-transformation",
+  "hreflang": [
+   "en=https://quantiviq.xyz/en/services/product-strategy-and-transformation",
+   "fa=https://quantiviq.xyz/fa/services/product-strategy-and-transformation",
+   "x-default=https://quantiviq.xyz/en/services/product-strategy-and-transformation"
+  ],
+  "robots": "index, follow",
+  "words": 938,
+  "overflow": 0,
+  "lang": "fa",
+  "dir": "rtl",
+  "jsonld": [
+   null,
+   "BreadcrumbList"
+  ],
+  "overflow390": 0,
+  "overflow320": 0,
+  "status": 200,
+  "brokenLinks": []
+ },
+ "/fa/services/ai-product-engineering": {
+  "title": "مهندسی محصول مبتنی بر هوش مصنوعی · Quantiviq",
+  "h1": "از ایده‌ای امیدبخش تا محصولی قابل‌اعتماد.",
+  "h2s": [
+   "برای چه کسانی",
+   "چطور کمک می‌کنیم",
+   "شواهد این کار",
+   "یک همکاری چگونه پیش می‌رود",
+   "با یک گفت‌وگو شروع کنید"
+  ],
+  "serviceCards": 1,
+  "solutionLinks": 0,
+  "evidenceLinks": 2,
+  "canonical": "https://quantiviq.xyz/fa/services/ai-product-engineering",
+  "hreflang": [
+   "en=https://quantiviq.xyz/en/services/ai-product-engineering",
+   "fa=https://quantiviq.xyz/fa/services/ai-product-engineering",
+   "x-default=https://quantiviq.xyz/en/services/ai-product-engineering"
+  ],
+  "robots": "index, follow",
+  "words": 358,
+  "overflow": 0,
+  "lang": "fa",
+  "dir": "rtl",
+  "jsonld": [
+   null,
+   "BreadcrumbList"
+  ],
+  "overflow390": 0,
+  "overflow320": 0,
+  "status": 200,
+  "brokenLinks": []
+ }
+}

@@ -1,6 +1,7 @@
 import { NextResponse, type NextRequest } from 'next/server';
 
 import { SITE } from '@/content/shared';
+import { ROOT_LEVEL } from '@/lib/root-level';
 
 /**
  * Locale routing rules (EN default, NO auto-detection):
@@ -10,6 +11,8 @@ import { SITE } from '@/content/shared';
  * - bare hub paths (/insights, /solutions, /mind, /leadership, /explore) → 308 to the
  *   locale-prefixed route (same cookie rule as /)
  * - shared deep pages (/journey, /profile, /work, ...) and /api → untouched
+ * - any other bare path (no file extension) → rewritten into /en|/fa so it reaches the
+ *   branded, localized 404 with a real 404 status (2026-12-16)
  */
 
 const LOCALES = new Set(['en', 'fa']);
@@ -128,6 +131,16 @@ export function middleware(req: NextRequest) {
   if (legacy) {
     // e.g. /contact?intent=diagnostic → /en/contact?intent=diagnostic
     return redirectTo(legacy, 308);
+  }
+
+  // Unknown bare paths (2026-12-16): render inside the locale tree so the visitor gets the
+  // branded, localized 404 instead of Next's default page. Rewritten, not redirected: the
+  // address bar keeps the requested URL and the response stays a real 404. Paths that are
+  // root-level routes (ROOT_LEVEL) or look like files are left exactly as before.
+  if (!ROOT_LEVEL.has(pathname.split('/')[1] ?? '') && !/\.[a-z0-9]+$/i.test(pathname)) {
+    const url = req.nextUrl.clone();
+    url.pathname = `/${preferredLocale(req.cookies.get(LOCALE_COOKIE)?.value)}${pathname}`;
+    return NextResponse.rewrite(url);
   }
 
   return NextResponse.next();

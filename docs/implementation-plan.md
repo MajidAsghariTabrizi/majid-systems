@@ -81,6 +81,8 @@ Result: four top-level items plus the CTA; second-level links live in the deskto
 
 ## 5. Stages
 
+**Progress 2026-12-16:** Stage 2 DONE on the branch (record: `docs/repositioning/STAGE_2_RECORD.md`). Stages 3–8 not started.
+
 Prerequisite for Stage 2: the worktree has no `node_modules`; install from the lockfile (or junction to the main checkout) and confirm `npm run typecheck`, `lint` and `test` pass before the first edit.
 
 | Stage | Scope | Main files | Verification | Exit criteria |

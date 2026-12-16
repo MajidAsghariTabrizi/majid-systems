@@ -1,6 +1,7 @@
 import type { MetadataRoute } from 'next';
 
 import { PROJECTS } from '@/content/projects';
+import { SERVICE_PILLARS } from '@/content/service-pillars';
 import { NOTES } from '@/content/notes';
 import { ARTICLES, getArticles, PILLARS } from '@/content/insights';
 import { SOLUTIONS } from '@/content/solutions';
@@ -32,9 +33,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();
   // Core localized pages (2026-11-30 IA refactor): listed in BOTH locales, every
   // URL carrying the reciprocal EN/FA/x-default alternates. /leadership is the
-  // executive/hiring pathway.
+  // executive/hiring pathway. The three pillar pages (2026-12-16) come from the registry.
   const CORE_LOCALIZED = [
-    '', '/explore', '/services', '/system', '/lab', '/method', '/proof', '/about', '/contact', '/privacy',
+    '', '/explore', '/services', ...SERVICE_PILLARS.map((p) => p.href), '/system', '/lab', '/method', '/proof', '/about', '/contact', '/privacy',
     '/mind', '/mind/flows', '/insights/enterprise-ai-stack', '/insights/books', '/leadership',
   ];
   const items: MetadataRoute.Sitemap = CORE_LOCALIZED.flatMap((p) => [loc(p, 'en'), loc(p, 'fa')]);

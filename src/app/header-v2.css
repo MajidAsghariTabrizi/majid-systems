@@ -4,6 +4,26 @@
    (2026-10-29 redesign; replaces the 10-link strip)
    ============================================================ */
 
+/* Mobile sheet (2026-12-16): a group keeps its hub link and lists its pages behind a
+   native disclosure, so secondary pages stay reachable on small screens. */
+.nv-sheet-more { margin: 0.15rem 0 0.8rem; padding-inline-start: 0.85rem; }
+.nv-sheet-more > summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.4rem 0;
+  min-height: 44px;
+  font-size: 0.82rem;
+  color: var(--fg-muted);
+  cursor: pointer;
+  list-style: none;
+}
+.nv-sheet-more > summary::-webkit-details-marker { display: none; }
+.nv-sheet-more > summary::before { content: '+'; font-family: var(--font-mono); }
+.nv-sheet-more[open] > summary::before { content: '\2013'; }
+.nv-sheet-more > summary:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; border-radius: 4px; }
+
+
 .nv-bar {
   display: none;
 }

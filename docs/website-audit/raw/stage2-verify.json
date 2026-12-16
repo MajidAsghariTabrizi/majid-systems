@@ -1,0 +1,312 @@
+{
+ "http": {
+  "unknown EN": {
+   "status": 404,
+   "type": "text/html",
+   "lang": "",
+   "title": "Quantiviq — Design the Company Around Better Decisions"
+  },
+  "unknown FA": {
+   "status": 404,
+   "type": "text/html",
+   "lang": "",
+   "title": "Quantiviq — Design the Company Around Better Decisions"
+  },
+  "unknown deep EN": {
+   "status": 404,
+   "type": "text/html",
+   "lang": "",
+   "title": "Quantiviq — Design the Company Around Better Decisions"
+  },
+  "bare unknown": {
+   "status": 404,
+   "type": "text/html",
+   "lang": "",
+   "title": "Quantiviq — Design the Company Around Better Decisions"
+  },
+  "bare unknown, fa cookie": {
+   "status": 404,
+   "type": "text/html",
+   "lang": "",
+   "title": "Quantiviq — Design the Company Around Better Decisions"
+  },
+  "POST /api/lead invalid": {
+   "status": 400,
+   "type": "",
+   "body": "{\"ok\":false,\"errors\":{\"form\":\"invalid_json\"}}"
+  },
+  "page /work": {
+   "status": 200,
+   "type": "text/html",
+   "lang": "lang=\"en\" dir=\"ltr\"",
+   "title": "Work · Quantiviq"
+  },
+  "page /work/phoenix": {
+   "status": 200,
+   "type": "text/html",
+   "lang": "lang=\"en\" dir=\"ltr\"",
+   "title": "Phoenix — case study · Quantiviq"
+  },
+  "page /notes": {
+   "status": 200,
+   "type": "text/html",
+   "lang": "lang=\"en\" dir=\"ltr\"",
+   "title": "Field notes · Quantiviq"
+  },
+  "page /engineering": {
+   "status": 200,
+   "type": "text/html",
+   "lang": "lang=\"en\" dir=\"ltr\"",
+   "title": "Engineering · Quantiviq"
+  },
+  "page /open-source": {
+   "status": 200,
+   "type": "text/html",
+   "lang": "lang=\"en\" dir=\"ltr\"",
+   "title": "Open source · Quantiviq"
+  },
+  "page /profile": {
+   "status": 200,
+   "type": "text/html",
+   "lang": "lang=\"en\" dir=\"ltr\"",
+   "title": "Majid Asghari — Product strategist. Systems builder. AI engineer. · Qu"
+  },
+  "page /resume": {
+   "status": 200,
+   "type": "text/html",
+   "lang": "lang=\"en\" dir=\"ltr\"",
+   "title": "Majid Asghari Tabrizi — Résumé · Quantiviq"
+  },
+  "page /journey": {
+   "status": 200,
+   "type": "text/html",
+   "lang": "lang=\"en\" dir=\"ltr\"",
+   "title": "The Convergence — Majid Asghari Tabrizi · Quantiviq"
+  },
+  "page /fa/solutions": {
+   "status": 200,
+   "type": "text/html",
+   "lang": "lang=\"fa\" dir=\"rtl\"",
+   "title": "راهکارهای کوانتی‌ویک · Quantiviq"
+  },
+  "page /en/services": {
+   "status": 200,
+   "type": "text/html",
+   "lang": "lang=\"en\" dir=\"ltr\"",
+   "title": "Services — From Diagnostic to Transformation Partnership · Quantiviq"
+  },
+  "page /en/solutions/find": {
+   "status": 200,
+   "type": "text/html",
+   "lang": "lang=\"en\" dir=\"ltr\"",
+   "title": "Find Your Solution · Quantiviq"
+  },
+  "page /admin/requests": {
+   "status": 200,
+   "type": "text/html",
+   "lang": "lang=\"en\" dir=\"ltr\"",
+   "title": "Solution requests · Quantiviq"
+  },
+  "sitemap": {
+   "status": 200,
+   "urls": 141
+  }
+ },
+ "nav": {
+  "en": {
+   "overflowPx": 0,
+   "navLabel": "Primary - Quantiviq",
+   "closed": [
+    "QUANTIVIQ -> /en"
+   ],
+   "opened": {
+    "What We Do\n▾": {
+     "expanded": "true",
+     "links": [
+      "QUANTIVIQ -> /en",
+      "AI & Decision Intelligence -> /en/services/ai-decision-intelligence",
+      "Product Strategy & Transformation -> /en/services/product-strategy-and-transformation",
+      "AI Product Engineering -> /en/services/ai-product-engineering",
+      "How we work -> /en/method",
+      "All solutions -> /en/solutions",
+      "Find the right approach -> /en/solutions/find"
+     ],
+     "closedAfterEscape": "false"
+    },
+    "Work\n▾": {
+     "expanded": "true",
+     "links": [
+      "QUANTIVIQ -> /en",
+      "All work -> /en/proof",
+      "Built systems -> /work",
+      "Engineering & repositories -> /engineering",
+      "Open source -> /open-source",
+      "Architecture -> /en/system",
+      "Living Organization simulator -> /en/explore",
+      "Get an AI pilot plan -> /en/mind",
+      "Laboratory -> /en/lab"
+     ],
+     "closedAfterEscape": "false"
+    },
+    "Insights\n▾": {
+     "expanded": "true",
+     "links": [
+      "QUANTIVIQ -> /en",
+      "All articles -> /en/insights",
+      "Field notes -> /notes",
+      "Book library -> /en/insights/books",
+      "Ask Quantiviq Mind -> /en/mind#mind-chat"
+     ],
+     "closedAfterEscape": "false"
+    },
+    "About\n▾": {
+     "expanded": "true",
+     "links": [
+      "QUANTIVIQ -> /en",
+      "About Quantiviq -> /en/about",
+      "Founder -> /en/leadership",
+      "Builder profile -> /profile",
+      "Résumé -> /resume",
+      "Journey -> /journey",
+      "Contact -> /en/contact"
+     ],
+     "closedAfterEscape": "false"
+    }
+   },
+   "footerHeadings": [
+    "About",
+    "Elsewhere",
+    "Insights",
+    "What We Do",
+    "Work"
+   ],
+   "notFound": {
+    "status": 404,
+    "h1": "Not found.",
+    "chrome": true,
+    "lang": "en",
+    "robots": "noindex, nofollow"
+   }
+  },
+  "fa": {
+   "overflowPx": 0,
+   "navLabel": "راهبری اصلی کوانتی‌ویک",
+   "closed": [
+    "QUANTIVIQ -> /fa"
+   ],
+   "opened": {
+    "کارهایی که انجام می‌دهیم\n▾": {
+     "expanded": "true",
+     "links": [
+      "QUANTIVIQ -> /fa",
+      "هوش مصنوعی و هوش تصمیم -> /fa/services/ai-decision-intelligence",
+      "استراتژی محصول و تحول -> /fa/services/product-strategy-and-transformation",
+      "مهندسی محصول مبتنی بر هوش مصنوعی -> /fa/services/ai-product-engineering",
+      "روش کار ما -> /fa/method",
+      "همه راهکارها -> /fa/solutions",
+      "یافتن رویکرد مناسب -> /fa/solutions/find"
+     ],
+     "closedAfterEscape": "false"
+    },
+    "نمونه‌کارها\n▾": {
+     "expanded": "true",
+     "links": [
+      "QUANTIVIQ -> /fa",
+      "همه کارها -> /fa/proof",
+      "سیستم‌های ساخته‌شدهEN -> /work",
+      "مهندسی و مخازن کدEN -> /engineering",
+      "متن‌بازEN -> /open-source",
+      "معماری -> /fa/system",
+      "شبیه‌ساز سازمان زنده -> /fa/explore",
+      "طرح پایلوت هوش مصنوعی بگیرید -> /fa/mind",
+      "آزمایشگاه -> /fa/lab"
+     ],
+     "closedAfterEscape": "false"
+    },
+    "تحلیل‌ها\n▾": {
+     "expanded": "true",
+     "links": [
+      "QUANTIVIQ -> /fa",
+      "همه مقاله‌ها -> /fa/insights",
+      "یادداشت‌هاEN -> /notes",
+      "کتابخانه -> /fa/insights/books",
+      "از دستیار هوشمند بپرسید -> /fa/mind#mind-chat"
+     ],
+     "closedAfterEscape": "false"
+    },
+    "درباره\n▾": {
+     "expanded": "true",
+     "links": [
+      "QUANTIVIQ -> /fa",
+      "درباره کوانتی‌ویک -> /fa/about",
+      "بنیان‌گذار -> /fa/leadership",
+      "پروفایل سازندهEN -> /profile",
+      "رزومهEN -> /resume",
+      "سفرEN -> /journey",
+      "تماس -> /fa/contact"
+     ],
+     "closedAfterEscape": "false"
+    }
+   },
+   "footerHeadings": [
+    "Elsewhere",
+    "تحلیل‌ها",
+    "درباره",
+    "نمونه‌کارها",
+    "کارهایی که انجام می‌دهیم"
+   ],
+   "notFound": {
+    "status": 404,
+    "h1": "این صفحه پیدا نشد.",
+    "chrome": true,
+    "lang": "fa",
+    "robots": "noindex, nofollow"
+   }
+  },
+  "bareUnknown": {
+   "status": 404,
+   "url": "http://127.0.0.1:4317/this-bare-page-does-not-exist",
+   "branded": true
+  },
+  "bareUnknownFa": {
+   "status": 404,
+   "url": "http://127.0.0.1:4317/this-bare-page-does-not-exist",
+   "lang": "fa",
+   "dir": "rtl",
+   "h1": "این صفحه پیدا نشد.",
+   "navLabel": "راهبری اصلی کوانتی‌ویک",
+   "hydrationErrors": []
+  },
+  "mobile": {
+   "menuButtons": 1,
+   "box": {
+    "x": 286.765625,
+    "y": 12,
+    "width": 87.234375,
+    "height": 40
+   },
+   "sheet": {
+    "label": "Menu",
+    "links": 32,
+    "disclosures": 4,
+    "expanded": "true",
+    "headings": [
+     "What would you like to do?"
+    ],
+    "focusInside": true
+   },
+   "focusReturned": true,
+   "overflowPx": 0,
+   "disclosure": {
+    "visibleLinksClosed": 8,
+    "visibleLinksAfterOpeningFirst": 14,
+    "summaryMinHeight": 44
+   }
+  },
+  "consoleErrors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ }
+}

@@ -3,6 +3,7 @@
 // leadership pathway must exist for EN and FA; and every pre-existing entry
 // (books, insights, shared tree, work, notes, solutions) must stay in place.
 import test from 'node:test';
+import { SERVICE_PILLARS } from '../src/content/service-pillars';
 import assert from 'node:assert/strict';
 import sitemap from '../src/app/sitemap';
 import { SITE } from '../src/content/shared';
@@ -21,6 +22,21 @@ test('sitemap: the 14 core localized pages are listed in EN and FA with reciproc
       assert.equal(languages.en, `${BASE}/en${p}`, `${url}: en alternate`);
       assert.equal(languages.fa, `${BASE}/fa${p}`, `${url}: fa alternate`);
       assert.equal(languages['x-default'], `${BASE}/en${p}`, `${url}: x-default`);
+    }
+  }
+});
+
+test('sitemap: the three pillar pages are listed in EN and FA with reciprocal alternates', () => {
+  const byUrl = new Map(sitemap().map((e) => [e.url, e]));
+  for (const p of SERVICE_PILLARS) {
+    for (const locale of ['en', 'fa'] as const) {
+      const url = `${BASE}/${locale}${p.href}`;
+      const entry = byUrl.get(url);
+      assert.ok(entry, `missing ${url}`);
+      const languages = (entry.alternates?.languages ?? {}) as Record<string, string>;
+      assert.equal(languages.en, `${BASE}/en${p.href}`, `${url}: en alternate`);
+      assert.equal(languages.fa, `${BASE}/fa${p.href}`, `${url}: fa alternate`);
+      assert.equal(languages['x-default'], `${BASE}/en${p.href}`, `${url}: x-default`);
     }
   }
 });
