@@ -215,8 +215,8 @@ html[lang='fa'] .nv-sheet-h { letter-spacing: 0; }
     background: var(--surface-2);
   }
   .nv-caret {
-    font-size: 0.62rem;
-    color: var(--muted);
+    font-size: 0.8rem;
+    color: inherit; /* was var(--muted) at 3.44:1; the caret now carries its button's contrast */
     transform: translateY(1px);
   }
   .nv-btn[aria-expanded='true'] .nv-caret {

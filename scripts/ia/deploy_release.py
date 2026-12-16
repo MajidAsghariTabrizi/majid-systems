@@ -13,7 +13,7 @@ import os, sys, time, argparse, paramiko
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 HOST, USER = "171.22.24.45", "root"
 APP, WT, SERVICE, PORT = "/opt/majid-systems", "/opt/majid-systems-release", "majid-systems", 3000
-MARKER = 'data-group="knowledge"'  # nav group that exists only in the IA release (the previous build has no data-group attributes)
+MARKER = 'data-group="what-we-do"'  # nav group that exists only in the repositioning release (2026-12-16); the previous build emits data-group="knowledge" instead. Without this marker on /en the health check rolls the release back.
 ap = argparse.ArgumentParser(); ap.add_argument("--sha", required=True); ap.add_argument("--inspect", action="store_true")
 ap.add_argument("--prepare", action="store_true"); ap.add_argument("--activate", action="store_true"); a = ap.parse_args()
 SHA = a.sha.strip()

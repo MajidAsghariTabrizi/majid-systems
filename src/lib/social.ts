@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 
-import { SITE } from '@/content/shared';
+import { BRAND, SITE } from '@/content/shared';
 
 const OG_LOCALE = { en: 'en_US', fa: 'fa_IR' } as const;
 
@@ -26,11 +26,15 @@ export function socialMeta(opts: {
 }): Pick<Metadata, 'openGraph' | 'twitter' | 'alternates'> {
   const base = SITE.canonicalUrl;
   const image = opts.image ?? '/og/quantiviq-og.png';
-  const alt = opts.imageAlt ?? 'Quantiviq — Design the Company Around Better Decisions';
+  const alt = opts.imageAlt ?? BRAND.title;
+  // A page that declares its language variants also gets x-default (its English version).
+  // Pages that exist in one language only pass no map and get no hreflang, on purpose.
+  let languages = opts.languages;
+  if (languages && languages.en && !languages['x-default']) languages = { ...languages, 'x-default': languages.en };
   return {
     alternates: {
       canonical: opts.path,
-      ...(opts.languages ? { languages: opts.languages } : {}),
+      ...(languages ? { languages } : {}),
     },
     openGraph: {
       type: opts.type ?? 'website',

@@ -10,6 +10,7 @@ import { socialMeta } from '@/lib/social';
 import { SITE } from '@/content/shared';
 import { Reveal } from '@/components/Reveal';
 import { PILLAR_DEEP, PILLAR_PAGE_COPY } from './pillar-content';
+import { evidenceRoute } from '@/lib/evidence-route';
 
 /**
  * Pillar page (repositioning brief `6.2–6.4; deepened in Stage 4).
@@ -217,7 +218,7 @@ export default async function PillarPage({ params }: { params: { locale: string;
               <ul className="pillar-list pillar-cards">
                 {evidence.map((e) => (
                   <li key={e.id}>
-                    <Link href={e.route}>
+                    <Link href={evidenceRoute(l, e.route)}>
                       <strong>{e.title[l]}</strong>
                       <span>{e.summary[l]}</span>
                       <small>

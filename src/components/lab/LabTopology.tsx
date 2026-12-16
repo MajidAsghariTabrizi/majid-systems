@@ -231,6 +231,7 @@ export function LabTopology({ snap, locale, live }: { snap: LabSnapshot; locale:
                           }
                         }}
                       >
+                        <circle r={Math.max(r * 1.3, 15)} fill="transparent" aria-hidden="true" />{/* enlarged hit area: node tap targets stay >= 30 px */}
                         {(n.live ?? 0) > 0.15 && (
                           <circle r={r * 2.1} fill="url(#labNodeGlow)" opacity={Math.min(1, (n.live ?? 0) + 0.2)} />
                         )}
