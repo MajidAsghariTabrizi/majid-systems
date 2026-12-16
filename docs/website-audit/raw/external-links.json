@@ -1,0 +1,1771 @@
+[
+ {
+  "url": "http://www.prosci.com/hubfs/Website_English/2.downloads/thought-leadership/Best-Practices-in-Change-Management-TL-Article.pdf",
+  "status": 404,
+  "from": [
+   "/en/insights/inside-an-ai-native-transformation-mission",
+   "/en/insights/the-90-day-ai-transformation-roadmap",
+   "/en/insights/why-ai-transformation-fails-without-change-management",
+   "/fa/insights/inside-an-ai-native-transformation-mission",
+   "/fa/insights/the-90-day-ai-transformation-roadmap",
+   "/fa/insights/why-ai-transformation-fails-without-change-management"
+  ]
+ },
+ {
+  "url": "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/",
+  "status": 200,
+  "from": [
+   "/en/insights/agentic-ai-governance-by-design",
+   "/en/insights/ai-agent-evaluation-for-business-outcomes",
+   "/en/insights/human-in-the-loop-vs-human-on-the-loop",
+   "/en/insights/inside-an-ai-native-transformation-mission",
+   "/fa/insights/agentic-ai-governance-by-design",
+   "/fa/insights/ai-agent-evaluation-for-business-outcomes",
+   "/fa/insights/human-in-the-loop-vs-human-on-the-loop",
+   "/fa/insights/inside-an-ai-native-transformation-mission"
+  ]
+ },
+ {
+  "url": "https://arxiv.org/html/2503.14499v2",
+  "status": 200,
+  "from": [
+   "/en/insights/ai-agent-evaluation-for-business-outcomes",
+   "/en/insights/ai-native-supply-chain-decision-intelligence",
+   "/en/insights/human-in-the-loop-vs-human-on-the-loop",
+   "/fa/insights/ai-agent-evaluation-for-business-outcomes",
+   "/fa/insights/ai-native-supply-chain-decision-intelligence",
+   "/fa/insights/human-in-the-loop-vs-human-on-the-loop"
+  ]
+ },
+ {
+  "url": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/only-6-of-companies-see-significant-financial-gains-from-ai/134990221",
+  "status": "ERR URLError",
+  "from": [
+   "/en/insights/ai-adoption-is-not-ai-transformation",
+   "/en/insights/inside-an-ai-native-transformation-mission",
+   "/en/insights/measuring-ai-value-beyond-productivity",
+   "/en/insights/the-90-day-ai-transformation-roadmap",
+   "/en/insights/the-ai-transformation-value-ledger",
+   "/en/insights/who-owns-ai-transformation",
+   "/fa/insights/ai-adoption-is-not-ai-transformation",
+   "/fa/insights/inside-an-ai-native-transformation-mission",
+   "/fa/insights/measuring-ai-value-beyond-productivity",
+   "/fa/insights/the-90-day-ai-transformation-roadmap",
+   "/fa/insights/the-ai-transformation-value-ledger",
+   "/fa/insights/who-owns-ai-transformation"
+  ]
+ },
+ {
+  "url": "https://fortune.com/2025/08/18/mit-report-95-percent-generative-ai-pilots-at-companies-failing-cfo/",
+  "status": 200,
+  "from": [
+   "/en/insights/ai-adoption-is-not-ai-transformation",
+   "/en/insights/from-ai-prototype-to-production",
+   "/en/insights/prioritizing-high-value-ai-missions",
+   "/en/insights/the-agentic-mission-factory",
+   "/en/insights/the-ai-transformation-value-ledger",
+   "/en/insights/why-ai-transformation-fails-without-change-management",
+   "/fa/insights/ai-adoption-is-not-ai-transformation",
+   "/fa/insights/from-ai-prototype-to-production",
+   "/fa/insights/prioritizing-high-value-ai-missions",
+   "/fa/insights/the-agentic-mission-factory",
+   "/fa/insights/the-ai-transformation-value-ledger",
+   "/fa/insights/why-ai-transformation-fails-without-change-management"
+  ]
+ },
+ {
+  "url": "https://github.com/Canner/WrenAI",
+  "status": 200,
+  "from": [
+   "/en/insights/enterprise-ai-stack",
+   "/fa/insights/enterprise-ai-stack"
+  ]
+ },
+ {
+  "url": "https://github.com/HolmesGPT/holmesgpt",
+  "status": 200,
+  "from": [
+   "/en/insights/enterprise-ai-stack",
+   "/fa/insights/enterprise-ai-stack"
+  ]
+ },
+ {
+  "url": "https://github.com/MajidAsghariTabrizi",
+  "status": 200,
+  "from": [
+   "/en",
+   "/en/about",
+   "/en/contact",
+   "/en/explore",
+   "/en/insights",
+   "/en/insights/agentic-ai-for-fmcg-commercial-operations",
+   "/en/insights/agentic-ai-governance-by-design",
+   "/en/insights/ai-adoption-is-not-ai-transformation",
+   "/en/insights/ai-agent-evaluation-for-business-outcomes",
+   "/en/insights/ai-native-supply-chain-decision-intelligence",
+   "/en/insights/author",
+   "/en/insights/books",
+   "/en/insights/books/ai-engineering",
+   "/en/insights/books/ai-snake-oil",
+   "/en/insights/books/co-intelligence",
+   "/en/insights/books/competing-in-the-age-of-ai",
+   "/en/insights/books/designing-machine-learning-systems",
+   "/en/insights/books/human-plus-machine",
+   "/en/insights/books/power-and-prediction",
+   "/en/insights/books/rewired",
+   "/en/insights/books/the-ai-savvy-leader",
+   "/en/insights/books/the-alignment-problem",
+   "/en/insights/designing-human-and-ai-product-teams",
+   "/en/insights/enterprise-ai-stack",
+   "/en/insights/from-ai-prototype-to-production",
+   "/en/insights/from-org-charts-to-orchestration-charts",
+   "/en/insights/human-in-the-loop-vs-human-on-the-loop",
+   "/en/insights/inside-an-ai-native-transformation-mission",
+   "/en/insights/measuring-ai-value-beyond-productivity",
+   "/en/insights/methodology",
+   "/en/insights/prioritizing-high-value-ai-missions",
+   "/en/insights/recovering-revenue-inventory-pricing-promotions",
+   "/en/insights/the-90-day-ai-transformation-roadmap",
+   "/en/insights/the-agentic-mission-factory",
+   "/en/insights/the-ai-native-product-operating-model",
+   "/en/insights/the-ai-transformation-value-ledger",
+   "/en/insights/the-real-cost-of-enterprise-ai-agents",
+   "/en/insights/topics/ai-native-operations",
+   "/en/insights/topics/applied-industry",
+   "/en/insights/topics/economics-value",
+   "/en/insights/topics/transformation-strategy",
+   "/en/insights/topics/trust-governance",
+   "/en/insights/who-owns-ai-transformation",
+   "/en/insights/why-ai-transformation-fails-without-change-management",
+   "/en/lab",
+   "/en/leadership",
+   "/en/method",
+   "/en/mind",
+   "/en/mind/flows",
+   "/en/privacy",
+   "/en/proof",
+   "/en/services",
+   "/en/solutions",
+   "/en/solutions/agent-ready-commerce",
+   "/en/solutions/agent-ready-commerce/request",
+   "/en/solutions/business-continuity",
+   "/en/solutions/business-continuity/request",
+   "/en/solutions/cash-recovery",
+   "/en/solutions/cash-recovery/request",
+   "/en/solutions/cashflow-intelligence",
+   "/en/solutions/cashflow-intelligence/request",
+   "/en/solutions/catalog-enrichment",
+   "/en/solutions/catalog-enrichment/request",
+   "/en/solutions/catalog-syndication",
+   "/en/solutions/catalog-syndication/request",
+   "/en/solutions/commission-audit",
+   "/en/solutions/commission-audit/request",
+   "/en/solutions/competitor-monitoring",
+   "/en/solutions/competitor-monitoring/request",
+   "/en/solutions/complaint-resolution",
+   "/en/solutions/complaint-resolution/request",
+   "/en/solutions/contract-intelligence",
+   "/en/solutions/contract-intelligence/request",
+   "/en/solutions/credit-risk-monitor",
+   "/en/solutions/credit-risk-monitor/request",
+   "/en/solutions/customer-selfservice",
+   "/en/solutions/customer-selfservice/request",
+   "/en/solutions/customer-support-copilot",
+   "/en/solutions/customer-support-copilot/request",
+   "/en/solutions/document-approval",
+   "/en/solutions/document-approval/request",
+   "/en/solutions/executive-intelligence",
+   "/en/solutions/executive-intelligence/request",
+   "/en/solutions/financial-reconciliation",
+   "/en/solutions/financial-reconciliation/request",
+   "/en/solutions/find",
+   "/en/solutions/intelligent-crm",
+   "/en/solutions/intelligent-crm/request",
+   "/en/solutions/inventory-sync-monitor",
+   "/en/solutions/inventory-sync-monitor/request",
+   "/en/solutions/invoice-extraction",
+   "/en/solutions/invoice-extraction/request",
+   "/en/solutions/lead-qualification",
+   "/en/solutions/lead-qualification/request",
+   "/en/solutions/legacy-automation",
+   "/en/solutions/legacy-automation/request",
+   "/en/solutions/multichannel-order-management",
+   "/en/solutions/multichannel-order-management/request",
+   "/en/solutions/omnichannel-sales",
+   "/en/solutions/omnichannel-sales/request",
+   "/en/solutions/order-exception-desk",
+   "/en/solutions/order-exception-desk/request",
+   "/en/solutions/payment-matching",
+   "/en/solutions/payment-matching/request",
+   "/en/solutions/persian-voice-operator",
+   "/en/solutions/persian-voice-operator/request",
+   "/en/solutions/policy-assistant",
+   "/en/solutions/policy-assistant/request",
+   "/en/solutions/pricing-intelligence",
+   "/en/solutions/pricing-intelligence/request",
+   "/en/solutions/private-knowledge-ai",
+   "/en/solutions/private-knowledge-ai/request",
+   "/en/solutions/proposal-followup",
+   "/en/solutions/proposal-followup/request",
+   "/en/solutions/purchase-order-automation",
+   "/en/solutions/purchase-order-automation/request",
+   "/en/solutions/quote-desk",
+   "/en/solutions/quote-desk/request",
+   "/en/solutions/reorder-assistant",
+   "/en/solutions/reorder-assistant/request",
+   "/en/solutions/returns-automation",
+   "/en/solutions/returns-automation/request",
+   "/en/solutions/sales-appointment-desk",
+   "/en/solutions/sales-appointment-desk/request",
+   "/en/solutions/sales-forecasting",
+   "/en/solutions/sales-forecasting/request",
+   "/en/solutions/seller-onboarding",
+   "/en/solutions/seller-onboarding/request",
+   "/en/solutions/supplier-intelligence",
+   "/en/solutions/supplier-intelligence/request",
+   "/en/solutions/wholesale-order-portal",
+   "/en/solutions/wholesale-order-portal/request",
+   "/en/solutions/workflow-orchestration",
+   "/en/solutions/workflow-orchestration/request",
+   "/en/system",
+   "/engineering",
+   "/fa",
+   "/fa/about",
+   "/fa/contact",
+   "/fa/explore",
+   "/fa/insights",
+   "/fa/insights/agentic-ai-for-fmcg-commercial-operations",
+   "/fa/insights/agentic-ai-governance-by-design",
+   "/fa/insights/ai-adoption-is-not-ai-transformation",
+   "/fa/insights/ai-agent-evaluation-for-business-outcomes",
+   "/fa/insights/ai-native-supply-chain-decision-intelligence",
+   "/fa/insights/author",
+   "/fa/insights/books",
+   "/fa/insights/books/ai-engineering",
+   "/fa/insights/books/ai-snake-oil",
+   "/fa/insights/books/co-intelligence",
+   "/fa/insights/books/competing-in-the-age-of-ai",
+   "/fa/insights/books/designing-machine-learning-systems",
+   "/fa/insights/books/human-plus-machine",
+   "/fa/insights/books/power-and-prediction",
+   "/fa/insights/books/rewired",
+   "/fa/insights/books/the-ai-savvy-leader",
+   "/fa/insights/books/the-alignment-problem",
+   "/fa/insights/designing-human-and-ai-product-teams",
+   "/fa/insights/enterprise-ai-stack",
+   "/fa/insights/from-ai-prototype-to-production",
+   "/fa/insights/from-org-charts-to-orchestration-charts",
+   "/fa/insights/human-in-the-loop-vs-human-on-the-loop",
+   "/fa/insights/inside-an-ai-native-transformation-mission",
+   "/fa/insights/measuring-ai-value-beyond-productivity",
+   "/fa/insights/methodology",
+   "/fa/insights/prioritizing-high-value-ai-missions",
+   "/fa/insights/recovering-revenue-inventory-pricing-promotions",
+   "/fa/insights/the-90-day-ai-transformation-roadmap",
+   "/fa/insights/the-agentic-mission-factory",
+   "/fa/insights/the-ai-native-product-operating-model",
+   "/fa/insights/the-ai-transformation-value-ledger",
+   "/fa/insights/the-real-cost-of-enterprise-ai-agents",
+   "/fa/insights/topics/ai-native-operations",
+   "/fa/insights/topics/applied-industry",
+   "/fa/insights/topics/economics-value",
+   "/fa/insights/topics/transformation-strategy",
+   "/fa/insights/topics/trust-governance",
+   "/fa/insights/who-owns-ai-transformation",
+   "/fa/insights/why-ai-transformation-fails-without-change-management",
+   "/fa/lab",
+   "/fa/leadership",
+   "/fa/method",
+   "/fa/mind",
+   "/fa/mind/flows",
+   "/fa/privacy",
+   "/fa/proof",
+   "/fa/services",
+   "/fa/solutions",
+   "/fa/solutions/agent-ready-commerce",
+   "/fa/solutions/agent-ready-commerce/request",
+   "/fa/solutions/business-continuity",
+   "/fa/solutions/business-continuity/request",
+   "/fa/solutions/cash-recovery",
+   "/fa/solutions/cash-recovery/request",
+   "/fa/solutions/cashflow-intelligence",
+   "/fa/solutions/cashflow-intelligence/request",
+   "/fa/solutions/catalog-enrichment",
+   "/fa/solutions/catalog-enrichment/request",
+   "/fa/solutions/catalog-syndication",
+   "/fa/solutions/catalog-syndication/request",
+   "/fa/solutions/commission-audit",
+   "/fa/solutions/commission-audit/request",
+   "/fa/solutions/competitor-monitoring",
+   "/fa/solutions/competitor-monitoring/request",
+   "/fa/solutions/complaint-resolution",
+   "/fa/solutions/complaint-resolution/request",
+   "/fa/solutions/contract-intelligence",
+   "/fa/solutions/contract-intelligence/request",
+   "/fa/solutions/credit-risk-monitor",
+   "/fa/solutions/credit-risk-monitor/request",
+   "/fa/solutions/customer-selfservice",
+   "/fa/solutions/customer-selfservice/request",
+   "/fa/solutions/customer-support-copilot",
+   "/fa/solutions/customer-support-copilot/request",
+   "/fa/solutions/document-approval",
+   "/fa/solutions/document-approval/request",
+   "/fa/solutions/executive-intelligence",
+   "/fa/solutions/executive-intelligence/request",
+   "/fa/solutions/financial-reconciliation",
+   "/fa/solutions/financial-reconciliation/request",
+   "/fa/solutions/find",
+   "/fa/solutions/intelligent-crm",
+   "/fa/solutions/intelligent-crm/request",
+   "/fa/solutions/inventory-sync-monitor",
+   "/fa/solutions/inventory-sync-monitor/request",
+   "/fa/solutions/invoice-extraction",
+   "/fa/solutions/invoice-extraction/request",
+   "/fa/solutions/lead-qualification",
+   "/fa/solutions/lead-qualification/request",
+   "/fa/solutions/legacy-automation",
+   "/fa/solutions/legacy-automation/request",
+   "/fa/solutions/multichannel-order-management",
+   "/fa/solutions/multichannel-order-management/request",
+   "/fa/solutions/omnichannel-sales",
+   "/fa/solutions/omnichannel-sales/request",
+   "/fa/solutions/order-exception-desk",
+   "/fa/solutions/order-exception-desk/request",
+   "/fa/solutions/payment-matching",
+   "/fa/solutions/payment-matching/request",
+   "/fa/solutions/persian-voice-operator",
+   "/fa/solutions/persian-voice-operator/request",
+   "/fa/solutions/policy-assistant",
+   "/fa/solutions/policy-assistant/request",
+   "/fa/solutions/pricing-intelligence",
+   "/fa/solutions/pricing-intelligence/request",
+   "/fa/solutions/private-knowledge-ai",
+   "/fa/solutions/private-knowledge-ai/request",
+   "/fa/solutions/proposal-followup",
+   "/fa/solutions/proposal-followup/request",
+   "/fa/solutions/purchase-order-automation",
+   "/fa/solutions/purchase-order-automation/request",
+   "/fa/solutions/quote-desk",
+   "/fa/solutions/quote-desk/request",
+   "/fa/solutions/reorder-assistant",
+   "/fa/solutions/reorder-assistant/request",
+   "/fa/solutions/returns-automation",
+   "/fa/solutions/returns-automation/request",
+   "/fa/solutions/sales-appointment-desk",
+   "/fa/solutions/sales-appointment-desk/request",
+   "/fa/solutions/sales-forecasting",
+   "/fa/solutions/sales-forecasting/request",
+   "/fa/solutions/seller-onboarding",
+   "/fa/solutions/seller-onboarding/request",
+   "/fa/solutions/supplier-intelligence",
+   "/fa/solutions/supplier-intelligence/request",
+   "/fa/solutions/wholesale-order-portal",
+   "/fa/solutions/wholesale-order-portal/request",
+   "/fa/solutions/workflow-orchestration",
+   "/fa/solutions/workflow-orchestration/request",
+   "/fa/system",
+   "/journey",
+   "/notes",
+   "/notes/agents-need-a-kernel",
+   "/notes/ai-needs-infrastructure",
+   "/notes/economic-correctness-matters",
+   "/notes/fail-closed-is-not-fast",
+   "/notes/one-stable-interface",
+   "/notes/product-thinking-changes-engineering",
+   "/notes/production-is-part-of-the-product",
+   "/notes/reliability-beats-cleverness",
+   "/notes/small-kernel-large-surface",
+   "/notes/trust-is-a-product",
+   "/open-source",
+   "/profile",
+   "/resume",
+   "/work",
+   "/work/free-best-router",
+   "/work/phoenix",
+   "/work/smart-trader",
+   "/work/universal-engineering-agent"
+  ]
+ },
+ {
+  "url": "https://github.com/MajidAsghariTabrizi/Arbitrum",
+  "status": 200,
+  "from": [
+   "/open-source"
+  ]
+ },
+ {
+  "url": "https://github.com/MajidAsghariTabrizi/anti-gravity-phoenix-v4",
+  "status": 200,
+  "from": [
+   "/open-source",
+   "/work/phoenix"
+  ]
+ },
+ {
+  "url": "https://github.com/MajidAsghariTabrizi/awesome-deepseek-harness",
+  "status": 200,
+  "from": [
+   "/open-source"
+  ]
+ },
+ {
+  "url": "https://github.com/MajidAsghariTabrizi/awesome-deepseek-harness-plugins",
+  "status": 200,
+  "from": [
+   "/open-source"
+  ]
+ },
+ {
+  "url": "https://github.com/MajidAsghariTabrizi/awesome-dsh-plugin",
+  "status": 200,
+  "from": [
+   "/open-source"
+  ]
+ },
+ {
+  "url": "https://github.com/MajidAsghariTabrizi/free-best-router",
+  "status": 200,
+  "from": [
+   "/journey",
+   "/open-source",
+   "/work/free-best-router"
+  ]
+ },
+ {
+  "url": "https://github.com/MajidAsghariTabrizi/majid-systems",
+  "status": 200,
+  "from": [
+   "/open-source"
+  ]
+ },
+ {
+  "url": "https://github.com/MajidAsghariTabrizi/medusa",
+  "status": 200,
+  "from": [
+   "/open-source"
+  ]
+ },
+ {
+  "url": "https://github.com/MajidAsghariTabrizi/payload",
+  "status": 200,
+  "from": [
+   "/open-source"
+  ]
+ },
+ {
+  "url": "https://github.com/MajidAsghariTabrizi/saleor",
+  "status": 200,
+  "from": [
+   "/open-source"
+  ]
+ },
+ {
+  "url": "https://github.com/MajidAsghariTabrizi/smart-trader",
+  "status": 200,
+  "from": [
+   "/open-source",
+   "/work/smart-trader"
+  ]
+ },
+ {
+  "url": "https://github.com/MajidAsghariTabrizi/universal-engineering-agent",
+  "status": 200,
+  "from": [
+   "/journey",
+   "/open-source",
+   "/work/universal-engineering-agent"
+  ]
+ },
+ {
+  "url": "https://github.com/MajidAsghariTabrizi/v3-periphery",
+  "status": 200,
+  "from": [
+   "/open-source"
+  ]
+ },
+ {
+  "url": "https://github.com/getzep/graphiti",
+  "status": 200,
+  "from": [
+   "/en/insights/enterprise-ai-stack",
+   "/fa/insights/enterprise-ai-stack"
+  ]
+ },
+ {
+  "url": "https://github.com/onyx-dot-app/onyx",
+  "status": 200,
+  "from": [
+   "/en/insights/enterprise-ai-stack",
+   "/fa/insights/enterprise-ai-stack"
+  ]
+ },
+ {
+  "url": "https://github.com/open-metadata/OpenMetadata",
+  "status": 200,
+  "from": [
+   "/en/insights/enterprise-ai-stack",
+   "/fa/insights/enterprise-ai-stack"
+  ]
+ },
+ {
+  "url": "https://ingramacademic.com/products/ai-engineering-9781098166304",
+  "status": 403,
+  "from": [
+   "/en/insights/books/ai-engineering",
+   "/fa/insights/books/ai-engineering"
+  ]
+ },
+ {
+  "url": "https://ingramacademic.com/products/ai-snake-oil-9780691249131",
+  "status": 403,
+  "from": [
+   "/en/insights/books/ai-snake-oil",
+   "/fa/insights/books/ai-snake-oil"
+  ]
+ },
+ {
+  "url": "https://openlibrary.org/books/OL28126189M/The_Alignment_Problem",
+  "status": 200,
+  "from": [
+   "/en/insights/books/the-alignment-problem",
+   "/fa/insights/books/the-alignment-problem"
+  ]
+ },
+ {
+  "url": "https://openlibrary.org/isbn/9780393635829",
+  "status": 200,
+  "from": [
+   "/en/insights/books/the-alignment-problem",
+   "/fa/insights/books/the-alignment-problem"
+  ]
+ },
+ {
+  "url": "https://openlibrary.org/isbn/9780593716717",
+  "status": 200,
+  "from": [
+   "/en/insights/books/co-intelligence",
+   "/fa/insights/books/co-intelligence"
+  ]
+ },
+ {
+  "url": "https://openlibrary.org/isbn/9780691249131",
+  "status": 200,
+  "from": [
+   "/en/insights/books/ai-snake-oil",
+   "/fa/insights/books/ai-snake-oil"
+  ]
+ },
+ {
+  "url": "https://openlibrary.org/isbn/9781098107963",
+  "status": 200,
+  "from": [
+   "/en/insights/books/designing-machine-learning-systems",
+   "/fa/insights/books/designing-machine-learning-systems"
+  ]
+ },
+ {
+  "url": "https://openlibrary.org/isbn/9781098166304",
+  "status": 200,
+  "from": [
+   "/en/insights/books/ai-engineering",
+   "/fa/insights/books/ai-engineering"
+  ]
+ },
+ {
+  "url": "https://openlibrary.org/isbn/9781394381906",
+  "status": 404,
+  "from": [
+   "/en/insights/books/rewired",
+   "/fa/insights/books/rewired"
+  ]
+ },
+ {
+  "url": "https://openlibrary.org/isbn/9781633697621",
+  "status": 200,
+  "from": [
+   "/en/insights/books/competing-in-the-age-of-ai",
+   "/fa/insights/books/competing-in-the-age-of-ai"
+  ]
+ },
+ {
+  "url": "https://openlibrary.org/isbn/9781647824198",
+  "status": 200,
+  "from": [
+   "/en/insights/books/power-and-prediction",
+   "/fa/insights/books/power-and-prediction"
+  ]
+ },
+ {
+  "url": "https://openlibrary.org/isbn/9781647826239",
+  "status": 200,
+  "from": [
+   "/en/insights/books/the-ai-savvy-leader",
+   "/fa/insights/books/the-ai-savvy-leader"
+  ]
+ },
+ {
+  "url": "https://openlibrary.org/isbn/9781647827205",
+  "status": 200,
+  "from": [
+   "/en/insights/books/human-plus-machine",
+   "/fa/insights/books/human-plus-machine"
+  ]
+ },
+ {
+  "url": "https://pubsonline.informs.org/doi/10.1287/orsc.2025.21838",
+  "status": 403,
+  "from": [
+   "/en/insights/ai-adoption-is-not-ai-transformation",
+   "/en/insights/designing-human-and-ai-product-teams",
+   "/en/insights/human-in-the-loop-vs-human-on-the-loop",
+   "/en/insights/measuring-ai-value-beyond-productivity",
+   "/en/insights/prioritizing-high-value-ai-missions",
+   "/en/insights/the-ai-native-product-operating-model",
+   "/fa/insights/ai-adoption-is-not-ai-transformation",
+   "/fa/insights/designing-human-and-ai-product-teams",
+   "/fa/insights/human-in-the-loop-vs-human-on-the-loop",
+   "/fa/insights/measuring-ai-value-beyond-productivity",
+   "/fa/insights/prioritizing-high-value-ai-missions",
+   "/fa/insights/the-ai-native-product-operating-model"
+  ]
+ },
+ {
+  "url": "https://store.hbr.org/product/human-machine-updated-and-expanded-reimagining-work-in-the-age-of-ai/10724",
+  "status": 200,
+  "from": [
+   "/en/insights/books/human-plus-machine",
+   "/fa/insights/books/human-plus-machine"
+  ]
+ },
+ {
+  "url": "https://store.hbr.org/product/power-and-prediction-the-disruptive-economics-of-artificial-intelligence/10580",
+  "status": 200,
+  "from": [
+   "/en/insights/books/power-and-prediction",
+   "/fa/insights/books/power-and-prediction"
+  ]
+ },
+ {
+  "url": "https://store.hbr.org/product/the-ai-savvy-leader-nine-ways-to-take-back-control-and-make-ai-work/10688",
+  "status": 200,
+  "from": [
+   "/en/insights/books/the-ai-savvy-leader",
+   "/fa/insights/books/the-ai-savvy-leader"
+  ]
+ },
+ {
+  "url": "https://trilateralresearch.com/responsible-ai/eu-ai-act-implementation-timeline-mapping-your-models-to-the-new-risk-tiers",
+  "status": "ERR URLError",
+  "from": [
+   "/en/insights/agentic-ai-governance-by-design",
+   "/fa/insights/agentic-ai-governance-by-design"
+  ]
+ },
+ {
+  "url": "https://validant.ai/signal/controlling-agents-triples-their-value",
+  "status": 200,
+  "from": [
+   "/en/insights/agentic-ai-governance-by-design",
+   "/fa/insights/agentic-ai-governance-by-design"
+  ]
+ },
+ {
+  "url": "https://www.bcg.com/publications/2026/ai-share-it-budgets-rising-fast",
+  "status": 403,
+  "from": [
+   "/en/insights/the-real-cost-of-enterprise-ai-agents",
+   "/en/insights/who-owns-ai-transformation",
+   "/fa/insights/the-real-cost-of-enterprise-ai-agents",
+   "/fa/insights/who-owns-ai-transformation"
+  ]
+ },
+ {
+  "url": "https://www.bcg.com/publications/2026/the-formula-for-agentic-ai-value",
+  "status": 403,
+  "from": [
+   "/en/insights/agentic-ai-for-fmcg-commercial-operations",
+   "/en/insights/ai-agent-evaluation-for-business-outcomes",
+   "/en/insights/inside-an-ai-native-transformation-mission",
+   "/en/insights/measuring-ai-value-beyond-productivity",
+   "/en/insights/prioritizing-high-value-ai-missions",
+   "/en/insights/the-90-day-ai-transformation-roadmap",
+   "/en/insights/the-agentic-mission-factory",
+   "/en/insights/the-ai-transformation-value-ledger",
+   "/fa/insights/agentic-ai-for-fmcg-commercial-operations",
+   "/fa/insights/ai-agent-evaluation-for-business-outcomes",
+   "/fa/insights/inside-an-ai-native-transformation-mission",
+   "/fa/insights/measuring-ai-value-beyond-productivity",
+   "/fa/insights/prioritizing-high-value-ai-missions",
+   "/fa/insights/the-90-day-ai-transformation-roadmap",
+   "/fa/insights/the-agentic-mission-factory",
+   "/fa/insights/the-ai-transformation-value-ledger"
+  ]
+ },
+ {
+  "url": "https://www.deloitte.com/ca/en/services/consulting/perspectives/the-state-of-generative-ai-in-the-enterprise-q4-report.html",
+  "status": 403,
+  "from": [
+   "/en/insights/the-real-cost-of-enterprise-ai-agents",
+   "/fa/insights/the-real-cost-of-enterprise-ai-agents"
+  ]
+ },
+ {
+  "url": "https://www.deloitte.com/content/dam/assets-shared/docs/alliances/google/2026/scaling-agentic-ai-pov.pdf",
+  "status": 403,
+  "from": [
+   "/en/insights/from-ai-prototype-to-production",
+   "/en/insights/the-agentic-mission-factory",
+   "/en/insights/the-ai-native-product-operating-model",
+   "/fa/insights/from-ai-prototype-to-production",
+   "/fa/insights/the-agentic-mission-factory",
+   "/fa/insights/the-ai-native-product-operating-model"
+  ]
+ },
+ {
+  "url": "https://www.deloitte.com/it/it/issues/generative-ai/ai-roi-the-paradox-of-rising-investment-and-elusive-returns.html",
+  "status": 403,
+  "from": [
+   "/en/insights/measuring-ai-value-beyond-productivity",
+   "/en/insights/the-ai-transformation-value-ledger",
+   "/fa/insights/measuring-ai-value-beyond-productivity",
+   "/fa/insights/the-ai-transformation-value-ledger"
+  ]
+ },
+ {
+  "url": "https://www.gartner.com/en/articles/ai-agent-reality-check",
+  "status": 403,
+  "from": [
+   "/en/insights/ai-agent-evaluation-for-business-outcomes",
+   "/en/insights/ai-native-supply-chain-decision-intelligence",
+   "/en/insights/from-ai-prototype-to-production",
+   "/en/insights/human-in-the-loop-vs-human-on-the-loop",
+   "/en/insights/the-real-cost-of-enterprise-ai-agents",
+   "/fa/insights/ai-agent-evaluation-for-business-outcomes",
+   "/fa/insights/ai-native-supply-chain-decision-intelligence",
+   "/fa/insights/from-ai-prototype-to-production",
+   "/fa/insights/human-in-the-loop-vs-human-on-the-loop",
+   "/fa/insights/the-real-cost-of-enterprise-ai-agents"
+  ]
+ },
+ {
+  "url": "https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027",
+  "status": 403,
+  "from": [
+   "/en/insights/agentic-ai-governance-by-design",
+   "/en/insights/ai-adoption-is-not-ai-transformation",
+   "/en/insights/from-ai-prototype-to-production",
+   "/en/insights/prioritizing-high-value-ai-missions",
+   "/en/insights/the-90-day-ai-transformation-roadmap",
+   "/en/insights/the-ai-transformation-value-ledger",
+   "/en/insights/the-real-cost-of-enterprise-ai-agents",
+   "/fa/insights/agentic-ai-governance-by-design",
+   "/fa/insights/ai-adoption-is-not-ai-transformation",
+   "/fa/insights/from-ai-prototype-to-production",
+   "/fa/insights/prioritizing-high-value-ai-missions",
+   "/fa/insights/the-90-day-ai-transformation-roadmap",
+   "/fa/insights/the-ai-transformation-value-ledger",
+   "/fa/insights/the-real-cost-of-enterprise-ai-agents"
+  ]
+ },
+ {
+  "url": "https://www.harvard.com/book/9781098107963",
+  "status": 403,
+  "from": [
+   "/en/insights/books/designing-machine-learning-systems",
+   "/fa/insights/books/designing-machine-learning-systems"
+  ]
+ },
+ {
+  "url": "https://www.harvard.com/book/9781633697621",
+  "status": 403,
+  "from": [
+   "/en/insights/books/competing-in-the-age-of-ai",
+   "/fa/insights/books/competing-in-the-age-of-ai"
+  ]
+ },
+ {
+  "url": "https://www.linkedin.com/in/majid-asghari",
+  "status": 999,
+  "from": [
+   "/en/leadership",
+   "/fa/leadership"
+  ]
+ },
+ {
+  "url": "https://www.linkedin.com/in/majid-asghari/",
+  "status": 999,
+  "from": [
+   "/en",
+   "/en/about",
+   "/en/contact",
+   "/en/explore",
+   "/en/insights",
+   "/en/insights/agentic-ai-for-fmcg-commercial-operations",
+   "/en/insights/agentic-ai-governance-by-design",
+   "/en/insights/ai-adoption-is-not-ai-transformation",
+   "/en/insights/ai-agent-evaluation-for-business-outcomes",
+   "/en/insights/ai-native-supply-chain-decision-intelligence",
+   "/en/insights/author",
+   "/en/insights/books",
+   "/en/insights/books/ai-engineering",
+   "/en/insights/books/ai-snake-oil",
+   "/en/insights/books/co-intelligence",
+   "/en/insights/books/competing-in-the-age-of-ai",
+   "/en/insights/books/designing-machine-learning-systems",
+   "/en/insights/books/human-plus-machine",
+   "/en/insights/books/power-and-prediction",
+   "/en/insights/books/rewired",
+   "/en/insights/books/the-ai-savvy-leader",
+   "/en/insights/books/the-alignment-problem",
+   "/en/insights/designing-human-and-ai-product-teams",
+   "/en/insights/enterprise-ai-stack",
+   "/en/insights/from-ai-prototype-to-production",
+   "/en/insights/from-org-charts-to-orchestration-charts",
+   "/en/insights/human-in-the-loop-vs-human-on-the-loop",
+   "/en/insights/inside-an-ai-native-transformation-mission",
+   "/en/insights/measuring-ai-value-beyond-productivity",
+   "/en/insights/methodology",
+   "/en/insights/prioritizing-high-value-ai-missions",
+   "/en/insights/recovering-revenue-inventory-pricing-promotions",
+   "/en/insights/the-90-day-ai-transformation-roadmap",
+   "/en/insights/the-agentic-mission-factory",
+   "/en/insights/the-ai-native-product-operating-model",
+   "/en/insights/the-ai-transformation-value-ledger",
+   "/en/insights/the-real-cost-of-enterprise-ai-agents",
+   "/en/insights/topics/ai-native-operations",
+   "/en/insights/topics/applied-industry",
+   "/en/insights/topics/economics-value",
+   "/en/insights/topics/transformation-strategy",
+   "/en/insights/topics/trust-governance",
+   "/en/insights/who-owns-ai-transformation",
+   "/en/insights/why-ai-transformation-fails-without-change-management",
+   "/en/lab",
+   "/en/leadership",
+   "/en/method",
+   "/en/mind",
+   "/en/mind/flows",
+   "/en/privacy",
+   "/en/proof",
+   "/en/services",
+   "/en/solutions",
+   "/en/solutions/agent-ready-commerce",
+   "/en/solutions/agent-ready-commerce/request",
+   "/en/solutions/business-continuity",
+   "/en/solutions/business-continuity/request",
+   "/en/solutions/cash-recovery",
+   "/en/solutions/cash-recovery/request",
+   "/en/solutions/cashflow-intelligence",
+   "/en/solutions/cashflow-intelligence/request",
+   "/en/solutions/catalog-enrichment",
+   "/en/solutions/catalog-enrichment/request",
+   "/en/solutions/catalog-syndication",
+   "/en/solutions/catalog-syndication/request",
+   "/en/solutions/commission-audit",
+   "/en/solutions/commission-audit/request",
+   "/en/solutions/competitor-monitoring",
+   "/en/solutions/competitor-monitoring/request",
+   "/en/solutions/complaint-resolution",
+   "/en/solutions/complaint-resolution/request",
+   "/en/solutions/contract-intelligence",
+   "/en/solutions/contract-intelligence/request",
+   "/en/solutions/credit-risk-monitor",
+   "/en/solutions/credit-risk-monitor/request",
+   "/en/solutions/customer-selfservice",
+   "/en/solutions/customer-selfservice/request",
+   "/en/solutions/customer-support-copilot",
+   "/en/solutions/customer-support-copilot/request",
+   "/en/solutions/document-approval",
+   "/en/solutions/document-approval/request",
+   "/en/solutions/executive-intelligence",
+   "/en/solutions/executive-intelligence/request",
+   "/en/solutions/financial-reconciliation",
+   "/en/solutions/financial-reconciliation/request",
+   "/en/solutions/find",
+   "/en/solutions/intelligent-crm",
+   "/en/solutions/intelligent-crm/request",
+   "/en/solutions/inventory-sync-monitor",
+   "/en/solutions/inventory-sync-monitor/request",
+   "/en/solutions/invoice-extraction",
+   "/en/solutions/invoice-extraction/request",
+   "/en/solutions/lead-qualification",
+   "/en/solutions/lead-qualification/request",
+   "/en/solutions/legacy-automation",
+   "/en/solutions/legacy-automation/request",
+   "/en/solutions/multichannel-order-management",
+   "/en/solutions/multichannel-order-management/request",
+   "/en/solutions/omnichannel-sales",
+   "/en/solutions/omnichannel-sales/request",
+   "/en/solutions/order-exception-desk",
+   "/en/solutions/order-exception-desk/request",
+   "/en/solutions/payment-matching",
+   "/en/solutions/payment-matching/request",
+   "/en/solutions/persian-voice-operator",
+   "/en/solutions/persian-voice-operator/request",
+   "/en/solutions/policy-assistant",
+   "/en/solutions/policy-assistant/request",
+   "/en/solutions/pricing-intelligence",
+   "/en/solutions/pricing-intelligence/request",
+   "/en/solutions/private-knowledge-ai",
+   "/en/solutions/private-knowledge-ai/request",
+   "/en/solutions/proposal-followup",
+   "/en/solutions/proposal-followup/request",
+   "/en/solutions/purchase-order-automation",
+   "/en/solutions/purchase-order-automation/request",
+   "/en/solutions/quote-desk",
+   "/en/solutions/quote-desk/request",
+   "/en/solutions/reorder-assistant",
+   "/en/solutions/reorder-assistant/request",
+   "/en/solutions/returns-automation",
+   "/en/solutions/returns-automation/request",
+   "/en/solutions/sales-appointment-desk",
+   "/en/solutions/sales-appointment-desk/request",
+   "/en/solutions/sales-forecasting",
+   "/en/solutions/sales-forecasting/request",
+   "/en/solutions/seller-onboarding",
+   "/en/solutions/seller-onboarding/request",
+   "/en/solutions/supplier-intelligence",
+   "/en/solutions/supplier-intelligence/request",
+   "/en/solutions/wholesale-order-portal",
+   "/en/solutions/wholesale-order-portal/request",
+   "/en/solutions/workflow-orchestration",
+   "/en/solutions/workflow-orchestration/request",
+   "/en/system",
+   "/engineering",
+   "/fa",
+   "/fa/about",
+   "/fa/contact",
+   "/fa/explore",
+   "/fa/insights",
+   "/fa/insights/agentic-ai-for-fmcg-commercial-operations",
+   "/fa/insights/agentic-ai-governance-by-design",
+   "/fa/insights/ai-adoption-is-not-ai-transformation",
+   "/fa/insights/ai-agent-evaluation-for-business-outcomes",
+   "/fa/insights/ai-native-supply-chain-decision-intelligence",
+   "/fa/insights/author",
+   "/fa/insights/books",
+   "/fa/insights/books/ai-engineering",
+   "/fa/insights/books/ai-snake-oil",
+   "/fa/insights/books/co-intelligence",
+   "/fa/insights/books/competing-in-the-age-of-ai",
+   "/fa/insights/books/designing-machine-learning-systems",
+   "/fa/insights/books/human-plus-machine",
+   "/fa/insights/books/power-and-prediction",
+   "/fa/insights/books/rewired",
+   "/fa/insights/books/the-ai-savvy-leader",
+   "/fa/insights/books/the-alignment-problem",
+   "/fa/insights/designing-human-and-ai-product-teams",
+   "/fa/insights/enterprise-ai-stack",
+   "/fa/insights/from-ai-prototype-to-production",
+   "/fa/insights/from-org-charts-to-orchestration-charts",
+   "/fa/insights/human-in-the-loop-vs-human-on-the-loop",
+   "/fa/insights/inside-an-ai-native-transformation-mission",
+   "/fa/insights/measuring-ai-value-beyond-productivity",
+   "/fa/insights/methodology",
+   "/fa/insights/prioritizing-high-value-ai-missions",
+   "/fa/insights/recovering-revenue-inventory-pricing-promotions",
+   "/fa/insights/the-90-day-ai-transformation-roadmap",
+   "/fa/insights/the-agentic-mission-factory",
+   "/fa/insights/the-ai-native-product-operating-model",
+   "/fa/insights/the-ai-transformation-value-ledger",
+   "/fa/insights/the-real-cost-of-enterprise-ai-agents",
+   "/fa/insights/topics/ai-native-operations",
+   "/fa/insights/topics/applied-industry",
+   "/fa/insights/topics/economics-value",
+   "/fa/insights/topics/transformation-strategy",
+   "/fa/insights/topics/trust-governance",
+   "/fa/insights/who-owns-ai-transformation",
+   "/fa/insights/why-ai-transformation-fails-without-change-management",
+   "/fa/lab",
+   "/fa/leadership",
+   "/fa/method",
+   "/fa/mind",
+   "/fa/mind/flows",
+   "/fa/privacy",
+   "/fa/proof",
+   "/fa/services",
+   "/fa/solutions",
+   "/fa/solutions/agent-ready-commerce",
+   "/fa/solutions/agent-ready-commerce/request",
+   "/fa/solutions/business-continuity",
+   "/fa/solutions/business-continuity/request",
+   "/fa/solutions/cash-recovery",
+   "/fa/solutions/cash-recovery/request",
+   "/fa/solutions/cashflow-intelligence",
+   "/fa/solutions/cashflow-intelligence/request",
+   "/fa/solutions/catalog-enrichment",
+   "/fa/solutions/catalog-enrichment/request",
+   "/fa/solutions/catalog-syndication",
+   "/fa/solutions/catalog-syndication/request",
+   "/fa/solutions/commission-audit",
+   "/fa/solutions/commission-audit/request",
+   "/fa/solutions/competitor-monitoring",
+   "/fa/solutions/competitor-monitoring/request",
+   "/fa/solutions/complaint-resolution",
+   "/fa/solutions/complaint-resolution/request",
+   "/fa/solutions/contract-intelligence",
+   "/fa/solutions/contract-intelligence/request",
+   "/fa/solutions/credit-risk-monitor",
+   "/fa/solutions/credit-risk-monitor/request",
+   "/fa/solutions/customer-selfservice",
+   "/fa/solutions/customer-selfservice/request",
+   "/fa/solutions/customer-support-copilot",
+   "/fa/solutions/customer-support-copilot/request",
+   "/fa/solutions/document-approval",
+   "/fa/solutions/document-approval/request",
+   "/fa/solutions/executive-intelligence",
+   "/fa/solutions/executive-intelligence/request",
+   "/fa/solutions/financial-reconciliation",
+   "/fa/solutions/financial-reconciliation/request",
+   "/fa/solutions/find",
+   "/fa/solutions/intelligent-crm",
+   "/fa/solutions/intelligent-crm/request",
+   "/fa/solutions/inventory-sync-monitor",
+   "/fa/solutions/inventory-sync-monitor/request",
+   "/fa/solutions/invoice-extraction",
+   "/fa/solutions/invoice-extraction/request",
+   "/fa/solutions/lead-qualification",
+   "/fa/solutions/lead-qualification/request",
+   "/fa/solutions/legacy-automation",
+   "/fa/solutions/legacy-automation/request",
+   "/fa/solutions/multichannel-order-management",
+   "/fa/solutions/multichannel-order-management/request",
+   "/fa/solutions/omnichannel-sales",
+   "/fa/solutions/omnichannel-sales/request",
+   "/fa/solutions/order-exception-desk",
+   "/fa/solutions/order-exception-desk/request",
+   "/fa/solutions/payment-matching",
+   "/fa/solutions/payment-matching/request",
+   "/fa/solutions/persian-voice-operator",
+   "/fa/solutions/persian-voice-operator/request",
+   "/fa/solutions/policy-assistant",
+   "/fa/solutions/policy-assistant/request",
+   "/fa/solutions/pricing-intelligence",
+   "/fa/solutions/pricing-intelligence/request",
+   "/fa/solutions/private-knowledge-ai",
+   "/fa/solutions/private-knowledge-ai/request",
+   "/fa/solutions/proposal-followup",
+   "/fa/solutions/proposal-followup/request",
+   "/fa/solutions/purchase-order-automation",
+   "/fa/solutions/purchase-order-automation/request",
+   "/fa/solutions/quote-desk",
+   "/fa/solutions/quote-desk/request",
+   "/fa/solutions/reorder-assistant",
+   "/fa/solutions/reorder-assistant/request",
+   "/fa/solutions/returns-automation",
+   "/fa/solutions/returns-automation/request",
+   "/fa/solutions/sales-appointment-desk",
+   "/fa/solutions/sales-appointment-desk/request",
+   "/fa/solutions/sales-forecasting",
+   "/fa/solutions/sales-forecasting/request",
+   "/fa/solutions/seller-onboarding",
+   "/fa/solutions/seller-onboarding/request",
+   "/fa/solutions/supplier-intelligence",
+   "/fa/solutions/supplier-intelligence/request",
+   "/fa/solutions/wholesale-order-portal",
+   "/fa/solutions/wholesale-order-portal/request",
+   "/fa/solutions/workflow-orchestration",
+   "/fa/solutions/workflow-orchestration/request",
+   "/fa/system",
+   "/journey",
+   "/notes",
+   "/notes/agents-need-a-kernel",
+   "/notes/ai-needs-infrastructure",
+   "/notes/economic-correctness-matters",
+   "/notes/fail-closed-is-not-fast",
+   "/notes/one-stable-interface",
+   "/notes/product-thinking-changes-engineering",
+   "/notes/production-is-part-of-the-product",
+   "/notes/reliability-beats-cleverness",
+   "/notes/small-kernel-large-surface",
+   "/notes/trust-is-a-product",
+   "/open-source",
+   "/profile",
+   "/resume",
+   "/work",
+   "/work/free-best-router",
+   "/work/phoenix",
+   "/work/smart-trader",
+   "/work/universal-engineering-agent"
+  ]
+ },
+ {
+  "url": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fquantiviq.xyz%2Fen%2Finsights%2Fagentic-ai-for-fmcg-commercial-operations",
+  "status": 200,
+  "from": [
+   "/en/insights/agentic-ai-for-fmcg-commercial-operations"
+  ]
+ },
+ {
+  "url": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fquantiviq.xyz%2Fen%2Finsights%2Fagentic-ai-governance-by-design",
+  "status": 200,
+  "from": [
+   "/en/insights/agentic-ai-governance-by-design"
+  ]
+ },
+ {
+  "url": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fquantiviq.xyz%2Fen%2Finsights%2Fai-adoption-is-not-ai-transformation",
+  "status": 200,
+  "from": [
+   "/en/insights/ai-adoption-is-not-ai-transformation"
+  ]
+ },
+ {
+  "url": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fquantiviq.xyz%2Fen%2Finsights%2Fai-agent-evaluation-for-business-outcomes",
+  "status": 200,
+  "from": [
+   "/en/insights/ai-agent-evaluation-for-business-outcomes"
+  ]
+ },
+ {
+  "url": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fquantiviq.xyz%2Fen%2Finsights%2Fai-native-supply-chain-decision-intelligence",
+  "status": 200,
+  "from": [
+   "/en/insights/ai-native-supply-chain-decision-intelligence"
+  ]
+ },
+ {
+  "url": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fquantiviq.xyz%2Fen%2Finsights%2Fdesigning-human-and-ai-product-teams",
+  "status": 200,
+  "from": [
+   "/en/insights/designing-human-and-ai-product-teams"
+  ]
+ },
+ {
+  "url": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fquantiviq.xyz%2Fen%2Finsights%2Ffrom-ai-prototype-to-production",
+  "status": 200,
+  "from": [
+   "/en/insights/from-ai-prototype-to-production"
+  ]
+ },
+ {
+  "url": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fquantiviq.xyz%2Fen%2Finsights%2Ffrom-org-charts-to-orchestration-charts",
+  "status": 200,
+  "from": [
+   "/en/insights/from-org-charts-to-orchestration-charts"
+  ]
+ },
+ {
+  "url": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fquantiviq.xyz%2Fen%2Finsights%2Fhuman-in-the-loop-vs-human-on-the-loop",
+  "status": 200,
+  "from": [
+   "/en/insights/human-in-the-loop-vs-human-on-the-loop"
+  ]
+ },
+ {
+  "url": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fquantiviq.xyz%2Fen%2Finsights%2Finside-an-ai-native-transformation-mission",
+  "status": 200,
+  "from": [
+   "/en/insights/inside-an-ai-native-transformation-mission"
+  ]
+ },
+ {
+  "url": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fquantiviq.xyz%2Fen%2Finsights%2Fmeasuring-ai-value-beyond-productivity",
+  "status": 200,
+  "from": [
+   "/en/insights/measuring-ai-value-beyond-productivity"
+  ]
+ },
+ {
+  "url": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fquantiviq.xyz%2Fen%2Finsights%2Fprioritizing-high-value-ai-missions",
+  "status": 200,
+  "from": [
+   "/en/insights/prioritizing-high-value-ai-missions"
+  ]
+ },
+ {
+  "url": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fquantiviq.xyz%2Fen%2Finsights%2Frecovering-revenue-inventory-pricing-promotions",
+  "status": 200,
+  "from": [
+   "/en/insights/recovering-revenue-inventory-pricing-promotions"
+  ]
+ },
+ {
+  "url": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fquantiviq.xyz%2Fen%2Finsights%2Fthe-90-day-ai-transformation-roadmap",
+  "status": 200,
+  "from": [
+   "/en/insights/the-90-day-ai-transformation-roadmap"
+  ]
+ },
+ {
+  "url": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fquantiviq.xyz%2Fen%2Finsights%2Fthe-agentic-mission-factory",
+  "status": 200,
+  "from": [
+   "/en/insights/the-agentic-mission-factory"
+  ]
+ },
+ {
+  "url": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fquantiviq.xyz%2Fen%2Finsights%2Fthe-ai-native-product-operating-model",
+  "status": 200,
+  "from": [
+   "/en/insights/the-ai-native-product-operating-model"
+  ]
+ },
+ {
+  "url": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fquantiviq.xyz%2Fen%2Finsights%2Fthe-ai-transformation-value-ledger",
+  "status": 200,
+  "from": [
+   "/en/insights/the-ai-transformation-value-ledger"
+  ]
+ },
+ {
+  "url": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fquantiviq.xyz%2Fen%2Finsights%2Fthe-real-cost-of-enterprise-ai-agents",
+  "status": 200,
+  "from": [
+   "/en/insights/the-real-cost-of-enterprise-ai-agents"
+  ]
+ },
+ {
+  "url": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fquantiviq.xyz%2Fen%2Finsights%2Fwho-owns-ai-transformation",
+  "status": 200,
+  "from": [
+   "/en/insights/who-owns-ai-transformation"
+  ]
+ },
+ {
+  "url": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fquantiviq.xyz%2Fen%2Finsights%2Fwhy-ai-transformation-fails-without-change-management",
+  "status": 200,
+  "from": [
+   "/en/insights/why-ai-transformation-fails-without-change-management"
+  ]
+ },
+ {
+  "url": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fquantiviq.xyz%2Ffa%2Finsights%2Fagentic-ai-for-fmcg-commercial-operations",
+  "status": 200,
+  "from": [
+   "/fa/insights/agentic-ai-for-fmcg-commercial-operations"
+  ]
+ },
+ {
+  "url": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fquantiviq.xyz%2Ffa%2Finsights%2Fagentic-ai-governance-by-design",
+  "status": 200,
+  "from": [
+   "/fa/insights/agentic-ai-governance-by-design"
+  ]
+ },
+ {
+  "url": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fquantiviq.xyz%2Ffa%2Finsights%2Fai-adoption-is-not-ai-transformation",
+  "status": 200,
+  "from": [
+   "/fa/insights/ai-adoption-is-not-ai-transformation"
+  ]
+ },
+ {
+  "url": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fquantiviq.xyz%2Ffa%2Finsights%2Fai-agent-evaluation-for-business-outcomes",
+  "status": 200,
+  "from": [
+   "/fa/insights/ai-agent-evaluation-for-business-outcomes"
+  ]
+ },
+ {
+  "url": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fquantiviq.xyz%2Ffa%2Finsights%2Fai-native-supply-chain-decision-intelligence",
+  "status": 200,
+  "from": [
+   "/fa/insights/ai-native-supply-chain-decision-intelligence"
+  ]
+ },
+ {
+  "url": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fquantiviq.xyz%2Ffa%2Finsights%2Fdesigning-human-and-ai-product-teams",
+  "status": 200,
+  "from": [
+   "/fa/insights/designing-human-and-ai-product-teams"
+  ]
+ },
+ {
+  "url": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fquantiviq.xyz%2Ffa%2Finsights%2Ffrom-ai-prototype-to-production",
+  "status": 200,
+  "from": [
+   "/fa/insights/from-ai-prototype-to-production"
+  ]
+ },
+ {
+  "url": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fquantiviq.xyz%2Ffa%2Finsights%2Ffrom-org-charts-to-orchestration-charts",
+  "status": 200,
+  "from": [
+   "/fa/insights/from-org-charts-to-orchestration-charts"
+  ]
+ },
+ {
+  "url": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fquantiviq.xyz%2Ffa%2Finsights%2Fhuman-in-the-loop-vs-human-on-the-loop",
+  "status": 200,
+  "from": [
+   "/fa/insights/human-in-the-loop-vs-human-on-the-loop"
+  ]
+ },
+ {
+  "url": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fquantiviq.xyz%2Ffa%2Finsights%2Finside-an-ai-native-transformation-mission",
+  "status": 200,
+  "from": [
+   "/fa/insights/inside-an-ai-native-transformation-mission"
+  ]
+ },
+ {
+  "url": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fquantiviq.xyz%2Ffa%2Finsights%2Fmeasuring-ai-value-beyond-productivity",
+  "status": 200,
+  "from": [
+   "/fa/insights/measuring-ai-value-beyond-productivity"
+  ]
+ },
+ {
+  "url": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fquantiviq.xyz%2Ffa%2Finsights%2Fprioritizing-high-value-ai-missions",
+  "status": 200,
+  "from": [
+   "/fa/insights/prioritizing-high-value-ai-missions"
+  ]
+ },
+ {
+  "url": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fquantiviq.xyz%2Ffa%2Finsights%2Frecovering-revenue-inventory-pricing-promotions",
+  "status": 200,
+  "from": [
+   "/fa/insights/recovering-revenue-inventory-pricing-promotions"
+  ]
+ },
+ {
+  "url": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fquantiviq.xyz%2Ffa%2Finsights%2Fthe-90-day-ai-transformation-roadmap",
+  "status": 200,
+  "from": [
+   "/fa/insights/the-90-day-ai-transformation-roadmap"
+  ]
+ },
+ {
+  "url": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fquantiviq.xyz%2Ffa%2Finsights%2Fthe-agentic-mission-factory",
+  "status": 200,
+  "from": [
+   "/fa/insights/the-agentic-mission-factory"
+  ]
+ },
+ {
+  "url": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fquantiviq.xyz%2Ffa%2Finsights%2Fthe-ai-native-product-operating-model",
+  "status": 200,
+  "from": [
+   "/fa/insights/the-ai-native-product-operating-model"
+  ]
+ },
+ {
+  "url": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fquantiviq.xyz%2Ffa%2Finsights%2Fthe-ai-transformation-value-ledger",
+  "status": 200,
+  "from": [
+   "/fa/insights/the-ai-transformation-value-ledger"
+  ]
+ },
+ {
+  "url": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fquantiviq.xyz%2Ffa%2Finsights%2Fthe-real-cost-of-enterprise-ai-agents",
+  "status": 200,
+  "from": [
+   "/fa/insights/the-real-cost-of-enterprise-ai-agents"
+  ]
+ },
+ {
+  "url": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fquantiviq.xyz%2Ffa%2Finsights%2Fwho-owns-ai-transformation",
+  "status": 200,
+  "from": [
+   "/fa/insights/who-owns-ai-transformation"
+  ]
+ },
+ {
+  "url": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fquantiviq.xyz%2Ffa%2Finsights%2Fwhy-ai-transformation-fails-without-change-management",
+  "status": 200,
+  "from": [
+   "/fa/insights/why-ai-transformation-fails-without-change-management"
+  ]
+ },
+ {
+  "url": "https://www.mckinsey.com/industries/consumer-packaged-goods/our-insights/for-cpg-companies-agentic-ais-real-payoff-is-growth",
+  "status": "ERR TimeoutError",
+  "from": [
+   "/en/insights/agentic-ai-for-fmcg-commercial-operations",
+   "/en/insights/ai-native-supply-chain-decision-intelligence",
+   "/en/insights/recovering-revenue-inventory-pricing-promotions",
+   "/fa/insights/agentic-ai-for-fmcg-commercial-operations",
+   "/fa/insights/ai-native-supply-chain-decision-intelligence",
+   "/fa/insights/recovering-revenue-inventory-pricing-promotions"
+  ]
+ },
+ {
+  "url": "https://www.mckinsey.com/no/our-insights/ai-is-changing-work-now-it-has-to-change-the-organization",
+  "status": "ERR TimeoutError",
+  "from": [
+   "/en/insights/ai-adoption-is-not-ai-transformation",
+   "/en/insights/designing-human-and-ai-product-teams",
+   "/en/insights/from-org-charts-to-orchestration-charts",
+   "/en/insights/inside-an-ai-native-transformation-mission",
+   "/en/insights/prioritizing-high-value-ai-missions",
+   "/en/insights/the-90-day-ai-transformation-roadmap",
+   "/en/insights/the-agentic-mission-factory",
+   "/en/insights/the-ai-native-product-operating-model",
+   "/en/insights/who-owns-ai-transformation",
+   "/en/insights/why-ai-transformation-fails-without-change-management",
+   "/fa/insights/ai-adoption-is-not-ai-transformation",
+   "/fa/insights/designing-human-and-ai-product-teams",
+   "/fa/insights/from-org-charts-to-orchestration-charts",
+   "/fa/insights/inside-an-ai-native-transformation-mission",
+   "/fa/insights/prioritizing-high-value-ai-missions",
+   "/fa/insights/the-90-day-ai-transformation-roadmap",
+   "/fa/insights/the-agentic-mission-factory",
+   "/fa/insights/the-ai-native-product-operating-model",
+   "/fa/insights/who-owns-ai-transformation",
+   "/fa/insights/why-ai-transformation-fails-without-change-management"
+  ]
+ },
+ {
+  "url": "https://www.mckinsey.com/~/media/mckinsey/business%20functions/operations/our%20insights/ai%20driven%20operations%20forecasting%20in%20data%20light%20environments/ai-driven-operations-forecasting-in-data-light-environments_vf.pdf",
+  "status": "ERR TimeoutError",
+  "from": [
+   "/en/insights/ai-native-supply-chain-decision-intelligence",
+   "/en/insights/recovering-revenue-inventory-pricing-promotions",
+   "/fa/insights/ai-native-supply-chain-decision-intelligence",
+   "/fa/insights/recovering-revenue-inventory-pricing-promotions"
+  ]
+ },
+ {
+  "url": "https://www.nber.org/papers/w31161",
+  "status": 200,
+  "from": [
+   "/en/insights/designing-human-and-ai-product-teams",
+   "/en/insights/from-org-charts-to-orchestration-charts",
+   "/en/insights/measuring-ai-value-beyond-productivity",
+   "/fa/insights/designing-human-and-ai-product-teams",
+   "/fa/insights/from-org-charts-to-orchestration-charts",
+   "/fa/insights/measuring-ai-value-beyond-productivity"
+  ]
+ },
+ {
+  "url": "https://www.penguinrandomhouse.com/books/741805/co-intelligence-by-ethan-mollick/9780593716717/",
+  "status": 200,
+  "from": [
+   "/en/insights/books/co-intelligence",
+   "/fa/insights/books/co-intelligence"
+  ]
+ },
+ {
+  "url": "https://www.retaildetail.be/nl/news/retaildossier/dossier-ai-retail-fmcg-laat-omzet-liggen-ai-kan-meer-doen-dan-kosten-besparen/",
+  "status": 200,
+  "from": [
+   "/en/insights/agentic-ai-for-fmcg-commercial-operations",
+   "/en/insights/recovering-revenue-inventory-pricing-promotions",
+   "/fa/insights/agentic-ai-for-fmcg-commercial-operations",
+   "/fa/insights/recovering-revenue-inventory-pricing-promotions"
+  ]
+ },
+ {
+  "url": "https://www.strategyand.pwc.com/gx/en/insights/2002-2013/boosting-the-bottom-line/strategyand-boosting-the-bottom.pdf",
+  "status": 200,
+  "from": [
+   "/en/insights/agentic-ai-for-fmcg-commercial-operations",
+   "/en/insights/recovering-revenue-inventory-pricing-promotions",
+   "/fa/insights/agentic-ai-for-fmcg-commercial-operations",
+   "/fa/insights/recovering-revenue-inventory-pricing-promotions"
+  ]
+ },
+ {
+  "url": "https://www.techtarget.com/it-strategy/news/366651960/AI-spending-shifts-beyond-IT-testing-CIO-CFO-decision-rights",
+  "status": 403,
+  "from": [
+   "/en/insights/who-owns-ai-transformation",
+   "/fa/insights/who-owns-ai-transformation"
+  ]
+ },
+ {
+  "url": "https://www.theguardian.com/technology/2025/apr/25/microsoft-says-everyone-will-be-a-boss-in-the-future-of-ai-employees",
+  "status": 200,
+  "from": [
+   "/en/insights/designing-human-and-ai-product-teams",
+   "/en/insights/from-org-charts-to-orchestration-charts",
+   "/en/insights/the-agentic-mission-factory",
+   "/en/insights/the-ai-native-product-operating-model",
+   "/en/insights/why-ai-transformation-fails-without-change-management",
+   "/fa/insights/designing-human-and-ai-product-teams",
+   "/fa/insights/from-org-charts-to-orchestration-charts",
+   "/fa/insights/the-agentic-mission-factory",
+   "/fa/insights/the-ai-native-product-operating-model",
+   "/fa/insights/why-ai-transformation-fails-without-change-management"
+  ]
+ },
+ {
+  "url": "https://www.wiley.com/en-fr/Edition-p-9781394381906",
+  "status": 200,
+  "from": [
+   "/en/insights/books/rewired",
+   "/fa/insights/books/rewired"
+  ]
+ },
+ {
+  "url": "https://x.com/intent/post?text=%D8%A7%D8%B1%D8%B2%DB%8C%D8%A7%D8%A8%DB%8C%20%D8%B9%D8%A7%D9%85%D9%84%20AI%3A%20%D8%A7%D8%B2%20%D9%85%D9%88%D9%81%D9%82%DB%8C%D8%AA%20%D9%88%D8%B8%DB%8C%D9%81%D9%87%20%D8%AA%D8%A7%20%D9%86%D8%AA%DB%8C%D8%AC%D9%87%D9%94%20%DA%A9%D8%B3%D8%A8%E2%80%8C%D9%88%DA%A9%D8%A7%D8%B1%DB%8C&url=https%3A%2F%2Fquantiviq.xyz%2Ffa%2Finsights%2Fai-agent-evaluation-for-business-outcomes",
+  "status": 200,
+  "from": [
+   "/fa/insights/ai-agent-evaluation-for-business-outcomes"
+  ]
+ },
+ {
+  "url": "https://x.com/intent/post?text=%D8%A7%D8%B2%20%D9%86%D9%85%D9%88%D9%86%D9%87%20%D8%A7%D9%88%D9%84%DB%8C%D9%87%20%D9%87%D9%88%D8%B4%20%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C%20%D8%AA%D8%A7%20%D8%A8%D9%87%D8%B1%D9%87%E2%80%8C%D8%A8%D8%B1%D8%AF%D8%A7%D8%B1%DB%8C%3A%20%D8%B4%D8%B4%20%D8%AD%D9%88%D8%B2%D9%87%20%D8%A2%D9%85%D8%A7%D8%AF%DA%AF%DB%8C&url=https%3A%2F%2Fquantiviq.xyz%2Ffa%2Finsights%2Ffrom-ai-prototype-to-production",
+  "status": 200,
+  "from": [
+   "/fa/insights/from-ai-prototype-to-production"
+  ]
+ },
+ {
+  "url": "https://x.com/intent/post?text=%D8%A7%D8%B2%20%DA%86%D8%A7%D8%B1%D8%AA%20%D8%B3%D8%A7%D8%B2%D9%85%D8%A7%D9%86%DB%8C%20%D8%AA%D8%A7%20%DA%86%D8%A7%D8%B1%D8%AA%20%D8%A7%D8%B1%DA%A9%D8%B3%D8%AA%D8%B1%D8%A7%D8%B3%DB%8C%D9%88%D9%86&url=https%3A%2F%2Fquantiviq.xyz%2Ffa%2Finsights%2Ffrom-org-charts-to-orchestration-charts",
+  "status": 200,
+  "from": [
+   "/fa/insights/from-org-charts-to-orchestration-charts"
+  ]
+ },
+ {
+  "url": "https://x.com/intent/post?text=%D8%A7%D9%86%D8%B3%D8%A7%D9%86%20%D8%AF%D8%B1%20%D8%AD%D9%84%D9%82%D9%87%20%DB%8C%D8%A7%20%D9%86%D8%A7%D8%B8%D8%B1%20%D8%A8%D8%B1%20%D8%AD%D9%84%D9%82%D9%87%D8%9F%20%D8%B7%D8%B1%D8%A7%D8%AD%DB%8C%20%D9%86%D8%B8%D8%A7%D8%B1%D8%AA%20%D8%A8%D8%B1%20%D8%B9%D8%A7%D9%85%D9%84&url=https%3A%2F%2Fquantiviq.xyz%2Ffa%2Finsights%2Fhuman-in-the-loop-vs-human-on-the-loop",
+  "status": 200,
+  "from": [
+   "/fa/insights/human-in-the-loop-vs-human-on-the-loop"
+  ]
+ },
+ {
+  "url": "https://x.com/intent/post?text=%D8%A7%D9%88%D9%84%D9%88%DB%8C%D8%AA%E2%80%8C%D8%A8%D9%86%D8%AF%DB%8C%20%D9%85%D8%A3%D9%85%D9%88%D8%B1%DB%8C%D8%AA%E2%80%8C%D9%87%D8%A7%DB%8C%20%D9%87%D9%88%D8%B4%20%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C%20%D8%A8%D8%A7%20%D9%BE%D9%86%D8%AC%20%D9%85%D8%B9%DB%8C%D8%A7%D8%B1&url=https%3A%2F%2Fquantiviq.xyz%2Ffa%2Finsights%2Fprioritizing-high-value-ai-missions",
+  "status": 200,
+  "from": [
+   "/fa/insights/prioritizing-high-value-ai-missions"
+  ]
+ },
+ {
+  "url": "https://x.com/intent/post?text=%D8%A8%D8%A7%D8%B2%DB%8C%D8%A7%D8%A8%DB%8C%20%D8%AF%D8%B1%D8%A2%D9%85%D8%AF%20%D8%AF%D8%B1%20%D9%85%D9%88%D8%AC%D9%88%D8%AF%DB%8C%D8%8C%20%D9%82%DB%8C%D9%85%D8%AA%E2%80%8C%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C%20%D9%88%20%D8%AA%D8%B1%D9%88%DB%8C%D8%AC%20%D9%81%D8%B1%D9%88%D8%B4&url=https%3A%2F%2Fquantiviq.xyz%2Ffa%2Finsights%2Frecovering-revenue-inventory-pricing-promotions",
+  "status": 200,
+  "from": [
+   "/fa/insights/recovering-revenue-inventory-pricing-promotions"
+  ]
+ },
+ {
+  "url": "https://x.com/intent/post?text=%D8%AA%D9%81%D8%A7%D9%88%D8%AA%20%D9%BE%D8%B0%DB%8C%D8%B1%D8%B4%20%D9%88%20%D8%AA%D8%AD%D9%88%D9%84%20%D9%87%D9%88%D8%B4%20%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C%3A%20%D8%B4%DA%A9%D8%A7%D9%81%20%D8%A8%D8%A7%D8%B2%DA%AF%D8%B4%D8%AA%20%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87&url=https%3A%2F%2Fquantiviq.xyz%2Ffa%2Finsights%2Fai-adoption-is-not-ai-transformation",
+  "status": 200,
+  "from": [
+   "/fa/insights/ai-adoption-is-not-ai-transformation"
+  ]
+ },
+ {
+  "url": "https://x.com/intent/post?text=%D8%AA%DB%8C%D9%85%20%D9%85%D8%AD%D8%B5%D9%88%D9%84%20%D8%A7%D9%86%D8%B3%D8%A7%D9%86%20%D9%88%20%D9%87%D9%88%D8%B4%20%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C%3A%20%D8%AA%D9%82%D8%B3%DB%8C%D9%85%20%D9%85%D8%B3%D8%A6%D9%88%D9%84%DB%8C%D8%AA%E2%80%8C%D9%87%D8%A7&url=https%3A%2F%2Fquantiviq.xyz%2Ffa%2Finsights%2Fdesigning-human-and-ai-product-teams",
+  "status": 200,
+  "from": [
+   "/fa/insights/designing-human-and-ai-product-teams"
+  ]
+ },
+ {
+  "url": "https://x.com/intent/post?text=%D8%AD%DA%A9%D9%85%D8%B1%D8%A7%D9%86%DB%8C%20%D8%B9%D8%A7%D9%85%D9%84%20%D9%87%D9%88%D8%B4%20%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C%20%D8%A7%D8%B2%20%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%20%D8%AF%D8%B1%20%D8%B7%D8%B1%D8%A7%D8%AD%DB%8C&url=https%3A%2F%2Fquantiviq.xyz%2Ffa%2Finsights%2Fagentic-ai-governance-by-design",
+  "status": 200,
+  "from": [
+   "/fa/insights/agentic-ai-governance-by-design"
+  ]
+ },
+ {
+  "url": "https://x.com/intent/post?text=%D8%AF%D8%B1%D9%88%D9%86%20%DB%8C%DA%A9%20%D9%85%D8%A3%D9%85%D9%88%D8%B1%DB%8C%D8%AA%20%D8%AA%D8%AD%D9%88%D9%84%20%D8%A8%D8%A7%20%D9%87%D9%88%D8%B4%20%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C%3A%20%D8%B7%D8%B1%D8%AD%20%D9%85%D8%B1%D8%AC%D8%B9&url=https%3A%2F%2Fquantiviq.xyz%2Ffa%2Finsights%2Finside-an-ai-native-transformation-mission",
+  "status": 200,
+  "from": [
+   "/fa/insights/inside-an-ai-native-transformation-mission"
+  ]
+ },
+ {
+  "url": "https://x.com/intent/post?text=%D8%B3%D8%A7%D8%AE%D8%AA%D9%86%20%D8%AF%D9%81%D8%AA%D8%B1%20%D8%A7%D8%B1%D8%B2%D8%B4%20%D8%AA%D8%AD%D9%88%D9%84%20%D8%A8%D8%A7%20%D9%87%D9%88%D8%B4%20%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C&url=https%3A%2F%2Fquantiviq.xyz%2Ffa%2Finsights%2Fthe-ai-transformation-value-ledger",
+  "status": 200,
+  "from": [
+   "/fa/insights/the-ai-transformation-value-ledger"
+  ]
+ },
+ {
+  "url": "https://x.com/intent/post?text=%D8%B3%D9%86%D8%AC%D8%B4%20%D8%A7%D8%B1%D8%B2%D8%B4%20%D9%87%D9%88%D8%B4%20%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C%20%D9%81%D8%B1%D8%A7%D8%AA%D8%B1%20%D8%A7%D8%B2%20%D8%A8%D9%87%D8%B1%D9%87%E2%80%8C%D9%88%D8%B1%DB%8C&url=https%3A%2F%2Fquantiviq.xyz%2Ffa%2Finsights%2Fmeasuring-ai-value-beyond-productivity",
+  "status": 200,
+  "from": [
+   "/fa/insights/measuring-ai-value-beyond-productivity"
+  ]
+ },
+ {
+  "url": "https://x.com/intent/post?text=%D8%B9%D8%A7%D9%85%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C%20%D9%87%D9%88%D8%B4%20%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C%20%D8%AF%D8%B1%20%D8%B9%D9%85%D9%84%DB%8C%D8%A7%D8%AA%20%D8%AA%D8%AC%D8%A7%D8%B1%DB%8C%20%DA%A9%D8%A7%D9%84%D8%A7%D9%87%D8%A7%DB%8C%20%D9%85%D8%B5%D8%B1%D9%81%DB%8C&url=https%3A%2F%2Fquantiviq.xyz%2Ffa%2Finsights%2Fagentic-ai-for-fmcg-commercial-operations",
+  "status": 200,
+  "from": [
+   "/fa/insights/agentic-ai-for-fmcg-commercial-operations"
+  ]
+ },
+ {
+  "url": "https://x.com/intent/post?text=%D9%85%D8%A7%D9%84%DA%A9%DB%8C%D8%AA%20%D8%AA%D8%AD%D9%88%D9%84%20%D9%87%D9%88%D8%B4%20%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C%3A%20%D9%BE%D8%A7%D8%B3%D8%AE%D9%90%20%D8%A7%D8%AE%D8%AA%DB%8C%D8%A7%D8%B1%D8%A7%D8%AA%20%D8%AA%D8%B5%D9%85%DB%8C%D9%85&url=https%3A%2F%2Fquantiviq.xyz%2Ffa%2Finsights%2Fwho-owns-ai-transformation",
+  "status": 200,
+  "from": [
+   "/fa/insights/who-owns-ai-transformation"
+  ]
+ },
+ {
+  "url": "https://x.com/intent/post?text=%D9%85%D8%AF%D9%84%20%D8%B9%D9%85%D9%84%DB%8C%D8%A7%D8%AA%DB%8C%20%D9%85%D8%AD%D8%B5%D9%88%D9%84%20%D8%A8%D9%88%D9%85%DB%8C%20%D9%87%D9%88%D8%B4%20%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C%3A%20%D8%B1%D8%A7%D9%87%D9%86%D9%85%D8%A7%DB%8C%20%D8%B9%D9%85%D9%84%DB%8C&url=https%3A%2F%2Fquantiviq.xyz%2Ffa%2Finsights%2Fthe-ai-native-product-operating-model",
+  "status": 200,
+  "from": [
+   "/fa/insights/the-ai-native-product-operating-model"
+  ]
+ },
+ {
+  "url": "https://x.com/intent/post?text=%D9%86%D9%82%D8%B4%D9%87%D9%94%20%D8%B1%D8%A7%D9%87%20%DB%B9%DB%B0%20%D8%B1%D9%88%D8%B2%D9%87%D9%94%20%D8%AA%D8%AD%D9%88%D9%84%20%D8%A8%D8%A7%20%D9%87%D9%88%D8%B4%20%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C&url=https%3A%2F%2Fquantiviq.xyz%2Ffa%2Finsights%2Fthe-90-day-ai-transformation-roadmap",
+  "status": 200,
+  "from": [
+   "/fa/insights/the-90-day-ai-transformation-roadmap"
+  ]
+ },
+ {
+  "url": "https://x.com/intent/post?text=%D9%87%D8%B2%DB%8C%D9%86%D9%87%20%D9%88%D8%A7%D9%82%D8%B9%DB%8C%20%D8%B9%D8%A7%D9%85%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C%20%D9%87%D9%88%D8%B4%20%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C%3A%20%D9%87%D8%B4%D8%AA%20%D8%AF%D8%B3%D8%AA%D9%87%20%D9%87%D8%B2%DB%8C%D9%86%D9%87&url=https%3A%2F%2Fquantiviq.xyz%2Ffa%2Finsights%2Fthe-real-cost-of-enterprise-ai-agents",
+  "status": 200,
+  "from": [
+   "/fa/insights/the-real-cost-of-enterprise-ai-agents"
+  ]
+ },
+ {
+  "url": "https://x.com/intent/post?text=%D9%87%D9%88%D8%B4%20%D8%AA%D8%B5%D9%85%DB%8C%D9%85%20%D8%B2%D9%86%D8%AC%DB%8C%D8%B1%D9%87%D9%94%20%D8%AA%D8%A3%D9%85%DB%8C%D9%86%3A%20%D9%81%D8%B1%D8%A7%D8%AA%D8%B1%20%D8%A7%D8%B2%20%D9%BE%DB%8C%D8%B4%E2%80%8C%D8%A8%DB%8C%D9%86%DB%8C&url=https%3A%2F%2Fquantiviq.xyz%2Ffa%2Finsights%2Fai-native-supply-chain-decision-intelligence",
+  "status": 200,
+  "from": [
+   "/fa/insights/ai-native-supply-chain-decision-intelligence"
+  ]
+ },
+ {
+  "url": "https://x.com/intent/post?text=%DA%86%D8%B1%D8%A7%20%D8%AA%D8%AD%D9%88%D9%84%20AI%20%D8%A8%D8%AF%D9%88%D9%86%20%D9%85%D8%AF%DB%8C%D8%B1%DB%8C%D8%AA%20%D8%AA%D8%BA%DB%8C%DB%8C%D8%B1%20%D8%B4%DA%A9%D8%B3%D8%AA%20%D9%85%DB%8C%E2%80%8C%D8%AE%D9%88%D8%B1%D8%AF&url=https%3A%2F%2Fquantiviq.xyz%2Ffa%2Finsights%2Fwhy-ai-transformation-fails-without-change-management",
+  "status": 200,
+  "from": [
+   "/fa/insights/why-ai-transformation-fails-without-change-management"
+  ]
+ },
+ {
+  "url": "https://x.com/intent/post?text=%DA%A9%D8%A7%D8%B1%D8%AE%D8%A7%D9%86%D9%87%D9%94%20%D9%85%D8%A3%D9%85%D9%88%D8%B1%DB%8C%D8%AA%E2%80%8C%D9%87%D8%A7%DB%8C%20%D8%B9%D8%A7%D9%85%D9%84%E2%80%8C%D9%85%D8%AD%D9%88%D8%B1%3A%20%D8%A7%D8%B2%20%D9%BE%D8%A7%DB%8C%D9%84%D9%88%D8%AA%20%D8%AA%D8%A7%20%D8%AA%D9%88%D9%84%DB%8C%D8%AF&url=https%3A%2F%2Fquantiviq.xyz%2Ffa%2Finsights%2Fthe-agentic-mission-factory",
+  "status": 200,
+  "from": [
+   "/fa/insights/the-agentic-mission-factory"
+  ]
+ },
+ {
+  "url": "https://x.com/intent/post?text=AI%20Adoption%20vs%20AI%20Transformation%3A%20The%20ROI%20Gap&url=https%3A%2F%2Fquantiviq.xyz%2Fen%2Finsights%2Fai-adoption-is-not-ai-transformation",
+  "status": 200,
+  "from": [
+   "/en/insights/ai-adoption-is-not-ai-transformation"
+  ]
+ },
+ {
+  "url": "https://x.com/intent/post?text=AI%20Agent%20Evaluation%3A%20From%20Task%20Success%20to%20Business%20Outcomes&url=https%3A%2F%2Fquantiviq.xyz%2Fen%2Finsights%2Fai-agent-evaluation-for-business-outcomes",
+  "status": 200,
+  "from": [
+   "/en/insights/ai-agent-evaluation-for-business-outcomes"
+  ]
+ },
+ {
+  "url": "https://x.com/intent/post?text=AI%20Transformation%20Ownership%3A%20The%20Decision-Rights%20Answer&url=https%3A%2F%2Fquantiviq.xyz%2Fen%2Finsights%2Fwho-owns-ai-transformation",
+  "status": 200,
+  "from": [
+   "/en/insights/who-owns-ai-transformation"
+  ]
+ },
+ {
+  "url": "https://x.com/intent/post?text=Agentic%20AI%20Governance%20by%20Design%3A%20The%20Five-Control%20Stack&url=https%3A%2F%2Fquantiviq.xyz%2Fen%2Finsights%2Fagentic-ai-governance-by-design",
+  "status": 200,
+  "from": [
+   "/en/insights/agentic-ai-governance-by-design"
+  ]
+ },
+ {
+  "url": "https://x.com/intent/post?text=Agentic%20AI%20for%20FMCG%20Commercial%20Operations%3A%20The%20Growth%20Playbook&url=https%3A%2F%2Fquantiviq.xyz%2Fen%2Finsights%2Fagentic-ai-for-fmcg-commercial-operations",
+  "status": 200,
+  "from": [
+   "/en/insights/agentic-ai-for-fmcg-commercial-operations"
+  ]
+ },
+ {
+  "url": "https://x.com/intent/post?text=Building%20an%20AI%20Transformation%20Value%20Ledger&url=https%3A%2F%2Fquantiviq.xyz%2Fen%2Finsights%2Fthe-ai-transformation-value-ledger",
+  "status": 200,
+  "from": [
+   "/en/insights/the-ai-transformation-value-ledger"
+  ]
+ },
+ {
+  "url": "https://x.com/intent/post?text=From%20AI%20Prototype%20to%20Production%3A%20The%20Six-Gap%20Gate%20Review&url=https%3A%2F%2Fquantiviq.xyz%2Fen%2Finsights%2Ffrom-ai-prototype-to-production",
+  "status": 200,
+  "from": [
+   "/en/insights/from-ai-prototype-to-production"
+  ]
+ },
+ {
+  "url": "https://x.com/intent/post?text=From%20Org%20Charts%20to%20Orchestration%20Charts&url=https%3A%2F%2Fquantiviq.xyz%2Fen%2Finsights%2Ffrom-org-charts-to-orchestration-charts",
+  "status": 200,
+  "from": [
+   "/en/insights/from-org-charts-to-orchestration-charts"
+  ]
+ },
+ {
+  "url": "https://x.com/intent/post?text=Human%20%2B%20AI%20Product%20Teams%3A%20The%20Responsibility%20Re-Split&url=https%3A%2F%2Fquantiviq.xyz%2Fen%2Finsights%2Fdesigning-human-and-ai-product-teams",
+  "status": 200,
+  "from": [
+   "/en/insights/designing-human-and-ai-product-teams"
+  ]
+ },
+ {
+  "url": "https://x.com/intent/post?text=Human-in-the-Loop%20vs%20Human-on-the-Loop%3A%20Autonomy%20by%20Design&url=https%3A%2F%2Fquantiviq.xyz%2Fen%2Finsights%2Fhuman-in-the-loop-vs-human-on-the-loop",
+  "status": 200,
+  "from": [
+   "/en/insights/human-in-the-loop-vs-human-on-the-loop"
+  ]
+ },
+ {
+  "url": "https://x.com/intent/post?text=Inside%20an%20AI-Native%20Transformation%20Mission%3A%20The%20Blueprint&url=https%3A%2F%2Fquantiviq.xyz%2Fen%2Finsights%2Finside-an-ai-native-transformation-mission",
+  "status": 200,
+  "from": [
+   "/en/insights/inside-an-ai-native-transformation-mission"
+  ]
+ },
+ {
+  "url": "https://x.com/intent/post?text=Measuring%20AI%20Value%20Beyond%20Productivity&url=https%3A%2F%2Fquantiviq.xyz%2Fen%2Finsights%2Fmeasuring-ai-value-beyond-productivity",
+  "status": 200,
+  "from": [
+   "/en/insights/measuring-ai-value-beyond-productivity"
+  ]
+ },
+ {
+  "url": "https://x.com/intent/post?text=Prioritizing%20High-Value%20AI%20Missions%3A%205-Axis%20Method&url=https%3A%2F%2Fquantiviq.xyz%2Fen%2Finsights%2Fprioritizing-high-value-ai-missions",
+  "status": 200,
+  "from": [
+   "/en/insights/prioritizing-high-value-ai-missions"
+  ]
+ },
+ {
+  "url": "https://x.com/intent/post?text=Recovering%20Revenue%20Lost%20in%20Inventory%2C%20Pricing%2C%20Promotions&url=https%3A%2F%2Fquantiviq.xyz%2Fen%2Finsights%2Frecovering-revenue-inventory-pricing-promotions",
+  "status": 200,
+  "from": [
+   "/en/insights/recovering-revenue-inventory-pricing-promotions"
+  ]
+ },
+ {
+  "url": "https://x.com/intent/post?text=Supply%20Chain%20Decision%20Intelligence%3A%20Beyond%20Forecasting&url=https%3A%2F%2Fquantiviq.xyz%2Fen%2Finsights%2Fai-native-supply-chain-decision-intelligence",
+  "status": 200,
+  "from": [
+   "/en/insights/ai-native-supply-chain-decision-intelligence"
+  ]
+ },
+ {
+  "url": "https://x.com/intent/post?text=The%2090-Day%20AI%20Transformation%20Roadmap&url=https%3A%2F%2Fquantiviq.xyz%2Fen%2Finsights%2Fthe-90-day-ai-transformation-roadmap",
+  "status": 200,
+  "from": [
+   "/en/insights/the-90-day-ai-transformation-roadmap"
+  ]
+ },
+ {
+  "url": "https://x.com/intent/post?text=The%20AI-Native%20Product%20Operating%20Model%3A%20A%20Practical%20Guide&url=https%3A%2F%2Fquantiviq.xyz%2Fen%2Finsights%2Fthe-ai-native-product-operating-model",
+  "status": 200,
+  "from": [
+   "/en/insights/the-ai-native-product-operating-model"
+  ]
+ },
+ {
+  "url": "https://x.com/intent/post?text=The%20Agentic%20Mission%20Factory%3A%20From%20AI%20Pilots%20to%20Production&url=https%3A%2F%2Fquantiviq.xyz%2Fen%2Finsights%2Fthe-agentic-mission-factory",
+  "status": 200,
+  "from": [
+   "/en/insights/the-agentic-mission-factory"
+  ]
+ },
+ {
+  "url": "https://x.com/intent/post?text=The%20Real%20Cost%20of%20Enterprise%20AI%20Agents%3A%208%20Cost%20Classes&url=https%3A%2F%2Fquantiviq.xyz%2Fen%2Finsights%2Fthe-real-cost-of-enterprise-ai-agents",
+  "status": 200,
+  "from": [
+   "/en/insights/the-real-cost-of-enterprise-ai-agents"
+  ]
+ },
+ {
+  "url": "https://x.com/intent/post?text=Why%20AI%20Transformation%20Fails%20Without%20Change%20Management&url=https%3A%2F%2Fquantiviq.xyz%2Fen%2Finsights%2Fwhy-ai-transformation-fails-without-change-management",
+  "status": 200,
+  "from": [
+   "/en/insights/why-ai-transformation-fails-without-change-management"
+  ]
+ }
+]

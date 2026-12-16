@@ -1,0 +1,1074 @@
+[
+ {
+  "path": "/en",
+  "tab": [
+   "a:Skip to conten +focus",
+   "a[Quantiviq home]:QUANTIVIQ +focus",
+   "button:Solutions▾ +focus",
+   "button:Approach▾ +focus",
+   "button:Evidence▾ +focus",
+   "button:Knowledge▾ +focus",
+   "button:About▾ +focus",
+   "button[English]:EnglishEN +focus"
+  ],
+  "v375": {
+   "w": 375,
+   "over": false,
+   "controls": 74,
+   "small": [
+    "a:QUANTIVIQ 98x17"
+   ],
+   "smallN": 1,
+   "menuInfo": {
+    "label": "Solutions▾",
+    "expanded": "false",
+    "w": 0,
+    "h": 0
+   },
+   "anim": 0
+  },
+  "v320": {
+   "w": 320,
+   "over": false,
+   "controls": 74,
+   "small": [
+    "a:QUANTIVIQ 98x17"
+   ],
+   "smallN": 1,
+   "menuInfo": {
+    "label": "Solutions▾",
+    "expanded": "false",
+    "w": 0,
+    "h": 0
+   },
+   "anim": 0
+  }
+ },
+ {
+  "path": "/fa",
+  "tab": [
+   "a:رفتن به محتوای +focus",
+   "a[خانه کوانتی‌ویک]:QUANTIVIQ +focus",
+   "button:راهکارها▾ +focus",
+   "button:رویکرد▾ +focus",
+   "button:شواهد▾ +focus",
+   "button:دانش▾ +focus",
+   "button:درباره▾ +focus",
+   "button[English]:EnglishEN +focus"
+  ],
+  "v375": {
+   "w": 375,
+   "over": false,
+   "controls": 74,
+   "small": [
+    "a:QUANTIVIQ 91x22"
+   ],
+   "smallN": 1,
+   "menuInfo": {
+    "label": "راهکارها▾",
+    "expanded": "false",
+    "w": 0,
+    "h": 0
+   },
+   "anim": 0
+  },
+  "v320": {
+   "w": 320,
+   "over": false,
+   "controls": 74,
+   "small": [
+    "a:QUANTIVIQ 91x22"
+   ],
+   "smallN": 1,
+   "menuInfo": {
+    "label": "راهکارها▾",
+    "expanded": "false",
+    "w": 0,
+    "h": 0
+   },
+   "anim": 0
+  }
+ },
+ {
+  "path": "/en/solutions",
+  "tab": [
+   "a:Skip to conten +focus",
+   "a[Quantiviq home]:QUANTIVIQ +focus",
+   "button:Solutions▾ +focus",
+   "button:Approach▾ +focus",
+   "button:Evidence▾ +focus",
+   "button:Knowledge▾ +focus",
+   "button:About▾ +focus",
+   "button[English]:EnglishEN +focus"
+  ],
+  "v375": {
+   "w": 375,
+   "over": false,
+   "controls": 132,
+   "small": [
+    "a:QUANTIVIQ 98x17"
+   ],
+   "smallN": 1,
+   "menuInfo": {
+    "label": "Solutions▾",
+    "expanded": "false",
+    "w": 0,
+    "h": 0
+   },
+   "anim": 0
+  },
+  "v320": {
+   "w": 320,
+   "over": false,
+   "controls": 132,
+   "small": [
+    "a:QUANTIVIQ 98x17"
+   ],
+   "smallN": 1,
+   "menuInfo": {
+    "label": "Solutions▾",
+    "expanded": "false",
+    "w": 0,
+    "h": 0
+   },
+   "anim": 0
+  }
+ },
+ {
+  "path": "/fa/solutions",
+  "tab": [
+   "a:رفتن به محتوای +focus",
+   "a[خانه کوانتی‌ویک]:QUANTIVIQ +focus",
+   "button:راهکارها▾ +focus",
+   "button:رویکرد▾ +focus",
+   "button:شواهد▾ +focus",
+   "button:دانش▾ +focus",
+   "button:درباره▾ +focus",
+   "button[English]:EnglishEN +focus"
+  ],
+  "v375": {
+   "w": 375,
+   "over": false,
+   "controls": 132,
+   "small": [
+    "a:QUANTIVIQ 91x22"
+   ],
+   "smallN": 1,
+   "menuInfo": {
+    "label": "راهکارها▾",
+    "expanded": "false",
+    "w": 0,
+    "h": 0
+   },
+   "anim": 0
+  },
+  "v320": {
+   "w": 320,
+   "over": false,
+   "controls": 132,
+   "small": [
+    "a:QUANTIVIQ 91x22"
+   ],
+   "smallN": 1,
+   "menuInfo": {
+    "label": "راهکارها▾",
+    "expanded": "false",
+    "w": 0,
+    "h": 0
+   },
+   "anim": 0
+  }
+ },
+ {
+  "path": "/en/solutions/quote-desk",
+  "tab": [
+   "a:Skip to conten +focus",
+   "a[Quantiviq home]:QUANTIVIQ +focus",
+   "button:Solutions▾ +focus",
+   "button:Approach▾ +focus",
+   "button:Evidence▾ +focus",
+   "button:Knowledge▾ +focus",
+   "button:About▾ +focus",
+   "button[English]:EnglishEN +focus"
+  ],
+  "v375": {
+   "w": 375,
+   "over": false,
+   "controls": 70,
+   "small": [
+    "a:Home 31x21",
+    "a:Solutions 48x21",
+    "a:QUANTIVIQ 98x17"
+   ],
+   "smallN": 3,
+   "menuInfo": {
+    "label": "Solutions▾",
+    "expanded": "false",
+    "w": 0,
+    "h": 0
+   },
+   "anim": 0
+  },
+  "v320": {
+   "w": 320,
+   "over": false,
+   "controls": 70,
+   "small": [
+    "a:Home 31x21",
+    "a:Solutions 48x21",
+    "a:QUANTIVIQ 98x17"
+   ],
+   "smallN": 3,
+   "menuInfo": {
+    "label": "Solutions▾",
+    "expanded": "false",
+    "w": 0,
+    "h": 0
+   },
+   "anim": 0
+  }
+ },
+ {
+  "path": "/fa/solutions/quote-desk",
+  "tab": [
+   "a:رفتن به محتوای +focus",
+   "a[خانه کوانتی‌ویک]:QUANTIVIQ +focus",
+   "button:راهکارها▾ +focus",
+   "button:رویکرد▾ +focus",
+   "button:شواهد▾ +focus",
+   "button:دانش▾ +focus",
+   "button:درباره▾ +focus",
+   "button[English]:EnglishEN +focus"
+  ],
+  "v375": {
+   "w": 375,
+   "over": false,
+   "controls": 70,
+   "small": [
+    "a:خانه 20x21",
+    "a:راهکارها 37x21",
+    "a:QUANTIVIQ 91x22"
+   ],
+   "smallN": 3,
+   "menuInfo": {
+    "label": "راهکارها▾",
+    "expanded": "false",
+    "w": 0,
+    "h": 0
+   },
+   "anim": 0
+  },
+  "v320": {
+   "w": 320,
+   "over": false,
+   "controls": 70,
+   "small": [
+    "a:خانه 20x21",
+    "a:راهکارها 37x21",
+    "a:QUANTIVIQ 91x22"
+   ],
+   "smallN": 3,
+   "menuInfo": {
+    "label": "راهکارها▾",
+    "expanded": "false",
+    "w": 0,
+    "h": 0
+   },
+   "anim": 0
+  }
+ },
+ {
+  "path": "/en/about",
+  "tab": [
+   "a:Skip to conten +focus",
+   "a[Quantiviq home]:QUANTIVIQ +focus",
+   "button:Solutions▾ +focus",
+   "button:Approach▾ +focus",
+   "button:Evidence▾ +focus",
+   "button:Knowledge▾ +focus",
+   "button:About▾ +focus",
+   "button[English]:EnglishEN +focus"
+  ],
+  "v375": {
+   "w": 375,
+   "over": false,
+   "controls": 43,
+   "small": [
+    "a:QUANTIVIQ 98x17"
+   ],
+   "smallN": 1,
+   "menuInfo": {
+    "label": "Solutions▾",
+    "expanded": "false",
+    "w": 0,
+    "h": 0
+   },
+   "anim": 0
+  },
+  "v320": {
+   "w": 320,
+   "over": false,
+   "controls": 43,
+   "small": [
+    "a:QUANTIVIQ 98x17"
+   ],
+   "smallN": 1,
+   "menuInfo": {
+    "label": "Solutions▾",
+    "expanded": "false",
+    "w": 0,
+    "h": 0
+   },
+   "anim": 0
+  }
+ },
+ {
+  "path": "/fa/about",
+  "tab": [
+   "a:رفتن به محتوای +focus",
+   "a[خانه کوانتی‌ویک]:QUANTIVIQ +focus",
+   "button:راهکارها▾ +focus",
+   "button:رویکرد▾ +focus",
+   "button:شواهد▾ +focus",
+   "button:دانش▾ +focus",
+   "button:درباره▾ +focus",
+   "button[English]:EnglishEN +focus"
+  ],
+  "v375": {
+   "w": 375,
+   "over": false,
+   "controls": 43,
+   "small": [
+    "a:QUANTIVIQ 91x22"
+   ],
+   "smallN": 1,
+   "menuInfo": {
+    "label": "راهکارها▾",
+    "expanded": "false",
+    "w": 0,
+    "h": 0
+   },
+   "anim": 0
+  },
+  "v320": {
+   "w": 320,
+   "over": false,
+   "controls": 43,
+   "small": [
+    "a:QUANTIVIQ 91x22"
+   ],
+   "smallN": 1,
+   "menuInfo": {
+    "label": "راهکارها▾",
+    "expanded": "false",
+    "w": 0,
+    "h": 0
+   },
+   "anim": 0
+  }
+ },
+ {
+  "path": "/en/contact",
+  "tab": [
+   "a:Skip to conten +focus",
+   "a[Quantiviq home]:QUANTIVIQ +focus",
+   "button:Solutions▾ +focus",
+   "button:Approach▾ +focus",
+   "button:Evidence▾ +focus",
+   "button:Knowledge▾ +focus",
+   "button:About▾ +focus",
+   "button[English]:EnglishEN +focus"
+  ],
+  "v375": {
+   "w": 375,
+   "over": false,
+   "controls": 51,
+   "small": [
+    "input: 13x18",
+    "a:QUANTIVIQ 98x17"
+   ],
+   "smallN": 2,
+   "menuInfo": {
+    "label": "Solutions▾",
+    "expanded": "false",
+    "w": 0,
+    "h": 0
+   },
+   "anim": 0
+  },
+  "v320": {
+   "w": 320,
+   "over": false,
+   "controls": 51,
+   "small": [
+    "input: 13x18",
+    "a:QUANTIVIQ 98x17"
+   ],
+   "smallN": 2,
+   "menuInfo": {
+    "label": "Solutions▾",
+    "expanded": "false",
+    "w": 0,
+    "h": 0
+   },
+   "anim": 0
+  }
+ },
+ {
+  "path": "/fa/contact",
+  "tab": [
+   "a:رفتن به محتوای +focus",
+   "a[خانه کوانتی‌ویک]:QUANTIVIQ +focus",
+   "button:راهکارها▾ +focus",
+   "button:رویکرد▾ +focus",
+   "button:شواهد▾ +focus",
+   "button:دانش▾ +focus",
+   "button:درباره▾ +focus",
+   "button[English]:EnglishEN +focus"
+  ],
+  "v375": {
+   "w": 375,
+   "over": false,
+   "controls": 51,
+   "small": [
+    "input: 13x18",
+    "a:QUANTIVIQ 91x22"
+   ],
+   "smallN": 2,
+   "menuInfo": {
+    "label": "راهکارها▾",
+    "expanded": "false",
+    "w": 0,
+    "h": 0
+   },
+   "anim": 0
+  },
+  "v320": {
+   "w": 320,
+   "over": false,
+   "controls": 51,
+   "small": [
+    "input: 13x18",
+    "a:QUANTIVIQ 91x22"
+   ],
+   "smallN": 2,
+   "menuInfo": {
+    "label": "راهکارها▾",
+    "expanded": "false",
+    "w": 0,
+    "h": 0
+   },
+   "anim": 0
+  }
+ },
+ {
+  "path": "/en/insights",
+  "tab": [
+   "a:Skip to conten +focus",
+   "a[Quantiviq home]:QUANTIVIQ +focus",
+   "button:Solutions▾ +focus",
+   "button:Approach▾ +focus",
+   "button:Evidence▾ +focus",
+   "button:Knowledge▾ +focus",
+   "button:About▾ +focus",
+   "button[English]:EnglishEN +focus"
+  ],
+  "v375": {
+   "w": 375,
+   "over": false,
+   "controls": 65,
+   "small": [
+    "a:QUANTIVIQ 98x17"
+   ],
+   "smallN": 1,
+   "menuInfo": {
+    "label": "Solutions▾",
+    "expanded": "false",
+    "w": 0,
+    "h": 0
+   },
+   "anim": 0
+  },
+  "v320": {
+   "w": 320,
+   "over": false,
+   "controls": 65,
+   "small": [
+    "a:QUANTIVIQ 98x17"
+   ],
+   "smallN": 1,
+   "menuInfo": {
+    "label": "Solutions▾",
+    "expanded": "false",
+    "w": 0,
+    "h": 0
+   },
+   "anim": 0
+  }
+ },
+ {
+  "path": "/en/insights/from-org-charts-to-orchestration-charts",
+  "tab": [
+   "a:Skip to conten +focus",
+   "a[Quantiviq home]:QUANTIVIQ +focus",
+   "button:Solutions▾ +focus",
+   "button:Approach▾ +focus",
+   "button:Evidence▾ +focus",
+   "button:Knowledge▾ +focus",
+   "button:About▾ +focus",
+   "button[English]:EnglishEN +focus"
+  ],
+  "v375": {
+   "w": 375,
+   "over": false,
+   "controls": 60,
+   "small": [
+    "a:QUANTIVIQ 98x17"
+   ],
+   "smallN": 1,
+   "menuInfo": {
+    "label": "Solutions▾",
+    "expanded": "false",
+    "w": 0,
+    "h": 0
+   },
+   "anim": 0
+  },
+  "v320": {
+   "w": 320,
+   "over": false,
+   "controls": 60,
+   "small": [
+    "a:QUANTIVIQ 98x17"
+   ],
+   "smallN": 1,
+   "menuInfo": {
+    "label": "Solutions▾",
+    "expanded": "false",
+    "w": 0,
+    "h": 0
+   },
+   "anim": 0
+  }
+ },
+ {
+  "path": "/fa/insights/from-org-charts-to-orchestration-charts",
+  "tab": [
+   "a:رفتن به محتوای +focus",
+   "a[خانه کوانتی‌ویک]:QUANTIVIQ +focus",
+   "button:راهکارها▾ +focus",
+   "button:رویکرد▾ +focus",
+   "button:شواهد▾ +focus",
+   "button:دانش▾ +focus",
+   "button:درباره▾ +focus",
+   "button[English]:EnglishEN +focus"
+  ],
+  "v375": {
+   "w": 375,
+   "over": false,
+   "controls": 60,
+   "small": [
+    "a:QUANTIVIQ 91x22"
+   ],
+   "smallN": 1,
+   "menuInfo": {
+    "label": "راهکارها▾",
+    "expanded": "false",
+    "w": 0,
+    "h": 0
+   },
+   "anim": 0
+  },
+  "v320": {
+   "w": 320,
+   "over": false,
+   "controls": 60,
+   "small": [
+    "a:QUANTIVIQ 91x22"
+   ],
+   "smallN": 1,
+   "menuInfo": {
+    "label": "راهکارها▾",
+    "expanded": "false",
+    "w": 0,
+    "h": 0
+   },
+   "anim": 0
+  }
+ },
+ {
+  "path": "/en/work",
+  "tab": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "v375": {
+   "w": 375,
+   "over": false,
+   "controls": 0,
+   "small": [],
+   "smallN": 0,
+   "menuInfo": null,
+   "anim": 0
+  },
+  "v320": {
+   "w": 320,
+   "over": false,
+   "controls": 0,
+   "small": [],
+   "smallN": 0,
+   "menuInfo": null,
+   "anim": 0
+  }
+ },
+ {
+  "path": "/en/work/phoenix",
+  "tab": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "v375": {
+   "w": 375,
+   "over": false,
+   "controls": 0,
+   "small": [],
+   "smallN": 0,
+   "menuInfo": null,
+   "anim": 0
+  },
+  "v320": {
+   "w": 320,
+   "over": false,
+   "controls": 0,
+   "small": [],
+   "smallN": 0,
+   "menuInfo": null,
+   "anim": 0
+  }
+ },
+ {
+  "path": "/en/proof",
+  "tab": [
+   "a:Skip to conten +focus",
+   "a[Quantiviq home]:QUANTIVIQ +focus",
+   "button:Solutions▾ +focus",
+   "button:Approach▾ +focus",
+   "button:Evidence▾ +focus",
+   "button:Knowledge▾ +focus",
+   "button:About▾ +focus",
+   "button[English]:EnglishEN +focus"
+  ],
+  "v375": {
+   "w": 375,
+   "over": false,
+   "controls": 45,
+   "small": [
+    "a:QUANTIVIQ 98x17"
+   ],
+   "smallN": 1,
+   "menuInfo": {
+    "label": "Solutions▾",
+    "expanded": "false",
+    "w": 0,
+    "h": 0
+   },
+   "anim": 0
+  },
+  "v320": {
+   "w": 320,
+   "over": false,
+   "controls": 45,
+   "small": [
+    "a:QUANTIVIQ 98x17"
+   ],
+   "smallN": 1,
+   "menuInfo": {
+    "label": "Solutions▾",
+    "expanded": "false",
+    "w": 0,
+    "h": 0
+   },
+   "anim": 0
+  }
+ },
+ {
+  "path": "/en/method",
+  "tab": [
+   "a:Skip to conten +focus",
+   "a[Quantiviq home]:QUANTIVIQ +focus",
+   "button:Solutions▾ +focus",
+   "button:Approach▾ +focus",
+   "button:Evidence▾ +focus",
+   "button:Knowledge▾ +focus",
+   "button:About▾ +focus",
+   "button[English]:EnglishEN +focus"
+  ],
+  "v375": {
+   "w": 375,
+   "over": false,
+   "controls": 39,
+   "small": [
+    "a:QUANTIVIQ 98x17"
+   ],
+   "smallN": 1,
+   "menuInfo": {
+    "label": "Solutions▾",
+    "expanded": "false",
+    "w": 0,
+    "h": 0
+   },
+   "anim": 0
+  },
+  "v320": {
+   "w": 320,
+   "over": false,
+   "controls": 39,
+   "small": [
+    "a:QUANTIVIQ 98x17"
+   ],
+   "smallN": 1,
+   "menuInfo": {
+    "label": "Solutions▾",
+    "expanded": "false",
+    "w": 0,
+    "h": 0
+   },
+   "anim": 0
+  }
+ },
+ {
+  "path": "/en/explore",
+  "tab": [
+   "a:Skip to conten +focus",
+   "a[Quantiviq home]:QUANTIVIQ +focus",
+   "button:Solutions▾ +focus",
+   "button:Approach▾ +focus",
+   "button:Evidence▾ +focus",
+   "button:Knowledge▾ +focus",
+   "button:About▾ +focus",
+   "button[English]:EnglishEN +focus"
+  ],
+  "v375": {
+   "w": 375,
+   "over": false,
+   "controls": 78,
+   "small": [
+    "a:QUANTIVIQ 98x17"
+   ],
+   "smallN": 1,
+   "menuInfo": {
+    "label": "Solutions▾",
+    "expanded": "false",
+    "w": 0,
+    "h": 0
+   },
+   "anim": 0
+  },
+  "v320": {
+   "w": 320,
+   "over": false,
+   "controls": 78,
+   "small": [
+    "a:QUANTIVIQ 98x17"
+   ],
+   "smallN": 1,
+   "menuInfo": {
+    "label": "Solutions▾",
+    "expanded": "false",
+    "w": 0,
+    "h": 0
+   },
+   "anim": 0
+  }
+ },
+ {
+  "path": "/fa/explore",
+  "tab": [
+   "a:رفتن به محتوای +focus",
+   "a[خانه کوانتی‌ویک]:QUANTIVIQ +focus",
+   "button:راهکارها▾ +focus",
+   "button:رویکرد▾ +focus",
+   "button:شواهد▾ +focus",
+   "button:دانش▾ +focus",
+   "button:درباره▾ +focus",
+   "button[English]:EnglishEN +focus"
+  ],
+  "v375": {
+   "w": 375,
+   "over": false,
+   "controls": 78,
+   "small": [
+    "a:QUANTIVIQ 91x22"
+   ],
+   "smallN": 1,
+   "menuInfo": {
+    "label": "راهکارها▾",
+    "expanded": "false",
+    "w": 0,
+    "h": 0
+   },
+   "anim": 0
+  },
+  "v320": {
+   "w": 320,
+   "over": false,
+   "controls": 78,
+   "small": [
+    "a:QUANTIVIQ 91x22"
+   ],
+   "smallN": 1,
+   "menuInfo": {
+    "label": "راهکارها▾",
+    "expanded": "false",
+    "w": 0,
+    "h": 0
+   },
+   "anim": 0
+  }
+ },
+ {
+  "path": "/en/mind",
+  "tab": [
+   "a:Skip to conten +focus",
+   "a[Quantiviq home]:QUANTIVIQ +focus",
+   "button:Solutions▾ +focus",
+   "button:Approach▾ +focus",
+   "button:Evidence▾ +focus",
+   "button:Knowledge▾ +focus",
+   "button:About▾ +focus",
+   "button[English]:EnglishEN +focus"
+  ],
+  "v375": {
+   "w": 375,
+   "over": false,
+   "controls": 58,
+   "small": [
+    "input: 16x16",
+    "input: 16x16",
+    "input: 16x16",
+    "a:QUANTIVIQ 98x17"
+   ],
+   "smallN": 4,
+   "menuInfo": {
+    "label": "Solutions▾",
+    "expanded": "false",
+    "w": 0,
+    "h": 0
+   },
+   "anim": 0
+  },
+  "v320": {
+   "w": 320,
+   "over": false,
+   "controls": 58,
+   "small": [
+    "input: 16x16",
+    "input: 16x16",
+    "input: 16x16",
+    "a:QUANTIVIQ 98x17"
+   ],
+   "smallN": 4,
+   "menuInfo": {
+    "label": "Solutions▾",
+    "expanded": "false",
+    "w": 0,
+    "h": 0
+   },
+   "anim": 0
+  }
+ },
+ {
+  "path": "/fa/mind",
+  "tab": [
+   "a:رفتن به محتوای +focus",
+   "a[خانه کوانتی‌ویک]:QUANTIVIQ +focus",
+   "button:راهکارها▾ +focus",
+   "button:رویکرد▾ +focus",
+   "button:شواهد▾ +focus",
+   "button:دانش▾ +focus",
+   "button:درباره▾ +focus",
+   "button[English]:EnglishEN +focus"
+  ],
+  "v375": {
+   "w": 375,
+   "over": false,
+   "controls": 58,
+   "small": [
+    "input: 16x16",
+    "input: 16x16",
+    "input: 16x16",
+    "a:QUANTIVIQ 91x22"
+   ],
+   "smallN": 4,
+   "menuInfo": {
+    "label": "راهکارها▾",
+    "expanded": "false",
+    "w": 0,
+    "h": 0
+   },
+   "anim": 0
+  },
+  "v320": {
+   "w": 320,
+   "over": false,
+   "controls": 58,
+   "small": [
+    "input: 16x16",
+    "input: 16x16",
+    "input: 16x16",
+    "a:QUANTIVIQ 91x22"
+   ],
+   "smallN": 4,
+   "menuInfo": {
+    "label": "راهکارها▾",
+    "expanded": "false",
+    "w": 0,
+    "h": 0
+   },
+   "anim": 0
+  }
+ },
+ {
+  "path": "/en/leadership",
+  "tab": [
+   "a:Skip to conten +focus",
+   "a[Quantiviq home]:QUANTIVIQ +focus",
+   "button:Solutions▾ +focus",
+   "button:Approach▾ +focus",
+   "button:Evidence▾ +focus",
+   "button:Knowledge▾ +focus",
+   "button:About▾ +focus",
+   "button[English]:EnglishEN +focus"
+  ],
+  "v375": {
+   "w": 375,
+   "over": false,
+   "controls": 48,
+   "small": [
+    "a:QUANTIVIQ 98x17"
+   ],
+   "smallN": 1,
+   "menuInfo": {
+    "label": "Solutions▾",
+    "expanded": "false",
+    "w": 0,
+    "h": 0
+   },
+   "anim": 0
+  },
+  "v320": {
+   "w": 320,
+   "over": false,
+   "controls": 48,
+   "small": [
+    "a:QUANTIVIQ 98x17"
+   ],
+   "smallN": 1,
+   "menuInfo": {
+    "label": "Solutions▾",
+    "expanded": "false",
+    "w": 0,
+    "h": 0
+   },
+   "anim": 0
+  }
+ },
+ {
+  "path": "/en/notes",
+  "tab": [
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body",
+   "body"
+  ],
+  "v375": {
+   "w": 375,
+   "over": false,
+   "controls": 0,
+   "small": [],
+   "smallN": 0,
+   "menuInfo": null,
+   "anim": 0
+  },
+  "v320": {
+   "w": 320,
+   "over": false,
+   "controls": 0,
+   "small": [],
+   "smallN": 0,
+   "menuInfo": null,
+   "anim": 0
+  }
+ },
+ {
+  "path": "/en/lab",
+  "tab": [
+   "a:Skip to conten +focus",
+   "a[Quantiviq home]:QUANTIVIQ +focus",
+   "button:Solutions▾ +focus",
+   "button:Approach▾ +focus",
+   "button:Evidence▾ +focus",
+   "button:Knowledge▾ +focus",
+   "button:About▾ +focus",
+   "button[English]:EnglishEN +focus"
+  ],
+  "v375": {
+   "w": 375,
+   "over": false,
+   "controls": 201,
+   "small": [
+    "g:MARKET DATA 23x23",
+    "g:FEATURES ×25 23x23",
+    "g:STATE ENGINE 23x23",
+    "g:Micro Direction 25x14",
+    "g:Return Surface 23x14",
+    "g:Magnitude 15x14"
+   ],
+   "smallN": 22,
+   "menuInfo": {
+    "label": "Solutions▾",
+    "expanded": "false",
+    "w": 0,
+    "h": 0
+   },
+   "anim": 0
+  },
+  "v320": {
+   "w": 320,
+   "over": false,
+   "controls": 201,
+   "small": [
+    "g:MARKET DATA 20x20",
+    "g:FEATURES ×25 20x20",
+    "g:STATE ENGINE 20x20",
+    "g:Micro Direction 22x13",
+    "g:Return Surface 21x13",
+    "g:Magnitude 14x13"
+   ],
+   "smallN": 22,
+   "menuInfo": {
+    "label": "Solutions▾",
+    "expanded": "false",
+    "w": 0,
+    "h": 0
+   },
+   "anim": 0
+  }
+ }
+]

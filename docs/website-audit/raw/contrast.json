@@ -1,0 +1,94 @@
+{
+ "/en": {
+  "total": 218,
+  "fail": 5,
+  "samples": [
+   {
+    "t": "▾",
+    "ratio": 3.44,
+    "need": 4.5,
+    "fs": 10,
+    "fg": "rgb(108, 101, 98)",
+    "bg": "rgb(12,11,13)"
+   }
+  ]
+ },
+ "/fa": {
+  "total": 228,
+  "fail": 5,
+  "samples": [
+   {
+    "t": "▾",
+    "ratio": 3.44,
+    "need": 4.5,
+    "fs": 10,
+    "fg": "rgb(108, 101, 98)",
+    "bg": "rgb(12,11,13)"
+   }
+  ]
+ },
+ "/en/solutions/quote-desk": {
+  "total": 228,
+  "fail": 7,
+  "samples": [
+   {
+    "t": "▾",
+    "ratio": 3.44,
+    "need": 4.5,
+    "fs": 10,
+    "fg": "rgb(108, 101, 98)",
+    "bg": "rgb(12,11,13)"
+   },
+   {
+    "t": "Discuss the problem first",
+    "ratio": 1,
+    "need": 4.5,
+    "fs": 13,
+    "fg": "rgb(12, 11, 13)",
+    "bg": "rgb(12,11,13)"
+   }
+  ]
+ },
+ "/en/insights/from-org-charts-to-orchestration-charts": {
+  "total": 248,
+  "fail": 5,
+  "samples": [
+   {
+    "t": "▾",
+    "ratio": 3.44,
+    "need": 4.5,
+    "fs": 10,
+    "fg": "rgb(108, 101, 98)",
+    "bg": "rgb(12,11,13)"
+   }
+  ]
+ },
+ "/en/contact": {
+  "total": 84,
+  "fail": 5,
+  "samples": [
+   {
+    "t": "▾",
+    "ratio": 3.44,
+    "need": 4.5,
+    "fs": 10,
+    "fg": "rgb(108, 101, 98)",
+    "bg": "rgb(12,11,13)"
+   }
+  ]
+ },
+ "/en/about": {
+  "total": 81,
+  "fail": 5,
+  "samples": [
+   {
+    "t": "▾",
+    "ratio": 3.44,
+    "need": 4.5,
+    "fs": 10,
+    "fg": "rgb(108, 101, 98)",
+    "bg": "rgb(12,11,13)"
+   }
+  ]
+ }
+}
