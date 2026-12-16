@@ -84,7 +84,7 @@ python scripts/ia/deploy_release.py --sha <7hex> --activate    # swap .next, res
 | Browser pass | crawler with browser enabled | overflow 0, tracker present on every page, page errors 0 |
 | Accessibility | `BASE=https://quantiviq.xyz node scripts/audit/stage8_axe.mjs` | 0 critical + 0 serious |
 | Analytics path | `curl -s -o /dev/null -w '%{http_code}' https://quantiviq.xyz/_q/script.js` | 200 (nginx-only path; 404 locally is expected) |
-| Contact endpoint | `curl -s https://quantiviq.xyz/api/lead/health` | `{"ok":true,...,"storage":"writable"}` — **read-only, no lead created** |
+| Contact endpoint | `curl -s https://quantiviq.xyz/api/lead` | `{"ok":true,...,"storage":"writable"}` — **read-only, no lead created** |
 | TLS / nginx | `curl -sI https://quantiviq.xyz/en` | 200, no redirect loop, certificate valid |
 | Server log | `journalctl -u majid-systems -n 60 --no-pager\| grep -iE 'error\|unhandled'` | no new errors |
 
@@ -133,7 +133,7 @@ the fast paths above do not rewrite anything.
 
 * the activate health check fails (R1 fires automatically) or `/en` / `/fa` do not return 200;
 * the marker is missing, the build serves a stale SHA, or the service crash-loops;
-* `/api/lead/health` reports storage not writable, or a real contact submission does not register;
+* `/api/lead` reports storage not writable, or a real contact submission does not register;
 * a layout or content regression the owner judges unacceptable on a live page;
 * server 5xx rate rises above its pre-deploy baseline in the first 24 h.
 

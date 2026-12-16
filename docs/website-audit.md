@@ -137,3 +137,13 @@ L1 `/meet-majid` has no canonical, JSON-LD or OG image (unlisted). L2 `/en/solut
 ## 9. Where the work goes next
 
 `docs/brand-positioning.md` records the positioning decision; `docs/implementation-plan.md` holds the stage plan, URL and redirect map, content migration map and the owner-approval list; `docs/claims-register.md` lists every claim and its publication status.
+
+**Outcome (2026-12-16).** Stages 2–8 of the plan were implemented on branch
+`repositioning/master-brief-20261216`, verified (169-page crawl with all content checks at 0,
+axe-core 0 critical/serious over 68 views, 54-row overflow sweep at 0, contact journey 9/9,
+`npm test` 217/217) and deployed to https://quantiviq.xyz as release `release/2026-12-16`.
+Stage records: `docs/repositioning/STAGE_2_RECORD.md` … `STAGE_8_RECORD.md`;
+deployment, verification and rollback: `docs/repositioning/RELEASE_AND_ROLLBACK_PLAN.md` and
+`docs/repositioning/PRODUCTION_RELEASE_REPORT.md`. The findings in §5 are addressed or explicitly
+kept by owner decision — the open items (native Persian review, screenshot visual review, WCAG 2.2
+target size on breadcrumbs) are listed in `STAGE_8_RECORD.md` § "Known and deliberately not fixed".

@@ -1,0 +1,391 @@
+{
+ "base": "https://quantiviq.xyz",
+ "pages": 52,
+ "totalCriticalSerious": 0,
+ "rows": [
+  {
+   "route": "/en",
+   "vp": 1440,
+   "violations": [
+    {
+     "id": "heading-order",
+     "impact": "moderate",
+     "n": 1,
+     "targets": [
+      ".lo-tree-detail-copy > h3"
+     ]
+    }
+   ],
+   "seriousOrCritical": 0
+  },
+  {
+   "route": "/en",
+   "vp": 390,
+   "violations": [
+    {
+     "id": "heading-order",
+     "impact": "moderate",
+     "n": 1,
+     "targets": [
+      ".lo-tree-detail-copy > h3"
+     ]
+    }
+   ],
+   "seriousOrCritical": 0
+  },
+  {
+   "route": "/fa",
+   "vp": 1440,
+   "violations": [
+    {
+     "id": "heading-order",
+     "impact": "moderate",
+     "n": 1,
+     "targets": [
+      ".lo-tree-detail-copy > h3"
+     ]
+    }
+   ],
+   "seriousOrCritical": 0
+  },
+  {
+   "route": "/fa",
+   "vp": 390,
+   "violations": [
+    {
+     "id": "heading-order",
+     "impact": "moderate",
+     "n": 1,
+     "targets": [
+      ".lo-tree-detail-copy > h3"
+     ]
+    }
+   ],
+   "seriousOrCritical": 0
+  },
+  {
+   "route": "/en/services",
+   "vp": 1440,
+   "violations": [],
+   "seriousOrCritical": 0
+  },
+  {
+   "route": "/en/services",
+   "vp": 390,
+   "violations": [],
+   "seriousOrCritical": 0
+  },
+  {
+   "route": "/fa/services",
+   "vp": 1440,
+   "violations": [],
+   "seriousOrCritical": 0
+  },
+  {
+   "route": "/fa/services",
+   "vp": 390,
+   "violations": [],
+   "seriousOrCritical": 0
+  },
+  {
+   "route": "/en/leadership",
+   "vp": 1440,
+   "violations": [],
+   "seriousOrCritical": 0
+  },
+  {
+   "route": "/en/leadership",
+   "vp": 390,
+   "violations": [],
+   "seriousOrCritical": 0
+  },
+  {
+   "route": "/work/phoenix",
+   "vp": 1440,
+   "violations": [
+    {
+     "id": "heading-order",
+     "impact": "moderate",
+     "n": 1,
+     "targets": [
+      ".aside-card:nth-child(1) > h4"
+     ]
+    }
+   ],
+   "seriousOrCritical": 0
+  },
+  {
+   "route": "/work/phoenix",
+   "vp": 390,
+   "violations": [
+    {
+     "id": "heading-order",
+     "impact": "moderate",
+     "n": 1,
+     "targets": [
+      ".aside-card:nth-child(1) > h4"
+     ]
+    }
+   ],
+   "seriousOrCritical": 0
+  },
+  {
+   "route": "/en/solutions",
+   "vp": 1440,
+   "violations": [],
+   "seriousOrCritical": 0
+  },
+  {
+   "route": "/en/solutions",
+   "vp": 390,
+   "violations": [],
+   "seriousOrCritical": 0
+  },
+  {
+   "route": "/en/explore",
+   "vp": 1440,
+   "violations": [],
+   "seriousOrCritical": 0
+  },
+  {
+   "route": "/en/explore",
+   "vp": 390,
+   "violations": [],
+   "seriousOrCritical": 0
+  },
+  {
+   "route": "/en/mind",
+   "vp": 1440,
+   "violations": [],
+   "seriousOrCritical": 0
+  },
+  {
+   "route": "/en/mind",
+   "vp": 390,
+   "violations": [],
+   "seriousOrCritical": 0
+  },
+  {
+   "route": "/en/lab",
+   "vp": 1440,
+   "violations": [],
+   "seriousOrCritical": 0
+  },
+  {
+   "route": "/en/lab",
+   "vp": 390,
+   "violations": [],
+   "seriousOrCritical": 0
+  },
+  {
+   "route": "/en/insights",
+   "vp": 1440,
+   "violations": [],
+   "seriousOrCritical": 0
+  },
+  {
+   "route": "/en/insights",
+   "vp": 390,
+   "violations": [],
+   "seriousOrCritical": 0
+  },
+  {
+   "route": "/en/insights/the-agentic-mission-factory",
+   "vp": 1440,
+   "violations": [],
+   "seriousOrCritical": 0
+  },
+  {
+   "route": "/en/insights/the-agentic-mission-factory",
+   "vp": 390,
+   "violations": [],
+   "seriousOrCritical": 0
+  },
+  {
+   "route": "/en/insights/books/rewired",
+   "vp": 1440,
+   "violations": [],
+   "seriousOrCritical": 0
+  },
+  {
+   "route": "/en/insights/books/rewired",
+   "vp": 390,
+   "violations": [],
+   "seriousOrCritical": 0
+  },
+  {
+   "route": "/en/contact",
+   "vp": 1440,
+   "violations": [],
+   "seriousOrCritical": 0
+  },
+  {
+   "route": "/en/contact",
+   "vp": 390,
+   "violations": [],
+   "seriousOrCritical": 0
+  },
+  {
+   "route": "/fa/contact",
+   "vp": 1440,
+   "violations": [],
+   "seriousOrCritical": 0
+  },
+  {
+   "route": "/fa/contact",
+   "vp": 390,
+   "violations": [],
+   "seriousOrCritical": 0
+  },
+  {
+   "route": "/journey",
+   "vp": 1440,
+   "violations": [],
+   "seriousOrCritical": 0
+  },
+  {
+   "route": "/journey",
+   "vp": 390,
+   "violations": [],
+   "seriousOrCritical": 0
+  },
+  {
+   "route": "/profile",
+   "vp": 1440,
+   "violations": [],
+   "seriousOrCritical": 0
+  },
+  {
+   "route": "/profile",
+   "vp": 390,
+   "violations": [],
+   "seriousOrCritical": 0
+  },
+  {
+   "route": "/notes",
+   "vp": 1440,
+   "violations": [
+    {
+     "id": "heading-order",
+     "impact": "moderate",
+     "n": 1,
+     "targets": [
+      ".note-card:nth-child(1) > h3"
+     ]
+    }
+   ],
+   "seriousOrCritical": 0
+  },
+  {
+   "route": "/notes",
+   "vp": 390,
+   "violations": [
+    {
+     "id": "heading-order",
+     "impact": "moderate",
+     "n": 1,
+     "targets": [
+      ".note-card:nth-child(1) > h3"
+     ]
+    }
+   ],
+   "seriousOrCritical": 0
+  },
+  {
+   "route": "/explore",
+   "vp": 1440,
+   "violations": [],
+   "seriousOrCritical": 0
+  },
+  {
+   "route": "/explore",
+   "vp": 390,
+   "violations": [],
+   "seriousOrCritical": 0
+  },
+  {
+   "route": "/mind",
+   "vp": 1440,
+   "violations": [],
+   "seriousOrCritical": 0
+  },
+  {
+   "route": "/mind",
+   "vp": 390,
+   "violations": [],
+   "seriousOrCritical": 0
+  },
+  {
+   "route": "/leadership",
+   "vp": 1440,
+   "violations": [],
+   "seriousOrCritical": 0
+  },
+  {
+   "route": "/leadership",
+   "vp": 390,
+   "violations": [],
+   "seriousOrCritical": 0
+  },
+  {
+   "route": "/solutions",
+   "vp": 1440,
+   "violations": [],
+   "seriousOrCritical": 0
+  },
+  {
+   "route": "/solutions",
+   "vp": 390,
+   "violations": [],
+   "seriousOrCritical": 0
+  },
+  {
+   "route": "/project",
+   "vp": 1440,
+   "violations": [],
+   "seriousOrCritical": 0
+  },
+  {
+   "route": "/project",
+   "vp": 390,
+   "violations": [],
+   "seriousOrCritical": 0
+  },
+  {
+   "route": "/evidence",
+   "vp": 1440,
+   "violations": [],
+   "seriousOrCritical": 0
+  },
+  {
+   "route": "/evidence",
+   "vp": 390,
+   "violations": [],
+   "seriousOrCritical": 0
+  },
+  {
+   "route": "/lab",
+   "vp": 1440,
+   "violations": [],
+   "seriousOrCritical": 0
+  },
+  {
+   "route": "/lab",
+   "vp": 390,
+   "violations": [],
+   "seriousOrCritical": 0
+  },
+  {
+   "route": "/insights",
+   "vp": 1440,
+   "violations": [],
+   "seriousOrCritical": 0
+  },
+  {
+   "route": "/insights",
+   "vp": 390,
+   "violations": [],
+   "seriousOrCritical": 0
+  }
+ ]
+}
