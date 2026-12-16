@@ -2,7 +2,7 @@ import type { ReactNode } from 'react';
 
 export const ARCHITECTURE: Record<string, ReactNode> = {
   phoenix: (
-    <pre className="diagram">
+    <pre className="diagram" tabIndex={0}>
 {`External Inputs              Data & State Layer           Decision / Economic Engine          Operations
 ─────────────────             ──────────────────           ──────────────────────────           ───────────
 Arbitrum Nitro Feed    ──▶    nitro-feed-relay      ──▶    prefilter                    ──▶    recorder
@@ -15,7 +15,7 @@ Secondary RPC          ──▶    rpc-gateway           ──▶    candidate
     </pre>
   ),
   'smart-trader': (
-    <pre className="diagram">
+    <pre className="diagram" tabIndex={0}>
 {`Market providers        Ingestion           Decision              Execution          Presentation
 ───────────────         ─────────           ────────              ─────────          ───────────
 Wallex        ──┐                         ┌─▶ trend_channel       ┌─▶ sizing          ┌─▶ FastAPI
@@ -30,7 +30,7 @@ CoinCap       ──┘    (normalized candles) ├─▶ meanrev_channel    ─
     </pre>
   ),
   'free-best-router': (
-    <pre className="diagram">
+    <pre className="diagram" tabIndex={0}>
 {`Your App
    │
    ▼
@@ -57,7 +57,7 @@ Local Ollama        Local LM Studio`}
     </pre>
   ),
   'universal-engineering-agent': (
-    <pre className="diagram">
+    <pre className="diagram" tabIndex={0}>
 {`MissionSpec ─▶ uh_mission ─┐
                             ├─▶ uh_context_build ─▶ uh_verify
 Checkpoint   ─▶ uh_checkpoint│     │                   │
@@ -79,7 +79,7 @@ External: profile.yml, checkpoints.jsonl, .uea-test/`}
 
 export const PIPELINES: Record<string, ReactNode> = {
   phoenix: (
-    <pre className="diagram">
+    <pre className="diagram" tabIndex={0}>
 {`1. Ingest event / borrower / auction / route
    ↓
 2. Normalize identity, dedupe, reject malformed

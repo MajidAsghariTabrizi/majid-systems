@@ -178,6 +178,9 @@ html[lang='fa'] .intel-map .im-t { font-size: 11px; }
 .lab-attribution li { min-width: 0; }
 .lab-attr-layer { flex: 1 1 90px; width: auto; min-width: 0; }
 .mind-full-scroll:focus-visible, .mind-scroll:focus-visible { outline: 2px solid var(--focus); outline-offset: -3px; }
+/* ASCII architecture diagrams scroll horizontally on narrow screens: a scrollable region must be
+   reachable by keyboard (axe scrollable-region-focusable, Stage 8). tabIndex={0} is on the <pre>. */
+.diagram:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
 .jv-graph-rail { background: var(--surface-2); }
 .jv-g-core.center, .jv-g-node.hot .jv-g-core, .jv-g-node.is-active .jv-g-core { fill: var(--selected); }
 .jv-g-label { fill: var(--text-muted); }

@@ -1,0 +1,1188 @@
+[
+{
+"route": "/en",
+"vp": "1440x900",
+"status": 200,
+"overflow": 0,
+"docH": 6481,
+"errors": [
+"console: Failed to load resource: the server responded with a status of 404 (Not Found)",
+"console: Refused to execute script from 'http://localhost:4400/_q/script.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enab"
+],
+"failed": [
+"404 http://localhost:4400/_q/script.js"
+],
+"cls": 0.0001,
+"lcp": 980,
+"dcl": 321,
+"title": "Quantiviq — AI Product & Decision Systems Studio",
+"h1": "Build better decisions into your business.",
+"live": 1,
+"lang": "en",
+"dir": "ltr"
+},
+{
+"route": "/en",
+"vp": "390x844",
+"status": 200,
+"overflow": 0,
+"docH": 10774,
+"errors": [
+"console: Failed to load resource: the server responded with a status of 404 (Not Found)",
+"console: Refused to execute script from 'http://localhost:4400/_q/script.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enab"
+],
+"failed": [
+"404 http://localhost:4400/_q/script.js"
+],
+"cls": 0.0001,
+"lcp": 360,
+"dcl": 226,
+"title": "Quantiviq — AI Product & Decision Systems Studio",
+"h1": "Build better decisions into your business.",
+"live": 1,
+"lang": "en",
+"dir": "ltr"
+},
+{
+"route": "/en",
+"vp": "320x568",
+"status": 200,
+"overflow": 0,
+"docH": 11897,
+"errors": [
+"console: Failed to load resource: the server responded with a status of 404 (Not Found)",
+"console: Refused to execute script from 'http://localhost:4400/_q/script.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enab"
+],
+"failed": [
+"404 http://localhost:4400/_q/script.js"
+],
+"cls": 0,
+"lcp": 336,
+"dcl": 167,
+"title": "Quantiviq — AI Product & Decision Systems Studio",
+"h1": "Build better decisions into your business.",
+"live": 1,
+"lang": "en",
+"dir": "ltr"
+},
+{
+"route": "/fa",
+"vp": "1440x900",
+"status": 200,
+"overflow": 0,
+"docH": 6569,
+"errors": [
+"console: Failed to load resource: the server responded with a status of 404 (Not Found)",
+"console: Refused to execute script from 'http://localhost:4400/_q/script.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enab"
+],
+"failed": [
+"404 http://localhost:4400/_q/script.js"
+],
+"cls": 0.0014,
+"lcp": 360,
+"dcl": 131,
+"title": "کوانتی‌ویک — استودیوی محصول و سیستم‌های تصمیم مبتنی بر هوش مصنوعی",
+"h1": "کسب‌وکاری بسازید که بهتر تصمیم می‌گیرد.",
+"live": 1,
+"lang": "fa",
+"dir": "rtl"
+},
+{
+"route": "/fa",
+"vp": "390x844",
+"status": 200,
+"overflow": 0,
+"docH": 10757,
+"errors": [
+"console: Failed to load resource: the server responded with a status of 404 (Not Found)",
+"console: Refused to execute script from 'http://localhost:4400/_q/script.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enab"
+],
+"failed": [
+"404 http://localhost:4400/_q/script.js"
+],
+"cls": 0,
+"lcp": 304,
+"dcl": 116,
+"title": "کوانتی‌ویک — استودیوی محصول و سیستم‌های تصمیم مبتنی بر هوش مصنوعی",
+"h1": "کسب‌وکاری بسازید که بهتر تصمیم می‌گیرد.",
+"live": 1,
+"lang": "fa",
+"dir": "rtl"
+},
+{
+"route": "/fa",
+"vp": "320x568",
+"status": 200,
+"overflow": 0,
+"docH": 11697,
+"errors": [
+"console: Failed to load resource: the server responded with a status of 404 (Not Found)",
+"console: Refused to execute script from 'http://localhost:4400/_q/script.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enab"
+],
+"failed": [
+"404 http://localhost:4400/_q/script.js"
+],
+"cls": 0,
+"lcp": 644,
+"dcl": 244,
+"title": "کوانتی‌ویک — استودیوی محصول و سیستم‌های تصمیم مبتنی بر هوش مصنوعی",
+"h1": "کسب‌وکاری بسازید که بهتر تصمیم می‌گیرد.",
+"live": 1,
+"lang": "fa",
+"dir": "rtl"
+},
+{
+"route": "/en/services",
+"vp": "1440x900",
+"status": 200,
+"overflow": 0,
+"docH": 4939,
+"errors": [
+"console: Failed to load resource: the server responded with a status of 404 (Not Found)",
+"console: Refused to execute script from 'http://localhost:4400/_q/script.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enab"
+],
+"failed": [
+"404 http://localhost:4400/_q/script.js"
+],
+"cls": 0.0002,
+"lcp": 308,
+"dcl": 296,
+"title": "What We Do — AI Product & Decision Systems · Quantiviq",
+"h1": "Build better decisions into your business.",
+"live": 0,
+"lang": "en",
+"dir": "ltr"
+},
+{
+"route": "/en/services",
+"vp": "390x844",
+"status": 200,
+"overflow": 0,
+"docH": 7452,
+"errors": [
+"console: Failed to load resource: the server responded with a status of 404 (Not Found)",
+"console: Refused to execute script from 'http://localhost:4400/_q/script.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enab"
+],
+"failed": [
+"404 http://localhost:4400/_q/script.js"
+],
+"cls": 0.0142,
+"lcp": 672,
+"dcl": 210,
+"title": "What We Do — AI Product & Decision Systems · Quantiviq",
+"h1": "Build better decisions into your business.",
+"live": 0,
+"lang": "en",
+"dir": "ltr"
+},
+{
+"route": "/en/services",
+"vp": "320x568",
+"status": 200,
+"overflow": 0,
+"docH": 8971,
+"errors": [
+"console: Failed to load resource: the server responded with a status of 404 (Not Found)",
+"console: Refused to execute script from 'http://localhost:4400/_q/script.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enab"
+],
+"failed": [
+"404 http://localhost:4400/_q/script.js"
+],
+"cls": 0.003,
+"lcp": 268,
+"dcl": 263,
+"title": "What We Do — AI Product & Decision Systems · Quantiviq",
+"h1": "Build better decisions into your business.",
+"live": 0,
+"lang": "en",
+"dir": "ltr"
+},
+{
+"route": "/fa/services",
+"vp": "1440x900",
+"status": 200,
+"overflow": 0,
+"docH": 5152,
+"errors": [
+"console: Failed to load resource: the server responded with a status of 404 (Not Found)",
+"console: Refused to execute script from 'http://localhost:4400/_q/script.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enab"
+],
+"failed": [
+"404 http://localhost:4400/_q/script.js"
+],
+"cls": 0,
+"lcp": 296,
+"dcl": 107,
+"title": "خدمات کوانتی‌ویک — استودیوی محصول و سیستم‌های تصمیم · Quantiviq",
+"h1": "کسب‌وکاری بسازید که بهتر تصمیم می‌گیرد.",
+"live": 0,
+"lang": "fa",
+"dir": "rtl"
+},
+{
+"route": "/fa/services",
+"vp": "390x844",
+"status": 200,
+"overflow": 0,
+"docH": 7446,
+"errors": [
+"console: Failed to load resource: the server responded with a status of 404 (Not Found)",
+"console: Refused to execute script from 'http://localhost:4400/_q/script.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enab"
+],
+"failed": [
+"404 http://localhost:4400/_q/script.js"
+],
+"cls": 0,
+"lcp": 656,
+"dcl": 132,
+"title": "خدمات کوانتی‌ویک — استودیوی محصول و سیستم‌های تصمیم · Quantiviq",
+"h1": "کسب‌وکاری بسازید که بهتر تصمیم می‌گیرد.",
+"live": 0,
+"lang": "fa",
+"dir": "rtl"
+},
+{
+"route": "/fa/services",
+"vp": "320x568",
+"status": 200,
+"overflow": 0,
+"docH": 8739,
+"errors": [
+"console: Failed to load resource: the server responded with a status of 404 (Not Found)",
+"console: Refused to execute script from 'http://localhost:4400/_q/script.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enab"
+],
+"failed": [
+"404 http://localhost:4400/_q/script.js"
+],
+"cls": 0,
+"lcp": 228,
+"dcl": 111,
+"title": "خدمات کوانتی‌ویک — استودیوی محصول و سیستم‌های تصمیم · Quantiviq",
+"h1": "کسب‌وکاری بسازید که بهتر تصمیم می‌گیرد.",
+"live": 0,
+"lang": "fa",
+"dir": "rtl"
+},
+{
+"route": "/en/leadership",
+"vp": "1440x900",
+"status": 200,
+"overflow": 0,
+"docH": 5232,
+"errors": [
+"console: Failed to load resource: the server responded with a status of 404 (Not Found)",
+"console: Refused to execute script from 'http://localhost:4400/_q/script.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enab"
+],
+"failed": [
+"404 http://localhost:4400/_q/script.js"
+],
+"cls": 0.0005,
+"lcp": 280,
+"dcl": 275,
+"title": "Majid Asghari Tabrizi — Founder of Quantiviq · Quantiviq",
+"h1": "Founder of Quantiviq.",
+"live": 0,
+"lang": "en",
+"dir": "ltr"
+},
+{
+"route": "/en/leadership",
+"vp": "390x844",
+"status": 200,
+"overflow": 0,
+"docH": 7557,
+"errors": [
+"console: Failed to load resource: the server responded with a status of 404 (Not Found)",
+"console: Refused to execute script from 'http://localhost:4400/_q/script.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enab"
+],
+"failed": [
+"404 http://localhost:4400/_q/script.js"
+],
+"cls": 0.0892,
+"lcp": 252,
+"dcl": 273,
+"title": "Majid Asghari Tabrizi — Founder of Quantiviq · Quantiviq",
+"h1": "Founder of Quantiviq.",
+"live": 0,
+"lang": "en",
+"dir": "ltr"
+},
+{
+"route": "/en/leadership",
+"vp": "320x568",
+"status": 200,
+"overflow": 0,
+"docH": 9097,
+"errors": [
+"console: Failed to load resource: the server responded with a status of 404 (Not Found)",
+"console: Refused to execute script from 'http://localhost:4400/_q/script.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enab"
+],
+"failed": [
+"404 http://localhost:4400/_q/script.js"
+],
+"cls": 0,
+"lcp": 240,
+"dcl": 238,
+"title": "Majid Asghari Tabrizi — Founder of Quantiviq · Quantiviq",
+"h1": "Founder of Quantiviq.",
+"live": 0,
+"lang": "en",
+"dir": "ltr"
+},
+{
+"route": "/work/phoenix",
+"vp": "1440x900",
+"status": 200,
+"overflow": 0,
+"docH": 7817,
+"errors": [
+"console: Failed to load resource: the server responded with a status of 404 (Not Found)",
+"console: Refused to execute script from 'http://localhost:4400/_q/script.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enab"
+],
+"failed": [
+"404 http://localhost:4400/_q/script.js"
+],
+"cls": 0.0132,
+"lcp": 312,
+"dcl": 296,
+"title": "Phoenix — case study · Quantiviq",
+"h1": "Phoenix",
+"live": 0,
+"lang": "en",
+"dir": "ltr"
+},
+{
+"route": "/work/phoenix",
+"vp": "390x844",
+"status": 200,
+"overflow": 0,
+"docH": 13596,
+"errors": [
+"console: Failed to load resource: the server responded with a status of 404 (Not Found)",
+"console: Refused to execute script from 'http://localhost:4400/_q/script.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enab"
+],
+"failed": [
+"404 http://localhost:4400/_q/script.js"
+],
+"cls": 0.0004,
+"lcp": 272,
+"dcl": 298,
+"title": "Phoenix — case study · Quantiviq",
+"h1": "Phoenix",
+"live": 0,
+"lang": "en",
+"dir": "ltr"
+},
+{
+"route": "/work/phoenix",
+"vp": "320x568",
+"status": 200,
+"overflow": 0,
+"docH": 16251,
+"errors": [
+"console: Failed to load resource: the server responded with a status of 404 (Not Found)",
+"console: Refused to execute script from 'http://localhost:4400/_q/script.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enab"
+],
+"failed": [
+"404 http://localhost:4400/_q/script.js"
+],
+"cls": 0.0181,
+"lcp": 3332,
+"dcl": 3767,
+"title": "Phoenix — case study · Quantiviq",
+"h1": "Phoenix",
+"live": 0,
+"lang": "en",
+"dir": "ltr"
+},
+{
+"route": "/en/solutions",
+"vp": "1440x900",
+"status": 200,
+"overflow": 0,
+"docH": 7505,
+"errors": [
+"console: Failed to load resource: the server responded with a status of 404 (Not Found)",
+"console: Refused to execute script from 'http://localhost:4400/_q/script.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enab"
+],
+"failed": [
+"404 http://localhost:4400/_q/script.js"
+],
+"cls": 0.0026,
+"lcp": 1316,
+"dcl": 898,
+"title": "Quantiviq Solutions · Quantiviq",
+"h1": "From an operating problemto a working solution.",
+"live": 0,
+"lang": "en",
+"dir": "ltr"
+},
+{
+"route": "/en/solutions",
+"vp": "390x844",
+"status": 200,
+"overflow": 0,
+"docH": 18193,
+"errors": [
+"console: Failed to load resource: the server responded with a status of 404 (Not Found)",
+"console: Refused to execute script from 'http://localhost:4400/_q/script.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enab"
+],
+"failed": [
+"404 http://localhost:4400/_q/script.js"
+],
+"cls": 0.0163,
+"lcp": 1340,
+"dcl": 1333,
+"title": "Quantiviq Solutions · Quantiviq",
+"h1": "From an operating problemto a working solution.",
+"live": 0,
+"lang": "en",
+"dir": "ltr"
+},
+{
+"route": "/en/solutions",
+"vp": "320x568",
+"status": 200,
+"overflow": 0,
+"docH": 22278,
+"errors": [
+"console: Failed to load resource: the server responded with a status of 404 (Not Found)",
+"console: Refused to execute script from 'http://localhost:4400/_q/script.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enab"
+],
+"failed": [
+"404 http://localhost:4400/_q/script.js"
+],
+"cls": 0.0657,
+"lcp": 576,
+"dcl": 211,
+"title": "Quantiviq Solutions · Quantiviq",
+"h1": "From an operating problemto a working solution.",
+"live": 0,
+"lang": "en",
+"dir": "ltr"
+},
+{
+"route": "/en/explore",
+"vp": "1440x900",
+"status": null,
+"overflow": 0,
+"docH": 900,
+"errors": [
+"goto: Page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"http://localhost:4400/en/explore\", waiting until \"load\"\n",
+"evaluate: Page.evaluate: Execution context was destroyed, most likely because of a navigation"
+],
+"failed": [],
+"cls": null,
+"lcp": null,
+"dcl": null,
+"title": "The Living Organization — Inside a Decision System · Quantiviq",
+"h1": "",
+"live": 0,
+"lang": "en",
+"dir": "ltr"
+},
+{
+"route": "/en/explore",
+"vp": "390x844",
+"status": 200,
+"overflow": 0,
+"docH": 6496,
+"errors": [
+"console: Failed to load resource: the server responded with a status of 404 (Not Found)",
+"console: Refused to execute script from 'http://localhost:4400/_q/script.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enab"
+],
+"failed": [
+"404 http://localhost:4400/_q/script.js"
+],
+"cls": 0,
+"lcp": 3860,
+"dcl": 819,
+"title": "The Living Organization — Inside a Decision System · Quantiviq",
+"h1": "See how an organization thinks, decides and acts.",
+"live": 0,
+"lang": "en",
+"dir": "ltr"
+},
+{
+"route": "/en/explore",
+"vp": "320x568",
+"status": 200,
+"overflow": 0,
+"docH": 7503,
+"errors": [
+"console: Failed to load resource: the server responded with a status of 404 (Not Found)",
+"console: Refused to execute script from 'http://localhost:4400/_q/script.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enab"
+],
+"failed": [
+"404 http://localhost:4400/_q/script.js"
+],
+"cls": 0,
+"lcp": 1024,
+"dcl": 1405,
+"title": "The Living Organization — Inside a Decision System · Quantiviq",
+"h1": "See how an organization thinks, decides and acts.",
+"live": 0,
+"lang": "en",
+"dir": "ltr"
+},
+{
+"route": "/en/mind",
+"vp": "1440x900",
+"status": 200,
+"overflow": 0,
+"docH": 2166,
+"errors": [
+"console: Failed to load resource: the server responded with a status of 404 (Not Found)",
+"console: Refused to execute script from 'http://localhost:4400/_q/script.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enab"
+],
+"failed": [
+"404 http://localhost:4400/_q/script.js"
+],
+"cls": 0.0007,
+"lcp": 696,
+"dcl": 623,
+"title": "Quantiviq Mind — Plan Your First AI Pilot · Quantiviq",
+"h1": "Find a practical first AI pilot.",
+"live": 0,
+"lang": "en",
+"dir": "ltr"
+},
+{
+"route": "/en/mind",
+"vp": "390x844",
+"status": 200,
+"overflow": 0,
+"docH": 3425,
+"errors": [
+"console: Failed to load resource: the server responded with a status of 404 (Not Found)",
+"console: Refused to execute script from 'http://localhost:4400/_q/script.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enab"
+],
+"failed": [
+"404 http://localhost:4400/_q/script.js"
+],
+"cls": 0,
+"lcp": 272,
+"dcl": 260,
+"title": "Quantiviq Mind — Plan Your First AI Pilot · Quantiviq",
+"h1": "Find a practical first AI pilot.",
+"live": 0,
+"lang": "en",
+"dir": "ltr"
+},
+{
+"route": "/en/mind",
+"vp": "320x568",
+"status": 200,
+"overflow": 0,
+"docH": 4209,
+"errors": [
+"console: Failed to load resource: the server responded with a status of 404 (Not Found)",
+"console: Refused to execute script from 'http://localhost:4400/_q/script.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enab"
+],
+"failed": [
+"404 http://localhost:4400/_q/script.js"
+],
+"cls": 0,
+"lcp": 308,
+"dcl": 369,
+"title": "Quantiviq Mind — Plan Your First AI Pilot · Quantiviq",
+"h1": "Find a practical first AI pilot.",
+"live": 0,
+"lang": "en",
+"dir": "ltr"
+},
+{
+"route": "/en/lab",
+"vp": "1440x900",
+"status": 200,
+"overflow": 0,
+"docH": 12023,
+"errors": [
+"console: Failed to load resource: the server responded with a status of 404 (Not Found)",
+"console: Refused to execute script from 'http://localhost:4400/_q/script.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enab"
+],
+"failed": [
+"404 http://localhost:4400/_q/script.js"
+],
+"cls": 0.0045,
+"lcp": 2684,
+"dcl": 381,
+"title": "AI Decision Intelligence Lab — Measured Honesty · Quantiviq",
+"h1": "Watch a machine decide — and refuse.",
+"live": 0,
+"lang": "en",
+"dir": "ltr"
+},
+{
+"route": "/en/lab",
+"vp": "390x844",
+"status": 200,
+"overflow": 0,
+"docH": 21206,
+"errors": [
+"console: Failed to load resource: the server responded with a status of 404 (Not Found)",
+"console: Refused to execute script from 'http://localhost:4400/_q/script.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enab"
+],
+"failed": [
+"404 http://localhost:4400/_q/script.js"
+],
+"cls": 0,
+"lcp": 536,
+"dcl": 419,
+"title": "AI Decision Intelligence Lab — Measured Honesty · Quantiviq",
+"h1": "Watch a machine decide — and refuse.",
+"live": 0,
+"lang": "en",
+"dir": "ltr"
+},
+{
+"route": "/en/lab",
+"vp": "320x568",
+"status": 200,
+"overflow": 0,
+"docH": 24919,
+"errors": [
+"console: Failed to load resource: the server responded with a status of 404 (Not Found)",
+"console: Refused to execute script from 'http://localhost:4400/_q/script.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enab"
+],
+"failed": [
+"404 http://localhost:4400/_q/script.js"
+],
+"cls": 0,
+"lcp": 1276,
+"dcl": 465,
+"title": "AI Decision Intelligence Lab — Measured Honesty · Quantiviq",
+"h1": "Watch a machine decide — and refuse.",
+"live": 0,
+"lang": "en",
+"dir": "ltr"
+},
+{
+"route": "/en/insights",
+"vp": "1440x900",
+"status": 200,
+"overflow": 0,
+"docH": 4796,
+"errors": [
+"console: Failed to load resource: the server responded with a status of 404 (Not Found)",
+"console: Refused to execute script from 'http://localhost:4400/_q/script.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enab"
+],
+"failed": [
+"404 http://localhost:4400/_q/script.js"
+],
+"cls": 0.0005,
+"lcp": 980,
+"dcl": 519,
+"title": "Insights — Decision Systems and Applied AI · Quantiviq",
+"h1": "Insights",
+"live": 0,
+"lang": "en",
+"dir": "ltr"
+},
+{
+"route": "/en/insights",
+"vp": "390x844",
+"status": 200,
+"overflow": 0,
+"docH": 11577,
+"errors": [
+"console: Failed to load resource: the server responded with a status of 404 (Not Found)",
+"console: Refused to execute script from 'http://localhost:4400/_q/script.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enab"
+],
+"failed": [
+"404 http://localhost:4400/_q/script.js"
+],
+"cls": 0.0816,
+"lcp": 436,
+"dcl": 415,
+"title": "Insights — Decision Systems and Applied AI · Quantiviq",
+"h1": "Insights",
+"live": 0,
+"lang": "en",
+"dir": "ltr"
+},
+{
+"route": "/en/insights",
+"vp": "320x568",
+"status": 200,
+"overflow": 0,
+"docH": 13754,
+"errors": [
+"console: Failed to load resource: the server responded with a status of 404 (Not Found)",
+"console: Refused to execute script from 'http://localhost:4400/_q/script.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enab"
+],
+"failed": [
+"404 http://localhost:4400/_q/script.js"
+],
+"cls": 0,
+"lcp": 376,
+"dcl": 364,
+"title": "Insights — Decision Systems and Applied AI · Quantiviq",
+"h1": "Insights",
+"live": 0,
+"lang": "en",
+"dir": "ltr"
+},
+{
+"route": "/en/insights/the-agentic-mission-factory",
+"vp": "1440x900",
+"status": 200,
+"overflow": 0,
+"docH": 10579,
+"errors": [
+"console: Failed to load resource: the server responded with a status of 404 (Not Found)",
+"console: Refused to execute script from 'http://localhost:4400/_q/script.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enab"
+],
+"failed": [
+"404 http://localhost:4400/_q/script.js"
+],
+"cls": 0.0006,
+"lcp": 544,
+"dcl": 639,
+"title": "Agentic Mission Factory: Pilots to Production · Quantiviq",
+"h1": "The Agentic Mission Factory, Explained",
+"live": 0,
+"lang": "en",
+"dir": "ltr"
+},
+{
+"route": "/en/insights/the-agentic-mission-factory",
+"vp": "390x844",
+"status": 200,
+"overflow": 0,
+"docH": 15373,
+"errors": [
+"console: Failed to load resource: the server responded with a status of 404 (Not Found)",
+"console: Refused to execute script from 'http://localhost:4400/_q/script.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enab"
+],
+"failed": [
+"404 http://localhost:4400/_q/script.js"
+],
+"cls": 0.1133,
+"lcp": 452,
+"dcl": 207,
+"title": "Agentic Mission Factory: Pilots to Production · Quantiviq",
+"h1": "The Agentic Mission Factory, Explained",
+"live": 0,
+"lang": "en",
+"dir": "ltr"
+},
+{
+"route": "/en/insights/the-agentic-mission-factory",
+"vp": "320x568",
+"status": 200,
+"overflow": 0,
+"docH": 18595,
+"errors": [
+"console: Failed to load resource: the server responded with a status of 404 (Not Found)",
+"console: Refused to execute script from 'http://localhost:4400/_q/script.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enab"
+],
+"failed": [
+"404 http://localhost:4400/_q/script.js"
+],
+"cls": 0.0257,
+"lcp": 532,
+"dcl": 565,
+"title": "Agentic Mission Factory: Pilots to Production · Quantiviq",
+"h1": "The Agentic Mission Factory, Explained",
+"live": 0,
+"lang": "en",
+"dir": "ltr"
+},
+{
+"route": "/en/insights/books/rewired",
+"vp": "1440x900",
+"status": 200,
+"overflow": 0,
+"docH": 2883,
+"errors": [
+"console: Failed to load resource: the server responded with a status of 404 (Not Found)",
+"console: Refused to execute script from 'http://localhost:4400/_q/script.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enab"
+],
+"failed": [
+"404 http://localhost:4400/_q/script.js"
+],
+"cls": 0.007,
+"lcp": 1144,
+"dcl": 1209,
+"title": "Rewired — Eric Lamarre · Quantiviq",
+"h1": "Rewired: McKinsey's Playbook on How Leading Companies Win with Technol",
+"live": 0,
+"lang": "en",
+"dir": "ltr"
+},
+{
+"route": "/en/insights/books/rewired",
+"vp": "390x844",
+"status": 200,
+"overflow": 0,
+"docH": 4502,
+"errors": [
+"console: Failed to load resource: the server responded with a status of 404 (Not Found)",
+"console: Refused to execute script from 'http://localhost:4400/_q/script.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enab"
+],
+"failed": [
+"404 http://localhost:4400/_q/script.js"
+],
+"cls": 0.0017,
+"lcp": 1376,
+"dcl": 1359,
+"title": "Rewired — Eric Lamarre · Quantiviq",
+"h1": "Rewired: McKinsey's Playbook on How Leading Companies Win with Technol",
+"live": 0,
+"lang": "en",
+"dir": "ltr"
+},
+{
+"route": "/en/insights/books/rewired",
+"vp": "320x568",
+"status": 200,
+"overflow": 0,
+"docH": 5406,
+"errors": [
+"console: Failed to load resource: the server responded with a status of 404 (Not Found)",
+"console: Refused to execute script from 'http://localhost:4400/_q/script.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enab"
+],
+"failed": [
+"404 http://localhost:4400/_q/script.js"
+],
+"cls": 0.0267,
+"lcp": 280,
+"dcl": 267,
+"title": "Rewired — Eric Lamarre · Quantiviq",
+"h1": "Rewired: McKinsey's Playbook on How Leading Companies Win with Technol",
+"live": 0,
+"lang": "en",
+"dir": "ltr"
+},
+{
+"route": "/en/contact",
+"vp": "1440x900",
+"status": 200,
+"overflow": 0,
+"docH": 2146,
+"errors": [
+"console: Failed to load resource: the server responded with a status of 404 (Not Found)",
+"console: Refused to execute script from 'http://localhost:4400/_q/script.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enab"
+],
+"failed": [
+"404 http://localhost:4400/_q/script.js"
+],
+"cls": 0.0005,
+"lcp": 324,
+"dcl": 306,
+"title": "Contact — Start a Conversation · Quantiviq",
+"h1": "Start a conversation.",
+"live": 0,
+"lang": "en",
+"dir": "ltr"
+},
+{
+"route": "/en/contact",
+"vp": "390x844",
+"status": 200,
+"overflow": 0,
+"docH": 3021,
+"errors": [
+"console: Failed to load resource: the server responded with a status of 404 (Not Found)",
+"console: Refused to execute script from 'http://localhost:4400/_q/script.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enab"
+],
+"failed": [
+"404 http://localhost:4400/_q/script.js"
+],
+"cls": 0.018,
+"lcp": 280,
+"dcl": 279,
+"title": "Contact — Start a Conversation · Quantiviq",
+"h1": "Start a conversation.",
+"live": 0,
+"lang": "en",
+"dir": "ltr"
+},
+{
+"route": "/en/contact",
+"vp": "320x568",
+"status": 200,
+"overflow": 0,
+"docH": 3734,
+"errors": [
+"console: Failed to load resource: the server responded with a status of 404 (Not Found)",
+"console: Refused to execute script from 'http://localhost:4400/_q/script.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enab"
+],
+"failed": [
+"404 http://localhost:4400/_q/script.js"
+],
+"cls": 0,
+"lcp": 380,
+"dcl": 642,
+"title": "Contact — Start a Conversation · Quantiviq",
+"h1": "Start a conversation.",
+"live": 0,
+"lang": "en",
+"dir": "ltr"
+},
+{
+"route": "/fa/contact",
+"vp": "1440x900",
+"status": 200,
+"overflow": 0,
+"docH": 2232,
+"errors": [
+"console: Failed to load resource: the server responded with a status of 404 (Not Found)",
+"console: Refused to execute script from 'http://localhost:4400/_q/script.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enab"
+],
+"failed": [
+"404 http://localhost:4400/_q/script.js"
+],
+"cls": 0.0149,
+"lcp": 684,
+"dcl": 282,
+"title": "تماس — گفت‌وگو را آغاز کنید · Quantiviq",
+"h1": "گفت‌وگو را آغاز کنید.",
+"live": 0,
+"lang": "fa",
+"dir": "rtl"
+},
+{
+"route": "/fa/contact",
+"vp": "390x844",
+"status": 200,
+"overflow": 0,
+"docH": 3196,
+"errors": [
+"console: Failed to load resource: the server responded with a status of 404 (Not Found)",
+"console: Refused to execute script from 'http://localhost:4400/_q/script.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enab"
+],
+"failed": [
+"404 http://localhost:4400/_q/script.js"
+],
+"cls": 0,
+"lcp": 260,
+"dcl": 111,
+"title": "تماس — گفت‌وگو را آغاز کنید · Quantiviq",
+"h1": "گفت‌وگو را آغاز کنید.",
+"live": 0,
+"lang": "fa",
+"dir": "rtl"
+},
+{
+"route": "/fa/contact",
+"vp": "320x568",
+"status": 200,
+"overflow": 0,
+"docH": 3837,
+"errors": [
+"console: Failed to load resource: the server responded with a status of 404 (Not Found)",
+"console: Refused to execute script from 'http://localhost:4400/_q/script.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enab"
+],
+"failed": [
+"404 http://localhost:4400/_q/script.js"
+],
+"cls": 0.0052,
+"lcp": 1572,
+"dcl": 131,
+"title": "تماس — گفت‌وگو را آغاز کنید · Quantiviq",
+"h1": "گفت‌وگو را آغاز کنید.",
+"live": 0,
+"lang": "fa",
+"dir": "rtl"
+},
+{
+"route": "/journey",
+"vp": "1440x900",
+"status": 200,
+"overflow": 0,
+"docH": 16744,
+"errors": [
+"console: Failed to load resource: the server responded with a status of 404 (Not Found)",
+"console: Refused to execute script from 'http://localhost:4400/_q/script.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enab"
+],
+"failed": [
+"404 http://localhost:4400/_q/script.js"
+],
+"cls": 0.0026,
+"lcp": 1504,
+"dcl": 881,
+"title": "The Convergence — Majid Asghari Tabrizi · Quantiviq",
+"h1": "I didn’t switch careers. I kept moving one layer deeper.",
+"live": 0,
+"lang": "en",
+"dir": "ltr"
+},
+{
+"route": "/journey",
+"vp": "390x844",
+"status": 200,
+"overflow": 0,
+"docH": 20809,
+"errors": [
+"console: Failed to load resource: the server responded with a status of 404 (Not Found)",
+"console: Refused to execute script from 'http://localhost:4400/_q/script.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enab"
+],
+"failed": [
+"404 http://localhost:4400/_q/script.js"
+],
+"cls": 0.0007,
+"lcp": 4044,
+"dcl": 4929,
+"title": "The Convergence — Majid Asghari Tabrizi · Quantiviq",
+"h1": "I didn’t switch careers. I kept moving one layer deeper.",
+"live": 0,
+"lang": "en",
+"dir": "ltr"
+},
+{
+"route": "/journey",
+"vp": "320x568",
+"status": 200,
+"overflow": 0,
+"docH": 23499,
+"errors": [
+"console: Failed to load resource: the server responded with a status of 404 (Not Found)",
+"console: Refused to execute script from 'http://localhost:4400/_q/script.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enab"
+],
+"failed": [
+"404 http://localhost:4400/_q/script.js"
+],
+"cls": 0.0049,
+"lcp": 5252,
+"dcl": 5029,
+"title": "The Convergence — Majid Asghari Tabrizi · Quantiviq",
+"h1": "I didn’t switch careers. I kept moving one layer deeper.",
+"live": 0,
+"lang": "en",
+"dir": "ltr"
+},
+{
+"route": "/profile",
+"vp": "1440x900",
+"status": 200,
+"overflow": 0,
+"docH": 5287,
+"errors": [
+"console: Failed to load resource: the server responded with a status of 404 (Not Found)",
+"console: Refused to execute script from 'http://localhost:4400/_q/script.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enab"
+],
+"failed": [
+"404 http://localhost:4400/_q/script.js"
+],
+"cls": 0.0305,
+"lcp": 388,
+"dcl": 382,
+"title": "Majid Asghari — Founder & Product Strategist · Quantiviq",
+"h1": "Majid Asghari.",
+"live": 0,
+"lang": "en",
+"dir": "ltr"
+},
+{
+"route": "/profile",
+"vp": "390x844",
+"status": 200,
+"overflow": 0,
+"docH": 9751,
+"errors": [
+"console: Failed to load resource: the server responded with a status of 404 (Not Found)",
+"console: Refused to execute script from 'http://localhost:4400/_q/script.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enab"
+],
+"failed": [
+"404 http://localhost:4400/_q/script.js"
+],
+"cls": 0.0556,
+"lcp": 348,
+"dcl": 387,
+"title": "Majid Asghari — Founder & Product Strategist · Quantiviq",
+"h1": "Majid Asghari.",
+"live": 0,
+"lang": "en",
+"dir": "ltr"
+},
+{
+"route": "/profile",
+"vp": "320x568",
+"status": 200,
+"overflow": 0,
+"docH": 11671,
+"errors": [
+"console: Failed to load resource: the server responded with a status of 404 (Not Found)",
+"console: Refused to execute script from 'http://localhost:4400/_q/script.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enab"
+],
+"failed": [
+"404 http://localhost:4400/_q/script.js"
+],
+"cls": 0.134,
+"lcp": 220,
+"dcl": 217,
+"title": "Majid Asghari — Founder & Product Strategist · Quantiviq",
+"h1": "Majid Asghari.",
+"live": 0,
+"lang": "en",
+"dir": "ltr"
+},
+{
+"route": "/notes",
+"vp": "1440x900",
+"status": 200,
+"overflow": 0,
+"docH": 2126,
+"errors": [
+"console: Failed to load resource: the server responded with a status of 404 (Not Found)",
+"console: Refused to execute script from 'http://localhost:4400/_q/script.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enab"
+],
+"failed": [
+"404 http://localhost:4400/_q/script.js"
+],
+"cls": 0.0121,
+"lcp": 1048,
+"dcl": 106,
+"title": "Field notes · Quantiviq",
+"h1": "What building taught me.",
+"live": 0,
+"lang": "en",
+"dir": "ltr"
+},
+{
+"route": "/notes",
+"vp": "390x844",
+"status": 200,
+"overflow": 0,
+"docH": 4512,
+"errors": [
+"console: Failed to load resource: the server responded with a status of 404 (Not Found)",
+"console: Refused to execute script from 'http://localhost:4400/_q/script.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enab"
+],
+"failed": [
+"404 http://localhost:4400/_q/script.js"
+],
+"cls": 0.0039,
+"lcp": 260,
+"dcl": 257,
+"title": "Field notes · Quantiviq",
+"h1": "What building taught me.",
+"live": 0,
+"lang": "en",
+"dir": "ltr"
+},
+{
+"route": "/notes",
+"vp": "320x568",
+"status": 200,
+"overflow": 0,
+"docH": 5557,
+"errors": [
+"console: Failed to load resource: the server responded with a status of 404 (Not Found)",
+"console: Refused to execute script from 'http://localhost:4400/_q/script.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enab"
+],
+"failed": [
+"404 http://localhost:4400/_q/script.js"
+],
+"cls": 0.0002,
+"lcp": 192,
+"dcl": 183,
+"title": "Field notes · Quantiviq",
+"h1": "What building taught me.",
+"live": 0,
+"lang": "en",
+"dir": "ltr"
+}
+]

@@ -1,0 +1,5475 @@
+{
+ "summary": {
+  "base": "http://localhost:4400",
+  "pages": 169,
+  "sitemap_urls": 155,
+  "non200": [],
+  "titles_over_65": [],
+  "descriptions_out_of_range": [],
+  "redirected_off_origin": [
+   [
+    "http://localhost:4400/services",
+    "https://quantiviq.xyz/en/services"
+   ],
+   [
+    "http://localhost:4400/insights",
+    "https://quantiviq.xyz/en/insights"
+   ],
+   [
+    "http://localhost:4400/about",
+    "https://quantiviq.xyz/en/about"
+   ],
+   [
+    "http://localhost:4400/contact",
+    "https://quantiviq.xyz/en/contact"
+   ],
+   [
+    "http://localhost:4400/method",
+    "https://quantiviq.xyz/en/method"
+   ],
+   [
+    "http://localhost:4400/proof",
+    "https://quantiviq.xyz/en/proof"
+   ],
+   [
+    "http://localhost:4400/solutions",
+    "https://quantiviq.xyz/en/solutions"
+   ],
+   [
+    "http://localhost:4400/leadership",
+    "https://quantiviq.xyz/en/leadership"
+   ],
+   [
+    "http://localhost:4400/explore",
+    "https://quantiviq.xyz/en/explore"
+   ]
+  ],
+  "alternates_without_xdefault": [],
+  "hreflang_not_reciprocal": [],
+  "no_canonical": [],
+  "no_og_image": [],
+  "h1_not_one": [],
+  "no_jsonld": [],
+  "broken_internal_links": {},
+  "internal_links_checked": 424,
+  "browser_overflow": {},
+  "browser_console_errors": {
+   "/en/this-page-does-not-exist": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+   ],
+   "/fa/this-page-does-not-exist": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+   ],
+   "/no-such-page": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+   ]
+  },
+  "browser_without_tracker": [],
+  "browser_cls": {
+   "/en/contact": 0.018,
+   "/fa/contact": 0,
+   "/en/mind": 0,
+   "/fa/mind": 0
+  },
+  "browser_errors": {},
+  "seconds": 296
+ },
+ "pages": {
+  "http://localhost:4400/en": {
+   "status": 200,
+   "final": "http://localhost:4400/en",
+   "title": "Quantiviq — AI Product & Decision Systems Studio",
+   "tlen": 48,
+   "dlen": 143,
+   "canonical": "https://quantiviq.xyz/en",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "WebSite"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/fa": {
+   "status": 200,
+   "final": "http://localhost:4400/fa",
+   "title": "کوانتی‌ویک — استودیوی محصول و سیستم‌های تصمیم مبتنی بر هوش مصنوعی",
+   "tlen": 65,
+   "dlen": 130,
+   "canonical": "https://quantiviq.xyz/fa",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "WebSite"
+   ],
+   "h1": 1,
+   "lang": "fa",
+   "dir": "rtl",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/en/explore": {
+   "status": 200,
+   "final": "http://localhost:4400/en/explore",
+   "title": "The Living Organization — Inside a Decision System · Quantiviq",
+   "tlen": 62,
+   "dlen": 154,
+   "canonical": "https://quantiviq.xyz/en/explore",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/explore"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/explore"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/explore"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/fa/explore": {
+   "status": 200,
+   "final": "http://localhost:4400/fa/explore",
+   "title": "سازمان زنده — تجربهٔ یک سیستم تصمیم · Quantiviq",
+   "tlen": 47,
+   "dlen": 146,
+   "canonical": "https://quantiviq.xyz/fa/explore",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/explore"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/explore"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/explore"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "fa",
+   "dir": "rtl",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/en/services": {
+   "status": 200,
+   "final": "http://localhost:4400/en/services",
+   "title": "What We Do — AI Product & Decision Systems · Quantiviq",
+   "tlen": 54,
+   "dlen": 141,
+   "canonical": "https://quantiviq.xyz/en/services",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/services"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/services"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/services"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/fa/services": {
+   "status": 200,
+   "final": "http://localhost:4400/fa/services",
+   "title": "خدمات کوانتی‌ویک — استودیوی محصول و سیستم‌های تصمیم · Quantiviq",
+   "tlen": 63,
+   "dlen": 129,
+   "canonical": "https://quantiviq.xyz/fa/services",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/services"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/services"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/services"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "fa",
+   "dir": "rtl",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/en/services/ai-decision-intelligence": {
+   "status": 200,
+   "final": "http://localhost:4400/en/services/ai-decision-intelligence",
+   "title": "AI & Decision Intelligence · Quantiviq",
+   "tlen": 38,
+   "dlen": 132,
+   "canonical": "https://quantiviq.xyz/en/services/ai-decision-intelligence",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/services/ai-decision-intelligence"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/services/ai-decision-intelligence"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/services/ai-decision-intelligence"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "BreadcrumbList"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/fa/services/ai-decision-intelligence": {
+   "status": 200,
+   "final": "http://localhost:4400/fa/services/ai-decision-intelligence",
+   "title": "هوش مصنوعی و هوش تصمیم · Quantiviq",
+   "tlen": 34,
+   "dlen": 136,
+   "canonical": "https://quantiviq.xyz/fa/services/ai-decision-intelligence",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/services/ai-decision-intelligence"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/services/ai-decision-intelligence"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/services/ai-decision-intelligence"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "BreadcrumbList"
+   ],
+   "h1": 1,
+   "lang": "fa",
+   "dir": "rtl",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/en/services/product-strategy-and-transformation": {
+   "status": 200,
+   "final": "http://localhost:4400/en/services/product-strategy-and-transformation",
+   "title": "Product Strategy & Transformation · Quantiviq",
+   "tlen": 45,
+   "dlen": 114,
+   "canonical": "https://quantiviq.xyz/en/services/product-strategy-and-transformation",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/services/product-strategy-and-transformation"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/services/product-strategy-and-transformation"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/services/product-strategy-and-transformation"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "BreadcrumbList"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/fa/services/product-strategy-and-transformation": {
+   "status": 200,
+   "final": "http://localhost:4400/fa/services/product-strategy-and-transformation",
+   "title": "استراتژی محصول و تحول · Quantiviq",
+   "tlen": 33,
+   "dlen": 113,
+   "canonical": "https://quantiviq.xyz/fa/services/product-strategy-and-transformation",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/services/product-strategy-and-transformation"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/services/product-strategy-and-transformation"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/services/product-strategy-and-transformation"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "BreadcrumbList"
+   ],
+   "h1": 1,
+   "lang": "fa",
+   "dir": "rtl",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/en/services/ai-product-engineering": {
+   "status": 200,
+   "final": "http://localhost:4400/en/services/ai-product-engineering",
+   "title": "AI Product Engineering · Quantiviq",
+   "tlen": 34,
+   "dlen": 141,
+   "canonical": "https://quantiviq.xyz/en/services/ai-product-engineering",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/services/ai-product-engineering"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/services/ai-product-engineering"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/services/ai-product-engineering"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "BreadcrumbList"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/fa/services/ai-product-engineering": {
+   "status": 200,
+   "final": "http://localhost:4400/fa/services/ai-product-engineering",
+   "title": "مهندسی محصول مبتنی بر هوش مصنوعی · Quantiviq",
+   "tlen": 44,
+   "dlen": 152,
+   "canonical": "https://quantiviq.xyz/fa/services/ai-product-engineering",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/services/ai-product-engineering"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/services/ai-product-engineering"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/services/ai-product-engineering"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "BreadcrumbList"
+   ],
+   "h1": 1,
+   "lang": "fa",
+   "dir": "rtl",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/en/system": {
+   "status": 200,
+   "final": "http://localhost:4400/en/system",
+   "title": "The System — AI-native Organization OS · Quantiviq",
+   "tlen": 50,
+   "dlen": 142,
+   "canonical": "https://quantiviq.xyz/en/system",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/system"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/system"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/system"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/fa/system": {
+   "status": 200,
+   "final": "http://localhost:4400/fa/system",
+   "title": "سیستم — سیستم‌عامل سازمان بومی هوش مصنوعی · Quantiviq",
+   "tlen": 53,
+   "dlen": 126,
+   "canonical": "https://quantiviq.xyz/fa/system",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/system"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/system"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/system"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "fa",
+   "dir": "rtl",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/en/lab": {
+   "status": 200,
+   "final": "http://localhost:4400/en/lab",
+   "title": "AI Decision Intelligence Lab — Measured Honesty · Quantiviq",
+   "tlen": 59,
+   "dlen": 174,
+   "canonical": "https://quantiviq.xyz/en/lab",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/lab"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/lab"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/lab"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/fa/lab": {
+   "status": 200,
+   "final": "http://localhost:4400/fa/lab",
+   "title": "آزمایشگاه هوش تصمیم — سیستم واقعی و شواهد قابل بررسی · Quantiviq",
+   "tlen": 64,
+   "dlen": 169,
+   "canonical": "https://quantiviq.xyz/fa/lab",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/lab"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/lab"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/lab"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "fa",
+   "dir": "rtl",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/en/method": {
+   "status": 200,
+   "final": "http://localhost:4400/en/method",
+   "title": "How Quantiviq Works — Five Steps · Quantiviq",
+   "tlen": 44,
+   "dlen": 144,
+   "canonical": "https://quantiviq.xyz/en/method",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/method"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/method"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/method"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/fa/method": {
+   "status": 200,
+   "final": "http://localhost:4400/fa/method",
+   "title": "روش کار کوانتی‌ویک — پنج گام · Quantiviq",
+   "tlen": 40,
+   "dlen": 134,
+   "canonical": "https://quantiviq.xyz/fa/method",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/method"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/method"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/method"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "fa",
+   "dir": "rtl",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/en/proof": {
+   "status": 200,
+   "final": "http://localhost:4400/en/proof",
+   "title": "Proof — Primitives Built Before the Thesis Had a Name · Quantiviq",
+   "tlen": 65,
+   "dlen": 126,
+   "canonical": "https://quantiviq.xyz/en/proof",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/proof"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/proof"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/proof"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/fa/proof": {
+   "status": 200,
+   "final": "http://localhost:4400/fa/proof",
+   "title": "شواهد — پروژه‌ها و تجربه‌های قابل بررسی · Quantiviq",
+   "tlen": 51,
+   "dlen": 121,
+   "canonical": "https://quantiviq.xyz/fa/proof",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/proof"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/proof"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/proof"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "fa",
+   "dir": "rtl",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/en/about": {
+   "status": 200,
+   "final": "http://localhost:4400/en/about",
+   "title": "About — AI Product & Decision Systems Studio · Quantiviq",
+   "tlen": 56,
+   "dlen": 139,
+   "canonical": "https://quantiviq.xyz/en/about",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/about"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/about"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/about"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/fa/about": {
+   "status": 200,
+   "final": "http://localhost:4400/fa/about",
+   "title": "درباره کوانتی‌ویک — استودیوی محصول و سیستم‌های تصمیم · Quantiviq",
+   "tlen": 64,
+   "dlen": 153,
+   "canonical": "https://quantiviq.xyz/fa/about",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/about"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/about"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/about"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "fa",
+   "dir": "rtl",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/en/contact": {
+   "status": 200,
+   "final": "http://localhost:4400/en/contact",
+   "title": "Contact — Start a Conversation · Quantiviq",
+   "tlen": 42,
+   "dlen": 149,
+   "canonical": "https://quantiviq.xyz/en/contact",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/contact"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/contact"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/contact"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/fa/contact": {
+   "status": 200,
+   "final": "http://localhost:4400/fa/contact",
+   "title": "تماس — گفت‌وگو را آغاز کنید · Quantiviq",
+   "tlen": 39,
+   "dlen": 149,
+   "canonical": "https://quantiviq.xyz/fa/contact",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/contact"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/contact"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/contact"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "fa",
+   "dir": "rtl",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/en/privacy": {
+   "status": 200,
+   "final": "http://localhost:4400/en/privacy",
+   "title": "Privacy — How Inquiry Data Is Handled · Quantiviq",
+   "tlen": 49,
+   "dlen": 100,
+   "canonical": "https://quantiviq.xyz/en/privacy",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/privacy"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/privacy"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/privacy"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/fa/privacy": {
+   "status": 200,
+   "final": "http://localhost:4400/fa/privacy",
+   "title": "حریم خصوصی — داده‌های درخواست چگونه مدیریت می‌شود · Quantiviq",
+   "tlen": 61,
+   "dlen": 119,
+   "canonical": "https://quantiviq.xyz/fa/privacy",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/privacy"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/privacy"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/privacy"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "fa",
+   "dir": "rtl",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/en/mind": {
+   "status": 200,
+   "final": "http://localhost:4400/en/mind",
+   "title": "Quantiviq Mind — Plan Your First AI Pilot · Quantiviq",
+   "tlen": 53,
+   "dlen": 133,
+   "canonical": "https://quantiviq.xyz/en/mind",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/mind"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/mind"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/mind"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/fa/mind": {
+   "status": 200,
+   "final": "http://localhost:4400/fa/mind",
+   "title": "کوانتی‌ویک مایند — طرح اولین پایلوت هوش مصنوعی · Quantiviq",
+   "tlen": 58,
+   "dlen": 144,
+   "canonical": "https://quantiviq.xyz/fa/mind",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/mind"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/mind"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/mind"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "fa",
+   "dir": "rtl",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/en/mind/flows": {
+   "status": 200,
+   "final": "http://localhost:4400/en/mind/flows",
+   "title": "The Workflow Atlas — 12 Flows & 11 Mindsets · Quantiviq",
+   "tlen": 55,
+   "dlen": 171,
+   "canonical": "https://quantiviq.xyz/en/mind/flows",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/mind/flows"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/mind/flows"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/mind/flows"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/fa/mind/flows": {
+   "status": 200,
+   "final": "http://localhost:4400/fa/mind/flows",
+   "title": "اطلس جریان‌های کاری — ۱۲ جریان و ۱۱ ذهنیت · Quantiviq",
+   "tlen": 53,
+   "dlen": 150,
+   "canonical": "https://quantiviq.xyz/fa/mind/flows",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/mind/flows"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/mind/flows"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/mind/flows"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "fa",
+   "dir": "rtl",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/en/insights/enterprise-ai-stack": {
+   "status": 200,
+   "final": "http://localhost:4400/en/insights/enterprise-ai-stack",
+   "title": "The Enterprise AI Stack — Five Intelligence Layers · Quantiviq",
+   "tlen": 62,
+   "dlen": 173,
+   "canonical": "https://quantiviq.xyz/en/insights/enterprise-ai-stack",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/enterprise-ai-stack"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/enterprise-ai-stack"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/enterprise-ai-stack"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/fa/insights/enterprise-ai-stack": {
+   "status": 200,
+   "final": "http://localhost:4400/fa/insights/enterprise-ai-stack",
+   "title": "معماری هوش مصنوعی سازمانی — پنج لایه هوشمندی متن‌باز · Quantiviq",
+   "tlen": 64,
+   "dlen": 128,
+   "canonical": "https://quantiviq.xyz/fa/insights/enterprise-ai-stack",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/enterprise-ai-stack"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/enterprise-ai-stack"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/enterprise-ai-stack"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "fa",
+   "dir": "rtl",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/en/insights/books": {
+   "status": 200,
+   "final": "http://localhost:4400/en/insights/books",
+   "title": "The Library — 10 Books on Decision Systems · Quantiviq",
+   "tlen": 54,
+   "dlen": 165,
+   "canonical": "https://quantiviq.xyz/en/insights/books",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/books"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/books"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/books"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/fa/insights/books": {
+   "status": 200,
+   "final": "http://localhost:4400/fa/insights/books",
+   "title": "کتابخانه — ۱۰ کتاب دربارهٔ سیستم‌های تصمیم · Quantiviq",
+   "tlen": 54,
+   "dlen": 143,
+   "canonical": "https://quantiviq.xyz/fa/insights/books",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/books"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/books"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/books"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "fa",
+   "dir": "rtl",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/en/leadership": {
+   "status": 200,
+   "final": "http://localhost:4400/en/leadership",
+   "title": "Majid Asghari Tabrizi — Founder of Quantiviq · Quantiviq",
+   "tlen": 56,
+   "dlen": 140,
+   "canonical": "https://quantiviq.xyz/en/leadership",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/leadership"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/leadership"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/leadership"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "Person"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/fa/leadership": {
+   "status": 200,
+   "final": "http://localhost:4400/fa/leadership",
+   "title": "مجید اصغری تبریزی — بنیان‌گذار کوانتی‌ویک · Quantiviq",
+   "tlen": 53,
+   "dlen": 138,
+   "canonical": "https://quantiviq.xyz/fa/leadership",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/leadership"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/leadership"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/leadership"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "Person"
+   ],
+   "h1": 1,
+   "lang": "fa",
+   "dir": "rtl",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/en/insights/books/rewired": {
+   "status": 200,
+   "final": "http://localhost:4400/en/insights/books/rewired",
+   "title": "Rewired — Eric Lamarre · Quantiviq",
+   "tlen": 34,
+   "dlen": 155,
+   "canonical": "https://quantiviq.xyz/en/insights/books/rewired",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/books/rewired"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/books/rewired"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/books/rewired"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/fa/insights/books/rewired": {
+   "status": 200,
+   "final": "http://localhost:4400/fa/insights/books/rewired",
+   "title": "بازآرایی سازمان — Eric Lamarre · Quantiviq",
+   "tlen": 42,
+   "dlen": 155,
+   "canonical": "https://quantiviq.xyz/fa/insights/books/rewired",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/books/rewired"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/books/rewired"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/books/rewired"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "fa",
+   "dir": "rtl",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/en/insights/books/competing-in-the-age-of-ai": {
+   "status": 200,
+   "final": "http://localhost:4400/en/insights/books/competing-in-the-age-of-ai",
+   "title": "Competing in the Age of AI — Marco Iansiti · Quantiviq",
+   "tlen": 54,
+   "dlen": 155,
+   "canonical": "https://quantiviq.xyz/en/insights/books/competing-in-the-age-of-ai",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/books/competing-in-the-age-of-ai"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/books/competing-in-the-age-of-ai"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/books/competing-in-the-age-of-ai"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/fa/insights/books/competing-in-the-age-of-ai": {
+   "status": 200,
+   "final": "http://localhost:4400/fa/insights/books/competing-in-the-age-of-ai",
+   "title": "رقابت در عصر هوش مصنوعی — Marco Iansiti · Quantiviq",
+   "tlen": 51,
+   "dlen": 155,
+   "canonical": "https://quantiviq.xyz/fa/insights/books/competing-in-the-age-of-ai",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/books/competing-in-the-age-of-ai"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/books/competing-in-the-age-of-ai"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/books/competing-in-the-age-of-ai"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "fa",
+   "dir": "rtl",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/en/insights/books/power-and-prediction": {
+   "status": 200,
+   "final": "http://localhost:4400/en/insights/books/power-and-prediction",
+   "title": "Power and Prediction — Ajay Agrawal · Quantiviq",
+   "tlen": 47,
+   "dlen": 155,
+   "canonical": "https://quantiviq.xyz/en/insights/books/power-and-prediction",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/books/power-and-prediction"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/books/power-and-prediction"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/books/power-and-prediction"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/fa/insights/books/power-and-prediction": {
+   "status": 200,
+   "final": "http://localhost:4400/fa/insights/books/power-and-prediction",
+   "title": "قدرت و پیش‌بینی — Ajay Agrawal · Quantiviq",
+   "tlen": 42,
+   "dlen": 155,
+   "canonical": "https://quantiviq.xyz/fa/insights/books/power-and-prediction",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/books/power-and-prediction"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/books/power-and-prediction"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/books/power-and-prediction"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "fa",
+   "dir": "rtl",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/en/insights/books/co-intelligence": {
+   "status": 200,
+   "final": "http://localhost:4400/en/insights/books/co-intelligence",
+   "title": "Co-Intelligence — Ethan Mollick · Quantiviq",
+   "tlen": 43,
+   "dlen": 155,
+   "canonical": "https://quantiviq.xyz/en/insights/books/co-intelligence",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/books/co-intelligence"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/books/co-intelligence"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/books/co-intelligence"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/fa/insights/books/co-intelligence": {
+   "status": 200,
+   "final": "http://localhost:4400/fa/insights/books/co-intelligence",
+   "title": "هوش همکار — Ethan Mollick · Quantiviq",
+   "tlen": 37,
+   "dlen": 155,
+   "canonical": "https://quantiviq.xyz/fa/insights/books/co-intelligence",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/books/co-intelligence"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/books/co-intelligence"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/books/co-intelligence"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "fa",
+   "dir": "rtl",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/en/insights/books/the-ai-savvy-leader": {
+   "status": 200,
+   "final": "http://localhost:4400/en/insights/books/the-ai-savvy-leader",
+   "title": "The AI-Savvy Leader — David De Cremer · Quantiviq",
+   "tlen": 49,
+   "dlen": 155,
+   "canonical": "https://quantiviq.xyz/en/insights/books/the-ai-savvy-leader",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/books/the-ai-savvy-leader"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/books/the-ai-savvy-leader"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/books/the-ai-savvy-leader"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/fa/insights/books/the-ai-savvy-leader": {
+   "status": 200,
+   "final": "http://localhost:4400/fa/insights/books/the-ai-savvy-leader",
+   "title": "رهبر آگاه از هوش مصنوعی — David De Cremer · Quantiviq",
+   "tlen": 53,
+   "dlen": 155,
+   "canonical": "https://quantiviq.xyz/fa/insights/books/the-ai-savvy-leader",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/books/the-ai-savvy-leader"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/books/the-ai-savvy-leader"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/books/the-ai-savvy-leader"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "fa",
+   "dir": "rtl",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/en/insights/books/human-plus-machine": {
+   "status": 200,
+   "final": "http://localhost:4400/en/insights/books/human-plus-machine",
+   "title": "Human + Machine, Updated and Expanded · Quantiviq",
+   "tlen": 49,
+   "dlen": 155,
+   "canonical": "https://quantiviq.xyz/en/insights/books/human-plus-machine",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/books/human-plus-machine"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/books/human-plus-machine"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/books/human-plus-machine"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/fa/insights/books/human-plus-machine": {
+   "status": 200,
+   "final": "http://localhost:4400/fa/insights/books/human-plus-machine",
+   "title": "انسان + ماشین — Paul R. Daugherty · Quantiviq",
+   "tlen": 45,
+   "dlen": 155,
+   "canonical": "https://quantiviq.xyz/fa/insights/books/human-plus-machine",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/books/human-plus-machine"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/books/human-plus-machine"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/books/human-plus-machine"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "fa",
+   "dir": "rtl",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/en/insights/books/ai-engineering": {
+   "status": 200,
+   "final": "http://localhost:4400/en/insights/books/ai-engineering",
+   "title": "AI Engineering — Chip Huyen · Quantiviq",
+   "tlen": 39,
+   "dlen": 155,
+   "canonical": "https://quantiviq.xyz/en/insights/books/ai-engineering",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/books/ai-engineering"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/books/ai-engineering"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/books/ai-engineering"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/fa/insights/books/ai-engineering": {
+   "status": 200,
+   "final": "http://localhost:4400/fa/insights/books/ai-engineering",
+   "title": "مهندسی هوش مصنوعی — Chip Huyen · Quantiviq",
+   "tlen": 42,
+   "dlen": 155,
+   "canonical": "https://quantiviq.xyz/fa/insights/books/ai-engineering",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/books/ai-engineering"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/books/ai-engineering"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/books/ai-engineering"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "fa",
+   "dir": "rtl",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/en/insights/books/designing-machine-learning-systems": {
+   "status": 200,
+   "final": "http://localhost:4400/en/insights/books/designing-machine-learning-systems",
+   "title": "Designing Machine Learning Systems — Chip Huyen · Quantiviq",
+   "tlen": 59,
+   "dlen": 155,
+   "canonical": "https://quantiviq.xyz/en/insights/books/designing-machine-learning-systems",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/books/designing-machine-learning-systems"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/books/designing-machine-learning-systems"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/books/designing-machine-learning-systems"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/fa/insights/books/designing-machine-learning-systems": {
+   "status": 200,
+   "final": "http://localhost:4400/fa/insights/books/designing-machine-learning-systems",
+   "title": "طراحی سیستم‌های یادگیری ماشین — Chip Huyen · Quantiviq",
+   "tlen": 54,
+   "dlen": 155,
+   "canonical": "https://quantiviq.xyz/fa/insights/books/designing-machine-learning-systems",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/books/designing-machine-learning-systems"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/books/designing-machine-learning-systems"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/books/designing-machine-learning-systems"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "fa",
+   "dir": "rtl",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/en/insights/books/the-alignment-problem": {
+   "status": 200,
+   "final": "http://localhost:4400/en/insights/books/the-alignment-problem",
+   "title": "The Alignment Problem — Brian Christian · Quantiviq",
+   "tlen": 51,
+   "dlen": 155,
+   "canonical": "https://quantiviq.xyz/en/insights/books/the-alignment-problem",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/books/the-alignment-problem"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/books/the-alignment-problem"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/books/the-alignment-problem"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/fa/insights/books/the-alignment-problem": {
+   "status": 200,
+   "final": "http://localhost:4400/fa/insights/books/the-alignment-problem",
+   "title": "مسئله هم‌راستایی — Brian Christian · Quantiviq",
+   "tlen": 46,
+   "dlen": 155,
+   "canonical": "https://quantiviq.xyz/fa/insights/books/the-alignment-problem",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/books/the-alignment-problem"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/books/the-alignment-problem"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/books/the-alignment-problem"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "fa",
+   "dir": "rtl",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/en/insights/books/ai-snake-oil": {
+   "status": 200,
+   "final": "http://localhost:4400/en/insights/books/ai-snake-oil",
+   "title": "AI Snake Oil — Arvind Narayanan · Quantiviq",
+   "tlen": 43,
+   "dlen": 155,
+   "canonical": "https://quantiviq.xyz/en/insights/books/ai-snake-oil",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/books/ai-snake-oil"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/books/ai-snake-oil"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/books/ai-snake-oil"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/fa/insights/books/ai-snake-oil": {
+   "status": 200,
+   "final": "http://localhost:4400/fa/insights/books/ai-snake-oil",
+   "title": "روغن مار هوش مصنوعی — Arvind Narayanan · Quantiviq",
+   "tlen": 50,
+   "dlen": 155,
+   "canonical": "https://quantiviq.xyz/fa/insights/books/ai-snake-oil",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/books/ai-snake-oil"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/books/ai-snake-oil"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/books/ai-snake-oil"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "fa",
+   "dir": "rtl",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/en/insights": {
+   "status": 200,
+   "final": "http://localhost:4400/en/insights",
+   "title": "Insights — Decision Systems and Applied AI · Quantiviq",
+   "tlen": 54,
+   "dlen": 169,
+   "canonical": "https://quantiviq.xyz/en/insights",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "Blog"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/fa/insights": {
+   "status": 200,
+   "final": "http://localhost:4400/fa/insights",
+   "title": "تحلیل‌های کوانتی‌ویک — سیستم‌های تصمیم و هوش کاربردی · Quantiviq",
+   "tlen": 64,
+   "dlen": 131,
+   "canonical": "https://quantiviq.xyz/fa/insights",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "Blog"
+   ],
+   "h1": 1,
+   "lang": "fa",
+   "dir": "rtl",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/en/insights/methodology": {
+   "status": 200,
+   "final": "http://localhost:4400/en/insights/methodology",
+   "title": "Editorial Methodology — Quantiviq Insights · Quantiviq",
+   "tlen": 54,
+   "dlen": 168,
+   "canonical": "https://quantiviq.xyz/en/insights/methodology",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/methodology"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/methodology"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/methodology"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/fa/insights/methodology": {
+   "status": 200,
+   "final": "http://localhost:4400/fa/insights/methodology",
+   "title": "روش سردبیری — تحلیل‌های کوانتی‌ویک · Quantiviq",
+   "tlen": 46,
+   "dlen": 126,
+   "canonical": "https://quantiviq.xyz/fa/insights/methodology",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/methodology"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/methodology"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/methodology"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "fa",
+   "dir": "rtl",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/en/insights/author": {
+   "status": 200,
+   "final": "http://localhost:4400/en/insights/author",
+   "title": "Quantiviq Research — Authors · Quantiviq",
+   "tlen": 40,
+   "dlen": 146,
+   "canonical": "https://quantiviq.xyz/en/insights/author",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/author"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/author"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/author"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/fa/insights/author": {
+   "status": 200,
+   "final": "http://localhost:4400/fa/insights/author",
+   "title": "پژوهش کوانتی‌ویک — نویسندگان · Quantiviq",
+   "tlen": 40,
+   "dlen": 118,
+   "canonical": "https://quantiviq.xyz/fa/insights/author",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/author"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/author"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/author"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "fa",
+   "dir": "rtl",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/en/insights/topics/transformation-strategy": {
+   "status": 200,
+   "final": "http://localhost:4400/en/insights/topics/transformation-strategy",
+   "title": "AI Transformation & Strategy — Insights · Quantiviq",
+   "tlen": 51,
+   "dlen": 158,
+   "canonical": "https://quantiviq.xyz/en/insights/topics/transformation-strategy",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/topics/transformation-strategy"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/topics/transformation-strategy"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/topics/transformation-strategy"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/fa/insights/topics/transformation-strategy": {
+   "status": 200,
+   "final": "http://localhost:4400/fa/insights/topics/transformation-strategy",
+   "title": "استراتژی تحول با هوش مصنوعی — تحلیل · Quantiviq",
+   "tlen": 47,
+   "dlen": 124,
+   "canonical": "https://quantiviq.xyz/fa/insights/topics/transformation-strategy",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/topics/transformation-strategy"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/topics/transformation-strategy"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/topics/transformation-strategy"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "fa",
+   "dir": "rtl",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/en/insights/topics/economics-value": {
+   "status": 200,
+   "final": "http://localhost:4400/en/insights/topics/economics-value",
+   "title": "Economics & Business Value — Insights · Quantiviq",
+   "tlen": 49,
+   "dlen": 144,
+   "canonical": "https://quantiviq.xyz/en/insights/topics/economics-value",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/topics/economics-value"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/topics/economics-value"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/topics/economics-value"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/fa/insights/topics/economics-value": {
+   "status": 200,
+   "final": "http://localhost:4400/fa/insights/topics/economics-value",
+   "title": "اقتصاد و ارزش تجاری — تحلیل · Quantiviq",
+   "tlen": 39,
+   "dlen": 123,
+   "canonical": "https://quantiviq.xyz/fa/insights/topics/economics-value",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/topics/economics-value"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/topics/economics-value"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/topics/economics-value"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "fa",
+   "dir": "rtl",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/en/insights/topics/ai-native-operations": {
+   "status": 200,
+   "final": "http://localhost:4400/en/insights/topics/ai-native-operations",
+   "title": "AI-Native Product & Operating Models — Insights · Quantiviq",
+   "tlen": 59,
+   "dlen": 137,
+   "canonical": "https://quantiviq.xyz/en/insights/topics/ai-native-operations",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/topics/ai-native-operations"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/topics/ai-native-operations"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/topics/ai-native-operations"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/fa/insights/topics/ai-native-operations": {
+   "status": 200,
+   "final": "http://localhost:4400/fa/insights/topics/ai-native-operations",
+   "title": "مدل عملیاتی و محصول بومی هوش مصنوعی — تحلیل · Quantiviq",
+   "tlen": 55,
+   "dlen": 124,
+   "canonical": "https://quantiviq.xyz/fa/insights/topics/ai-native-operations",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/topics/ai-native-operations"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/topics/ai-native-operations"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/topics/ai-native-operations"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "fa",
+   "dir": "rtl",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/en/insights/topics/trust-governance": {
+   "status": 200,
+   "final": "http://localhost:4400/en/insights/topics/trust-governance",
+   "title": "Trust, Safety & Organizational Change — Insights · Quantiviq",
+   "tlen": 60,
+   "dlen": 145,
+   "canonical": "https://quantiviq.xyz/en/insights/topics/trust-governance",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/topics/trust-governance"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/topics/trust-governance"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/topics/trust-governance"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/fa/insights/topics/trust-governance": {
+   "status": 200,
+   "final": "http://localhost:4400/fa/insights/topics/trust-governance",
+   "title": "اعتماد، ایمنی و تغییر سازمانی — تحلیل · Quantiviq",
+   "tlen": 49,
+   "dlen": 120,
+   "canonical": "https://quantiviq.xyz/fa/insights/topics/trust-governance",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/topics/trust-governance"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/topics/trust-governance"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/topics/trust-governance"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "fa",
+   "dir": "rtl",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/en/insights/topics/applied-industry": {
+   "status": 200,
+   "final": "http://localhost:4400/en/insights/topics/applied-industry",
+   "title": "Applied Transformation & Industry — Insights · Quantiviq",
+   "tlen": 56,
+   "dlen": 148,
+   "canonical": "https://quantiviq.xyz/en/insights/topics/applied-industry",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/topics/applied-industry"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/topics/applied-industry"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/topics/applied-industry"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/fa/insights/topics/applied-industry": {
+   "status": 200,
+   "final": "http://localhost:4400/fa/insights/topics/applied-industry",
+   "title": "تحول کاربردی و صنعتی — تحلیل · Quantiviq",
+   "tlen": 40,
+   "dlen": 129,
+   "canonical": "https://quantiviq.xyz/fa/insights/topics/applied-industry",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/topics/applied-industry"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/topics/applied-industry"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/topics/applied-industry"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "fa",
+   "dir": "rtl",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/en/insights/marketplace-monetization-incremental-value": {
+   "status": 200,
+   "final": "http://localhost:4400/en/insights/marketplace-monetization-incremental-value",
+   "title": "Marketplace Monetization: Price the Increment · Quantiviq",
+   "tlen": 57,
+   "dlen": 150,
+   "canonical": "https://quantiviq.xyz/en/insights/marketplace-monetization-incremental-value",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/marketplace-monetization-incremental-value"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/marketplace-monetization-incremental-value"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/marketplace-monetization-incremental-value"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "BlogPosting",
+    "BreadcrumbList"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/en/insights/ai-adoption-is-not-ai-transformation": {
+   "status": 200,
+   "final": "http://localhost:4400/en/insights/ai-adoption-is-not-ai-transformation",
+   "title": "AI Adoption vs AI Transformation: The ROI Gap · Quantiviq",
+   "tlen": 57,
+   "dlen": 142,
+   "canonical": "https://quantiviq.xyz/en/insights/ai-adoption-is-not-ai-transformation",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/ai-adoption-is-not-ai-transformation"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/ai-adoption-is-not-ai-transformation"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/ai-adoption-is-not-ai-transformation"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "BlogPosting",
+    "BreadcrumbList"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/en/insights/the-agentic-mission-factory": {
+   "status": 200,
+   "final": "http://localhost:4400/en/insights/the-agentic-mission-factory",
+   "title": "Agentic Mission Factory: Pilots to Production · Quantiviq",
+   "tlen": 57,
+   "dlen": 154,
+   "canonical": "https://quantiviq.xyz/en/insights/the-agentic-mission-factory",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/the-agentic-mission-factory"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/the-agentic-mission-factory"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/the-agentic-mission-factory"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "BlogPosting",
+    "BreadcrumbList"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/en/insights/from-org-charts-to-orchestration-charts": {
+   "status": 200,
+   "final": "http://localhost:4400/en/insights/from-org-charts-to-orchestration-charts",
+   "title": "From Org Charts to Orchestration Charts · Quantiviq",
+   "tlen": 51,
+   "dlen": 148,
+   "canonical": "https://quantiviq.xyz/en/insights/from-org-charts-to-orchestration-charts",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/from-org-charts-to-orchestration-charts"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/from-org-charts-to-orchestration-charts"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/from-org-charts-to-orchestration-charts"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "BlogPosting",
+    "BreadcrumbList"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/en/insights/who-owns-ai-transformation": {
+   "status": 200,
+   "final": "http://localhost:4400/en/insights/who-owns-ai-transformation",
+   "title": "Decision-System Ownership: Who Owns What · Quantiviq",
+   "tlen": 52,
+   "dlen": 137,
+   "canonical": "https://quantiviq.xyz/en/insights/who-owns-ai-transformation",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/who-owns-ai-transformation"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/who-owns-ai-transformation"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/who-owns-ai-transformation"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "BlogPosting",
+    "BreadcrumbList"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/en/insights/measuring-ai-value-beyond-productivity": {
+   "status": 200,
+   "final": "http://localhost:4400/en/insights/measuring-ai-value-beyond-productivity",
+   "title": "Measuring AI Value Beyond Productivity · Quantiviq",
+   "tlen": 50,
+   "dlen": 149,
+   "canonical": "https://quantiviq.xyz/en/insights/measuring-ai-value-beyond-productivity",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/measuring-ai-value-beyond-productivity"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/measuring-ai-value-beyond-productivity"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/measuring-ai-value-beyond-productivity"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "BlogPosting",
+    "BreadcrumbList"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/en/insights/the-ai-transformation-value-ledger": {
+   "status": 200,
+   "final": "http://localhost:4400/en/insights/the-ai-transformation-value-ledger",
+   "title": "The Value Ledger: Booking Decision-System Benefits · Quantiviq",
+   "tlen": 62,
+   "dlen": 151,
+   "canonical": "https://quantiviq.xyz/en/insights/the-ai-transformation-value-ledger",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/the-ai-transformation-value-ledger"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/the-ai-transformation-value-ledger"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/the-ai-transformation-value-ledger"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "BlogPosting",
+    "BreadcrumbList"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/en/insights/the-real-cost-of-enterprise-ai-agents": {
+   "status": 200,
+   "final": "http://localhost:4400/en/insights/the-real-cost-of-enterprise-ai-agents",
+   "title": "The Real Cost of Enterprise AI Agents: 8 Cost Classes · Quantiviq",
+   "tlen": 65,
+   "dlen": 139,
+   "canonical": "https://quantiviq.xyz/en/insights/the-real-cost-of-enterprise-ai-agents",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/the-real-cost-of-enterprise-ai-agents"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/the-real-cost-of-enterprise-ai-agents"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/the-real-cost-of-enterprise-ai-agents"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "BlogPosting",
+    "BreadcrumbList"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/en/insights/prioritizing-high-value-ai-missions": {
+   "status": 200,
+   "final": "http://localhost:4400/en/insights/prioritizing-high-value-ai-missions",
+   "title": "Prioritizing High-Value AI Missions: 5-Axis Method · Quantiviq",
+   "tlen": 62,
+   "dlen": 145,
+   "canonical": "https://quantiviq.xyz/en/insights/prioritizing-high-value-ai-missions",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/prioritizing-high-value-ai-missions"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/prioritizing-high-value-ai-missions"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/prioritizing-high-value-ai-missions"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "BlogPosting",
+    "BreadcrumbList"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/en/insights/the-ai-native-product-operating-model": {
+   "status": 200,
+   "final": "http://localhost:4400/en/insights/the-ai-native-product-operating-model",
+   "title": "Decision-First Product Operating Model: A Guide · Quantiviq",
+   "tlen": 59,
+   "dlen": 143,
+   "canonical": "https://quantiviq.xyz/en/insights/the-ai-native-product-operating-model",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/the-ai-native-product-operating-model"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/the-ai-native-product-operating-model"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/the-ai-native-product-operating-model"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "BlogPosting",
+    "BreadcrumbList"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/en/insights/designing-human-and-ai-product-teams": {
+   "status": 200,
+   "final": "http://localhost:4400/en/insights/designing-human-and-ai-product-teams",
+   "title": "Human + AI Product Teams: The Responsibility Re-Split · Quantiviq",
+   "tlen": 65,
+   "dlen": 153,
+   "canonical": "https://quantiviq.xyz/en/insights/designing-human-and-ai-product-teams",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/designing-human-and-ai-product-teams"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/designing-human-and-ai-product-teams"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/designing-human-and-ai-product-teams"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "BlogPosting",
+    "BreadcrumbList"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/en/insights/from-ai-prototype-to-production": {
+   "status": 200,
+   "final": "http://localhost:4400/en/insights/from-ai-prototype-to-production",
+   "title": "AI Prototype to Production: The Six-Gap Gate · Quantiviq",
+   "tlen": 56,
+   "dlen": 151,
+   "canonical": "https://quantiviq.xyz/en/insights/from-ai-prototype-to-production",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/from-ai-prototype-to-production"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/from-ai-prototype-to-production"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/from-ai-prototype-to-production"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "BlogPosting",
+    "BreadcrumbList"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/en/insights/the-90-day-ai-transformation-roadmap": {
+   "status": 200,
+   "final": "http://localhost:4400/en/insights/the-90-day-ai-transformation-roadmap",
+   "title": "The 90-Day Decision-System Roadmap · Quantiviq",
+   "tlen": 46,
+   "dlen": 150,
+   "canonical": "https://quantiviq.xyz/en/insights/the-90-day-ai-transformation-roadmap",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/the-90-day-ai-transformation-roadmap"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/the-90-day-ai-transformation-roadmap"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/the-90-day-ai-transformation-roadmap"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "BlogPosting",
+    "BreadcrumbList"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/en/insights/human-in-the-loop-vs-human-on-the-loop": {
+   "status": 200,
+   "final": "http://localhost:4400/en/insights/human-in-the-loop-vs-human-on-the-loop",
+   "title": "Human-in-the-Loop vs Human-on-the-Loop · Quantiviq",
+   "tlen": 50,
+   "dlen": 157,
+   "canonical": "https://quantiviq.xyz/en/insights/human-in-the-loop-vs-human-on-the-loop",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/human-in-the-loop-vs-human-on-the-loop"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/human-in-the-loop-vs-human-on-the-loop"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/human-in-the-loop-vs-human-on-the-loop"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "BlogPosting",
+    "BreadcrumbList"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/en/insights/ai-agent-evaluation-for-business-outcomes": {
+   "status": 200,
+   "final": "http://localhost:4400/en/insights/ai-agent-evaluation-for-business-outcomes",
+   "title": "AI Agent Evaluation: Task Success to Outcomes · Quantiviq",
+   "tlen": 57,
+   "dlen": 156,
+   "canonical": "https://quantiviq.xyz/en/insights/ai-agent-evaluation-for-business-outcomes",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/ai-agent-evaluation-for-business-outcomes"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/ai-agent-evaluation-for-business-outcomes"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/ai-agent-evaluation-for-business-outcomes"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "BlogPosting",
+    "BreadcrumbList"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/en/insights/agentic-ai-governance-by-design": {
+   "status": 200,
+   "final": "http://localhost:4400/en/insights/agentic-ai-governance-by-design",
+   "title": "Agentic AI Governance: The Five-Control Stack · Quantiviq",
+   "tlen": 57,
+   "dlen": 146,
+   "canonical": "https://quantiviq.xyz/en/insights/agentic-ai-governance-by-design",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/agentic-ai-governance-by-design"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/agentic-ai-governance-by-design"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/agentic-ai-governance-by-design"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "BlogPosting",
+    "BreadcrumbList"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/en/insights/why-ai-transformation-fails-without-change-management": {
+   "status": 200,
+   "final": "http://localhost:4400/en/insights/why-ai-transformation-fails-without-change-management",
+   "title": "Why Decision Systems Fail Without Change Management · Quantiviq",
+   "tlen": 63,
+   "dlen": 146,
+   "canonical": "https://quantiviq.xyz/en/insights/why-ai-transformation-fails-without-change-management",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/why-ai-transformation-fails-without-change-management"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/why-ai-transformation-fails-without-change-management"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/why-ai-transformation-fails-without-change-management"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "BlogPosting",
+    "BreadcrumbList"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/en/insights/agentic-ai-for-fmcg-commercial-operations": {
+   "status": 200,
+   "final": "http://localhost:4400/en/insights/agentic-ai-for-fmcg-commercial-operations",
+   "title": "Agentic AI for FMCG Commercial Operations · Quantiviq",
+   "tlen": 53,
+   "dlen": 135,
+   "canonical": "https://quantiviq.xyz/en/insights/agentic-ai-for-fmcg-commercial-operations",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/agentic-ai-for-fmcg-commercial-operations"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/agentic-ai-for-fmcg-commercial-operations"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/agentic-ai-for-fmcg-commercial-operations"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "BlogPosting",
+    "BreadcrumbList"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/en/insights/ai-native-supply-chain-decision-intelligence": {
+   "status": 200,
+   "final": "http://localhost:4400/en/insights/ai-native-supply-chain-decision-intelligence",
+   "title": "Supply Chain Decision Intelligence in Practice · Quantiviq",
+   "tlen": 58,
+   "dlen": 135,
+   "canonical": "https://quantiviq.xyz/en/insights/ai-native-supply-chain-decision-intelligence",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/ai-native-supply-chain-decision-intelligence"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/ai-native-supply-chain-decision-intelligence"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/ai-native-supply-chain-decision-intelligence"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "BlogPosting",
+    "BreadcrumbList"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/en/insights/recovering-revenue-inventory-pricing-promotions": {
+   "status": 200,
+   "final": "http://localhost:4400/en/insights/recovering-revenue-inventory-pricing-promotions",
+   "title": "Recovering Revenue in Inventory, Pricing & Promotions · Quantiviq",
+   "tlen": 65,
+   "dlen": 160,
+   "canonical": "https://quantiviq.xyz/en/insights/recovering-revenue-inventory-pricing-promotions",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/recovering-revenue-inventory-pricing-promotions"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/recovering-revenue-inventory-pricing-promotions"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/recovering-revenue-inventory-pricing-promotions"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "BlogPosting",
+    "BreadcrumbList"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/en/insights/inside-an-ai-native-transformation-mission": {
+   "status": 200,
+   "final": "http://localhost:4400/en/insights/inside-an-ai-native-transformation-mission",
+   "title": "Inside a Decision-System Mission: The Blueprint · Quantiviq",
+   "tlen": 59,
+   "dlen": 141,
+   "canonical": "https://quantiviq.xyz/en/insights/inside-an-ai-native-transformation-mission",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/inside-an-ai-native-transformation-mission"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/inside-an-ai-native-transformation-mission"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/inside-an-ai-native-transformation-mission"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "BlogPosting",
+    "BreadcrumbList"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/fa/insights/marketplace-monetization-incremental-value": {
+   "status": 200,
+   "final": "http://localhost:4400/fa/insights/marketplace-monetization-incremental-value",
+   "title": "پولی‌سازی بازارگاه: کرایه بر پایهٔ ارزش افزایشی · Quantiviq",
+   "tlen": 59,
+   "dlen": 139,
+   "canonical": "https://quantiviq.xyz/fa/insights/marketplace-monetization-incremental-value",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/marketplace-monetization-incremental-value"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/marketplace-monetization-incremental-value"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/marketplace-monetization-incremental-value"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "BlogPosting",
+    "BreadcrumbList"
+   ],
+   "h1": 1,
+   "lang": "fa",
+   "dir": "rtl",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/fa/insights/ai-adoption-is-not-ai-transformation": {
+   "status": 200,
+   "final": "http://localhost:4400/fa/insights/ai-adoption-is-not-ai-transformation",
+   "title": "تفاوت پذیرش و تحول هوش مصنوعی: شکاف بازگشت سرمایه · Quantiviq",
+   "tlen": 61,
+   "dlen": 134,
+   "canonical": "https://quantiviq.xyz/fa/insights/ai-adoption-is-not-ai-transformation",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/ai-adoption-is-not-ai-transformation"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/ai-adoption-is-not-ai-transformation"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/ai-adoption-is-not-ai-transformation"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "BlogPosting",
+    "BreadcrumbList"
+   ],
+   "h1": 1,
+   "lang": "fa",
+   "dir": "rtl",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/fa/insights/the-agentic-mission-factory": {
+   "status": 200,
+   "final": "http://localhost:4400/fa/insights/the-agentic-mission-factory",
+   "title": "کارخانهٔ مأموریت‌های عامل‌محور: از پایلوت تا تولید · Quantiviq",
+   "tlen": 62,
+   "dlen": 139,
+   "canonical": "https://quantiviq.xyz/fa/insights/the-agentic-mission-factory",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/the-agentic-mission-factory"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/the-agentic-mission-factory"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/the-agentic-mission-factory"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "BlogPosting",
+    "BreadcrumbList"
+   ],
+   "h1": 1,
+   "lang": "fa",
+   "dir": "rtl",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/fa/insights/from-org-charts-to-orchestration-charts": {
+   "status": 200,
+   "final": "http://localhost:4400/fa/insights/from-org-charts-to-orchestration-charts",
+   "title": "از چارت سازمانی تا چارت ارکستراسیون · Quantiviq",
+   "tlen": 47,
+   "dlen": 120,
+   "canonical": "https://quantiviq.xyz/fa/insights/from-org-charts-to-orchestration-charts",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/from-org-charts-to-orchestration-charts"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/from-org-charts-to-orchestration-charts"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/from-org-charts-to-orchestration-charts"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "BlogPosting",
+    "BreadcrumbList"
+   ],
+   "h1": 1,
+   "lang": "fa",
+   "dir": "rtl",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/fa/insights/who-owns-ai-transformation": {
+   "status": 200,
+   "final": "http://localhost:4400/fa/insights/who-owns-ai-transformation",
+   "title": "مالکیت سیستم تصمیم: پاسخ اختیارات تصمیم · Quantiviq",
+   "tlen": 51,
+   "dlen": 127,
+   "canonical": "https://quantiviq.xyz/fa/insights/who-owns-ai-transformation",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/who-owns-ai-transformation"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/who-owns-ai-transformation"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/who-owns-ai-transformation"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "BlogPosting",
+    "BreadcrumbList"
+   ],
+   "h1": 1,
+   "lang": "fa",
+   "dir": "rtl",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/fa/insights/measuring-ai-value-beyond-productivity": {
+   "status": 200,
+   "final": "http://localhost:4400/fa/insights/measuring-ai-value-beyond-productivity",
+   "title": "سنجش ارزش هوش مصنوعی فراتر از بهره‌وری · Quantiviq",
+   "tlen": 50,
+   "dlen": 110,
+   "canonical": "https://quantiviq.xyz/fa/insights/measuring-ai-value-beyond-productivity",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/measuring-ai-value-beyond-productivity"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/measuring-ai-value-beyond-productivity"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/measuring-ai-value-beyond-productivity"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "BlogPosting",
+    "BreadcrumbList"
+   ],
+   "h1": 1,
+   "lang": "fa",
+   "dir": "rtl",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/fa/insights/the-ai-transformation-value-ledger": {
+   "status": 200,
+   "final": "http://localhost:4400/fa/insights/the-ai-transformation-value-ledger",
+   "title": "دفتر ارزش: ثبت منافع سیستم‌های تصمیم · Quantiviq",
+   "tlen": 48,
+   "dlen": 128,
+   "canonical": "https://quantiviq.xyz/fa/insights/the-ai-transformation-value-ledger",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/the-ai-transformation-value-ledger"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/the-ai-transformation-value-ledger"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/the-ai-transformation-value-ledger"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "BlogPosting",
+    "BreadcrumbList"
+   ],
+   "h1": 1,
+   "lang": "fa",
+   "dir": "rtl",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/fa/insights/the-real-cost-of-enterprise-ai-agents": {
+   "status": 200,
+   "final": "http://localhost:4400/fa/insights/the-real-cost-of-enterprise-ai-agents",
+   "title": "هزینه واقعی عامل‌های هوش مصنوعی: هشت دسته هزینه · Quantiviq",
+   "tlen": 59,
+   "dlen": 117,
+   "canonical": "https://quantiviq.xyz/fa/insights/the-real-cost-of-enterprise-ai-agents",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/the-real-cost-of-enterprise-ai-agents"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/the-real-cost-of-enterprise-ai-agents"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/the-real-cost-of-enterprise-ai-agents"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "BlogPosting",
+    "BreadcrumbList"
+   ],
+   "h1": 1,
+   "lang": "fa",
+   "dir": "rtl",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/fa/insights/prioritizing-high-value-ai-missions": {
+   "status": 200,
+   "final": "http://localhost:4400/fa/insights/prioritizing-high-value-ai-missions",
+   "title": "اولویت‌بندی مأموریت‌های هوش مصنوعی با پنج معیار · Quantiviq",
+   "tlen": 59,
+   "dlen": 127,
+   "canonical": "https://quantiviq.xyz/fa/insights/prioritizing-high-value-ai-missions",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/prioritizing-high-value-ai-missions"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/prioritizing-high-value-ai-missions"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/prioritizing-high-value-ai-missions"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "BlogPosting",
+    "BreadcrumbList"
+   ],
+   "h1": 1,
+   "lang": "fa",
+   "dir": "rtl",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/fa/insights/the-ai-native-product-operating-model": {
+   "status": 200,
+   "final": "http://localhost:4400/fa/insights/the-ai-native-product-operating-model",
+   "title": "مدل عملیاتی محصول با محوریت تصمیم: راهنمای کاربردی · Quantiviq",
+   "tlen": 62,
+   "dlen": 115,
+   "canonical": "https://quantiviq.xyz/fa/insights/the-ai-native-product-operating-model",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/the-ai-native-product-operating-model"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/the-ai-native-product-operating-model"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/the-ai-native-product-operating-model"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "BlogPosting",
+    "BreadcrumbList"
+   ],
+   "h1": 1,
+   "lang": "fa",
+   "dir": "rtl",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/fa/insights/designing-human-and-ai-product-teams": {
+   "status": 200,
+   "final": "http://localhost:4400/fa/insights/designing-human-and-ai-product-teams",
+   "title": "تیم محصول انسان و هوش مصنوعی: تقسیم مسئولیت‌ها · Quantiviq",
+   "tlen": 58,
+   "dlen": 108,
+   "canonical": "https://quantiviq.xyz/fa/insights/designing-human-and-ai-product-teams",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/designing-human-and-ai-product-teams"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/designing-human-and-ai-product-teams"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/designing-human-and-ai-product-teams"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "BlogPosting",
+    "BreadcrumbList"
+   ],
+   "h1": 1,
+   "lang": "fa",
+   "dir": "rtl",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/fa/insights/from-ai-prototype-to-production": {
+   "status": 200,
+   "final": "http://localhost:4400/fa/insights/from-ai-prototype-to-production",
+   "title": "از نمونه اولیه تا بهره‌برداری: شش حوزه آمادگی · Quantiviq",
+   "tlen": 57,
+   "dlen": 123,
+   "canonical": "https://quantiviq.xyz/fa/insights/from-ai-prototype-to-production",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/from-ai-prototype-to-production"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/from-ai-prototype-to-production"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/from-ai-prototype-to-production"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "BlogPosting",
+    "BreadcrumbList"
+   ],
+   "h1": 1,
+   "lang": "fa",
+   "dir": "rtl",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/fa/insights/the-90-day-ai-transformation-roadmap": {
+   "status": 200,
+   "final": "http://localhost:4400/fa/insights/the-90-day-ai-transformation-roadmap",
+   "title": "نقشهٔ راه ۹۰ روزهٔ سیستم تصمیم · Quantiviq",
+   "tlen": 42,
+   "dlen": 123,
+   "canonical": "https://quantiviq.xyz/fa/insights/the-90-day-ai-transformation-roadmap",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/the-90-day-ai-transformation-roadmap"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/the-90-day-ai-transformation-roadmap"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/the-90-day-ai-transformation-roadmap"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "BlogPosting",
+    "BreadcrumbList"
+   ],
+   "h1": 1,
+   "lang": "fa",
+   "dir": "rtl",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/fa/insights/human-in-the-loop-vs-human-on-the-loop": {
+   "status": 200,
+   "final": "http://localhost:4400/fa/insights/human-in-the-loop-vs-human-on-the-loop",
+   "title": "انسان در حلقه یا ناظر بر حلقه؟ طراحی نظارت بر عامل · Quantiviq",
+   "tlen": 62,
+   "dlen": 121,
+   "canonical": "https://quantiviq.xyz/fa/insights/human-in-the-loop-vs-human-on-the-loop",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/human-in-the-loop-vs-human-on-the-loop"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/human-in-the-loop-vs-human-on-the-loop"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/human-in-the-loop-vs-human-on-the-loop"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "BlogPosting",
+    "BreadcrumbList"
+   ],
+   "h1": 1,
+   "lang": "fa",
+   "dir": "rtl",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/fa/insights/ai-agent-evaluation-for-business-outcomes": {
+   "status": 200,
+   "final": "http://localhost:4400/fa/insights/ai-agent-evaluation-for-business-outcomes",
+   "title": "ارزیابی عامل AI: از موفقیت وظیفه تا نتیجهٔ کسب‌وکاری · Quantiviq",
+   "tlen": 64,
+   "dlen": 122,
+   "canonical": "https://quantiviq.xyz/fa/insights/ai-agent-evaluation-for-business-outcomes",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/ai-agent-evaluation-for-business-outcomes"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/ai-agent-evaluation-for-business-outcomes"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/ai-agent-evaluation-for-business-outcomes"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "BlogPosting",
+    "BreadcrumbList"
+   ],
+   "h1": 1,
+   "lang": "fa",
+   "dir": "rtl",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/fa/insights/agentic-ai-governance-by-design": {
+   "status": 200,
+   "final": "http://localhost:4400/fa/insights/agentic-ai-governance-by-design",
+   "title": "حکمرانی عامل هوش مصنوعی از ابتدا در طراحی · Quantiviq",
+   "tlen": 53,
+   "dlen": 134,
+   "canonical": "https://quantiviq.xyz/fa/insights/agentic-ai-governance-by-design",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/agentic-ai-governance-by-design"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/agentic-ai-governance-by-design"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/agentic-ai-governance-by-design"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "BlogPosting",
+    "BreadcrumbList"
+   ],
+   "h1": 1,
+   "lang": "fa",
+   "dir": "rtl",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/fa/insights/why-ai-transformation-fails-without-change-management": {
+   "status": 200,
+   "final": "http://localhost:4400/fa/insights/why-ai-transformation-fails-without-change-management",
+   "title": "چرا سیستم‌های تصمیم بدون مدیریت تغییر شکست می‌خورند · Quantiviq",
+   "tlen": 63,
+   "dlen": 136,
+   "canonical": "https://quantiviq.xyz/fa/insights/why-ai-transformation-fails-without-change-management",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/why-ai-transformation-fails-without-change-management"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/why-ai-transformation-fails-without-change-management"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/why-ai-transformation-fails-without-change-management"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "BlogPosting",
+    "BreadcrumbList"
+   ],
+   "h1": 1,
+   "lang": "fa",
+   "dir": "rtl",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/fa/insights/agentic-ai-for-fmcg-commercial-operations": {
+   "status": 200,
+   "final": "http://localhost:4400/fa/insights/agentic-ai-for-fmcg-commercial-operations",
+   "title": "عامل‌های هوش مصنوعی در عملیات تجاری کالاهای مصرفی · Quantiviq",
+   "tlen": 61,
+   "dlen": 128,
+   "canonical": "https://quantiviq.xyz/fa/insights/agentic-ai-for-fmcg-commercial-operations",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/agentic-ai-for-fmcg-commercial-operations"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/agentic-ai-for-fmcg-commercial-operations"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/agentic-ai-for-fmcg-commercial-operations"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "BlogPosting",
+    "BreadcrumbList"
+   ],
+   "h1": 1,
+   "lang": "fa",
+   "dir": "rtl",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/fa/insights/ai-native-supply-chain-decision-intelligence": {
+   "status": 200,
+   "final": "http://localhost:4400/fa/insights/ai-native-supply-chain-decision-intelligence",
+   "title": "هوش تصمیم زنجیرهٔ تأمین: در عمل · Quantiviq",
+   "tlen": 43,
+   "dlen": 122,
+   "canonical": "https://quantiviq.xyz/fa/insights/ai-native-supply-chain-decision-intelligence",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/ai-native-supply-chain-decision-intelligence"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/ai-native-supply-chain-decision-intelligence"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/ai-native-supply-chain-decision-intelligence"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "BlogPosting",
+    "BreadcrumbList"
+   ],
+   "h1": 1,
+   "lang": "fa",
+   "dir": "rtl",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/fa/insights/recovering-revenue-inventory-pricing-promotions": {
+   "status": 200,
+   "final": "http://localhost:4400/fa/insights/recovering-revenue-inventory-pricing-promotions",
+   "title": "بازیابی درآمد در موجودی، قیمت‌گذاری و ترویج فروش · Quantiviq",
+   "tlen": 60,
+   "dlen": 131,
+   "canonical": "https://quantiviq.xyz/fa/insights/recovering-revenue-inventory-pricing-promotions",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/recovering-revenue-inventory-pricing-promotions"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/recovering-revenue-inventory-pricing-promotions"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/recovering-revenue-inventory-pricing-promotions"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "BlogPosting",
+    "BreadcrumbList"
+   ],
+   "h1": 1,
+   "lang": "fa",
+   "dir": "rtl",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/fa/insights/inside-an-ai-native-transformation-mission": {
+   "status": 200,
+   "final": "http://localhost:4400/fa/insights/inside-an-ai-native-transformation-mission",
+   "title": "درون یک مأموریت سیستم تصمیم: نقشهٔ مرجع · Quantiviq",
+   "tlen": 51,
+   "dlen": 106,
+   "canonical": "https://quantiviq.xyz/fa/insights/inside-an-ai-native-transformation-mission",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights/inside-an-ai-native-transformation-mission"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights/inside-an-ai-native-transformation-mission"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights/inside-an-ai-native-transformation-mission"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "BlogPosting",
+    "BreadcrumbList"
+   ],
+   "h1": 1,
+   "lang": "fa",
+   "dir": "rtl",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/journey": {
+   "status": 200,
+   "final": "http://localhost:4400/journey",
+   "title": "The Convergence — Majid Asghari Tabrizi · Quantiviq",
+   "tlen": 51,
+   "dlen": 161,
+   "canonical": "https://quantiviq.xyz/journey",
+   "alternates": [],
+   "og": true,
+   "robots": "",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/profile": {
+   "status": 200,
+   "final": "http://localhost:4400/profile",
+   "title": "Majid Asghari — Founder & Product Strategist · Quantiviq",
+   "tlen": 56,
+   "dlen": 120,
+   "canonical": "https://quantiviq.xyz/profile",
+   "alternates": [],
+   "og": true,
+   "robots": "",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/work": {
+   "status": 200,
+   "final": "http://localhost:4400/work",
+   "title": "Work · Quantiviq",
+   "tlen": 16,
+   "dlen": 111,
+   "canonical": "https://quantiviq.xyz/work",
+   "alternates": [],
+   "og": true,
+   "robots": "",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/engineering": {
+   "status": 200,
+   "final": "http://localhost:4400/engineering",
+   "title": "Engineering · Quantiviq",
+   "tlen": 23,
+   "dlen": 96,
+   "canonical": "https://quantiviq.xyz/engineering",
+   "alternates": [],
+   "og": true,
+   "robots": "",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/notes": {
+   "status": 200,
+   "final": "http://localhost:4400/notes",
+   "title": "Field notes · Quantiviq",
+   "tlen": 23,
+   "dlen": 84,
+   "canonical": "https://quantiviq.xyz/notes",
+   "alternates": [],
+   "og": true,
+   "robots": "",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/open-source": {
+   "status": 200,
+   "final": "http://localhost:4400/open-source",
+   "title": "Open source · Quantiviq",
+   "tlen": 23,
+   "dlen": 100,
+   "canonical": "https://quantiviq.xyz/open-source",
+   "alternates": [],
+   "og": true,
+   "robots": "",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/resume": {
+   "status": 200,
+   "final": "http://localhost:4400/resume",
+   "title": "Majid Asghari Tabrizi — Résumé · Quantiviq",
+   "tlen": 42,
+   "dlen": 104,
+   "canonical": "https://quantiviq.xyz/resume",
+   "alternates": [],
+   "og": true,
+   "robots": "index",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/work/phoenix": {
+   "status": 200,
+   "final": "http://localhost:4400/work/phoenix",
+   "title": "Phoenix — case study · Quantiviq",
+   "tlen": 32,
+   "dlen": 146,
+   "canonical": "https://quantiviq.xyz/work/phoenix",
+   "alternates": [],
+   "og": true,
+   "robots": "",
+   "ld": [
+    "Organization",
+    "SoftwareSourceCode"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/work/smart-trader": {
+   "status": 200,
+   "final": "http://localhost:4400/work/smart-trader",
+   "title": "Smart Trader — case study · Quantiviq",
+   "tlen": 37,
+   "dlen": 100,
+   "canonical": "https://quantiviq.xyz/work/smart-trader",
+   "alternates": [],
+   "og": true,
+   "robots": "",
+   "ld": [
+    "Organization",
+    "SoftwareSourceCode"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/work/free-best-router": {
+   "status": 200,
+   "final": "http://localhost:4400/work/free-best-router",
+   "title": "Free Best Router — case study · Quantiviq",
+   "tlen": 41,
+   "dlen": 115,
+   "canonical": "https://quantiviq.xyz/work/free-best-router",
+   "alternates": [],
+   "og": true,
+   "robots": "",
+   "ld": [
+    "Organization",
+    "SoftwareSourceCode"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/work/universal-engineering-agent": {
+   "status": 200,
+   "final": "http://localhost:4400/work/universal-engineering-agent",
+   "title": "Universal Engineering Agent — case study · Quantiviq",
+   "tlen": 52,
+   "dlen": 118,
+   "canonical": "https://quantiviq.xyz/work/universal-engineering-agent",
+   "alternates": [],
+   "og": true,
+   "robots": "",
+   "ld": [
+    "Organization",
+    "SoftwareSourceCode"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/work/bandpass": {
+   "status": 200,
+   "final": "http://localhost:4400/work/bandpass",
+   "title": "Bandpass — case study · Quantiviq",
+   "tlen": 33,
+   "dlen": 164,
+   "canonical": "https://quantiviq.xyz/work/bandpass",
+   "alternates": [],
+   "og": true,
+   "robots": "",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/work/credence": {
+   "status": 200,
+   "final": "http://localhost:4400/work/credence",
+   "title": "Credence — case study · Quantiviq",
+   "tlen": 33,
+   "dlen": 172,
+   "canonical": "https://quantiviq.xyz/work/credence",
+   "alternates": [],
+   "og": true,
+   "robots": "",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/notes/reliability-beats-cleverness": {
+   "status": 200,
+   "final": "http://localhost:4400/notes/reliability-beats-cleverness",
+   "title": "Reliability beats cleverness · Quantiviq",
+   "tlen": 40,
+   "dlen": 140,
+   "canonical": "https://quantiviq.xyz/notes/reliability-beats-cleverness",
+   "alternates": [],
+   "og": true,
+   "robots": "",
+   "ld": [
+    "Organization",
+    "Article"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/notes/economic-correctness-matters": {
+   "status": 200,
+   "final": "http://localhost:4400/notes/economic-correctness-matters",
+   "title": "Economic correctness matters · Quantiviq",
+   "tlen": 40,
+   "dlen": 129,
+   "canonical": "https://quantiviq.xyz/notes/economic-correctness-matters",
+   "alternates": [],
+   "og": true,
+   "robots": "",
+   "ld": [
+    "Organization",
+    "Article"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/notes/production-is-part-of-the-product": {
+   "status": 200,
+   "final": "http://localhost:4400/notes/production-is-part-of-the-product",
+   "title": "Production is part of the product · Quantiviq",
+   "tlen": 45,
+   "dlen": 128,
+   "canonical": "https://quantiviq.xyz/notes/production-is-part-of-the-product",
+   "alternates": [],
+   "og": true,
+   "robots": "",
+   "ld": [
+    "Organization",
+    "Article"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/notes/ai-needs-infrastructure": {
+   "status": 200,
+   "final": "http://localhost:4400/notes/ai-needs-infrastructure",
+   "title": "AI needs infrastructure · Quantiviq",
+   "tlen": 35,
+   "dlen": 168,
+   "canonical": "https://quantiviq.xyz/notes/ai-needs-infrastructure",
+   "alternates": [],
+   "og": true,
+   "robots": "",
+   "ld": [
+    "Organization",
+    "Article"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/notes/fail-closed-is-not-fast": {
+   "status": 200,
+   "final": "http://localhost:4400/notes/fail-closed-is-not-fast",
+   "title": "Fail-closed is different from fast · Quantiviq",
+   "tlen": 46,
+   "dlen": 99,
+   "canonical": "https://quantiviq.xyz/notes/fail-closed-is-not-fast",
+   "alternates": [],
+   "og": true,
+   "robots": "",
+   "ld": [
+    "Organization",
+    "Article"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/notes/product-thinking-changes-engineering": {
+   "status": 200,
+   "final": "http://localhost:4400/notes/product-thinking-changes-engineering",
+   "title": "Product thinking changes engineering · Quantiviq",
+   "tlen": 48,
+   "dlen": 113,
+   "canonical": "https://quantiviq.xyz/notes/product-thinking-changes-engineering",
+   "alternates": [],
+   "og": true,
+   "robots": "",
+   "ld": [
+    "Organization",
+    "Article"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/notes/one-stable-interface": {
+   "status": 200,
+   "final": "http://localhost:4400/notes/one-stable-interface",
+   "title": "One stable interface in front of a churning ecosystem · Quantiviq",
+   "tlen": 65,
+   "dlen": 150,
+   "canonical": "https://quantiviq.xyz/notes/one-stable-interface",
+   "alternates": [],
+   "og": true,
+   "robots": "",
+   "ld": [
+    "Organization",
+    "Article"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/notes/agents-need-a-kernel": {
+   "status": 200,
+   "final": "http://localhost:4400/notes/agents-need-a-kernel",
+   "title": "Agents need a kernel, not a personality · Quantiviq",
+   "tlen": 51,
+   "dlen": 136,
+   "canonical": "https://quantiviq.xyz/notes/agents-need-a-kernel",
+   "alternates": [],
+   "og": true,
+   "robots": "",
+   "ld": [
+    "Organization",
+    "Article"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/notes/trust-is-a-product": {
+   "status": 200,
+   "final": "http://localhost:4400/notes/trust-is-a-product",
+   "title": "Trust is a product · Quantiviq",
+   "tlen": 30,
+   "dlen": 164,
+   "canonical": "https://quantiviq.xyz/notes/trust-is-a-product",
+   "alternates": [],
+   "og": true,
+   "robots": "",
+   "ld": [
+    "Organization",
+    "Article"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/notes/small-kernel-large-surface": {
+   "status": 200,
+   "final": "http://localhost:4400/notes/small-kernel-large-surface",
+   "title": "Small kernel, large surface · Quantiviq",
+   "tlen": 39,
+   "dlen": 148,
+   "canonical": "https://quantiviq.xyz/notes/small-kernel-large-surface",
+   "alternates": [],
+   "og": true,
+   "robots": "",
+   "ld": [
+    "Organization",
+    "Article"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/en/solutions": {
+   "status": 200,
+   "final": "http://localhost:4400/en/solutions",
+   "title": "Quantiviq Solutions · Quantiviq",
+   "tlen": 31,
+   "dlen": 155,
+   "canonical": "https://quantiviq.xyz/en/solutions",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/solutions"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/solutions"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/solutions"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/fa/solutions": {
+   "status": 200,
+   "final": "http://localhost:4400/fa/solutions",
+   "title": "راهکارهای کوانتی‌ویک · Quantiviq",
+   "tlen": 32,
+   "dlen": 134,
+   "canonical": "https://quantiviq.xyz/fa/solutions",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/solutions"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/solutions"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/solutions"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "fa",
+   "dir": "rtl",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/en/solutions/quote-desk": {
+   "status": 200,
+   "final": "http://localhost:4400/en/solutions/quote-desk",
+   "title": "QuoteDesk — Fast Quotation & Pricing Desk · Quantiviq",
+   "tlen": 53,
+   "dlen": 110,
+   "canonical": "https://quantiviq.xyz/en/solutions/quote-desk",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/solutions/quote-desk"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/solutions/quote-desk"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/solutions/quote-desk"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "Service"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/fa/solutions/quote-desk": {
+   "status": 200,
+   "final": "http://localhost:4400/fa/solutions/quote-desk",
+   "title": "میز هوشمند پیش‌فاکتور · Quantiviq",
+   "tlen": 33,
+   "dlen": 85,
+   "canonical": "https://quantiviq.xyz/fa/solutions/quote-desk",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/solutions/quote-desk"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/solutions/quote-desk"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/solutions/quote-desk"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "Service"
+   ],
+   "h1": 1,
+   "lang": "fa",
+   "dir": "rtl",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/en/solutions/omnichannel-sales": {
+   "status": 200,
+   "final": "http://localhost:4400/en/solutions/omnichannel-sales",
+   "title": "Omnichannel Sales Desk · Quantiviq",
+   "tlen": 34,
+   "dlen": 94,
+   "canonical": "https://quantiviq.xyz/en/solutions/omnichannel-sales",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/solutions/omnichannel-sales"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/solutions/omnichannel-sales"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/solutions/omnichannel-sales"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "Service"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/fa/solutions/omnichannel-sales": {
+   "status": 200,
+   "final": "http://localhost:4400/fa/solutions/omnichannel-sales",
+   "title": "میز یکپارچه فروش چندکاناله · Quantiviq",
+   "tlen": 38,
+   "dlen": 92,
+   "canonical": "https://quantiviq.xyz/fa/solutions/omnichannel-sales",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/solutions/omnichannel-sales"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/solutions/omnichannel-sales"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/solutions/omnichannel-sales"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "Service"
+   ],
+   "h1": 1,
+   "lang": "fa",
+   "dir": "rtl",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/en/solutions/cash-recovery": {
+   "status": 200,
+   "final": "http://localhost:4400/en/solutions/cash-recovery",
+   "title": "Cash Recovery — Overdue Receivables Desk · Quantiviq",
+   "tlen": 52,
+   "dlen": 90,
+   "canonical": "https://quantiviq.xyz/en/solutions/cash-recovery",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/solutions/cash-recovery"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/solutions/cash-recovery"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/solutions/cash-recovery"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "Service"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/fa/solutions/cash-recovery": {
+   "status": 200,
+   "final": "http://localhost:4400/fa/solutions/cash-recovery",
+   "title": "میز پیگیری و وصول مطالبات · Quantiviq",
+   "tlen": 37,
+   "dlen": 81,
+   "canonical": "https://quantiviq.xyz/fa/solutions/cash-recovery",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/solutions/cash-recovery"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/solutions/cash-recovery"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/solutions/cash-recovery"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "Service"
+   ],
+   "h1": 1,
+   "lang": "fa",
+   "dir": "rtl",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/en/solutions/financial-reconciliation": {
+   "status": 200,
+   "final": "http://localhost:4400/en/solutions/financial-reconciliation",
+   "title": "Financial Reconciliation & Discrepancy Desk · Quantiviq",
+   "tlen": 55,
+   "dlen": 97,
+   "canonical": "https://quantiviq.xyz/en/solutions/financial-reconciliation",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/solutions/financial-reconciliation"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/solutions/financial-reconciliation"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/solutions/financial-reconciliation"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "Service"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/fa/solutions/financial-reconciliation": {
+   "status": 200,
+   "final": "http://localhost:4400/fa/solutions/financial-reconciliation",
+   "title": "میز تطبیق و مغایرت‌گیری مالی · Quantiviq",
+   "tlen": 40,
+   "dlen": 87,
+   "canonical": "https://quantiviq.xyz/fa/solutions/financial-reconciliation",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/solutions/financial-reconciliation"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/solutions/financial-reconciliation"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/solutions/financial-reconciliation"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "Service"
+   ],
+   "h1": 1,
+   "lang": "fa",
+   "dir": "rtl",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/en/solutions/business-continuity": {
+   "status": 200,
+   "final": "http://localhost:4400/en/solutions/business-continuity",
+   "title": "Business Continuity Desk · Quantiviq",
+   "tlen": 36,
+   "dlen": 92,
+   "canonical": "https://quantiviq.xyz/en/solutions/business-continuity",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/solutions/business-continuity"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/solutions/business-continuity"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/solutions/business-continuity"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "Service"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/fa/solutions/business-continuity": {
+   "status": 200,
+   "final": "http://localhost:4400/fa/solutions/business-continuity",
+   "title": "طراحی تداوم کسب‌وکار · Quantiviq",
+   "tlen": 32,
+   "dlen": 94,
+   "canonical": "https://quantiviq.xyz/fa/solutions/business-continuity",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/solutions/business-continuity"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/solutions/business-continuity"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/solutions/business-continuity"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "Service"
+   ],
+   "h1": 1,
+   "lang": "fa",
+   "dir": "rtl",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/en/solutions/legacy-automation": {
+   "status": 200,
+   "final": "http://localhost:4400/en/solutions/legacy-automation",
+   "title": "Legacy Workflow Automation · Quantiviq",
+   "tlen": 38,
+   "dlen": 70,
+   "canonical": "https://quantiviq.xyz/en/solutions/legacy-automation",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/solutions/legacy-automation"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/solutions/legacy-automation"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/solutions/legacy-automation"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "Service"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/fa/solutions/legacy-automation": {
+   "status": 200,
+   "final": "http://localhost:4400/fa/solutions/legacy-automation",
+   "title": "نوسازی و خودکارسازی فرایندهای دستی · Quantiviq",
+   "tlen": 46,
+   "dlen": 86,
+   "canonical": "https://quantiviq.xyz/fa/solutions/legacy-automation",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/solutions/legacy-automation"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/solutions/legacy-automation"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/solutions/legacy-automation"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "Service"
+   ],
+   "h1": 1,
+   "lang": "fa",
+   "dir": "rtl",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/en/solutions/persian-voice-operator": {
+   "status": 200,
+   "final": "http://localhost:4400/en/solutions/persian-voice-operator",
+   "title": "Persian Voice Operator · Quantiviq",
+   "tlen": 34,
+   "dlen": 112,
+   "canonical": "https://quantiviq.xyz/en/solutions/persian-voice-operator",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/solutions/persian-voice-operator"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/solutions/persian-voice-operator"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/solutions/persian-voice-operator"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "Service"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/fa/solutions/persian-voice-operator": {
+   "status": 200,
+   "final": "http://localhost:4400/fa/solutions/persian-voice-operator",
+   "title": "اپراتور هوشمند صوتی فارسی · Quantiviq",
+   "tlen": 37,
+   "dlen": 98,
+   "canonical": "https://quantiviq.xyz/fa/solutions/persian-voice-operator",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/solutions/persian-voice-operator"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/solutions/persian-voice-operator"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/solutions/persian-voice-operator"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "Service"
+   ],
+   "h1": 1,
+   "lang": "fa",
+   "dir": "rtl",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/en/solutions/private-knowledge-ai": {
+   "status": 200,
+   "final": "http://localhost:4400/en/solutions/private-knowledge-ai",
+   "title": "Private Knowledge AI · Quantiviq",
+   "tlen": 32,
+   "dlen": 104,
+   "canonical": "https://quantiviq.xyz/en/solutions/private-knowledge-ai",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/solutions/private-knowledge-ai"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/solutions/private-knowledge-ai"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/solutions/private-knowledge-ai"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "Service"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/fa/solutions/private-knowledge-ai": {
+   "status": 200,
+   "final": "http://localhost:4400/fa/solutions/private-knowledge-ai",
+   "title": "دستیار دانش اختصاصی سازمان · Quantiviq",
+   "tlen": 38,
+   "dlen": 86,
+   "canonical": "https://quantiviq.xyz/fa/solutions/private-knowledge-ai",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/solutions/private-knowledge-ai"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/solutions/private-knowledge-ai"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/solutions/private-knowledge-ai"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Organization",
+    "Service"
+   ],
+   "h1": 1,
+   "lang": "fa",
+   "dir": "rtl",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/en/this-page-does-not-exist": {
+   "status": 404,
+   "final": "http://localhost:4400/en/this-page-does-not-exist",
+   "title": "Quantiviq — AI Product & Decision Systems Studio",
+   "tlen": 48,
+   "dlen": 131,
+   "canonical": "https://quantiviq.xyz/en",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [],
+   "h1": 0,
+   "lang": "",
+   "dir": "",
+   "tracker": false,
+   "off": false,
+   "issues": [
+    "404 without noindex"
+   ]
+  },
+  "http://localhost:4400/fa/this-page-does-not-exist": {
+   "status": 404,
+   "final": "http://localhost:4400/fa/this-page-does-not-exist",
+   "title": "Quantiviq — AI Product & Decision Systems Studio",
+   "tlen": 48,
+   "dlen": 131,
+   "canonical": "https://quantiviq.xyz/fa",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [],
+   "h1": 0,
+   "lang": "",
+   "dir": "",
+   "tracker": false,
+   "off": false,
+   "issues": [
+    "404 without noindex"
+   ]
+  },
+  "http://localhost:4400/no-such-page": {
+   "status": 404,
+   "final": "http://localhost:4400/no-such-page",
+   "title": "Quantiviq — AI Product & Decision Systems Studio",
+   "tlen": 48,
+   "dlen": 131,
+   "canonical": "https://quantiviq.xyz/en",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [],
+   "h1": 0,
+   "lang": "",
+   "dir": "",
+   "tracker": false,
+   "off": false,
+   "issues": [
+    "404 without noindex"
+   ]
+  },
+  "http://localhost:4400/meet-majid": {
+   "status": 200,
+   "final": "http://localhost:4400/meet-majid",
+   "title": "Executive Dialogue — Majid Asghari Tabrizi",
+   "tlen": 42,
+   "dlen": 80,
+   "canonical": "/meet-majid",
+   "alternates": [],
+   "og": true,
+   "robots": "noindex, nofollow, nocache",
+   "ld": [],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/admin/requests": {
+   "status": 200,
+   "final": "http://localhost:4400/admin/requests",
+   "title": "Solution requests · Quantiviq",
+   "tlen": 29,
+   "dlen": 131,
+   "canonical": "",
+   "alternates": [],
+   "og": false,
+   "robots": "noindex, nofollow",
+   "ld": [
+    "Organization"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": false,
+   "issues": []
+  },
+  "http://localhost:4400/services": {
+   "status": 200,
+   "final": "https://quantiviq.xyz/en/services",
+   "title": "Services — From Diagnostic to Transformation Partnership · Quantiviq",
+   "tlen": 68,
+   "dlen": 143,
+   "canonical": "https://quantiviq.xyz/en/services",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/services"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/services"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/services"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Person",
+    "ProfessionalService"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": true,
+   "issues": [
+    "redirected off-origin → https://quantiviq.xyz/en/services"
+   ]
+  },
+  "http://localhost:4400/insights": {
+   "status": 200,
+   "final": "https://quantiviq.xyz/en/insights",
+   "title": "Quantiviq Insights — AI-Native Business Transformation Research · Quantiviq",
+   "tlen": 75,
+   "dlen": 169,
+   "canonical": "https://quantiviq.xyz/en/insights",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/insights"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/insights"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/insights"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Person",
+    "ProfessionalService",
+    "Blog"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": true,
+   "issues": [
+    "redirected off-origin → https://quantiviq.xyz/en/insights"
+   ]
+  },
+  "http://localhost:4400/about": {
+   "status": 200,
+   "final": "https://quantiviq.xyz/en/about",
+   "title": "About — Operator First, Systems Architect by Necessity · Quantiviq",
+   "tlen": 66,
+   "dlen": 140,
+   "canonical": "https://quantiviq.xyz/en/about",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/about"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/about"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/about"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Person",
+    "ProfessionalService"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": true,
+   "issues": [
+    "redirected off-origin → https://quantiviq.xyz/en/about"
+   ]
+  },
+  "http://localhost:4400/contact": {
+   "status": 200,
+   "final": "https://quantiviq.xyz/en/contact",
+   "title": "Contact — Start a Conversation · Quantiviq",
+   "tlen": 42,
+   "dlen": 138,
+   "canonical": "https://quantiviq.xyz/en/contact",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/contact"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/contact"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/contact"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Person",
+    "ProfessionalService"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": true,
+   "issues": [
+    "redirected off-origin → https://quantiviq.xyz/en/contact"
+   ]
+  },
+  "http://localhost:4400/method": {
+   "status": 200,
+   "final": "https://quantiviq.xyz/en/method",
+   "title": "Method — Start With One Function · Quantiviq",
+   "tlen": 44,
+   "dlen": 95,
+   "canonical": "https://quantiviq.xyz/en/method",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/method"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/method"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/method"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Person",
+    "ProfessionalService"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": true,
+   "issues": [
+    "redirected off-origin → https://quantiviq.xyz/en/method"
+   ]
+  },
+  "http://localhost:4400/proof": {
+   "status": 200,
+   "final": "https://quantiviq.xyz/en/proof",
+   "title": "Proof — Primitives Built Before the Thesis Had a Name · Quantiviq",
+   "tlen": 65,
+   "dlen": 126,
+   "canonical": "https://quantiviq.xyz/en/proof",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/proof"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/proof"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/proof"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Person",
+    "ProfessionalService"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": true,
+   "issues": [
+    "redirected off-origin → https://quantiviq.xyz/en/proof"
+   ]
+  },
+  "http://localhost:4400/solutions": {
+   "status": 200,
+   "final": "https://quantiviq.xyz/en/solutions",
+   "title": "Quantiviq Solutions · Quantiviq",
+   "tlen": 31,
+   "dlen": 155,
+   "canonical": "https://quantiviq.xyz/en/solutions",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/solutions"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/solutions"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Person",
+    "ProfessionalService"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": true,
+   "issues": [
+    "redirected off-origin → https://quantiviq.xyz/en/solutions"
+   ]
+  },
+  "http://localhost:4400/leadership": {
+   "status": 200,
+   "final": "https://quantiviq.xyz/en/leadership",
+   "title": "Majid Asghari Tabrizi — AI Product & Transformation Leadership · Quantiviq",
+   "tlen": 74,
+   "dlen": 178,
+   "canonical": "https://quantiviq.xyz/en/leadership",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/leadership"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/leadership"
+    ],
+    [
+     "x-default",
+     "https://quantiviq.xyz/en/leadership"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Person",
+    "ProfessionalService"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": true,
+   "issues": [
+    "redirected off-origin → https://quantiviq.xyz/en/leadership"
+   ]
+  },
+  "http://localhost:4400/explore": {
+   "status": 200,
+   "final": "https://quantiviq.xyz/en/explore",
+   "title": "The Living Organization — Step Inside an AI-Native Enterprise · Quantiviq",
+   "tlen": 73,
+   "dlen": 181,
+   "canonical": "https://quantiviq.xyz/en/explore",
+   "alternates": [
+    [
+     "en",
+     "https://quantiviq.xyz/en/explore"
+    ],
+    [
+     "fa",
+     "https://quantiviq.xyz/fa/explore"
+    ]
+   ],
+   "og": true,
+   "robots": "index, follow",
+   "ld": [
+    "Person",
+    "ProfessionalService"
+   ],
+   "h1": 1,
+   "lang": "en",
+   "dir": "ltr",
+   "tracker": false,
+   "off": true,
+   "issues": [
+    "redirected off-origin → https://quantiviq.xyz/en/explore"
+   ]
+  }
+ }
+}
