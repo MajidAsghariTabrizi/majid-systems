@@ -9,6 +9,7 @@
 | Release tag | `release/2026-12-16` → `0813d44` (moved to the final verified build) |
 | Previous live build | `63112b2` / build `c7cWPsnnfuaz-3YFhFW2N1` |
 | Branch | `repositioning/master-brief-20261216` (merged into `main` by fast-forward) |
+| `origin/main` tip | `8023b0b` — documentation only, one commit ahead of the deployed code (`0813d44`) |
 | Pre-release backup | `/root/backups/pre-20261216-140349` (219 MB) |
 | Rollback snapshots kept by the deploy script | `.next.prev-20261216-173741` (`63112b2`), `.next.prev-20261216-174947` (`7dfb65b`), one more from the third activation |
 
