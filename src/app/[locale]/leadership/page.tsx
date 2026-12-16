@@ -25,7 +25,8 @@ const CAREER_LAYER_FA: Record<string, string> = {
 };
 
 /**
- * Leadership pathway — the executive/hiring entry point.
+ * Leadership pathway — the founder page (owner decision D2: the hiring pitch is
+ * retired from the company flow; hiring conversations live on /resume).
  * Every claim here reuses facts already published elsewhere on the site
  * (resume, journey, laboratory, open-source) with its evidence class kept
  * explicit. No client outcomes are claimed; the case structure is shown as
@@ -65,7 +66,7 @@ export default async function LeadershipPage({ params }: { params: { locale: str
           <p className="q-hero-sub" style={{ maxWidth: '58ch' }}>{z.sub}</p>
           <p className="q-hero-body" style={{ maxWidth: '68ch' }}>{z.body}</p>
           <div className="hero-actions" style={{ marginTop: '1.5rem' }}>
-            <Link href={`/${l}/contact?intent=hiring`} className="btn btn-primary">
+            <Link href={`/${l}/contact?intent=diagnostic`} className="btn btn-primary">
               {z.ctaPrimary} <span className="arrow" aria-hidden>→</span>
             </Link>
             <Link href={`/${l}/mind`} className="btn">
@@ -192,7 +193,7 @@ export default async function LeadershipPage({ params }: { params: { locale: str
         </div>
       </section>
 
-      {/* ===== HIRING CONTACT ===== */}
+      {/* ===== FOUNDER CONTACT ===== */}
       <section className="q-final" aria-label={z.contactBlock.h2}>
         <div className="container-narrow">
           <Reveal>
@@ -210,7 +211,7 @@ export default async function LeadershipPage({ params }: { params: { locale: str
               <Link href={`/${l}/services`}>{z.contactBlock.consulting}</Link>
             </p>
             <div className="hero-actions">
-              <Link href={`/${l}/contact?intent=hiring`} className="btn btn-primary">{l === 'fa' ? 'دربارهٔ فرصت همکاری صحبت کنیم' : 'Discuss a leadership opportunity'} <span className="arrow" aria-hidden>→</span></Link>
+              <Link href={`/${l}/contact?intent=diagnostic`} className="btn btn-primary">{l === 'fa' ? 'دربارهٔ کار گفتگو کنیم' : 'Discuss the work'}</Link>
               <Link href={`/${l}/mind`} className="btn">{l === 'fa' ? 'دربارهٔ سوابق و رویکردم بپرسید' : 'Ask about my work and approach'} <span className="arrow" aria-hidden>→</span></Link>
             </div>
           </Reveal>
