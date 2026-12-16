@@ -1,0 +1,51 @@
+﻿{
+    "checked_at_utc":  "2026-12-16T10:34:09Z",
+    "free-best-router":  {
+                             "tree_truncated":  false,
+                             "test_files":  [
+                                                {
+                                                    "path":  "test/adaptive-exploration.test.mjs",
+                                                    "test_calls":  8
+                                                },
+                                                {
+                                                    "path":  "test/engine.test.mjs",
+                                                    "test_calls":  17
+                                                },
+                                                {
+                                                    "path":  "test/exhaustion-recovery.test.mjs",
+                                                    "test_calls":  8
+                                                },
+                                                {
+                                                    "path":  "test/multi-provider.test.mjs",
+                                                    "test_calls":  14
+                                                },
+                                                {
+                                                    "path":  "test/rotation-rotation.test.mjs",
+                                                    "test_calls":  2
+                                                },
+                                                {
+                                                    "path":  "test/server-failfast.test.mjs",
+                                                    "test_calls":  3
+                                                }
+                                            ],
+                             "counted_test_calls":  52
+                         },
+    "universal-engineering-agent":  {
+                                        "tree_truncated":  false,
+                                        "test_files":  [
+                                                           {
+                                                               "path":  "examples/sample-workspace/test/index.test.mjs",
+                                                               "test_calls":  8
+                                                           },
+                                                           {
+                                                               "path":  "test/kernel.test.mjs",
+                                                               "test_calls":  11
+                                                           },
+                                                           {
+                                                               "path":  "test/verifier.test.mjs",
+                                                               "test_calls":  20
+                                                           }
+                                                       ],
+                                        "counted_test_calls":  39
+                                    }
+}

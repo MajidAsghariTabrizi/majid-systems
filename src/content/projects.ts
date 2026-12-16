@@ -11,6 +11,15 @@ export type ProjectStatus =
 
 export type ProjectMetric = { label: string; value: string };
 
+/**
+ * Evidence level of what a project page claims (repositioning Stage 5, owner decision D5).
+ * Must agree with the EVIDENCE registry in src/content/model/index.ts — test/work.test.ts enforces it.
+ *  PUBLICLY_VERIFIED: a public artifact carries the claim.
+ *  OWNER-ATTESTED:    stated by the builder; not independently reproducible today.
+ *  DEMONSTRATION:     illustrative only.
+ */
+export type VerificationLevel = 'PUBLICLY_VERIFIED' | 'OWNER-ATTESTED' | 'DEMONSTRATION';
+
 export type Project = {
   slug: string;
   name: string;
@@ -37,6 +46,16 @@ export type Project = {
   topics?: string[];
   dates: { started: string; latest?: string };
   parent?: string;
+  /** Evidence level of the claims on this page. */
+  verification: VerificationLevel;
+  /** Scope of the evidence only — what it shows and does not show. Never a result. */
+  evidence: { shows: string[]; doesNotShow: string[] };
+  /** Stated limits of the project as published (lifecycle, attestation, scope). */
+  limitations: string[];
+  /** Where a reader can inspect the system, and what is not public. */
+  inspect: string;
+  /** Optional note on a headline figure quoted on the page (Phoenix count, D5). */
+  figure?: { heading: string; body: string[] };
 };
 
 export const PROJECTS: Project[] = [
@@ -122,6 +141,40 @@ export const PROJECTS: Project[] = [
             'rust',
     ],
     dates: { started: '2025-11', latest: '2026-09' },
+    // Owner decision D5 (2026-12-16): the shadow-decision count is attested by the owner.
+    // The public DECISION_LEDGER.ndjson holds two entries; GATE_STATUS.json and the public
+    // shadow reports carry no total, so the figure is not reproducible from public artifacts.
+    verification: 'OWNER-ATTESTED',
+    figure: {
+      heading: 'What the 39,538 figure represents',
+      body: [
+        '39,538 is the number of shadow decisions recorded by the system during its run: opportunities that passed through the pipeline while execution authority stayed closed.',
+        'No live orders were submitted and no capital moved. The figure counts decisions considered and refused, not trades.',
+        'The figure is attested by the owner. The public decision ledger carries two entries and the public gate status and shadow reports carry no total, so the count cannot be reproduced from public artifacts today.',
+      ],
+    },
+    evidence: {
+      shows: [
+        'The architecture described on this page — the fail-closed pipeline, dual-provider agreement, economic gates and the protected release model — is documented in the public repository.',
+        'A measured negative result: no opportunity cleared the required economic and safety gates, and no revenue transaction was executed before retirement on 2026-09-17.',
+        'The shadow-decision count as attested by the owner (see the note above).',
+      ],
+      doesNotShow: [
+        'Any executed revenue transaction or realized profit. None happened; that is the result, not a gap in the record.',
+        'An independently reproducible count. The 39,538 figure is the owner’s attestation, not a public artifact.',
+        'A client deployment. Phoenix was the builder’s own system; no customer used it.',
+        'That the opportunity set is exhausted beyond the pools and lanes that were targeted.',
+      ],
+    },
+    limitations: [
+      'A retired experiment. The system was retired on 2026-09-17 and is no longer presented as a running production system.',
+      'A measured negative result, kept public on purpose. It is not evidence of a profitable strategy.',
+      'Not a client deployment.',
+      'The 39,538 count is attested by the owner and is not independently reproducible today.',
+      'The public repository is not archived and its README still describes the system in the present tense; the corrected README, archive and licence are pending with the owner.',
+    ],
+    inspect:
+      'The public repository (github.com/MajidAsghariTabrizi/anti-gravity-phoenix-v4) holds the README, the architecture notes and the evidence folder. The README has not yet been updated to record the retirement; this page carries the current status.',
   },
   {
     slug: 'smart-trader',
@@ -190,6 +243,26 @@ export const PROJECTS: Project[] = [
     githubUrl: 'https://github.com/MajidAsghariTabrizi/smart-trader',
     languages: ['Python', 'HTML', 'CSS', 'JavaScript', 'Shell'],
     dates: { started: '2025-11', latest: '2026-09' },
+    verification: 'OWNER-ATTESTED',
+    evidence: {
+      shows: [
+        'The system as built: a FastAPI backend, a continuous trading loop, multi-provider market data with explicit fallback, risk gates and a staged deployment — in the public repository.',
+        'A durable record up to the last trading event at 2026-09-23T13:35:37Z, as attested by the builder. The system and its databases are preserved unchanged on the server.',
+      ],
+      doesNotShow: [
+        'Live operation. The production market data stream became unreachable, and the feed had been reporting itself as stale for weeks before that.',
+        'Profitability. No performance result is claimed for Smart Trader on this page.',
+        'The preserved server state itself. The repository holds the code, not the running system or its logs.',
+      ],
+    },
+    limitations: [
+      'Archived, with its data frozen on 2026-09-23. It is deliberately not presented as live.',
+      'Owner-attested: the archive, the freeze date and the preserved state are stated by the builder, not independently audited.',
+      'The public repository has no README and no licence.',
+      'Any successor would be designed on a different data architecture first.',
+    ],
+    inspect:
+      'The public repository (github.com/MajidAsghariTabrizi/smart-trader) holds the code. The archived system, its databases and logs are preserved on the server and are not public; the archive is owner-attested.',
   },
   {
     slug: 'free-best-router',
@@ -278,6 +351,25 @@ export const PROJECTS: Project[] = [
       'openrouter',
     ],
     dates: { started: '2026-08', latest: '2026-09' },
+    verification: 'PUBLICLY_VERIFIED',
+    evidence: {
+      shows: [
+        'The public repository: the router code, its offline test suite (52 tests) and the CI configuration that runs it.',
+        'Release v0.1.0 under the MIT licence, installable from the repository.',
+      ],
+      doesNotShow: [
+        'Production usage at scale. No deployment or traffic figures are claimed for the router.',
+        'Routing quality against real providers. The test suite runs offline on deterministic fixtures; no benchmark of answer quality is published.',
+        'A stable list of available models. Free providers change their catalogs and limits frequently.',
+      ],
+    },
+    limitations: [
+      'A released v0.1.0 open-source project, self-hosted. It is not a hosted service.',
+      'State is in-memory. Persistent on-disk state is on the README roadmap, not shipped.',
+      'The router does not validate inbound requests; the README advises an authentication proxy before exposing it beyond a trusted network.',
+    ],
+    inspect:
+      'The public repository (github.com/MajidAsghariTabrizi/free-best-router) holds the code, the test suite, CI, examples and the DeepSeek Harness configuration.',
   },
   {
     slug: 'universal-engineering-agent',
@@ -362,6 +454,24 @@ export const PROJECTS: Project[] = [
       'verification',
     ],
     dates: { started: '2026-08', latest: '2026-09' },
+    verification: 'PUBLICLY_VERIFIED',
+    evidence: {
+      shows: [
+        'The public reference implementation: the kernel, the CLI, the documentation suite and its 31 self-tests.',
+        'Release v0.1.0 under the MIT licence.',
+      ],
+      doesNotShow: [
+        'A product or a deployment. UEA is a reference implementation of a contract — intentionally not a product.',
+        'Integrations with vendor SDKs, Graphify or cloud services. The kernel requires none of them.',
+      ],
+    },
+    limitations: [
+      'A reference implementation, not a supported product.',
+      'Zero runtime dependencies by design; anything beyond the kernel lives in a profile.',
+      'The self-tests test the agent’s own code; they do not verify any user project.',
+    ],
+    inspect:
+      'The public repository (github.com/MajidAsghariTabrizi/universal-engineering-agent) holds the kernel source, the CLI, the documentation and the self-test suite.',
   },
 ];
 

@@ -47,6 +47,13 @@ test('sitemap: leadership pathway listed for /en/leadership and /fa/leadership',
   assert.ok(urls.has(`${BASE}/fa/leadership`));
 });
 
+test('sitemap: the two public-repository studies are listed next to the four case studies (Stage 5)', () => {
+  const urls = new Set(sitemap().map((e) => e.url));
+  for (const u of ['/work/bandpass', '/work/credence', '/work/phoenix', '/work/smart-trader', '/work/free-best-router', '/work/universal-engineering-agent']) {
+    assert.ok(urls.has(`${BASE}${u}`), `missing ${u}`);
+  }
+});
+
 test('sitemap: pre-existing entries are preserved', () => {
   const urls = new Set(sitemap().map((e) => e.url));
   const kept = ['/en', '/journey', '/profile', '/work', '/notes', '/engineering', '/open-source', '/resume', '/en/solutions', '/fa/solutions', '/en/insights', '/fa/insights', '/en/insights/books', '/fa/insights/methodology'];

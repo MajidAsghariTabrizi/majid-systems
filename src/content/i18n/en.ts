@@ -457,19 +457,60 @@ export const en = {
     cta: 'Discuss your function',
   },
   proof: {
-    eyebrow: 'Proof',
+    // Work hub (repositioning Stage 5, 2026-12-16). items[].status keeps the canonical Latin
+    // codes (test/i18n.test.ts); keys equal the EVIDENCE registry ids. The Phoenix count is
+    // OWNER-ATTESTED (owner decision D5) in both locales.
+    eyebrow: 'Work',
     h1: 'Built before the thesis had a name.',
-    lede: 'Inspect the systems behind the approach. Each entry states its current status, the evidence available, and whether a claim is publicly verifiable or reported by the builder.',
+    lede: 'Case studies, public repositories, demonstrations and the architecture behind them. Each entry states its current status and evidence level, so a reader can tell what is publicly verifiable from what the builder reports.',
     levels: 'Evidence levels: PUBLICLY VERIFIED = anyone can check it themselves (repo, live artifact) · OWNER-ATTESTED = stated by the operator, not independently audited · DEMONSTRATION = illustrative model, not a client result · ARCHIVED = preserved unchanged, no longer running.',
-    seeSystem: 'See the system',
+    sections: {
+      caseStudies: {
+        eyebrow: 'Case studies',
+        title: 'Documented systems, with their status.',
+        body: 'Each case study states what was built, the project’s lifecycle, its evidence level, what the evidence does and does not show, and where to inspect it.',
+      },
+      openSource: {
+        eyebrow: 'Open source',
+        title: 'Repositories, forks and engineering notes.',
+        body: 'Original projects, curated lists and forks with the role stated for each entry, plus the principles and the capability map behind the work.',
+      },
+      demos: {
+        eyebrow: 'Demos',
+        title: 'Interactive demonstrations.',
+        body: 'Synthetic scenarios and pilot tools. A demonstration illustrates an approach; it is not a client result.',
+      },
+      architecture: {
+        eyebrow: 'Architecture',
+        title: 'The eight-layer system.',
+        body: 'The operating model behind the work: governance, human authority, control plane, workflows, agents, company brain, data and tools.',
+      },
+    },
+    labels: {
+      lifecycle: 'Status',
+      verification: 'Evidence level',
+      attested: 'Owner-attested · no public repository',
+      open: 'Open',
+      english: 'English',
+    },
+    pages: {
+      openSource: { name: 'Open source', blurb: 'Original projects, curated lists and forks, with the role stated for each entry.' },
+      engineering: { name: 'Engineering', blurb: 'The working principles and the capability map behind the systems.' },
+      system: { name: 'System architecture', blurb: 'Eight layers — governance, human authority, control plane, workflows, agents, company brain, data, tools — as one operating model.' },
+      mind: { name: 'Quantiviq Mind', blurb: 'A practical AI pilot plan for a workflow, drafted from a description of the situation; follow-up questions and sources can be inspected.' },
+    },
+    seeSystem: 'Open the case study',
     journeyCta: 'Why this thesis → the journey',
     profileCta: 'What he actually built',
     items: [
+      { key: 'phoenix', name: 'Phoenix', status: 'RETIRED 2026-09-17', level: 'OWNER-ATTESTED', blurb: 'Fail-closed autonomous execution, run to a disciplined shutdown: 39,538 shadow decisions, 0 executions, $0 revenue — a negative result, measured. The count is attested by the owner, not by a public artifact.' },
+      { key: 'smart-trader', name: 'Smart Trader', status: 'ARCHIVED 2026-09-23', level: 'OWNER-ATTESTED', blurb: 'Decision-intelligence trading system, archived with its production data stream frozen on 2026-09-23; preserved as a case study, not presented as live.' },
+      { key: 'free-best-router', name: 'Model Router', status: 'MIT · v0.1.0', level: 'PUBLICLY VERIFIED', blurb: 'OpenAI-compatible router across free model providers with health scoring — deterministic test suite, CI green.' },
+      { key: 'universal-engineering-agent', name: 'Universal Engineering Agent', status: 'MIT · REFERENCE', level: 'PUBLICLY VERIFIED', blurb: 'A profile-agnostic operating kernel contract for engineering agents: staged verification, failure classification, checkpointing.' },
+      { key: 'bandpass', name: 'Bandpass', status: 'MIT · v0.1.0', level: 'PUBLICLY VERIFIED', blurb: 'Context compiler for AI agents: memory, state, files and evidence compiled into one compact, inspectable Context Capsule over MCP. Deterministic; it calls no model.' },
+      { key: 'credence', name: 'Credence', status: 'MIT · v0.2.1', level: 'PUBLICLY VERIFIED', blurb: 'Evidence-first agent memory and a durable mission runtime: explicit unknowns, immutable belief history, governed learning, and missions that survive a killed process.' },
       { key: 'company-brain', name: 'Company Brain', status: 'IN DAILY USE', level: 'OWNER-ATTESTED', blurb: 'Persistent organizational memory with epistemic state — claims carry evidence, sensitivity, and supersession history.' },
       { key: 'agent-runtime', name: 'Agent Runtime', status: 'BUILDER-ATTESTED', level: 'OWNER-ATTESTED', blurb: 'Multi-stage missions with checkpoints, budgets, and classification of every failure.' },
-      { key: 'model-router', name: 'Model Router', status: 'MIT · v0.1.0', level: 'PUBLICLY VERIFIED', blurb: 'OpenAI-compatible router across free model providers with health scoring — deterministic test suite, CI green.' },
-      { key: 'phoenix', name: 'Phoenix', status: 'RETIRED 2026-09-17', level: 'PUBLICLY VERIFIED', blurb: 'Fail-closed autonomous execution, run to a disciplined shutdown: 39,538 shadow decisions, 0 executions, $0 revenue — the negative result, measured.' },
-      { key: 'uea', name: 'Universal Engineering Agent', status: 'MIT · REFERENCE', level: 'PUBLICLY VERIFIED', blurb: 'A profile-agnostic operating kernel contract for engineering agents: staged verification, failure classification, checkpointing.' },
     ],
   },
   about: {

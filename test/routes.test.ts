@@ -50,7 +50,7 @@ test('breadcrumbs: reusable component reuses .ins-breadcrumb and renders on /wor
   const work = read('src/app/(shared)/work/[slug]/page.tsx');
   assert.match(work, /<Breadcrumbs/);
   assert.match(work, /label: 'Home', href: '\/en'/);
-  assert.match(work, /label: 'Evidence', href: '\/en\/proof'/);
+  assert.match(work, /label: 'Work', href: '\/en\/proof'/);
   assert.match(work, /label: 'Built systems', href: '\/work'/);
   const notes = read('src/app/(shared)/notes/[slug]/page.tsx');
   assert.match(notes, /<Breadcrumbs/);

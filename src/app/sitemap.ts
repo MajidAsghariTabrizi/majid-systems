@@ -1,6 +1,7 @@
 import type { MetadataRoute } from 'next';
 
 import { PROJECTS } from '@/content/projects';
+import { REPOSITORY_STUDIES } from '@/content/open-source-projects';
 import { SERVICE_PILLARS } from '@/content/service-pillars';
 import { NOTES } from '@/content/notes';
 import { ARTICLES, getArticles, PILLARS } from '@/content/insights';
@@ -218,6 +219,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
     items.push({
       url: `${BASE}/work/${p.slug}`,
       lastModified: p.dates.latest ? new Date(p.dates.latest) : now,
+      changeFrequency: 'monthly',
+      priority: 0.85,
+    });
+  }
+
+  // Public-repository studies (/work/bandpass, /work/credence) — Stage 5; dated by their GitHub release.
+  for (const s of REPOSITORY_STUDIES) {
+    items.push({
+      url: `${BASE}/work/${s.slug}`,
+      lastModified: new Date(s.releasedOn),
       changeFrequency: 'monthly',
       priority: 0.85,
     });

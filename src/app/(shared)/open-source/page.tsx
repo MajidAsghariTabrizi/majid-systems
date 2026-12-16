@@ -52,9 +52,6 @@ export default async function OpenSourcePage() {
                   <div className="os-meta">
                     {item.language ? <span className="tag">{item.language}</span> : null}
                     {item.license ? <span className="tag">{item.license}</span> : null}
-                    {live && live.stargazers_count > 0 ? (
-                      <span className="tag">★ {live.stargazers_count}</span>
-                    ) : null}
                     {live ? (
                       <span className="tag">
                         pushed {new Date(live.pushed_at).toISOString().slice(0, 10)}
