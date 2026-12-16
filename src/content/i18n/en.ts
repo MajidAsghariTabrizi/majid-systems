@@ -185,7 +185,7 @@ export const en = {
   },
   footer: {
     tagline: 'Better decisions. Connected work. Accountable AI.',
-    founderTitle: 'Founder & AI Transformation Architect',
+    founderTitle: 'Founder & Product Strategist',
     product: 'Product',
     company: 'Company',
     builder: 'Builder',
@@ -545,7 +545,7 @@ export const en = {
     howBody: 'Every engagement runs through the same five steps: understand the real workflow, validate one opportunity against measures and stop conditions, design the target state, build in stages behind verification gates, and measure the result against the baseline. Scope, timing and cost are agreed around the organization; nothing is promised before there is evidence.',
     evidenceTitle: 'Evidence first',
     evidenceBody: 'Every project published on this site carries two labels: its lifecycle — released, in use, retired, archived, reference or experimental — and its verification level: publicly verifiable, builder-attested or demonstration (PUBLICLY_VERIFIED, OWNER-ATTESTED, DEMONSTRATION). Retired and archived systems stay public as case studies. No client result, testimonial or logo is claimed anywhere on the site, because there is none to show.',
-    founderTitle: 'Founder · Product Lead — AI — Systems',
+    founderTitle: 'Founder & Product Strategist',
     founderBody: 'Quantiviq was founded by Majid Asghari Tabrizi, whose background combines product leadership, marketplace operations and building AI systems.',
     founderLinkedIn: 'LinkedIn profile',
     founderPageCta: 'About the founder',

@@ -4,8 +4,8 @@ export const SITE = {
   /** Full legal name — crawlable identity (SEO/AI discoverability, 2026-10-26). */
   fullName: 'Majid Asghari Tabrizi',
   fullNameFa: 'مجید اصغری تبریزی',
-  founderTitle: 'Founder & AI Transformation Architect',
-  founderTitleFa: 'بنیان‌گذار و معمار تحول هوش مصنوعی',
+  founderTitle: 'Founder & Product Strategist',
+  founderTitleFa: 'بنیان‌گذار و استراتژیست محصول',
   tagline: 'Product strategist. Systems builder. AI engineer.',
   description:
     'Personal engineering portfolio of Majid Asghari — production-grade systems, decision infrastructure, and AI engineering.',
