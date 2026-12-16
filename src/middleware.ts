@@ -138,8 +138,13 @@ export function middleware(req: NextRequest) {
   // address bar keeps the requested URL and the response stays a real 404. Paths that are
   // root-level routes (ROOT_LEVEL) or look like files are left exactly as before.
   if (!ROOT_LEVEL.has(pathname.split('/')[1] ?? '') && !/\.[a-z0-9]+$/i.test(pathname)) {
-    const url = req.nextUrl.clone();
-    url.pathname = `/${preferredLocale(req.cookies.get(LOCALE_COOKIE)?.value)}${pathname}`;
+    // Target built on `base` (canonical public origin in production), NOT on a clone of the request URL:
+    // behind nginx, `next start -H 127.0.0.1` absolutizes the request URL to the internal bind
+    // origin (https://localhost:3000 once X-Forwarded-Proto is https), so the cloned target was a
+    // cross-origin rewrite to an HTTP server over TLS. Next tried to proxy it, hit EPROTO, and
+    // production answered 500 for every unknown bare path (live verification, 2026-12-16).
+    // Same-origin on `base` keeps the rewrite inside the app and still returns a real 404.
+    const url = new URL(`/${preferredLocale(req.cookies.get(LOCALE_COOKIE)?.value)}${pathname}${search}`, base);
     return NextResponse.rewrite(url);
   }
 

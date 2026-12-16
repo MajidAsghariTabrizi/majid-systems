@@ -50,3 +50,21 @@ test('middleware: a locale URL is remembered only on real navigations, never on 
   assert.ok(guard > 0 && write > guard, 'guard must precede the cookie write');
   assert.match(src, /if \(!isPrefetch\) \{\s*res\.cookies\.set\(LOCALE_COOKIE, seg/);
 });
+
+test('middleware: the branded-404 rewrite targets the public origin, never the internal bind origin', () => {
+  // Production 2026-12-16: cloning the request URL absolutized the rewrite target to
+  // https://localhost:3000 behind nginx (next start -H 127.0.0.1 + X-Forwarded-Proto: https), so
+  // Next proxied the rewrite over TLS to an HTTP server, hit EPROTO and answered 500 for every
+  // unknown bare path. The target must be built on `base` (canonical in production, the request
+  // origin in dev and under QV_PREVIEW_ORIGIN) and must keep the query string.
+  const src = read('src/middleware.ts');
+  const at = src.indexOf('Unknown bare paths');
+  assert.ok(at > 0, 'the branded-404 block must exist');
+  const region = src.slice(at);
+  const from = region.indexOf('const url = new URL(');
+  assert.ok(from > 0, 'the rewrite target must be built with new URL()');
+  const stmt = region.slice(from, region.indexOf(';', from) + 1).replace(/\s+/g, ' ').trim();
+  assert.equal(stmt, "const url = new URL(`/${preferredLocale(req.cookies.get(LOCALE_COOKIE)?.value)}${pathname}${search}`, base);");
+  assert.ok(!/req\.nextUrl\.clone\(\)/.test(region), 'the request-URL clone must not come back');
+  assert.match(region, /NextResponse\.rewrite\(url\)/);
+});
