@@ -336,7 +336,7 @@ export const simLabels = {
     /* ---------------- OrgSimulator · accessibility ---------------- */
     a11y_section: 'Interactive organization simulator',
     a11y_sim_aria: 'Interactive organization simulator: send a signal through a traditional company, rebuild it, and run the same signal through the AI-native operating model.',
-    a11y_sim_title: 'Organization simulator — traditional company vs AI-native company',
+    a11y_sim_title: 'Organization simulator — traditional company vs decision system',
     a11y_sim_desc: 'A miniature organization. Send a signal, watch it wait inside hierarchy, inspect where latency is created, rebuild the company, run the same signal again and watch it learn.',
     a11y_rail: 'Simulation metrics and inspection',
     a11y_choose_signal: 'Choose an organizational signal',
@@ -796,7 +796,7 @@ export const simLabels = {
     /* ---------------- OrgSimulator · accessibility ---------------- */
     a11y_section: 'شبیه‌ساز تعاملی سازمان',
     a11y_sim_aria: 'شبیه‌ساز تعاملی سازمان: یک سیگنال را از یک شرکت سنتی عبور دهید، شرکت را از نو بسازید و همان سیگنال را از مدل عملیاتی بومی هوش مصنوعی اجرا کنید.',
-    a11y_sim_title: 'شبیه‌ساز سازمان — شرکت سنتی در برابر شرکت بومی هوش مصنوعی',
+    a11y_sim_title: 'شبیه‌ساز سازمان — شرکت سنتی در برابر سیستم تصمیم',
     a11y_sim_desc: 'یک سازمان در مقیاس کوچک. سیگنالی بفرستید، ببینید چطور درون سلسله‌مراتب منتظر می‌ماند، ببینید تأخیر کجا ساخته می‌شود، شرکت را از نو بسازید، همان سیگنال را دوباره اجرا کنید و تماشا کنید که یاد می‌گیرد.',
     a11y_rail: 'سنجه‌ها و بررسی شبیه‌سازی',
     a11y_choose_signal: 'انتخاب یک سیگنال سازمانی',

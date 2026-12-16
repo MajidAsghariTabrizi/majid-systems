@@ -124,7 +124,7 @@ export default async function LocaleLayout({
       <body>
         <a className="skip-link" href="#main">{dict(locale).skipToContent}</a>
         <Header locale={locale} />
-        <main id="main">{children}</main>
+        <main id="main" tabIndex={-1}>{children}</main>
         <Footer locale={locale} />
         <QuantiviqMind locale={isLocale(locale) ? locale : 'en'} />
 <AnalyticsScript page="site" />

@@ -10,9 +10,9 @@
 
 export const labEn = {
   meta: {
-    title: 'AI Decision Intelligence Laboratory — Real System, Measured Honesty',
+    title: 'AI Decision Intelligence Lab — Measured Honesty',
     description:
-      'An interactive laboratory over a real paper-only decision system: nine experts, two frozen model heads, five policy gates, an evidence-gated learning loop — and the honest limits of what has been validated.',
+      'An interactive laboratory over a real paper-only decision system: nine experts, two frozen model heads, five policy gates and an evidence-gated learning loop — limits stated.',
   },
   hero: {
     eyebrow: 'QUANTIVIQ LAB · READ-ONLY OBSERVATORY OVER A REAL SYSTEM',

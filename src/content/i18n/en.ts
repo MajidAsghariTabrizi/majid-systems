@@ -10,9 +10,9 @@ export const en = {
   lab: labEn,
   explore: {
     meta: {
-      title: 'The Living Organization — Step Inside a Decision System',
+      title: 'The Living Organization — Inside a Decision System',
       description:
-        'An interactive, fully synthetic organization: pick a role and a problem, follow one signal through evidence, decision, human authority, action and learning — every step inspectable.',
+        'A synthetic organization you can inspect: choose a role and a problem, follow one signal through evidence, decision, human authority, action and learning.',
     },
     heroTag: 'INTERACTIVE SYNTHETIC DEMONSTRATION',
     h1: 'See how an organization thinks, decides and acts.',
@@ -38,9 +38,9 @@ export const en = {
   },
   booksPage: {
     meta: {
-      title: 'The Library — 10 Books on Decision Systems & Applied AI',
+      title: 'The Library — 10 Books on Decision Systems',
       description:
-        'Ten carefully chosen editions — strategy, leadership, economics, human collaboration, engineering and governance — each with verified bibliographic records, real covers and honest ingestion status.',
+        'Ten editions on strategy, leadership, economics, collaboration, engineering and governance — verified bibliographic records, real covers and honest ingestion status.',
     },
     h1: 'The Library',
     sub: 'Ten books behind the approach. Explore the ideas, check the edition, and see how much of each text is available to the assistant.',
@@ -59,9 +59,9 @@ export const en = {
   },
   stackPage: {
     meta: {
-      title: 'The Enterprise AI Stack — Five Open-Source Intelligence Layers',
+      title: 'The Enterprise AI Stack — Five Intelligence Layers',
       description:
-        'Document retrieval, data semantics, governed analytics, temporal relationships and incident intelligence: what each layer answers, what it does not, and where the open-source boundary really is.',
+        'Five open-source layers — document retrieval, data semantics, governed analytics, temporal relationships, incident intelligence: what each answers and where the boundary is.',
     },
     h1: 'The Enterprise AI Stack',
     sub: 'Five complementary open-source intelligence domains — and the boundaries between them.',
@@ -79,7 +79,7 @@ export const en = {
   },
   flowsPage: {
     meta: {
-      title: 'The Workflow Atlas — 12 Organizational Flows & 11 Mindsets',
+      title: 'The Workflow Atlas — 12 Flows & 11 Mindsets',
       description:
         'Generic, sanitized workflow archetypes with owners, decision rights, policies, metrics, human gates and rollback — plus the mindsets an AI-native organization thinks with.',
     },
@@ -99,7 +99,7 @@ export const en = {
     home: {
       title: 'Quantiviq — Design the Company Around Better Decisions',
       description:
-        'AI-native organization design: structure, workflows, agents, decision systems and a persistent company brain engineered as one operating model.',
+        'An AI product and decision systems studio. We build better decisions into your business: strategy, workflows, agents, decision infrastructure and a company brain.',
     },
     services: {
       title: 'What We Do — AI Product & Decision Systems',
@@ -135,9 +135,9 @@ export const en = {
       description: 'What Quantiviq stores when you contact it, why, for how long, and how to request a copy or deletion.',
     },
     lab: {
-      title: 'AI Decision Intelligence Laboratory — Real System, Measured Honesty',
+      title: 'AI Decision Intelligence Lab — Measured Honesty',
       description:
-        'An interactive laboratory over a real paper-only decision system: nine experts, two frozen model heads, five policy gates, an evidence-gated learning loop — and the honest limits of what has been validated.',
+        'An interactive laboratory over a real paper-only decision system: nine experts, two frozen model heads, five policy gates and an evidence-gated learning loop — limits stated.',
     },
     leadership: {
       title: 'Majid Asghari Tabrizi — Founder of Quantiviq',

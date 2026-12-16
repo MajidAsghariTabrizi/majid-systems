@@ -41,23 +41,21 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ];
   const items: MetadataRoute.Sitemap = CORE_LOCALIZED.flatMap((p) => [loc(p, 'en'), loc(p, 'fa')]);
 
-  /* Silver-bullet knowledge library: 10 book detail pages (bilingual). */
+  /* Silver-bullet knowledge library: 10 book detail pages (bilingual, one entry per locale). */
   items.push(
-    ...BOOKS.flatMap((b) => [
-      {
-        url: `${BASE}/en/insights/books/${b.slug}`,
-        lastModified: now,
-        changeFrequency: 'monthly' as const,
-        priority: 0.7,
-        alternates: {
-          languages: {
-            en: `${BASE}/en/insights/books/${b.slug}`,
-            fa: `${BASE}/fa/insights/books/${b.slug}`,
-            'x-default': `${BASE}/en/insights/books/${b.slug}`,
-          },
+    ...BOOKS.flatMap((b) => (['en', 'fa'] as const).map((loc_) => ({
+      url: `${BASE}/${loc_}/insights/books/${b.slug}`,
+      lastModified: now,
+      changeFrequency: 'monthly' as const,
+      priority: 0.7,
+      alternates: {
+        languages: {
+          en: `${BASE}/en/insights/books/${b.slug}`,
+          fa: `${BASE}/fa/insights/books/${b.slug}`,
+          'x-default': `${BASE}/en/insights/books/${b.slug}`,
         },
       },
-    ]),
+    }))),
   );
 
   /* Quantiviq Insights publication (bilingual EN + FA, same slugs). */

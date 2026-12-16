@@ -173,7 +173,9 @@ export function LabTopology({ snap, locale, live }: { snap: LabSnapshot; locale:
                 ref={svgRef}
                 viewBox="0 0 1150 700"
                 preserveAspectRatio="xMidYMid meet"
-                role="img"
+                /* role="group", not "img": the nodes are focusable role="button" targets, and a widget
+                   nested inside role="img" fails axe nested-interactive (Stage 8, 2026-12-16). */
+                role="group"
                 aria-label={t.topology.h2}
                 onWheel={onWheel}
                 onPointerDown={onPointerDown}

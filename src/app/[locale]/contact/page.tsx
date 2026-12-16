@@ -1,6 +1,5 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { Suspense } from 'react';
 import { notFound } from 'next/navigation';
 
 import { dict, isLocale, type Locale } from '@/content/i18n';
@@ -47,9 +46,7 @@ export default async function ContactPage({
 
       <section className="q-section" style={{ borderTop: 0 }}>
         <div className="container-narrow">
-          <Suspense fallback={null}>
-            <LeadForm locale={l} />
-          </Suspense>
+          <LeadForm locale={l} />
           <div className="lead-direct" style={{ marginTop: '2.5rem' }}>
             <span className="eyebrow">{t.direct}</span>
             <p className="q-founder-p">

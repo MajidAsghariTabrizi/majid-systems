@@ -25,7 +25,7 @@ hero_caption: >-
   Original conceptual artwork: the assignment matrix that decides who approves
   what — with a task-length overlay flagging long chains for decomposition.
 seo_title: >-
-  Human-in-the-Loop vs Human-on-the-Loop: Autonomy by Design
+  Human-in-the-Loop vs Human-on-the-Loop
 seo_description: >-
   Assigning agent oversight per task: the autonomy matrix, METR reliability
   findings, attention budgets, and the promotion protocol that keeps

@@ -16,8 +16,8 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
   const fa = l === 'fa';
   const title = fa ? 'روش سردبیری — تحلیل‌های کوانتی‌ویک' : 'Editorial Methodology — Quantiviq Insights';
   const description = fa
-    ? 'پژوهش کوانتی‌ویک چگونه منابع را برمی‌گزیند، راستی‌آزمایی می‌کند، پیش‌نویس می‌نویسد و بازبینی می‌کند: سیاست منبع دست‌اول، استاندارد استناد، افشای کمک هوش مصنوعی و برچسب‌گذاری نمونه‌های شبیه‌سازی‌شده.'
-    : 'How Quantiviq Research sources, verifies, drafts and reviews its analysis: primary-source policy, citation standards, AI-assistance disclosure, and how we label synthetic examples.';
+    ? 'پژوهش کوانتی‌ویک چگونه منابع را برمی‌گزیند و راستی‌آزمایی می‌کند: سیاست منبع دست‌اول، استاندارد استناد و افشای کمک هوش مصنوعی.'
+    : 'How Quantiviq Research sources, verifies, drafts and reviews analysis: primary-source policy, citation standards, AI-assistance disclosure and synthetic-example labels.';
   return {
     title,
     description,

@@ -10,10 +10,10 @@ import { getGitHubData } from '@/content/github';
 import { socialMeta } from '@/lib/social';
 
 export const metadata: Metadata = {
-  title: `${SITE.name} — ${SITE.tagline}`,
+  title: `${SITE.name} — ${SITE.founderTitle}`,
   description: SITE.description,
   ...socialMeta({
-    title: SITE.name + ' — ' + SITE.tagline,
+    title: SITE.name + ' — ' + SITE.founderTitle,
     description: SITE.description,
     path: '/profile',
   }),

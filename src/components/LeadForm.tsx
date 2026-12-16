@@ -2,7 +2,6 @@
 
 import { qEvent, oncePerSession } from '@/lib/analytics';
 
-import { useSearchParams } from 'next/navigation';
 import { useEffect, useRef, useState } from 'react';
 
 import { dict, type Locale } from '@/content/i18n';
@@ -20,7 +19,6 @@ const INTENT_KEYS = LEAD_INTENT_OPTIONS;
 
 export function LeadForm({ locale }: { locale: Locale }) {
   const t = dict(locale).contact.form;
-  const search = useSearchParams();
   const [intent, setIntent] = useState<string>('diagnostic');
   const [status, setStatus] = useState<Status>('idle');
   const [ref, setRef] = useState('');
@@ -33,12 +31,18 @@ export function LeadForm({ locale }: { locale: Locale }) {
   const pendingRef = useRef(false);
   // per-mount idempotency key (safe network retry) + journey attribution from ?src= (enumeration only)
   const idemKey = useRef(typeof crypto !== 'undefined' && 'randomUUID' in crypto ? crypto.randomUUID() : Date.now() + '-' + Math.random().toString(36).slice(2));
-  const [source] = useState(() => { const v = (search?.get('src') ?? '').toLowerCase().replace(/[^a-z-]/g, '').slice(0, 40); return v || 'contact'; });
+  const [source, setSource] = useState('contact');
 
+  // Query-string preselection runs after mount. The form is fully server-rendered (no useSearchParams,
+  // no Suspense boundary) so the container keeps its final height from first paint instead of growing
+  // after hydration (Stage 8 QA: CLS 0.56 -> ~0 at 390 px).
   useEffect(() => {
-    const q = search?.get('intent');
-    if (q && (INTENT_KEYS as readonly string[]).includes(q)) setIntent(q);
-  }, [search]);
+    const q = new URLSearchParams(window.location.search);
+    const v = (q.get('src') ?? '').toLowerCase().replace(/[^a-z-]/g, '').slice(0, 40);
+    if (v) setSource(v);
+    const i = q.get('intent');
+    if (i && (INTENT_KEYS as readonly string[]).includes(i)) setIntent(i);
+  }, []);
 
   useEffect(() => {
     if (status === 'success') successRef.current?.focus();

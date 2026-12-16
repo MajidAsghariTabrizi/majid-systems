@@ -25,7 +25,7 @@ hero_caption: >-
   Original conceptual artwork: revenue recovered as three closed leaks stack
   on a flat baseline — voids, price gaps, unearned promotion spend.
 seo_title: >-
-  Recovering Revenue Lost in Inventory, Pricing, Promotions
+  Recovering Revenue in Inventory, Pricing & Promotions
 seo_description: >-
   The three revenue leaks between shelf, price tag and promotion calendar —
   and an integrated agentic loop that closes them, with a fully labeled

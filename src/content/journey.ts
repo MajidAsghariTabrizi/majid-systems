@@ -112,7 +112,7 @@ export type Scene = {
 export const JOURNEY_META = {
   title: 'The Convergence — Majid Asghari Tabrizi',
   description:
-    'One career. Deeper layers. How 15 years of technology, product, organizations, marketplaces, decision systems, agents and learning systems converged into Quantiviq — with the experiments that failed along the way.',
+    'One career, deeper layers: how 15 years of technology, product, marketplaces, decision systems and learning systems converged into Quantiviq — failures included.',
   url: 'https://quantiviq.xyz/journey',
 } as const;
 

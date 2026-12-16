@@ -148,7 +148,7 @@ export const REPOSITORY_STUDIES: readonly RepositoryStudy[] = [
     url: `https://github.com/${OWNER}/credence`,
     readmeSha: '1f143a97fbe5835a7608273ad6719aa5fe757d30',
     repoDescription:
-      'Evidence-first agent memory and durable mission runtime — UNKNOWN states, immutable belief history, governed learning, and missions that survive kill -9. Zero-dependency TypeScript kernel.',
+      'Evidence-first agent memory and durable mission runtime — UNKNOWN states, immutable belief history, governed learning, and missions that survive kill -9. TypeScript kernel.',
     readmeQuote:
       'credence is an evidence-first agent memory and durable mission runtime. Not a vector store, not a RAG pipeline, not an orchestrator — the layer underneath all of them: an append-only knowledge ledger where every belief carries its evidence, every correction preserves its history, every learning passes an authority gate, and every mission survives its process.',
     tagline: 'Most agents remember text. This one remembers evidence.',

@@ -24,7 +24,7 @@ hero_caption: >-
   Original conceptual artwork: five control layers wrapping a mission —
   governance as an operating-system feature, not a committee.
 seo_title: >-
-  Agentic AI Governance by Design: The Five-Control Stack
+  Agentic AI Governance: The Five-Control Stack
 seo_description: >-
   Five governance controls for enterprise AI agents — registry, tiered
   autonomy, audit trails, incident response, NIST AI RMF and EU AI Act

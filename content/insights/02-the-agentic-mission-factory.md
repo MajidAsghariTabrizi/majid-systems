@@ -24,7 +24,7 @@ hero_caption: >-
   Original conceptual artwork: missions move through a factory line; harvested
   capabilities accumulate in a library that seeds the next mission.
 seo_title: >-
-  The Agentic Mission Factory: From AI Pilots to Production
+  Agentic Mission Factory: Pilots to Production
 seo_description: >-
   Why most AI pilots never reach the P&L — and the factory model (intake,
   qualify, build, operate, harvest) that turns missions into compounding

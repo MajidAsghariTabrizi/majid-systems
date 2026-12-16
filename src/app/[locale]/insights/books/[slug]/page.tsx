@@ -36,7 +36,11 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
   const book = BOOK_BY_SLUG[slug];
   if (!book) return {};
   const path = bookPath(book, l);
-  const title = `${book.title[l]} — ${book.authors[0]}`;
+  // Rendered <title> is "${title} · Quantiviq" and must stay within 65 characters: use the book's main
+  // title (before any subtitle separator) plus the first author, dropping the author only if that overflows.
+  const mainTitle = book.title[l].split(/[:—–]/)[0].trim();
+  const pair = `${mainTitle} — ${book.authors[0]}`;
+  const title = pair.length <= 53 ? pair : mainTitle.length <= 53 ? mainTitle : mainTitle.slice(0, 52).trimEnd() + '…';
   return {
     title,
     description: book.brief[l].slice(0, 155),

@@ -6,6 +6,7 @@ import { dict, isLocale } from '@/content/i18n';
 import { socialMeta } from '@/lib/social';
 import { JOURNEY_LAYERS, JOURNEY_NODES } from '@/content/journey';
 import { Reveal } from '@/components/Reveal';
+import { FounderJsonLd } from '@/components/JsonLd';
 import { LeadershipContactLink } from './LeadershipContactLink';
 
 const CAREER_FA: Record<string, string> = {
@@ -58,6 +59,7 @@ export default async function LeadershipPage({ params }: { params: { locale: str
 
   return (
     <>
+      <FounderJsonLd />
       {/* ===== HERO ===== */}
       <section className="q-hero" style={{ minHeight: 'auto', paddingBottom: '2.5rem' }} aria-label={z.h1}>
         <div className="container-wide">

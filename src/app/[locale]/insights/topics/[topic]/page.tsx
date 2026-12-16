@@ -23,13 +23,14 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
   const l = locale as Locale;
   const pillar = pillarFor(topic, l);
   if (!pillar) return {};
-  const suffix = l === 'fa' ? 'تحلیل‌های کوانتی‌ویک' : 'Quantiviq Insights';
+  // Keep the rendered <title> inside 65 characters: pillar name + short suffix + ' · Quantiviq'.
+  const suffix = l === 'fa' ? 'تحلیل' : 'Insights';
   return {
     title: `${pillar.name} — ${suffix}`,
     description:
       l === 'fa'
-        ? `${pillar.description} تحلیل‌های اصیل و مستند پژوهش کوانتی‌ویک.`
-        : `${pillar.description} Original, source-verified analysis from Quantiviq Research.`,
+        ? `${pillar.description} تحلیل مستند کوانتی‌ویک.`
+        : `${pillar.description} Quantiviq Research analysis.`,
     alternates: {
       canonical: `/${l}/insights/topics/${topic}`,
       languages: { en: `/en/insights/topics/${topic}`, fa: `/fa/insights/topics/${topic}` },

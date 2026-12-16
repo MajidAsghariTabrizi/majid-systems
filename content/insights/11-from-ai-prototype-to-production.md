@@ -26,7 +26,7 @@ hero_caption: >-
   working demo and production traffic — each gate a verifiable check, not a
   meeting.
 seo_title: >-
-  From AI Prototype to Production: The Six-Gap Gate Review
+  AI Prototype to Production: The Six-Gap Gate
 seo_description: >-
   Six gaps kill AI prototypes at production time — evaluation, data,
   guardrails, supervision, failure ops, value accounting. The gate review

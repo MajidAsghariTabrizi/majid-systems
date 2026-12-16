@@ -25,7 +25,7 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
   if (!isLocale(l)) return {};
   const en = l === 'en';
   return {
-    title: en ? 'Quantiviq Insights — AI-Native Business Transformation Research' : 'تحلیل‌های کوانتی‌ویک — پژوهش تحول کسب‌وکار بومی هوش مصنوعی',
+    title: en ? 'Insights — Decision Systems and Applied AI' : 'تحلیل‌های کوانتی‌ویک — سیستم‌های تصمیم و هوش کاربردی',
     description: en
       ? 'Original, source-verified analysis on AI-native business transformation: strategy, economics, operating models, governance and applied industry playbooks for executives.'
       : 'تحلیل‌های اصیل و مستند دربارهٔ تحول کسب‌وکار بومی هوش مصنوعی: استراتژی، اقتصاد، مدل عملیاتی، حکمرانی و راهبردهای صنعتی برای مدیران.',
@@ -35,9 +35,7 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
       types: { 'application/rss+xml': `${SITE.canonicalUrl}/${en ? 'insights.xml' : 'fa/insights.xml'}` },
     },
     ...socialMeta({
-      title: en
-        ? 'Quantiviq Insights — AI-Native Business Transformation Research'
-        : 'تحلیل‌های کوانتی‌ویک — پژوهش تحول کسب‌وکار با هوش مصنوعی',
+      title: en ? 'Insights — Decision Systems and Applied AI' : 'تحلیل‌های کوانتی‌ویک — سیستم‌های تصمیم و هوش کاربردی',
       description: en
         ? 'Original, source-verified analysis on AI transformation: strategy, economics, operating models, governance and applied playbooks.'
         : 'تحلیل‌های اصیل و مستند دربارهٔ تحول کسب‌وکار با هوش مصنوعی: استراتژی، اقتصاد، مدل عملیاتی، حکمرانی و راهبردهای کاربردی.',

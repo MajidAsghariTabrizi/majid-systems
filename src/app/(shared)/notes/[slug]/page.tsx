@@ -7,6 +7,7 @@ import { PROJECT_BY_SLUG } from '@/content/projects';
 import { NoteJsonLd } from '@/components/JsonLd';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { SITE } from '@/content/shared';
+import { socialMeta } from '@/lib/social';
 
 type Params = { slug: string };
 
@@ -25,13 +26,9 @@ export async function generateMetadata({
   return {
     title: note.title,
     description: note.lede,
-    alternates: { canonical: `${SITE.canonicalUrl}/notes/${slug}` },
-    openGraph: {
-      title: note.title,
-      description: note.lede,
-      url: `${SITE.canonicalUrl}/notes/${slug}`,
-      type: 'article',
-    },
+    // socialMeta carries alternates.canonical plus the OG/Twitter cards with the site OG image: these
+    // ten note pages previously shipped openGraph with no image at all.
+    ...socialMeta({ title: note.title, description: note.lede, path: `/notes/${slug}`, type: 'article' }),
   };
 }
 

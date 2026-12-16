@@ -53,6 +53,13 @@
 .mind-pilot-sources ul { margin-block: 0 .5rem; }
 .mind-pilot-sources a { color: var(--accent-strong); }
 .mind-workspace { min-height: auto; scroll-margin-block-start: var(--header-h, 64px); }
+/* The Suspense fallback of MindFullPage is an EMPTY div of the same classes (the chat itself needs
+   useSearchParams, so it hydrates client-side). :empty reserves the hydrated height so the /mind page
+   stops jumping once JS arrives: measured empty-state heights 591 px at >=900 px, 578 px at 768 px,
+   712 px at <=640 px (Stage 8 QA: CLS 0.27 -> ~0). */
+.mind-workspace:empty { min-height: 591px; }
+@media (max-width: 899px) { .mind-workspace:empty { min-height: 578px; } }
+@media (max-width: 640px) { .mind-workspace:empty { min-height: 712px; } }
 .mind-workspace .mind-full-head { background: none; padding-block: 1rem; }
 .mind-workspace .mind-full-h1 { font-size: clamp(1.4rem, 3vw, 2rem); margin-block: 0 .25rem; }
 .mind-workspace .mind-full-head > .container-wide { max-width: 60rem; }

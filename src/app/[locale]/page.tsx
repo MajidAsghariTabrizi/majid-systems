@@ -14,6 +14,7 @@ import { EVIDENCE } from '@/content/model';
 import { SERVICE_PILLARS } from '@/content/service-pillars';
 import { getArticles } from '@/content/insights';
 import { SITE } from '@/content/shared';
+import { HomeJsonLd } from '@/components/JsonLd';
 
 import '../design-system/home.css';
 import '../home-repositioning.css';
@@ -80,6 +81,7 @@ export default async function LocaleHome({ params }: { params: { locale: string 
       {locale === 'en' && <link rel="preload" href="/fonts/Inter-Variable-latin.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />}
       <link rel="preload" as="image" href="/scene/strata-poster-600.webp" imageSrcSet="/scene/strata-poster-600.webp 600w, /scene/strata-poster-1200.webp 1200w" imageSizes="(max-width: 1000px) 100vw, 52vw" fetchPriority="high" />
 
+      <HomeJsonLd />
       {/* ---- 01 · Hero: what Quantiviq is, for whom, and the two next actions ---- */}
       <section className="lo-hero" aria-labelledby="lo-title">
         <div className="lo-container lo-hero-content">

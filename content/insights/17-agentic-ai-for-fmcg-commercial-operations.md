@@ -25,7 +25,7 @@ hero_caption: >-
   from planning to retail execution and back — closing the loop that reports
   never closed.
 seo_title: >-
-  Agentic AI for FMCG Commercial Operations: The Growth Playbook
+  Agentic AI for FMCG Commercial Operations
 seo_description: >-
   Agentic AI's real payoff for CPG is growth: agents across planning,
   promotions, pricing and retail execution — not cost programs alone.

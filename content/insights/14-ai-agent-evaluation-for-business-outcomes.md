@@ -25,7 +25,7 @@ hero_caption: >-
   Original conceptual artwork: the evaluation pyramid — each level keeps the
   one below it honest, and production drift feeds the golden set.
 seo_title: >-
-  AI Agent Evaluation: From Task Success to Business Outcomes
+  AI Agent Evaluation: Task Success to Outcomes
 seo_description: >-
   Evaluating AI agents for business results: golden datasets, rubric
   grading, three-level metrics, drift monitoring — why benchmarks never

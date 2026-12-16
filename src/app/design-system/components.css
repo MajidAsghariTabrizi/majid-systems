@@ -235,6 +235,11 @@
   text-decoration: none;
 }
 .skip-link:focus { top: .75rem; color: var(--action-ink); }
+/* The skip target carries tabindex="-1" so activating the link MOVES focus into <main> (without it the
+   browser only changes the hash and focus stays on the link). The ring is suppressed because the target
+   is the whole page, not a control. */
+#main:focus { outline: none; }
+#main:focus-visible { outline: none; }
 
 /* ---- Scroll-reveal primitives (opt-in via data attributes) ----------- */
 [data-reveal] {
