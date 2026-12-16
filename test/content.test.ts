@@ -52,7 +52,25 @@ test('Every flagship project has all required fields', () => {
     assert.match(p.githubUrl, /^https:\/\/github\.com\//, `${p.slug}: githubUrl`);
     assert.ok(Array.isArray(p.languages) && p.languages.length > 0, `${p.slug}: languages`);
     assert.ok(p.dates?.started, `${p.slug}: dates.started`);
+    // Stage 5 case-study template: status (lifecycle + verification), evidence scope, limits, where to inspect.
+    assert.ok(['PUBLICLY_VERIFIED', 'OWNER-ATTESTED', 'DEMONSTRATION'].includes(p.verification), `${p.slug}: verification`);
+    assert.ok(p.evidence.shows.length > 0 && p.evidence.doesNotShow.length > 0, `${p.slug}: evidence scope`);
+    assert.ok(p.limitations.length > 0, `${p.slug}: limitations`);
+    assert.ok(p.inspect.length > 0, `${p.slug}: inspect`);
   }
+});
+
+test('Phoenix: the shadow-decision count is owner-attested and explained (owner decision D5)', () => {
+  const phoenix = PROJECTS.find((p) => p.slug === 'phoenix');
+  assert.ok(phoenix);
+  assert.equal(phoenix.status, 'retired');
+  assert.equal(phoenix.verification, 'OWNER-ATTESTED');
+  assert.ok(phoenix.figure, 'figure note present');
+  assert.equal(phoenix.figure!.heading, 'What the 39,538 figure represents');
+  assert.ok(phoenix.figure!.body.some((l) => /no live orders/i.test(l) && /no capital moved/i.test(l)));
+  assert.ok(phoenix.figure!.body.some((l) => /attested by the owner/i.test(l) && /cannot be reproduced from public artifacts/i.test(l)));
+  assert.ok(phoenix.limitations.some((l) => /retired experiment/i.test(l)));
+  assert.ok(phoenix.limitations.some((l) => /not a client deployment/i.test(l)));
 });
 
 test('Phoenix never claims fabricated metrics', () => {

@@ -1,12 +1,134 @@
+import type { ReactNode } from 'react';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 
-import { dict, isLocale } from '@/content/i18n';
+import { dict, isLocale, type Locale } from '@/content/i18n';
+import { EVIDENCE, type EvidenceItem } from '@/content/model';
 import { socialMeta } from '@/lib/social';
-import { PRIMITIVES } from '@/content/quantiviq';
 import { Reveal } from '@/components/Reveal';
-import { proofDescription, proofLevelLabel, proofStatusLabel } from '@/lib/proof-display';
+
+/**
+ * /proof — the Work hub the navigation points to (repositioning Stage 5, 2026-12-16), EN + FA.
+ *
+ * Four sections: case studies (every /work page, with lifecycle + evidence level from the
+ * EVIDENCE registry), open source, demos and architecture. Company Brain and Agent Runtime
+ * have no public repository: they appear as owner-attested cards without a link. Copy comes
+ * from dict(locale).proof, which mirrors EN/FA exactly. Shared-tree routes (/work/*,
+ * /open-source, /engineering) are English and are visibly marked on the Persian page.
+ */
+
+const CASE_IDS = ['phoenix', 'smart-trader', 'free-best-router', 'universal-engineering-agent', 'bandpass', 'credence'];
+const ATTESTED_IDS = ['company-brain', 'agent-runtime'];
+const DEMO_IDS = ['living-organization-simulator', 'decision-intelligence-lab'];
+const SHARED_EN = ['/work', '/open-source', '/engineering'];
+
+const CHIP: Record<string, string> = {
+  released: 'chip-ok',
+  'in-use': 'chip-ok',
+  retired: 'chip-warn',
+  archived: 'chip-stale',
+  reference: 'chip-path',
+  experimental: 'chip-unknown',
+  PUBLICLY_VERIFIED: 'chip-ok',
+  'OWNER-ATTESTED': 'chip-warn',
+  DEMONSTRATION: 'chip-unknown',
+};
+
+const byId = (id: string): EvidenceItem => {
+  const e = EVIDENCE.find((x) => x.id === id);
+  if (!e) throw new Error(`EVIDENCE missing id: ${id}`);
+  return e;
+};
+
+/** Localize a registry route and say whether it is an English-only shared-tree page. */
+function localize(route: string, l: Locale): { href: string; sharedEn: boolean } {
+  return {
+    href: route.replace(/^\/en(?=\/|$)/, `/${l}`),
+    sharedEn: l === 'fa' && SHARED_EN.some((s) => route.startsWith(s)),
+  };
+}
+
+type CardProps = {
+  name: string;
+  blurb: string;
+  chip?: string;
+  chipClass?: string;
+  level?: string;
+  measured?: string;
+  cta: string;
+  href?: string;
+  sharedEn?: boolean;
+  english: string;
+};
+
+function HubCard({ name, blurb, chip, chipClass, level, measured, cta, href, sharedEn, english }: CardProps) {
+  const inner = (
+    <>
+      <div className="primitive-head">
+        {chip ? (
+          <span className={`chip ${chipClass ?? 'chip-unknown'}`} data-status={chip}>
+            {chip}
+          </span>
+        ) : null}
+        <h3>{name}</h3>
+      </div>
+      <p className="primitive-one">{blurb}</p>
+      {level ? (
+        <p className="primitive-proof">
+          <span data-evidence-level={level}>{level}</span>
+          {measured ? ` · ${measured}` : ''}
+        </p>
+      ) : null}
+      <span className="card-cta">
+        <span>
+          {cta}
+          {sharedEn ? <span className="shared-en-mark" dir="ltr">{` · ${english}`}</span> : null}
+        </span>
+        {href ? <span aria-hidden>→</span> : null}
+      </span>
+    </>
+  );
+  return href ? (
+    <Link href={href} className="primitive-link" data-work-card={name}>
+      {inner}
+    </Link>
+  ) : (
+    <div className="primitive-link" data-attested="true">
+      {inner}
+    </div>
+  );
+}
+
+function HubSection({
+  eyebrow,
+  title,
+  body,
+  count,
+  children,
+}: {
+  eyebrow: string;
+  title: string;
+  body: string;
+  count: string;
+  children: ReactNode;
+}) {
+  return (
+    <section className="q-section">
+      <div className="container-wide">
+        <div className="section-header">
+          <div>
+            <span className="eyebrow">{eyebrow}</span>
+            <h2>{title}</h2>
+          </div>
+          <span className="section-num">{count}</span>
+        </div>
+        <p className="q-hero-body">{body}</p>
+        <div className="primitive-grid">{children}</div>
+      </div>
+    </section>
+  );
+}
 
 export async function generateMetadata({ params }: { params: { locale: string } }): Promise<Metadata> {
   if (!isLocale(params.locale)) return {};
@@ -26,32 +148,18 @@ export async function generateMetadata({ params }: { params: { locale: string } 
 
 export default async function ProofPage({ params }: { params: { locale: string } }) {
   if (!isLocale(params.locale)) notFound();
-  const l = params.locale;
+  const l: Locale = params.locale;
   const t = dict(l).proof;
+  const nf = new Intl.NumberFormat(l);
+  const item = (key: string) => {
+    const it = t.items.find((x) => x.key === key);
+    if (!it) throw new Error(`proof dictionary missing key: ${key}`);
+    return it;
+  };
 
-  // Canonical EN evidence data (links, honest status) joined to localized
-  // blurbs/levels by IMMUTABLE KEY — never by localized display name.
-  // HREF policy: /contact is a locale route (rewrite to current locale);
-  // /engineering and /work/* are the documented shared EN tree — kept, but
-  // visibly marked on FA so nothing silently routes Persian users to EN.
-  const SHARED_EN = ['/engineering', '/work'];
-  const cards = PRIMITIVES.map((p) => {
-    const loc = t.items.find((it) => it.key === p.key);
-    if (!loc) throw new Error(`proof dictionary missing key: ${p.key}`);
-    const href = p.href === '/contact' ? `/${l}/contact` : p.href;
-    const sharedEn = l === 'fa' && SHARED_EN.some((s) => p.href.startsWith(s));
-    return {
-      ...p,
-      href,
-      sharedEn,
-      localName: loc.name,
-      localBlurb: loc.blurb,
-      level: loc.level,
-      localStatus: proofStatusLabel(p.status, l),
-      localLevel: proofLevelLabel(loc.level, l),
-      localProof: proofDescription(p.key, p.proof, l),
-    };
-  });
+  const cases = CASE_IDS.map(byId);
+  const attested = ATTESTED_IDS.map(byId);
+  const demos = DEMO_IDS.map(byId);
 
   return (
     <>
@@ -64,38 +172,97 @@ export default async function ProofPage({ params }: { params: { locale: string }
         </div>
       </section>
 
-      <section className="q-section" aria-label={t.h1}>
-        <div className="container-wide">
-          <div className="primitive-grid">
-            {cards.map((p, i) => (
-              <Reveal key={p.key} delay={i * 80} className="primitive-card">
-                <Link href={p.href} className="primitive-link">
-                  <div className="primitive-head">
-                    <span className={`chip chip-${p.statusKind}`} data-status={p.status}>{p.localStatus}</span>
-                    <h3>{p.localName}</h3>
-                  </div>
-                  <p className="primitive-one">{p.localBlurb}</p>
-                  <p className="primitive-proof">
-                    <span data-evidence-level={p.level}>{p.localLevel}</span> · {p.localProof}
-                  </p>
-                  <span className="card-cta">
-                    <span>
-                      {t.seeSystem}
-                      {p.sharedEn ? <span className="shared-en-mark" dir="ltr"> ·EN</span> : null}
-                    </span>
-                    <span aria-hidden>→</span>
-                  </span>
-                </Link>
-              </Reveal>
-            ))}
-          </div>
-          <Reveal>
-            <p className="q-honesty">{dict(l).home.honesty}</p>
+      <HubSection eyebrow={t.sections.caseStudies.eyebrow} title={t.sections.caseStudies.title} body={t.sections.caseStudies.body} count={nf.format(cases.length)}>
+        {cases.map((e, i) => {
+          const it = item(e.id);
+          const { href, sharedEn } = localize(e.route, l);
+          return (
+            <Reveal key={e.id} delay={i * 60} className="primitive-card">
+              <HubCard
+                name={it.name}
+                blurb={it.blurb}
+                chip={e.lifecycleLabel[l]}
+                chipClass={CHIP[e.lifecycle]}
+                level={e.verificationLabel[l]}
+                measured={e.measured?.[l]}
+                cta={t.seeSystem}
+                href={href}
+                sharedEn={sharedEn}
+                english={t.labels.english}
+              />
+            </Reveal>
+          );
+        })}
+        {attested.map((e, i) => {
+          const it = item(e.id);
+          return (
+            <Reveal key={e.id} delay={(cases.length + i) * 60} className="primitive-card">
+              <HubCard
+                name={it.name}
+                blurb={it.blurb}
+                chip={e.lifecycleLabel[l]}
+                chipClass={CHIP[e.lifecycle]}
+                level={e.verificationLabel[l]}
+                cta={t.labels.attested}
+                english={t.labels.english}
+              />
+            </Reveal>
+          );
+        })}
+      </HubSection>
+
+      <HubSection eyebrow={t.sections.openSource.eyebrow} title={t.sections.openSource.title} body={t.sections.openSource.body} count={nf.format(2)}>
+        {[
+          { href: '/open-source', ...t.pages.openSource },
+          { href: '/engineering', ...t.pages.engineering },
+        ].map((p, i) => (
+          <Reveal key={p.href} delay={i * 60} className="primitive-card">
+            <HubCard name={p.name} blurb={p.blurb} cta={t.labels.open} href={p.href} sharedEn={l === 'fa'} english={t.labels.english} />
           </Reveal>
+        ))}
+      </HubSection>
+
+      <HubSection eyebrow={t.sections.demos.eyebrow} title={t.sections.demos.title} body={t.sections.demos.body} count={nf.format(demos.length + 1)}>
+        {demos.map((e, i) => {
+          const { href } = localize(e.route, l);
+          return (
+            <Reveal key={e.id} delay={i * 60} className="primitive-card">
+              <HubCard
+                name={e.title[l]}
+                blurb={e.summary[l]}
+                chip={e.lifecycleLabel[l]}
+                chipClass={CHIP[e.lifecycle]}
+                level={e.verificationLabel[l]}
+                cta={t.labels.open}
+                href={href}
+                english={t.labels.english}
+              />
+            </Reveal>
+          );
+        })}
+        <Reveal delay={demos.length * 60} className="primitive-card">
+          <HubCard name={t.pages.mind.name} blurb={t.pages.mind.blurb} cta={t.labels.open} href={`/${l}/mind`} english={t.labels.english} />
+        </Reveal>
+      </HubSection>
+
+      <HubSection eyebrow={t.sections.architecture.eyebrow} title={t.sections.architecture.title} body={t.sections.architecture.body} count={nf.format(1)}>
+        <Reveal className="primitive-card">
+          <HubCard name={t.pages.system.name} blurb={t.pages.system.blurb} cta={t.labels.open} href={`/${l}/system`} english={t.labels.english} />
+        </Reveal>
+      </HubSection>
+
+      <section className="q-section" style={{ paddingTop: 0 }}>
+        <div className="container-wide">
           <Reveal>
             <div className="hero-actions">
-              <Link href="/journey" className="btn">{t.journeyCta}{l === 'fa' ? <span className="shared-en-mark"> · انگلیسی</span> : null} <span className="arrow" aria-hidden>→</span></Link>
-              <Link href="/profile" className="btn">{t.profileCta}{l === 'fa' ? <span className="shared-en-mark"> · انگلیسی</span> : null} <span className="arrow" aria-hidden>→</span></Link>
+              <Link href="/journey" className="btn">
+                {t.journeyCta}
+                {l === 'fa' ? <span className="shared-en-mark">{` · ${t.labels.english}`}</span> : null} <span className="arrow" aria-hidden>→</span>
+              </Link>
+              <Link href="/profile" className="btn">
+                {t.profileCta}
+                {l === 'fa' ? <span className="shared-en-mark">{` · ${t.labels.english}`}</span> : null} <span className="arrow" aria-hidden>→</span>
+              </Link>
             </div>
           </Reveal>
         </div>

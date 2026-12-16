@@ -13,7 +13,6 @@
  */
 import { SOLUTIONS, getSolution, CATEGORIES, type SolutionEntry, type SolutionCategory } from '../solutions/index';
 import { PROJECTS } from '../projects';
-import { PRIMITIVES } from '../quantiviq';
 import { dict, type Locale } from '../i18n';
 
 export type { SolutionEntry, SolutionCategory };
@@ -163,15 +162,15 @@ const VER: Record<VerificationLevel, Record<Locale, string>> = {
   DEMONSTRATION: { en: 'Demonstration', fa: 'نمایشی' },
 };
 
-const primitiveLevel = (id: string): VerificationLevel => {
-  const p = PRIMITIVES.find((x) => x.key === id);
-  return (p?.status as VerificationLevel) ?? 'DEMONSTRATION';
-};
-
 /**
- * Canonical evidence registry. Values reconcile projects.ts (lifecycle), quantiviq.ts / i18n
- * proof.items (verification) and the retirement/archive dates recorded in the content.
+ * Canonical evidence registry. Values reconcile projects.ts (lifecycle + verification),
+ * the retirement/archive dates recorded in the content and — for public repositories — the
+ * GitHub REST API read on 2026-12-16 (docs/repositioning/raw/stage5-github-facts.json).
  * Where verification is unavailable the item says so (DEMONSTRATION or null date).
+ *
+ * Verification levels are written out explicitly per item (Stage 5): the previous derivation
+ * from PRIMITIVES.status produced invalid levels for the two repositories. test/work.test.ts
+ * keeps this registry and projects.ts in agreement.
  */
 export const EVIDENCE: EvidenceItem[] = [
   {
@@ -194,7 +193,7 @@ export const EVIDENCE: EvidenceItem[] = [
     id: 'free-best-router', kind: 'repository',
     title: { en: 'Model Router (free-best-router)', fa: 'مسیریاب مدل (free-best-router)' },
     summary: { en: 'MIT-licensed OpenAI-compatible router across providers with capability-aware scoring and bounded failover.', fa: 'مسیریاب سازگار با OpenAI تحت مجوز MIT میان ارائه‌دهندگان، با امتیازدهی آگاه به توانایی‌ها و جایگزینی محدود.' },
-    lifecycle: 'released', lifecycleLabel: LIFE.released, verification: primitiveLevel('free-best-router'), verificationLabel: VER[primitiveLevel('free-best-router')],
+    lifecycle: 'released', lifecycleLabel: LIFE.released, verification: 'PUBLICLY_VERIFIED', verificationLabel: VER.PUBLICLY_VERIFIED,
     scope: { en: 'Public repository, v0.1.0', fa: 'مخزن عمومی، نسخه ۰.۱.۰' }, experimental: false,
     measured: { en: '52 deterministic unit tests', fa: '۵۲ آزمون واحد قطعی' }, publicInspectable: true, lastVerified: null, route: '/work/free-best-router', layers: ['Agent Runtime'], domains: ['enterprise'],
   },
@@ -202,17 +201,40 @@ export const EVIDENCE: EvidenceItem[] = [
     id: 'universal-engineering-agent', kind: 'repository',
     title: { en: 'Universal Engineering Agent', fa: 'عامل مهندسی جهانی' },
     summary: { en: 'MIT-licensed reference implementation of a profile-agnostic engineering-agent operating kernel.', fa: 'پیاده‌سازی مرجع تحت مجوز MIT از هسته‌عامل عامل مهندسی، مستقل از پروفایل.' },
-    lifecycle: 'reference', lifecycleLabel: LIFE.reference, verification: primitiveLevel('universal-engineering-agent'), verificationLabel: VER[primitiveLevel('universal-engineering-agent')],
+    lifecycle: 'reference', lifecycleLabel: LIFE.reference, verification: 'PUBLICLY_VERIFIED', verificationLabel: VER.PUBLICLY_VERIFIED,
     scope: { en: 'Reference implementation; not a product', fa: 'پیاده‌سازی مرجع؛ نه یک محصول' }, experimental: false,
     measured: { en: '31 self-tests', fa: '۳۱ خودآزمون' }, publicInspectable: true, lastVerified: null, route: '/work/universal-engineering-agent', layers: ['Agent Runtime', 'Human Authority'], domains: ['enterprise'],
+  },
+  {
+    id: 'bandpass', kind: 'repository',
+    title: { en: 'Bandpass', fa: 'Bandpass' },
+    summary: {
+      en: 'Context compiler for AI agents (v0.1.0, MIT): memory, state, files and evidence compiled into one compact, inspectable Context Capsule over MCP. Deterministic; it calls no model.',
+      fa: 'کامپایلر زمینه برای عامل‌های هوش مصنوعی (نسخه ۰٫۱٫۰، مجوز MIT): حافظه، وضعیت، فایل‌ها و شواهد به یک کپسول زمینهٔ فشرده و قابل‌بررسی از طریق MCP تبدیل می‌شود. قطعی است و هیچ مدل‌ای را فراخوانی نمی‌کند.',
+    },
+    lifecycle: 'released', lifecycleLabel: LIFE.released, verification: 'PUBLICLY_VERIFIED', verificationLabel: VER.PUBLICLY_VERIFIED,
+    scope: { en: 'Public repository, v0.1.0', fa: 'مخزن عمومی، نسخه ۰٫۱٫۰' }, experimental: false,
+    measured: null, publicInspectable: true, lastVerified: '2026-12-16', route: '/work/bandpass', layers: ['Company Brain'], domains: ['enterprise'],
+  },
+  {
+    id: 'credence', kind: 'repository',
+    title: { en: 'Credence', fa: 'Credence' },
+    summary: {
+      en: 'Evidence-first agent memory and durable mission runtime (v0.2.1, MIT): explicit UNKNOWN states, immutable belief history, governed learning and missions that survive a killed process. A small kernel, not a platform.',
+      fa: 'حافظهٔ عامل با اولویت شواهد و زمان اجرای پایدار مأموریت (نسخه ۰٫۲٫۱، مجوز MIT): وضعیت‌های «نامعلوم» صریح، تاریخچهٔ تغییرناپذیر باورها، یادگیری تحت نظارت و مأموریتی که با بسته‌شدن فرایند از بین نمی‌رود. یک هستهٔ کوچک، نه یک پلتفرم.',
+    },
+    lifecycle: 'released', lifecycleLabel: LIFE.released, verification: 'PUBLICLY_VERIFIED', verificationLabel: VER.PUBLICLY_VERIFIED,
+    scope: { en: 'Public repository, v0.2.1', fa: 'مخزن عمومی، نسخه ۰٫۲٫۱' }, experimental: false,
+    measured: null, publicInspectable: true, lastVerified: '2026-12-16', route: '/work/credence', layers: ['Company Brain', 'Agent Runtime'], domains: ['enterprise'],
   },
   {
     id: 'phoenix', kind: 'negative-result',
     title: { en: 'Phoenix', fa: 'Phoenix' },
     summary: { en: 'Fail-closed Arbitrum financial infrastructure. Retired 2026-09-17 after a disciplined shutdown; kept as a measured negative result, not a live system.', fa: 'زیرساخت مالی Arbitrum با خطای بسته؛ در ۱۷ سپتامبر ۲۰۲۶ با توقف منظم بازنشسته شد و به‌عنوان نتیجه منفی سنجش‌شده نگه داشته می‌شود، نه یک سیستم زنده.' },
-    lifecycle: 'retired', lifecycleLabel: LIFE.retired, verification: 'PUBLICLY_VERIFIED', verificationLabel: VER.PUBLICLY_VERIFIED,
-    scope: { en: 'Historical record (2026-09-17)', fa: 'سابقه تاریخی (۱۷ سپتامبر ۲۰۲۶)' }, experimental: false,
-    measured: { en: '39,538 decisions · 0 unauthorized actions · $0 moved', fa: '۳۹٬۵۳۸ تصمیم · ۰ اقدام غیرمجاز · ۰ دلار جابه‌جا' }, publicInspectable: true, lastVerified: '2026-09-17', route: '/work/phoenix', layers: ['Human Authority', 'Governance & Access'], domains: ['finance'],
+    lifecycle: 'retired', lifecycleLabel: LIFE.retired, verification: 'OWNER-ATTESTED', verificationLabel: VER['OWNER-ATTESTED'],
+    scope: { en: 'Historical record (2026-09-17); repository public, count owner-attested', fa: 'سابقه تاریخی (۱۷ سپتامبر ۲۰۲۶)؛ مخزن عمومی، شمارش با گواهی سازنده' }, experimental: false,
+    // Owner decision D5 (2026-12-16): no public artifact carries this count (public ledger: 2 entries).
+    measured: { en: 'Owner-attested count: 39,538 shadow decisions · 0 unauthorized actions · $0 moved', fa: 'شمارش با گواهی سازنده: ۳۹٬۵۳۸ تصمیم سایه‌ای · ۰ اقدام غیرمجاز · ۰ دلار جابه‌جا' }, publicInspectable: true, lastVerified: '2026-09-17', route: '/work/phoenix', layers: ['Human Authority', 'Governance & Access'], domains: ['finance'],
   },
   {
     id: 'smart-trader', kind: 'system',

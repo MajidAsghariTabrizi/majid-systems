@@ -6,7 +6,7 @@ import { CAPABILITIES } from '@/content/capabilities';
 import { PRINCIPLES } from '@/content/principles';
 import { NOTES } from '@/content/notes';
 import { SITE } from '@/content/shared';
-import { getGitHubData, repoByName } from '@/content/github';
+import { getGitHubData } from '@/content/github';
 import { socialMeta } from '@/lib/social';
 
 export const metadata: Metadata = {
@@ -25,7 +25,6 @@ export default async function ProfilePage() {
   const gh = await getGitHubData();
   const flagship = PROJECTS.filter((p) => p.category === 'flagship');
   const featuredNotes = NOTES.slice(0, 6);
-  const phoenixStars = repoByName(gh.repos, 'anti-gravity-phoenix-v4')?.stargazers_count ?? 0;
 
   return (
     <>
@@ -87,8 +86,8 @@ export default async function ProfilePage() {
               </div>
               <div className="stat">
                 <span className="stat-label">Phoenix</span>
-                <span className="stat-value">{phoenixStars} ★</span>
-                <span className="stat-sub">fail-closed</span>
+                <span className="stat-value">Retired</span>
+                <span className="stat-sub">2026-09-17 · measured negative result</span>
               </div>
             </div>
           </div>
@@ -101,7 +100,7 @@ export default async function ProfilePage() {
           <div className="section-header">
             <div>
               <span className="eyebrow">01 / Selected work</span>
-              <h2>Production systems, not side projects.</h2>
+              <h2>Documented systems, with their status.</h2>
             </div>
             <span className="section-num">
               {flagship.length} flagship · {PROJECTS.length} total
@@ -231,7 +230,8 @@ export default async function ProfilePage() {
               coverage and scoring) and Universal Engineering Agent (reference
               implementation, working through profile and harness integrations). Phoenix was
               retired on 2026-09-17 — after 39,538 shadow decisions, 0 executions and $0
-              realized revenue, it was shut down as a measured negative result and kept
+              realized revenue (a count attested by the owner, not reproducible from public
+              artifacts today), it was shut down as a measured negative result and kept
               public as a case study. Smart Trader is archived — its production data stream
               froze on 2026-09-23, and the system is preserved unchanged as a case study
               rather than presented as live.
