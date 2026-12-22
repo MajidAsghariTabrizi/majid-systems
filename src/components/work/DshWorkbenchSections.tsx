@@ -103,8 +103,9 @@ export function DshWorkbenchSections({ study }: { study: RepositoryStudy }) {
             </a>
           </div>
           <p className="section-num" style={{ margin: '0.75rem 0 0' }}>
-            No GitHub release and no npm package exists at the time of writing: {study.name} version
-            0.1.0 is dated in CHANGELOG.md, and the version in package.json is 0.1.0.
+            <a href={DSH_LINKS.release} target="_blank" rel="noopener noreferrer">Release v0.1.0</a> was published on
+            2026-12-22 with the installable tarball and its SHA-256. No npm package exists at the time of writing, so
+            the plugin is installed from that tarball or from a clone.
           </p>
         </div>
       </section>

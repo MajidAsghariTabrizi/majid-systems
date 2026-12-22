@@ -94,6 +94,7 @@ export const DSH_LINKS = {
     'https://github.com/MajidAsghariTabrizi/dsh-workbench-context/blob/4d6ea177e27dc1f0c8afa035e5d46ab664c3248e/docs/install.md',
   fieldNotes:
     'https://github.com/MajidAsghariTabrizi/dsh-workbench-context/blob/4d6ea177e27dc1f0c8afa035e5d46ab664c3248e/docs/field-notes.md',
+  release: 'https://github.com/MajidAsghariTabrizi/dsh-workbench-context/releases/tag/v0.1.0',
 } as const;
 
 /** The three commands the README prints for the 30-second demo (verbatim). */

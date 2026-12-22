@@ -97,8 +97,8 @@ export function ProjectJsonLd({ project: p }: { project: Project }) {
 /**
  * Repository study page (/work/dsh-workbench-context, 2026-12-22): the source of the plugin,
  * the developer application it ships as, and the trail Home > Work > DSH Workbench Context.
- * The version is 0.1.0 from package.json and CHANGELOG.md — no GitHub release is claimed,
- * because none is published at the time of writing.
+ * The version is 0.1.0 from package.json, CHANGELOG.md and the GitHub release v0.1.0
+ * published on 2026-12-22 (linked as the release).
  */
 export function DshWorkbenchJsonLd() {
   const base = SITE.canonicalUrl;

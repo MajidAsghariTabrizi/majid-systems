@@ -227,7 +227,7 @@ export const DSH_FAQ: readonly DshFaqItem[] = [
 /** Limits of what THIS page shows (the README's own limits are quoted in the study above). */
 export const DSH_PAGE_LIMITS: readonly string[] = [
   'The demo is a recorded replay of one local run at commit 05ca857. It is not analysis of the visitor’s repository: the page runs no code, fetches nothing and reads no local file.',
-  'No GitHub release and no npm package exists at the time of writing, so install is from a clone — pack a tarball, then dsh plugin add — which is what the README itself says.',
+  'A GitHub release (v0.1.0) is published with the installable tarball, but no npm package exists at the time of writing, so install is from the release tarball or a clone — then dsh plugin add — which is what the README itself says.',
   'Two of the six probe repositories (pallets/flask, go-chi/chi) are unrelated third-party projects read as public source snapshots only: no adoption, support or endorsement by them is implied.',
   'The probe counts are excerpt bytes of returned evidence — not bytes scanned and not model input — and the README’s static-analysis limits (dynamic imports, runtime wiring, scan caps) apply to every case.',
 ];

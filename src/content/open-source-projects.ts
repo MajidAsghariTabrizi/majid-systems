@@ -283,11 +283,10 @@ export const REPOSITORY_STUDIES: readonly RepositoryStudy[] = [
     ],
     version: 'v0.1.0',
     releasedOn: '2026-12-22',
-    releaseName:
-      '0.1.0 — first public version (CHANGELOG.md entry dated 2026-12-22; no GitHub release or tag is published at the time of writing)',
+    releaseName: 'v0.1.0 — know which files to read before you edit a function (GitHub release, tag v0.1.0, published 2026-12-22)',
     license: 'MIT',
     facts: [
-      { label: 'Version', value: 'v0.1.0 — package.json 0.1.0 and the CHANGELOG entry dated 2026-12-22' },
+      { label: 'Version', value: 'v0.1.0 — GitHub release and tag published 2026-12-22; package.json 0.1.0; the release attaches the installable tarball and its SHA-256' },
       { label: 'Licence', value: 'MIT (LICENSE in the repository)' },
       { label: 'Language', value: 'JavaScript' },
       { label: 'Runtime', value: 'Node.js 22 or newer; runtime dependencies 0 (README badges)' },
@@ -297,7 +296,7 @@ export const REPOSITORY_STUDIES: readonly RepositoryStudy[] = [
       },
       {
         label: 'GitHub release',
-        value: 'None published at the time of writing: the public API reports 0 releases and 0 tags (2026-12-22)',
+        value: 'v0.1.0, published 2026-12-22 (GitHub API): one release, one tag, three assets — the npm tarball, SHA256SUMS.txt and the six-repository field probe output',
       },
       { label: 'Tests', value: 'npm test — 89 of 89 tests pass (re-measured 2026-12-22, Node 24.23.0)' },
       {
@@ -324,7 +323,7 @@ export const REPOSITORY_STUDIES: readonly RepositoryStudy[] = [
       'No users, deployments or production use. The README states none, and none are claimed here.',
       'No benchmark quality scores. The repository’s benchmark table is not reproduced on this page; this page quotes the gate counts the README states and the file and byte counts of returned evidence recorded in docs/field-notes.md.',
       'No DeepSeek endorsement: the README states the plugin is an independent community project that DeepSeek does not maintain or endorse.',
-      'No GitHub release and no npm package is claimed: at the time of writing the public API reports 0 releases and 0 tags, and the name is not on the npm registry. The version and the date come from package.json 0.1.0 and the CHANGELOG entry dated 2026-12-22.',
+      'No npm package is claimed: the name is not on the npm registry at the time of writing, so installation is from the release tarball or a clone. The GitHub release v0.1.0 and its tag are real and linked from this page.',
       'The two third-party repositories in the field probe (pallets/flask, go-chi/chi) were read as public source snapshots only: no adoption, support or endorsement by those projects is implied.',
     ],
     links: [
@@ -334,7 +333,11 @@ export const REPOSITORY_STUDIES: readonly RepositoryStudy[] = [
         href: `https://github.com/${OWNER}/dsh-workbench-context/blob/${DSH_PRODUCTION_COMMIT}/README.md`,
       },
       {
-        label: 'CHANGELOG — the 0.1.0 entry (no GitHub release page exists at the time of writing)',
+        label: 'GitHub release v0.1.0 — notes, tarball, SHA-256 and the field-probe output',
+        href: `https://github.com/${OWNER}/dsh-workbench-context/releases/tag/v0.1.0`,
+      },
+      {
+        label: 'CHANGELOG — the 0.1.0 entry',
         href: `https://github.com/${OWNER}/dsh-workbench-context/blob/${DSH_PRODUCTION_COMMIT}/CHANGELOG.md`,
       },
       {
