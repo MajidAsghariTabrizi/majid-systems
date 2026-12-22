@@ -53,6 +53,11 @@ const ART = [
   { id: '19', pillar: 'applied-industry', family: 'waterfall', phrase: 'درآمدِ جاگذاشته' },
   { id: '20', pillar: 'applied-industry', family: 'roadmap', phrase: 'درون یک مأموریت' },
   { id: '21', pillar: 'economics-value', family: 'waterfall', phrase: 'کرایه بر پایهٔ افزایش' },
+  /* 2026-12-22: چهار یادداشت میدانی DSH Workbench Context. */
+  { id: '22', pillar: 'ai-native-operations', family: 'flow', phrase: 'کدام فایل‌ها را بخواند' },
+  { id: '23', pillar: 'ai-native-operations', family: 'signal', phrase: 'نشانه‌گذاری js.' },
+  { id: '24', pillar: 'ai-native-operations', family: 'grid', phrase: 'هم‌بسته، بی‌ایمپورت' },
+  { id: '25', pillar: 'ai-native-operations', family: 'waterfall', phrase: 'ردیف شواهد، فراخوان نیست' },
 ];
 
 const FA_FONT = 'Estedad, Vazirmatn, Tahoma, system-ui, sans-serif';
@@ -318,6 +323,10 @@ const OG_TITLES_FA = {
   '19': 'بازیابی درآمدِ ازدست‌رفته میان موجودی، قیمت‌گذاری و پروموشن‌ها',
   '20': 'درون یک مأموریت سیستم تصمیم',
   '21': 'پولی‌سازی بازارگاه: کرایه بر پایهٔ ارزش افزایشی',
+  '22': 'کدام فایل‌ها را پیش از ویرایش تابع بخوانیم؟',
+  '23': 'یک فراخوان ازدست‌رفته در تایپ‌اسکریپت و نشانه‌گذاری js.',
+  '24': 'فراخوان‌های هم‌بسته در Go و گراف ایمپورت',
+  '25': 'ردیف شواهد، فراخوان نیست',
 };
 
 function wrapFa(text, max) {
