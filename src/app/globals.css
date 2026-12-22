@@ -8099,6 +8099,15 @@ html[dir='rtl'] .arrow {
   overflow-wrap: anywhere; /* long identifiers/URLs must wrap, never push RTL or LTR prose wide */
 }
 
+/* Code is Latin: inside a Persian article an identifier keeps left-to-right order and its
+   punctuation stays isolated from the surrounding RTL sentence (field notes 22-25 carry
+   inline identifiers such as mux.go and partial: true). */
+html[lang='fa'] .ins-prose code,
+html[lang='fa'] .ins-prose pre {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
 .ins-prose strong {
   color: var(--fg, var(--fg));
 }
