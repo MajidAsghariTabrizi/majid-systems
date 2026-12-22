@@ -69,7 +69,7 @@ export const OPEN_SOURCE_ITEMS: OpenSourceItem[] = [
     url: 'https://github.com/MajidAsghariTabrizi/dsh-workbench-context',
     kind: 'own-original',
     description:
-      'Opt-in DeepSeek Harness (DSH) plugin: bounded, ranked code context and impact analysis (workbench_context) for large workspaces. MIT-licensed, zero runtime dependencies, with a local Node 22+ checkout demo. Not on the npm registry and no release tag exists, so it is cloned from GitHub.',
+      'Trace a definition, its callers and related tests with a file and byte limit. Try the checkout example with Node.js 22+ from a GitHub clone. Independent plugin for DeepSeek Harness.',
     language: 'JavaScript',
     license: 'MIT',
     role: 'maintainer',
