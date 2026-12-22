@@ -63,6 +63,17 @@ export const OPEN_SOURCE_ITEMS: OpenSourceItem[] = [
     license: 'MIT',
     role: 'maintainer',
   },
+  {
+    slug: 'dsh-workbench-context',
+    name: 'dsh-workbench-context',
+    url: 'https://github.com/MajidAsghariTabrizi/dsh-workbench-context',
+    kind: 'own-original',
+    description:
+      'Trace a definition, its callers and related tests with a file and byte limit. Try the checkout example with Node.js 22+ from a GitHub clone. Independent plugin for DeepSeek Harness.',
+    language: 'JavaScript',
+    license: 'MIT',
+    role: 'maintainer',
+  },
 ];
 
 export const FORK_ITEMS: OpenSourceItem[] = [
