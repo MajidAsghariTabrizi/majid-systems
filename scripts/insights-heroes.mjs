@@ -52,6 +52,11 @@ const ART = [
   { id: '19', pillar: 'applied-industry', family: 'waterfall', phrase: 'Revenue left behind' },
   { id: '20', pillar: 'applied-industry', family: 'roadmap', phrase: 'Inside a mission' },
   { id: '21', pillar: 'economics-value', family: 'waterfall', phrase: 'Charge for the increment' },
+  /* 2026-12-22: the four DSH Workbench Context field notes (pinned probe at 05ca857, fixes in v0.1.0). */
+  { id: '22', pillar: 'ai-native-operations', family: 'flow', phrase: 'Which files to read' },
+  { id: '23', pillar: 'ai-native-operations', family: 'signal', phrase: 'The .js specifier' },
+  { id: '24', pillar: 'ai-native-operations', family: 'grid', phrase: 'One package, no edge' },
+  { id: '25', pillar: 'ai-native-operations', family: 'waterfall', phrase: 'Rows are not callers' },
 ];
 
 /* deterministic pseudo-random from seed */

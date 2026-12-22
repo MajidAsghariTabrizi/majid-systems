@@ -166,6 +166,8 @@ export interface SourceRecord {
 export interface AuthorRecord {
   author_id: string;
   name: string;
+  /** Persian display name for a named byline (optional; the collective byline uses an inline label). */
+  name_fa?: string;
   role: string;
   bio: string;
   url: string;

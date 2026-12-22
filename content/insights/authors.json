@@ -1,5 +1,5 @@
 {
-  "$schema_note": "Author records for Quantiviq Insights. Attribution policy: articles are published under the collective 'Quantiviq Research' byline — research-led synthesis by the Quantiviq team with AI-assisted drafting and human editorial verification (disclosed on the methodology page). No personal bylines are used unless a named author has reviewed and approved their article.",
+  "$schema_note": "Author records for Quantiviq Insights. Attribution policy: articles are published under the collective 'Quantiviq Research' byline — research-led synthesis by the Quantiviq team with AI-assisted drafting and human editorial verification (disclosed on the methodology page). No personal bylines are used unless a named author has reviewed and approved their article. A named byline is used for the DSH Workbench Context field notes, whose named author reviewed and approved them.",
   "authors": [
     {
       "author_id": "quantiviq-research",
@@ -8,6 +8,15 @@
       "bio": "Quantiviq Research publishes original analysis on AI-native business transformation — operating models, economics, governance and execution. Our analysis is grounded in verified primary research (McKinsey, BCG, Gartner, Deloitte, NIST, peer-reviewed studies) and in Quantiviq's own demonstrated engineering work on agentic systems and organizational simulators. Every claim traces to a cited source; every framework is original synthesis.",
       "url": "https://quantiviq.xyz/en/insights/author",
       "type": "Organization"
+    },
+    {
+      "author_id": "majid-asghari-tabrizi",
+      "name": "Majid Asghari Tabrizi",
+      "name_fa": "مجید اصغری تبریزی",
+      "role": "Founder & Product Strategist, Quantiviq",
+      "bio": "Majid Asghari Tabrizi builds and studies agentic engineering systems, including DSH Workbench Context, the bounded code-navigation tool whose probe, misses and fixes these field notes record. The notes are written from the measurements the tool returns, at pinned commits, and state what each fix does not do.",
+      "url": "https://quantiviq.xyz/en/insights/author",
+      "type": "Person"
     }
   ]
 }

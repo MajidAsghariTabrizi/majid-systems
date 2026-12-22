@@ -115,7 +115,11 @@ export default async function ArticlePage({ params }: { params: Params }) {
               <span className="ins-meta-author">
                 {t.byAuthor}{' '}
                 <Link href={`/${l}/insights/author`} itemProp="author">
-                  {l === 'fa' && author.author_id === 'quantiviq-research' ? 'پژوهش کوانتی‌ویک' : author.name}
+                  {l === 'fa' && author.author_id === 'quantiviq-research'
+                    ? 'پژوهش کوانتی‌ویک'
+                    : l === 'fa'
+                      ? author.name_fa ?? author.name
+                      : author.name}
                 </Link>
               </span>
             )}
