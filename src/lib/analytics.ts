@@ -63,6 +63,16 @@ const ALLOWED: Record<string, string[]> = {
   contact_start: ['intent', 'locale'],
   contact_submit_failure: ['intent', 'locale', 'reason'],
   leadership_contact_intent: ['locale', 'channel'],
+  // Work page recorded demo (2026-12-22, /work/dsh-workbench-context) — the fixture id ONLY.
+  // The demo replays recorded strings; it never sends code, paths from the visitor's machine,
+  // free text or a query string. Without this wrapper every call is a silent no-op.
+  dsh_demo_view: ['fixture'],
+  dsh_reroute: ['fixture'],
+  dsh_reset: ['fixture'],
+  dsh_copy_compare: ['fixture'],
+  dsh_repo_click: ['fixture'],
+  dsh_lang_fa: ['fixture'],
+  dsh_lang_en: ['fixture'],
 };
 
 function sanitize(v: unknown): string {

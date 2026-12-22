@@ -49,7 +49,7 @@ test('Phoenix count: OWNER-ATTESTED in the registry, projects.ts and both dictio
 });
 
 test('The public-repository studies are registered, README-based and wired into /work/[slug]', () => {
-  assert.deepEqual(REPOSITORY_STUDIES.map((s) => s.slug), ['bandpass', 'credence']);
+  assert.deepEqual(REPOSITORY_STUDIES.map((s) => s.slug), ['bandpass', 'credence', 'dsh-workbench-context']);
   for (const s of REPOSITORY_STUDIES) {
     assert.equal(s.license, 'MIT');
     assert.equal(s.lifecycle, 'released');
@@ -109,7 +109,7 @@ test('Star counts are never rendered on work pages (claims register M-2)', () =>
 
 test('/work lists every work page and the two attested systems without a repository link', () => {
   const src = read('src/app/(shared)/work/page.tsx');
-  for (const id of ['phoenix', 'smart-trader', 'free-best-router', 'universal-engineering-agent', 'bandpass', 'credence']) {
+  for (const id of ['phoenix', 'smart-trader', 'free-best-router', 'universal-engineering-agent', 'bandpass', 'credence', 'dsh-workbench-context']) {
     assert.ok(src.includes(`'${id}'`), `work index missing ${id}`);
   }
   assert.match(src, /'company-brain', 'agent-runtime'/);
