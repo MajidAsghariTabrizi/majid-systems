@@ -1,6 +1,8 @@
 import type { Metadata } from 'next';
+import Link from 'next/link';
 
 import { OPEN_SOURCE_ITEMS, FORK_ITEMS } from '@/content/openSource';
+import { REPOSITORY_STUDY_BY_SLUG } from '@/content/open-source-projects';
 import { getGitHubData, repoByName } from '@/content/github';
 import { SITE } from '@/content/shared';
 import { socialMeta } from '@/lib/social';
@@ -43,10 +45,15 @@ export default async function OpenSourcePage() {
           <div className="os-list">
             {OPEN_SOURCE_ITEMS.map((item) => {
               const live = repoByName(gh.repos, item.name);
-              return (
-                <a key={item.slug} href={item.url} className="os-row" target="_blank" rel="noopener noreferrer">
+              // A repository that has a work page links its name to that page (the row itself
+              // stays the GitHub link when there is no study, so no link is nested in another).
+              const study = REPOSITORY_STUDY_BY_SLUG[item.slug];
+              const body = (
+                <>
                   <div>
-                    <h3>{item.name}</h3>
+                    <h3>
+                      {study ? <Link href={`/work/${item.slug}`}>{item.name}</Link> : item.name}
+                    </h3>
                     <p className="os-desc">{item.description}</p>
                   </div>
                   <div className="os-meta">
@@ -58,6 +65,18 @@ export default async function OpenSourcePage() {
                       </span>
                     ) : null}
                   </div>
+                </>
+              );
+              return study ? (
+                <div key={item.slug} className="os-row" data-work-study={item.slug}>
+                  {body}
+                  <a className="os-action" href={item.url} target="_blank" rel="noopener noreferrer">
+                    {item.role} ↗
+                  </a>
+                </div>
+              ) : (
+                <a key={item.slug} href={item.url} className="os-row" target="_blank" rel="noopener noreferrer">
+                  {body}
                   <span className="os-action">
                     {item.role} ↗
                   </span>

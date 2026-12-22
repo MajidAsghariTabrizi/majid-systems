@@ -1,4 +1,5 @@
 import type { LifecycleStatus, VerificationLevel } from './model';
+import { DSH_PRODUCTION_COMMIT } from './dsh-workbench-context-cases';
 
 /**
  * Public-repository case studies (repositioning Stage 5, 2026-12-16): Bandpass and Credence.
@@ -52,6 +53,8 @@ export type RepositoryStudy = {
 
 const OWNER = 'MajidAsghariTabrizi';
 const VERIFIED_ON = '2026-12-16';
+/** DSH Workbench Context was read on 2026-12-22, the day its v0.1.0 fixes were merged. */
+const DSH_VERIFIED_ON = '2026-12-22';
 
 export const REPOSITORY_STUDIES: readonly RepositoryStudy[] = [
   {
@@ -229,6 +232,126 @@ export const REPOSITORY_STUDIES: readonly RepositoryStudy[] = [
     lifecycle: 'released',
     verification: 'PUBLICLY_VERIFIED',
     verifiedOn: VERIFIED_ON,
+  },
+  {
+    slug: 'dsh-workbench-context',
+    name: 'DSH Workbench Context',
+    repository: `${OWNER}/dsh-workbench-context`,
+    url: `https://github.com/${OWNER}/dsh-workbench-context`,
+    readmeSha: '9d7461743ad00753abd940fea9dc6051895dfc5a',
+    repoDescription:
+      'Trace a symbol through imports, aliases and tests under a file and byte budget. Independent DeepSeek Harness plugin with a local Node demo.',
+    readmeQuote:
+      'An independent, opt-in plugin for DeepSeek Harness that answers one question well: what do I need to read before I change this? It is static analysis with receipts: reachability through imports, re-exports and aliases; same-name declarations disclosed instead of confused; every file it returned counted against your budget. No model call, no network, no shell command, nothing written to your workspace.',
+    tagline: 'what do I need to read before I change this?',
+    steps: [
+      {
+        step: 'Bounded index',
+        detail:
+          'The indexer walks a bounded slice of the workspace (directory, file, size and time caps), resolves imports and re-exports per language, and records where each declaration lives.',
+      },
+      {
+        step: 'Caller means import and use',
+        detail:
+          'a file that imports the symbol (directly, through a re-export, or under an alias) and uses it; the reason names the call line, not the import line',
+      },
+      {
+        step: 'Rank under a budget',
+        detail:
+          'The selector ranks the definition, callers, re-exporters and related tests against your anchor and symbol, then fills the file and byte budget in rank order — so a file found late can still rank first, and what does not fit is reported as omitted.',
+      },
+      {
+        step: 'Disclose same-name declarations',
+        detail:
+          'More than one declaration with that name exists in the index. Reachability picked the one the anchor reaches; the others are listed in shadowed so you can see the choice.',
+      },
+      {
+        step: 'Answer and plan, nothing run',
+        detail:
+          'The plugin plans commands and returns them; it never runs one. Running the suggested test command is your decision, in your terminal.',
+      },
+      {
+        step: 'Read-only',
+        detail:
+          'Read-only. The tool has no write path. .env files, key and credential files, secret directories, node_modules and build output are never read; only relative paths inside the workspace are accepted.',
+      },
+      {
+        step: 'Deterministic',
+        detail:
+          'Same request, same answer — no timings, no ordering by clock, no randomness. A test asserts the transcript carries no wall-clock value.',
+      },
+    ],
+    version: 'v0.1.0',
+    releasedOn: '2026-12-22',
+    releaseName: 'v0.1.0 — know which files to read before you edit a function (GitHub release, tag v0.1.0, published 2026-12-22)',
+    license: 'MIT',
+    facts: [
+      { label: 'Version', value: 'v0.1.0 — GitHub release and tag published 2026-12-22; package.json 0.1.0; the release attaches the installable tarball and its SHA-256' },
+      { label: 'Licence', value: 'MIT (LICENSE in the repository)' },
+      { label: 'Language', value: 'JavaScript' },
+      { label: 'Runtime', value: 'Node.js 22 or newer; runtime dependencies 0 (README badges)' },
+      {
+        label: 'Package',
+        value: 'npm publication pending at the time of writing — the name is not on the npm registry, and the README says the package is not on npm yet',
+      },
+      {
+        label: 'GitHub release',
+        value: 'v0.1.0, published 2026-12-22 (GitHub API): one release, one tag, three assets — the npm tarball, SHA256SUMS.txt and the six-repository field probe output',
+      },
+      { label: 'Tests', value: 'npm test — 89 of 89 tests pass (re-measured 2026-12-22, Node 24.23.0)' },
+      {
+        label: 'Repository read',
+        value: `${DSH_VERIFIED_ON}, public GitHub API and the README at the production commit ${DSH_PRODUCTION_COMMIT.slice(0, 7)}, no authentication`,
+      },
+      { label: 'Last push', value: '2026-12-22 (GitHub API, pushed_at)' },
+    ],
+    status: [
+      'The README records its own measured block: gates gold 30/30 · broken 30/30 · unseen 12/12 · caps 150/150. Those are gate pass counts rendered from the committed report (bench/results/offline.json), which npm test drift-checks like the transcripts.',
+      'The benchmark does not measure whether a model chooses the tool or fixes more bugs: the live trial protocol is in bench/live/PROTOCOL.md and has not been run — no live result is claimed anywhere in this repository.',
+      'The shipped demo transcript is asserted in scripts/demo.mjs, and npm test re-runs it and compares the block above line by line, so it cannot drift silently.',
+      'Field probe (docs/field-notes.md): six pinned public-repository snapshots, one request each at 4 files / 4,000 bytes and at 8 files / 8,000 bytes. Two misses at commit 05ca857 (bandpass, go-chi/chi) and one duplicate-row finding (pallets/flask) were fixed in v0.1.0. All six cases are on /work/dsh-workbench-context.',
+      'Independent community project. DeepSeek does not maintain or endorse this plugin.',
+    ],
+    limitations: [
+      'Limits are real and stated: dynamic imports and runtime wiring are invisible to static analysis; a file past a scan cap may be missing entirely; a comment or a string that mentions the name is never a caller; a byte cap can truncate the evidence set. Treat callers as leads and verify.',
+      'TypeScript/JavaScript, Python and Go are parsed as code. Other files are indexed as plain-text mentions, and a mention is never reported as a caller.',
+      'It chooses what to read; it does not prove behavior. The demo’s behavior check exists to show the answer tracks reality, and it runs in disposable copies.',
+      'Install is from a clone: the package is not on npm yet, so docs/install.md packs a tarball and adds it to a profile.',
+      'A missed caller is expected sometimes: the README asks for the minimal import shape, the definition you expected and the result you got (with credentials and private code removed).',
+    ],
+    notClaimed: [
+      'No users, deployments or production use. The README states none, and none are claimed here.',
+      'No benchmark quality scores. The repository’s benchmark table is not reproduced on this page; this page quotes the gate counts the README states and the file and byte counts of returned evidence recorded in docs/field-notes.md.',
+      'No DeepSeek endorsement: the README states the plugin is an independent community project that DeepSeek does not maintain or endorse.',
+      'No npm package is claimed: the name is not on the npm registry at the time of writing, so installation is from the release tarball or a clone. The GitHub release v0.1.0 and its tag are real and linked from this page.',
+      'The two third-party repositories in the field probe (pallets/flask, go-chi/chi) were read as public source snapshots only: no adoption, support or endorsement by those projects is implied.',
+    ],
+    links: [
+      { label: 'Repository', href: `https://github.com/${OWNER}/dsh-workbench-context` },
+      {
+        label: 'README (quoted here, pinned at the production commit)',
+        href: `https://github.com/${OWNER}/dsh-workbench-context/blob/${DSH_PRODUCTION_COMMIT}/README.md`,
+      },
+      {
+        label: 'GitHub release v0.1.0 — notes, tarball, SHA-256 and the field-probe output',
+        href: `https://github.com/${OWNER}/dsh-workbench-context/releases/tag/v0.1.0`,
+      },
+      {
+        label: 'CHANGELOG — the 0.1.0 entry',
+        href: `https://github.com/${OWNER}/dsh-workbench-context/blob/${DSH_PRODUCTION_COMMIT}/CHANGELOG.md`,
+      },
+      {
+        label: 'Install guide (docs/install.md)',
+        href: `https://github.com/${OWNER}/dsh-workbench-context/blob/${DSH_PRODUCTION_COMMIT}/docs/install.md`,
+      },
+      {
+        label: 'Field notes — the six pinned probe cases (docs/field-notes.md)',
+        href: `https://github.com/${OWNER}/dsh-workbench-context/blob/${DSH_PRODUCTION_COMMIT}/docs/field-notes.md`,
+      },
+    ],
+    lifecycle: 'released',
+    verification: 'PUBLICLY_VERIFIED',
+    verifiedOn: DSH_VERIFIED_ON,
   },
 ];
 

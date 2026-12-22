@@ -1,6 +1,8 @@
 import type { Project } from '@/content/projects';
 import type { Note } from '@/content/notes';
 import { BRAND, SITE } from '@/content/shared';
+import { DSH_STUDY_META } from '@/content/dsh-workbench-context-cases';
+import { DSH_LINKS } from '@/content/dsh-workbench-context-demo';
 
 type JsonLdProps = {
   data: Record<string, unknown>;
@@ -90,6 +92,71 @@ export function ProjectJsonLd({ project: p }: { project: Project }) {
     applicationCategory: p.category === 'flagship' ? 'DeveloperApplication' : 'WebApplication',
   };
   return <JsonLdScript data={data} />;
+}
+
+/**
+ * Repository study page (/work/dsh-workbench-context, 2026-12-22): the source of the plugin,
+ * the developer application it ships as, and the trail Home > Work > DSH Workbench Context.
+ * The version is 0.1.0 from package.json, CHANGELOG.md and the GitHub release v0.1.0
+ * published on 2026-12-22 (linked as the release).
+ */
+export function DshWorkbenchJsonLd() {
+  const base = SITE.canonicalUrl;
+  const page = `${base}/work/dsh-workbench-context`;
+  const license = 'https://opensource.org/licenses/MIT';
+  const author = { '@type': 'Person', name: SITE.name, url: SITE.githubUrl };
+  const source = {
+    '@context': 'https://schema.org',
+    '@type': 'SoftwareSourceCode',
+    '@id': `${page}#source`,
+    name: 'DSH Workbench Context',
+    description: DSH_STUDY_META.description,
+    url: page,
+    codeRepository: DSH_LINKS.repository,
+    programmingLanguage: 'JavaScript',
+    license,
+    softwareVersion: '0.1.0',
+    datePublished: '2026-12-22',
+    dateModified: '2026-12-22',
+    author,
+    creator: author,
+    keywords: 'static analysis, code context, coding agent, DeepSeek Harness, Node.js',
+    isAccessibleForFree: true,
+    mainEntityOfPage: { '@type': 'WebPage', '@id': page },
+  };
+  const application = {
+    '@context': 'https://schema.org',
+    '@type': 'SoftwareApplication',
+    '@id': `${page}#application`,
+    name: 'DSH Workbench Context',
+    description: DSH_STUDY_META.description,
+    url: page,
+    codeRepository: DSH_LINKS.repository,
+    applicationCategory: 'DeveloperApplication',
+    operatingSystem: 'Node.js 22+',
+    softwareVersion: '0.1.0',
+    license,
+    author,
+    publisher: { '@type': 'Organization', '@id': `${base}/#organization`, name: 'Quantiviq' },
+    softwareHelp: DSH_LINKS.installGuide,
+    isAccessibleForFree: true,
+  };
+  const trail = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: `${base}/en` },
+      { '@type': 'ListItem', position: 2, name: 'Work', item: `${base}/work` },
+      { '@type': 'ListItem', position: 3, name: 'DSH Workbench Context', item: page },
+    ],
+  };
+  return (
+    <>
+      <JsonLdScript data={source} />
+      <JsonLdScript data={application} />
+      <JsonLdScript data={trail} />
+    </>
+  );
 }
 
 export function NoteJsonLd({ note: n }: { note: Note }) {

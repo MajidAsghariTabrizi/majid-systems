@@ -30,7 +30,7 @@ export const metadata: Metadata = {
 };
 
 /** Card order: the four case studies, then the two repository studies. */
-const PAGE_IDS = ['phoenix', 'smart-trader', 'free-best-router', 'universal-engineering-agent', 'bandpass', 'credence'];
+const PAGE_IDS = ['phoenix', 'smart-trader', 'free-best-router', 'universal-engineering-agent', 'bandpass', 'credence', 'dsh-workbench-context'];
 /** Owner-attested systems without a public repository (no link, no page). */
 const ATTESTED_IDS = ['company-brain', 'agent-runtime'];
 

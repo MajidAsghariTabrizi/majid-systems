@@ -54,6 +54,13 @@ test('sitemap: the two public-repository studies are listed next to the four cas
   }
 });
 
+test('sitemap: the repository-study loop emits the third study without a sitemap edit (2026-12-22)', () => {
+  const entry = sitemap().find((e) => e.url === `${BASE}/work/dsh-workbench-context`);
+  assert.ok(entry, 'missing /work/dsh-workbench-context');
+  assert.equal(entry!.priority, 0.85);
+  assert.equal(entry!.lastModified?.toISOString().slice(0, 10), '2026-12-22');
+});
+
 test('sitemap: pre-existing entries are preserved', () => {
   const urls = new Set(sitemap().map((e) => e.url));
   const kept = ['/en', '/journey', '/profile', '/work', '/notes', '/engineering', '/open-source', '/resume', '/en/solutions', '/fa/solutions', '/en/insights', '/fa/insights', '/en/insights/books', '/fa/insights/methodology'];

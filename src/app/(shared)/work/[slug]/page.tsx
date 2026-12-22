@@ -7,8 +7,10 @@ import { REPOSITORY_STUDIES, REPOSITORY_STUDY_BY_SLUG, type RepositoryStudy } fr
 import { EVIDENCE, type EvidenceItem } from '@/content/model';
 import { getGitHubData, repoByName } from '@/content/github';
 import { socialMeta } from '@/lib/social';
-import { ProjectJsonLd } from '@/components/JsonLd';
+import { ProjectJsonLd, DshWorkbenchJsonLd } from '@/components/JsonLd';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
+import { DshWorkbenchSections } from '@/components/work/DshWorkbenchSections';
+import { DSH_STUDY_META, DSH_STUDY_SLUG } from '@/content/dsh-workbench-context-cases';
 import { getArchitecture, getPipeline, getSafety } from '@/content/architecture';
 
 /**
@@ -384,10 +386,22 @@ async function ProjectStudy({ project }: { project: Project }) {
 /* ------------------------------------------------------------------ */
 
 async function RepositoryStudyPage({ study }: { study: RepositoryStudy }) {
+  // /work/dsh-workbench-context adds a recorded demo, install commands, the FAQ and the six
+  // pinned probe cases below the shared study sections; the other studies render unchanged.
+  const extended = study.slug === DSH_STUDY_SLUG;
   const sections: { id: string; label: string }[] = [
     { id: 'what', label: 'What it is' },
     { id: 'status', label: 'Status' },
     { id: 'how', label: 'How it works' },
+    ...(extended
+      ? [
+          { id: 'demo', label: 'Recorded demo' },
+          { id: 'install', label: 'Install and run it' },
+          { id: 'limits-demo', label: 'Limitations of this page' },
+          { id: 'faq', label: 'FAQ' },
+          { id: 'cases', label: 'Field probe: six repositories' },
+        ]
+      : []),
     { id: 'limits', label: 'Limitations' },
     { id: 'not-claimed', label: 'What this page does not claim' },
     { id: 'inspect', label: 'Where to inspect it' },
@@ -396,6 +410,7 @@ async function RepositoryStudyPage({ study }: { study: RepositoryStudy }) {
 
   return (
     <article className="project-detail">
+      {extended ? <DshWorkbenchJsonLd /> : null}
       <Header
         slug={study.slug}
         name={study.name}
@@ -492,6 +507,8 @@ async function RepositoryStudyPage({ study }: { study: RepositoryStudy }) {
           </aside>
         </div>
       </div>
+
+      {extended ? <DshWorkbenchSections study={study} /> : null}
     </article>
   );
 }
@@ -505,12 +522,29 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   if ((!project || project.category !== 'flagship') && !study) {
     return { title: 'Project not found' };
   }
-  const title = `${project ? project.name : study!.name} — case study`;
-  const description = project ? project.oneLiner : study!.repoDescription;
+  // The repository study that ships a recorded demo owns a longer, unique title and its own
+  // description; the other studies keep the "<name> — case study" pattern.
+  const extendedStudy = !project && study?.slug === DSH_STUDY_SLUG;
+  const title = extendedStudy
+    ? DSH_STUDY_META.title
+    : `${project ? project.name : study!.name} — case study`;
+  const description = project
+    ? project.oneLiner
+    : extendedStudy
+      ? DSH_STUDY_META.description
+      : study!.repoDescription;
   return {
     title,
     description,
-    ...socialMeta({ title, description, path: `/work/${slug}`, type: 'article' }),
+    ...socialMeta({
+      title,
+      description,
+      path: `/work/${slug}`,
+      type: 'article',
+      // The study that ships a recorded demo also ships its own social card; the other work
+      // pages keep the site default (/og/quantiviq-og.png) through socialMeta.
+      ...(extendedStudy ? { image: DSH_STUDY_META.image, imageAlt: DSH_STUDY_META.imageAlt } : {}),
+    }),
   };
 }
 

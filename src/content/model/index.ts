@@ -217,6 +217,17 @@ export const EVIDENCE: EvidenceItem[] = [
     measured: null, publicInspectable: true, lastVerified: '2026-12-16', route: '/work/bandpass', layers: ['Company Brain'], domains: ['enterprise'],
   },
   {
+    id: 'dsh-workbench-context', kind: 'repository',
+    title: { en: 'DSH Workbench Context', fa: 'DSH Workbench Context' },
+    summary: {
+      en: 'Independent MIT plugin compatible with DeepSeek Harness (v0.1.0): it traces a symbol to its definition, its callers and its tests under a file and byte budget, and names what it could not resolve. Static analysis with receipts — no model call, no network, no shell.',
+      fa: 'افزونهٔ مستقل با مجوز MIT و سازگار با DeepSeek Harness (نسخهٔ ۰٫۱٫۰): یک نماد را تا تعریف، فراخوان‌ها و تست‌هایش زیر بودجهٔ فایل و بایت دنبال می‌کند و آنچه را نتوانسته حل کند نام می‌برد. تحلیل ایستا همراه با رسید — بدون فراخوانی مدل، بدون شبکه، بدون اجرای فرمان.',
+    },
+    lifecycle: 'released', lifecycleLabel: LIFE.released, verification: 'PUBLICLY_VERIFIED', verificationLabel: VER.PUBLICLY_VERIFIED,
+    scope: { en: 'Public repository; GitHub release v0.1.0 published 2026-12-22; no npm package at the time of writing', fa: 'مخزن عمومی؛ نسخهٔ گیت‌هاب v0.1.0 در ۲۰۲۶-۱۲-۲۲ منتشر شد؛ بستهٔ npm در زمان نگارش منتشر نشده است' }, experimental: false,
+    measured: null, publicInspectable: true, lastVerified: '2026-12-22', route: '/work/dsh-workbench-context', layers: ['Agent Runtime'], domains: ['enterprise'],
+  },
+  {
     id: 'credence', kind: 'repository',
     title: { en: 'Credence', fa: 'Credence' },
     summary: {
